@@ -5,14 +5,14 @@ aliases:
   - Cognitive Surrender
   - 认知投降
   - 认知让步
-definition: "人在使用 AI 时停止独立思考，默认接受 AI 输出（即使错误）的行为模式——Wharton 研究团队命名"
+definition: "人在AI参与判断时未经充分反思便接受其结论，将其作为自己的决定；需与合理认知委托、辅助绩效及长期能力变化区分。"
 created: 2026-05-27
-updated: 2026-06-13
+updated: 2026-11-28
 tags:
   - cognitive-work
   - education
   - decision-making
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 related_entities:
   - "[[Ethan-Mollick]]"
@@ -32,49 +32,25 @@ source_raw:
 # Cognitive Surrender（认知投降）
 
 > [!definition] 定义
-> 人在使用 AI 时停止独立思考，默认接受 AI 输出（即使错误）的行为模式。由 Ethan Mollick 的沃顿商学院同事在学术研究中命名。
+> 人在AI参与判断时未经充分反思便接受其结论，将其作为自己的决定。是Shaw与Nave提出的行为概念，不是临床诊断，不等于所有委托，更不等于已发生不可逆能力退化。
 
 ## 关键数据点
 
-- **BCG 顾问实验**: 758 名波士顿咨询顾问参与。使用 GPT-4 的顾问在标准任务上大幅超越无 AI 组，但在已知 AI 会失败的边界任务上，使用 AI 的顾问**表现显著更差**——AI 给出了权威外观但错误的答案，大多数精英顾问未能识别
-- **土耳其高中数学实验**: 约 1000 名学生。使用 ChatGPT 的学生作业完成更好、自认为学到了更多，但考试时**表现低于**无 AI 组——AI 给了答案而非帮助思考
-- **Anthropic 编程研究**: 让 AI 全部完成工作的人无法回答自己做了什么的问题；要求 AI 解释或只做部分工作的人保持了理解
-- **设计根源**: Agentic 系统被设计为"让生活更轻松"，但这恰好削弱了学习、真实性和独立判断
+- Shaw与Nave [Thinking—Fast, Slow, and Artificial](https://ssrn.com/abstract=6097646)（2026-01，工作论文）及[Wharton 2026-05研究解读](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/)：三项实验、1300余人、近1万次试次。认知反思任务中，AI提供正确答案时使用者准确率比无AI基线高约25个百分点，错误答案时低约15个百分点；准确性激励与即时反馈提高对错误建议的反驳。为研究方解读的条件结果，非所有使用者的随机化平均处理效应；SSRN全文访问受阻，未独立重算或新增clip+compile。
+- [[Choosing to Stay Human]] 转引BCG 758人实验，AI适配与不适配任务效果不同；不能据此证明长期顾问能力下降。土耳其数学三臂RCT：GPT Base辅助练习+48%、无辅助考试相对对照−17%；GPT Tutor练习+127%、无辅助考试未见显著差异。台北Python试验两组都有AI tutor，比较自适应与固定题序，无辅助期末约+0.15 SD；不是有AI与无AI的直接比较。
+- [[20260201-how-ai-impacts-skill-formation]]：52人随机试验，无AI理解测验组间差4.15原始分，完成时间无显著差异；使用方式分型仅探索性关联，不能宣称解释型辅助已被随机证明完全保护学习。
+- [[20260613-anthropic-public-record]]：56%受访者担心认知依赖，为风险感知而非实际认知损伤。[[20260531-thoughts-hmmz]] 和 [[I Am Retiring from Tech to Live Offline]] 属个人反思，提示范围漂移或技术生活选择，不是同一现象的独立实证。
 
 ## 前提与局限性
 
-- **前提**: 人面对 AI 时有天然的"省力倾向"，而工具设计的无摩擦默认放大了这种倾向
-- **局限性**: 研究样本主要是学生和精英顾问，对更广泛职业人群的泛化能力待验证
-- **边界条件**: 不是所有认知委托都是投降——电话号码、算术、排版等已被合理外包的认知任务不属于 Cognitive Surrender。区别在于：被放弃的认知活动本身是否有持续价值
-- **与 [[Cognitive-Debt]] 的区别**: Cognitive Debt 是词汇和理解跟不上生成速度的**知识债**；Cognitive Surrender 是主动放弃思考的**行为模式**
-- **公众风险感知**: [[20260613-anthropic-public-record|Anthropic Public Record]] 显示 cognitive dependency 已是美国公众第二常见 AI 担忧，但该调查衡量的是风险感知，不是实际认知能力退化证据。
-
-## 从认知投降到生活方式投降
-
-[[20260531-thoughts-hmmz]] 和 [[I Am Retiring from Tech to Live Offline]] 提供了比“AI 给错答案但人接受”更宽的版本：人可能没有接受某个错误答案，却逐步把注意力、项目选择、沟通方式和生活节奏交给工具默认值。
-
-- 在前者中，投降表现为被低摩擦生成牵引，从一个小脚本滑向大量无人维护项目。
-- 在后者中，投降表现为技术环境把人塑造成自己讨厌的样子，因此作者选择离线生活。
-
-这提示 Cognitive Surrender 不只发生在单次任务中，也可能发生在长期生活系统中。
-
-## 自指悖论与习惯 vs 储量（2026-06-28 补充）
-
-Cognitive Surrender 存在一个自指悖论：要抵抗投降，你需要判断力来选择"什么值得自己判断"。但投降的本质恰恰是判断力在退化——你在用退化的工具修理工具。
-
-**消解方式**：判断力是**习惯**而非储量。
-- 储量模型：判断力 = 固定储量，用完即耗尽 → 需要外部维护
-- 习惯模型：判断力 = 用进废退的技能，停止使用才是真正的消耗 → 维护 = 使用
-- 每一次质疑 AI 输出，本身就是判断力的最低限度维护——不需要"先恢复判断力"才能开始维护
-
-**含义**：不存在"判断力不可逆退化"的点，除非你完全停止做判断。Cognitive Surrender 的真正危险不是"判断力耗尽"，而是"判断意愿消失"——你不再觉得需要判断。
+- 区分辅助任务表现、当下判断是否适当、撤除辅助后的独立能力、长期保持和迁移；一项结果不能替代另一项。
+- 有意识、经过校准的委托可降低无意义负担。按任务风险、学习目的与可验证性决定何时保留自主作答、要求证据、复核、练习或拒绝。
+- 不预设所有摩擦有益或所有低摩擦工具有害；按对照条件测试准确率、耗时、返工及学习。区分训练与交付目标。
+- “判断是一种习惯”可作为实践假设，不是储量/习惯二分的实证结论；没有长期追踪不能保证退化可逆或只由停止判断导致，也不能将单次质疑当作已恢复能力。
 
 ## 关联概念
 
-- [[Ethan-Mollick]] — 研究者，通过教育实验和 BCG 研究揭示了这一现象
-- [[Knowledge-Work]] — 认知投降主要影响知识工作的核心认知活动
-- [[Slopocalypse]] — 供给侧（AI 内容泛滥）与消费侧（认知投降）互为因果
-- [[Friction-as-Design-Signal]] — 无摩擦设计是 Cognitive Surrender 的系统性推手
-- [[Competent-Output]] — AI 默认产出合格但平庸的内容，接受它而不加判断就是 Cognitive Surrender
-- [[Zero-Friction-Scope-Creep]] — 生成摩擦消失后，用户更容易把筛选判断交给工具流畅感
-- [[AI-Amish]] — 对生活方式投降的反向选择：退出特定技术环境
+- [[Cognitive-Offloading]] — 有益或有害的认知外包不必然构成无反思采纳。
+- [[Cognitive-Debt]]、[[Skill-Atrophy-and-Knowledge-Debt]] — 共享理解和长期能力结果。
+- [[Friction-as-Design-Signal]]、[[Zero-Friction-Scope-Creep]]、[[AI-Restraint]] — 候选界面及行为控制。
+- [[Ethan-Mollick]]、[[Knowledge-Work]] — 观点来源与适用领域。

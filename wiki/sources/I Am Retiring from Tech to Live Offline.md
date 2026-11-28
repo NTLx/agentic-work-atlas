@@ -4,7 +4,7 @@ title: "I Am Retiring from Tech to Live Offline"
 source_raw:
   - "[[I Am Retiring from Tech to Live Offline]]"
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-28
 tags:
   - source-summary
   - open-source
@@ -19,15 +19,15 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论 1**: AI 成为作者退出 tech 和 Open Source 的最后一根稻草，但真正问题是技术生活方式与个人状态已经长期失配
-  - 关键证据: Chad Whitacre 写道自己将离开 Sentry，去 Home Depot 工作，并在 2026 年 8 月前完成 Open Source Endowment 和 Open Source Pledge 的交接。
+- **核心结论 1**: AI 成为作者退出 tech 和 Open Source 的最后一根稻草，但作者同时描述长期角色与个人状态失配，不能确定唯一根因
+  - 关键证据: Chad Whitacre 写道自己将离开 Sentry，计划去Home Depot工作、留在线上至8月协助Open Source Endowment交接，并说明Open Source Pledge由Vlad-Stefan Harbuz接手。未核这些计划后续是否落实。
   - 关键证据: 他明确说 AI was the last straw；更早的根因是角色越来越外向、领导导向，而内在状态越来越难以协调。
 
 - **核心结论 2**: “AI Amish / Internet Amish”是一种主动保护生活方式的反现代性选择，不是单纯恐惧或逃避
   - 关键证据: 作者用北森蒂纳尔岛居民和 Amish 作类比，认为他们保存了一种未来可能仍有价值的生活方式。
   - 关键证据: 作者把目标定义为“不是 1780，而是 1980”：可以开车、开灯，但拒绝 AI 和互联网，因为它们把自己变成讨厌的样子。
 
-- **核心结论 3**: 离线生活被作者体验为扩张和恢复，而不是收缩；未来可能出现与主流和平共存的离线反文化
+- **核心结论 3**: 离线生活被作者体验为扩张和恢复，而不是收缩；与主流和平共存的离线共同体是作者愿景
   - 关键证据: 作者自 2026-02-06 起个人生活不用手机和互联网，通过 USPS 或面对面沟通，并称自己喜欢这种方式。
   - 关键证据: 他创办离线杂志 Gift，目标是形成一个愿意如此生活的社会；他把下一章描述为“thriving offline society in peaceful equilibrium with the mainstream”。
 
@@ -55,6 +55,10 @@ tags:
 
 - **跨域关联 3: 此现象补充了 Open Source 在 AI 时代的意义危机**
   - 与“AI 帮助开源维护者处理 issue/PR”的乐观叙事相反，本文显示 AI 也可能削弱部分维护者对开源劳动的意义感，尤其当维护者已经被外向领导、社区责任和平台化压力消耗时。
+
+### 证据边界（2026-11-28）
+
+回读本地两张扫描信件的既有OCR转写与手写批注，未重新查看原图、复核OCR或访问原站；信件发布2026-05-28，作者当时在Sentry工作。2月6日起个人生活不用手机和互联网与计划工作交接期间继续上线并不矛盾。手写批注将social media改为doomscrolling，避免扩大为对全部社交媒体的事实判断。离线杂志面向其东正教信仰共同体，Amish为类比，不是实际加入该群体或共同体成效。保留个体选择与退出权问题，不推定AI引起临床状态、认知退化或行业性退出。
 
 ### 关联概念
 

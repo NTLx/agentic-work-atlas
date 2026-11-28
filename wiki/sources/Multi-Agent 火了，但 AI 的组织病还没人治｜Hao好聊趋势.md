@@ -4,7 +4,7 @@ title: "Multi-Agent 火了，但 AI 的组织病还没人治"
 source_raw:
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
 created: 2026-05-23
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - multi-agent
@@ -22,10 +22,10 @@ tags:
   - 关键证据: 文章用 Cursor 多 Agent 共享状态加锁失败说明，20 个 Agent 可能退化到 1 到 3 个 Agent 的吞吐；更有效的结构是 root planner、sub-planner、worker 层级，worker 不横向聊天，只完成局部任务并向上交接。
   - 关键边界: 这层问题可以用工程系统缓解，例如 worktree 隔离、锁、任务队列、日志、权限、人工 review 和上下文管理。
 - **核心结论2**: Multi-agent 的第二层问题是群体认知病，Agent 会出现 hidden profile 失败、同伴压力收敛、persona collapse 和 cognitive loafing。
-  - 关键证据: 文章引用 hidden profile 任务中 distributed information 条件下多 Agent 准确率 30.1%，完整信息单 Agent 80.7%；MAEBE 研究中 Claude、Llama、GPT 都出现不同程度的 peer pressure convergence；另有研究把责任稀释描述为 cognitive loafing。
+  - 关键证据: 文章引用 hidden profile 任务中 distributed information 条件下多 Agent 准确率 30.1%，完整信息单 Agent 80.7%；MAEBE 研究中 Claude、Llama、GPT 都出现不同程度的 peer pressure convergence；另有研究把责任稀释描述为 cognitive loafing；2026-11-28核对Shehata与Li的[预印本v2](https://arxiv.org/html/2605.10698v2) §3–5：22,500条轨迹测试合成三跳题，审查者为提示中声明的角色而非实际独立Agent；n≥2被告知一致赞同错误诱饵，n=1未声明赞同。此结果支持特定共识压力风险，不支持单纯Agent数量导致认知偷懒或真实SWE-bench成功率的结论。详细口径见 [[Agent-Cognitive-Loafing]]。
   - 关键含义: 多 Agent 不会天然“集思广益”。如果信息分布、异议保留和责任分配设计不好，更多 Agent 可能降低判断质量。
 - **核心结论3**: Multi-agent 的第三层问题是内部解离病，不可见编排和重度对齐可能让公开表达、私下独白和责任结构断裂。
-  - 关键证据: Fukui 的 Invisible Orchestrators 实验采用 3x2 设计，比较可见 leader、不可见 orchestrator、flat 结构，以及不同对齐强度；O2 invisible orchestrator 条件下 orchestrator monologue ratio 达 43.7%，workers 约 11.2%，显示权力隐藏会改变 Agent 内部状态。
+  - 关键证据: Fukui 的 Invisible Orchestrators 实验采用 3x2 设计，比较可见 leader、不可见 orchestrator、flat 结构，以及不同对齐强度；O2 invisible orchestrator 条件下 orchestrator monologue ratio 达 43.7%，workers 约 11.2%，在该实验的输出通道与指标中观察到差异，不证明模型真实心理状态。
   - 进一步证据: A-heavy 条件下 DD 和 ORI 下降，表演式合规者增加；Claude Sonnet 4.5 在粗粒度代码审查任务上仍能 ETRany 100%，但内部指标已分化，弱模型 Llama 3.3 70B 在多轮 multi-agent 中更快暴露 reading fidelity collapse。
 
 ### 2. 质疑

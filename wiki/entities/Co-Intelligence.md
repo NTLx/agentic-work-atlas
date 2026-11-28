@@ -6,10 +6,10 @@ aliases:
   - Co-Intelligence (Book)
   - 共智能
   - 共生智能
-definition: "Mollick 2024 出版的 NYT 畅销书，建立在'人类中心、AI 是助手'前提上的工作关系范式——back-and-forth prompting 的协作模式；2026 起被 Co-Existence 范式替代"
+definition: "Ethan Mollick于2024年出版的Co-Intelligence及其人机共同工作框架；强调人类参与和AI辅助，不意味着AI始终弱于人或对话协作已失效。"
 created: 2026-06-06
-updated: 2026-06-16
-evidence_level: medium
+updated: 2026-11-28
+evidence_level: low
 claim_type: mixed
 tags:
   - book
@@ -29,25 +29,22 @@ source_raw:
 # Co-Intelligence
 
 > [!definition] 定义
-> **Co-Intelligence** 是 [[Ethan-Mollick]] 2024 出版的 NYT 畅销书，建立在"人类中心、AI 是助手"前提上的工作关系范式——back-and-forth prompting 的协作模式。2025 末 self-directed agent 出现后被 [[Co-Existence]] 范式替代。
+> Ethan Mollick于2024年出版的《Co-Intelligence》及本库所指的人机共同工作框架。2026年作者回顾其着重聊天助手和交互协作的历史背景，后续讨论更自主的AI；不是两个互斥、按日期强制切换的技术范式。
 
 ## 关键数据点
 
-- 出版时间：2024
-- 销售成绩：NYT 畅销书，翻译 25+ 语言，荷兰与韩国是最大市场
-- 范式前提：人类是中心，AI 是助手
-- 范式核心动作：back-and-forth prompting
-- 替代者：[[Co-Existence]]（2026-10 Mollick 新书）
+- [[20260604-mollick-coexistence]] 记录作者2026-06-04回顾2024年著作、畅销和25+语言翻译，并预告后续书籍；销量及地区排名未独立核验。
+- 2026-11-28回查[出版社书目](https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/)和[作者网站](https://co-existence.ai/for-ai)，后续书《Co-Existence: The Next Phase of AI》美国发行日期2026-10-20。仅核书目及公开描述，未阅读两本书全文。
+- [[Management as AI superpower]]、[[The Knowledge Economy Is Over. Welcome to the Allocation Economy.]] 讨论委托与验收，不能据此断言早期协作框架已被完全替代或所有人必须转为管理者。
 
 ## 前提与局限性
 
-- **前提**：人类是中心、AI 是助手、AI 能力弱于人类
-- **局限**：当 AI 跳出"助手"角色（self-directed agents）后失效
-- **过渡**：2024 chatbot 时代 → 2025 末 self-directed agents → 2026 agent 时代
+- 交互协作仍可用于探索、学习、约束不明确或需要持续人工判断的任务；明确可委托任务可用更自主执行。模式按场景选择，而非按模型时代淘汰。
+- 人类居于控制与责任位置，不要求人在所有任务上比AI强。是否交付控制需检验实际能力、授权、验收、风险、恢复及净收益。
+- 此页是书目与工作关系索引，不是全书读书笔记或范式优越性的实证。
 
 ## 关联概念
 
-- [[Co-Existence]] — 后续范式
-- [[Ethan-Mollick]] — 概念提出者
-- [[Model-Manager]] — 委托经济学的核心
-- [[Allocation-Economy]] — Co-Intelligence 范式下的经济结构
+- [[Co-Existence]] — 后续著作与动态委托议题，非自动替代。
+- [[Ethan-Mollick]] — 作者。
+- [[Model-Manager]]、[[Allocation-Economy]] — 相邻委托观点。

@@ -4,7 +4,7 @@ title: "What Is Code?"
 source_raw:
   - "[[What Is Code?]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - conceptual-model
@@ -17,7 +17,7 @@ tags:
 ### 1. 浓缩
 
 - **核心结论1**: 在 LLM 时代，代码作为机器指令的部分被商品化，但代码作为问题领域概念模型的价值变得更重要。
-  - 关键证据: Unmesh Joshi 区分 code 的两个方面：instructions to a machine 和 conceptual model of the problem domain。LLM 让生成可执行指令变便宜，但不会自动生成团队共享理解。
+  - 关键证据: Unmesh Joshi 区分 code 的两个方面：instructions to a machine 和 conceptual model of the problem domain。这是作者对生成成本与理解的工程判断，并非成本或理解程度的测量结果。LLM 可能降低指令生成成本，但不会自动生成团队共享理解。
   - 关键含义: 代码不是只是让机器跑的文本，它也是人类、工具和 LLM 理解系统的中介。
 - **核心结论2**: 编码是 vocabulary building：把业务领域、技术领域和编程语言构造映射成一套可执行、可讨论、可演化的本地词汇。
   - 关键证据: 文章用 retail、web、transactions、repositories、money、bounded context、ubiquitous language 等例子说明，变量名、方法边界、类型层级和接口关系都是概念发现的结果。
@@ -39,6 +39,10 @@ tags:
 - **对标 [[Cognitive-Debt-vs-Technical-Debt]]**: LLM 可以快速引入熟悉名词和结构，但团队若不理解其语义，就会积累 cognitive debt。代码通过词汇膨胀制造了看似成熟、实则无人理解的系统。
 - **对标 [[Harness-Engineering]]**: 文章提醒不要只把 harness 看成外部脚手架；代码结构、命名、测试和不变量本身也是 harness 与 context。
 - **可迁移场景**: LLM 辅助编程、遗留系统重构、领域建模、企业软件平台、DSL 设计、团队 onboarding。关键问题是：模型生成的代码是否增强了共享 vocabulary，还是只增加了没人理解的词。
+
+### 证据边界（2026-11-28）
+
+全文回读本地Raw，§Two Aspects of Code、§Bounded Contexts and Local Vocabularies、§Programming Languages As Thinking Tools、§Cognitive Debt、§Code itself as Harness and Context。作者主张主动塑造概念语言，并用Future API及snapshot isolation伪形式规格举例，未做编程方式、维护成本或理解程度的对照实验。框架或库提供可复用词汇，局部领域模型需按语义边界发现；同一词在不同bounded context中可以有不同语义，不宜强制全局同义统一。清晰代码、类型、测试与不变量是可利用的约束，不保证模型可靠或可以任意替换模型。作者链接的[Storey 论文](https://arxiv.org/abs/2603.22106)提出技术、认知、意图债框架；本轮仅取得题录及公开索引，HTML/ACM正文未能访问，不以其为独立实证。主动参与可包括提出假设、修改、评审、测试和交接，手写全部代码不是必要条件。未重访原网页或原始实验。
 
 ### 关联概念
 
