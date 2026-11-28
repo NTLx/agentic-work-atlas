@@ -8,7 +8,7 @@ original_body_sha256: "12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a11
 indexed_at: "2026-08-25T15:34:33+08:00"
 source_locator: "Palantir 官方博客：§1 Contractually Protect Your Alpha（含 ZDR）、§2 Track and Permit Only Services、§3 Clamp Down on Unilateral Changes、§4 Mitigate Risk of Operational Disruption、Key Takeaways。"
 created: 2026-07-30
-updated: 2026-08-25
+updated: 2026-11-28
 tags:
   - source-summary
   - enterprise-ai
@@ -17,37 +17,30 @@ evidence_level: low
 claim_type: mixed
 ---
 
-# AI Sovereignty is Your Alpha — Palantir AI 采购合同 Playbook
+# AI Sovereignty is Your Alpha — Palantir 采购风险检查
 
-> 来源：Palantir Blog（2026-07-27），厂商官方（法务/安全团队口吻）。**证据定级 low**：vendor 立场（Palantir 销售主权 AI 产品，论点与商业模式直接自利）；全部机制为"提供商通常这样做"式断言，无案例引用、无证据链接；附法律免责声明。机制颗粒度高，可作采购检查清单引用，不可单独支撑新判断升级。
+> Palantir，2026-07-27。供应商买方治理建议，附非法律意见声明。保留low证据等级：机制候选及合同检查范围，不是供应商普遍不当使用或真实泄露的案例调查。
 
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**：alpha 是你使用 AI 时暴露的数据所承载的机构独特知识与技艺；托管模型提供商（AI Labs + Hyperscalers）有动机也有条款空间提取它，并以权重或服务形式转售
-  - 关键证据: 提取通道不止"训练"一条——元数据与使用模式可改进"辅助服务与工具"，触发安全分类器的 prompt 可改进分类器本身，使用模式可改进模型 harness；超大规模云商常只承诺"AI Lab 不训练"而不约束自己。数据留存还扩大攻击面、并可能被卷入提供商自身的存续性诉讼。
-- **核心结论2**：严格 ZDR（四条定义：不落盘、不人审、不训练/改进、仅内存暂存至请求完成）是必要不充分条件——至少八条例外路径可稀释它
-  - 关键证据: beta/preview 服务及 beta API 配置（模型 A + beta 工具即出保护范围）；安全分类器触发即存储+人审（含误报）；图像/文件 prompt 不适用 ZDR；prompt 缓存长 TTL 落盘；Hyperscaler 在 AI Lab 条款上叠加自有条款（Lab A 的定制条款需主动同步给云商 B）；DPA/BAA 被超链接条款免责声明；服务被自动启用/升级到无保护版本且不通知；合规认证边界（SOC2 ≠ FedRAMP ≠ IL2/4/5）。
-- **核心结论3**：主权 = 颗粒化控制，需要四层纵深：合同条款 + 活体 allow-list（IT-法务联动审查，beta header 自动阻断）+ 锁死单方变更（超链接条款冻结于签约日/优先顺序/web.archive 监控；click-through 条款约定无效）+ 运营连续性（停用前通知 + investigation & cure 期 + 迁移缓冲期；全球推理区域限定）
+作者将alpha指组织专有知识及工作技艺在AI输入、输出和使用过程中形成的数据资产。提出四类控制：合同限制数据用途及留存；逐服务核覆盖范围与allow-list；控制条款及产品配置变更；维护运营连续性和地区限制。使用数据、保留、训练/改进、访问与再利用是不同事项；处理输入不等于向第三方披露或训练。作者关于通常被提取转售的论述缺独立案例，不作为已证事实。
 
-### 2. 质疑
-- **关于"结论1"的质疑**: "提供商会提取并转售你的 alpha"是全文论点，但无一起公开案例被引用；部分机制（分类器触发存储、beta 排除 ZDR）属行业有文档记录的做法，部分（元数据改进 harness）属推断；厂商立场使论点强度需要打折——同一机制清单由非利益相关方陈述时可信度更高。
-- **关于"结论2"的质疑**: 例外清单的覆盖面是"常见的"而非"全部的"；条款形态随提供商与时间变化，清单会过时（文章自身承认超链接条款持续变动）。
-- **关于"结论3"的质疑**: 全部最佳实践预设大客户谈判地位（定制主条款、冻结超链接条款、约定 click-through 无效）；对只能接受标准条款的中小组织，可执行的只剩 allow-list 与阻断类技术门——playbook 的适用域比标题暗示的窄。
-- **数据可靠性**: 无外部验证、无引用、有法律免责声明；当作"有结构的行业经验主张"使用，不当作事实库。
+robust ZDR在§1.1是作者拟定的严格目标：避免持久日志、人审、训练/服务改进，内存仅保留处理请求所需时间。不是业界统一术语或全部任务的必要条件。§2列举beta/特定工具配置、安全或法律例外、文件/图像、缓存、模型方与托管方不同条款、DPA/BAA适用范围、自动升级及认证范围。逐条应结合实际合同及官方功能文档，不认为每家每项均存在、任何例外均违法或任何ZDR标签无效。
 
-### 3. 对标
-- **[[Reverse-Information-Paradox]] 的"?"有了第一个具体答案**: Nadella 悖论（买方为使用智能必须泄露专有知识）的比较表里，"解决方案"一栏原本只有问号（信任边界 + 自主 learning loop）。本 playbook 是泄露侧的堵漏工程：ZDR = 把 exhaust 留在内存里；限制使用条款 = 切断"泄露 → 转售"通道；迁移缓冲 = 保留退出权。两者合成企业 AI 采购的完整图景——悖论说明为什么必然泄露，playbook 说明泄露的边界可以谈判。
-- **[[Moats-in-AI-Era]] 的微观机制**: Boris Cherny 框架中 AI 不削弱的"独占资源"护城河，其侵蚀机制在此有了条款级描述——alpha 经 ZDR 例外、元数据使用、分类器语料逐条渗漏，等于把 cornered resource 以数据形态单向转移给供应商及其全部客户。
-- **采购层的 [[Policy-as-Code-for-Agent-Governance]]**: 活体 allow-list、beta header 自动阻断、区域路由 fail-safe、条款变更自动告警——法务条款的可执行化，与 agent 治理中"把权限从 prompt 移到运行时"同构。合同条款若无技术门执行，等于超链接条款。
-- **[[Zero-PHI-Policy]] 的镜像**: PHI 边界是合规驱动的硬数据隔离（医疗），alpha 边界是竞争驱动的软数据隔离（全行业）；两者共享同一工程模式：按数据类别划定"什么绝不能进入外部模型上下文"。
-- **约束分析（3c）**: 硬约束——模型必须消费输入才能产生输出（与反向信息悖论同一硬约束，泄露不可消除只可压缩）；软约束——ZDR 条款、责任上限、区域限定（可谈判、可技术执行）；自设约束——"标准条款只能接受"被 click-through 无效条款与条款冻结实践反例（但受谈判地位约束）。
+## 现行公开文档的实例（2026-11-28）
 
-### 关联概念
-- [[Alpha-Transfer]]
-- [[Reverse-Information-Paradox]]
-- [[Moats-in-AI-Era]]
-- [[Zero-PHI-Policy]]
-- [[Policy-as-Code-for-Agent-Governance]]
-- [[Exit-Sovereignty]]
-- [[Hardware-Sovereignty]]
+[Anthropic API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)明确区分Legacy ZDR、HIPAA readiness与beta EFS ZDR；不同云托管模式的数据处理方不同。功能表规定Legacy ZDR下标准Messages API可适用，Agent Skills、code execution、message threads等不适用；Managed Agents有self-hosted例外，且部分符合条件功能仅保留文档规定的技术数据。模型范围亦有限制。Legacy ZDR下调用不合格功能通常不自动阻断；HIPAA安排对许多不合格功能有拒绝机制，但部分客户端工具不阻断且仍不在覆盖范围。法律要求及安全标记可能引起额外留存（文档称被标记内容最长可达2年）。实际组织合同/账户配置是重要依据，不从公开表推断某租户已启用、供应商违反约定或任何功能永久适用。
+
+## 本库综合与验收
+
+按实际数据类别、允许用途、处理方、模型、工具、端点、区域、缓存/日志/文件及留存/删除规则核对有效条款；按需要落实最小权限、版本审查、出站/路由约束、变更告警及合法替代/停止路径。合同、配置、真实运行、异常及退出分别核验。保留服务必要安全控制，误报及业务中断通过批准的申诉、支持或合规替代处理，不建议关闭或规避安全机制。条款冻结、通知、责任及迁移保障为谈判候选；能否取得、法律效力及适用性需专业审查，不强制所有组织拥有相同议价能力。
+
+## 前提与局限性
+
+回核[原文](https://blog.palantir.com/ai-sovereignty-is-your-alpha-how-to-avoid-transferring-your-alpha-to-a-hosted-model-provider-774a1b35bf98) §1–4及Key Takeaways；Anthropic文档仅作具体合同差异实例，未全面核所有供应商、OpenAI所有ZDR端点（当前检索结果未充分展示对应正文）、实际租户、留存或法律条款。无泄露实测、成本效益或安全审计。数据治理与业务连续性同为重要约束，主权可通过不同部署方式实现，不等于单一物理位置或绝对无风险。不改原Raw/index或实际政策。
+
+## 关联概念
+
+- [[Alpha-Transfer]]、[[Reverse-Information-Paradox]]、[[Moats-in-AI-Era]]
+- [[Zero-PHI-Policy]]、[[Policy-as-Code-for-Agent-Governance]]
+- [[Exit-Sovereignty]]、[[Hardware-Sovereignty]]、[[Tacit-Knowledge-Lock-In]]

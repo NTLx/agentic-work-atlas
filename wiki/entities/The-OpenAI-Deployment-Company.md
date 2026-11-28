@@ -4,9 +4,9 @@ title: The-OpenAI-Deployment-Company
 aliases:
   - The OpenAI Deployment Company
   - OpenAI 部署公司
-definition: "OpenAI 启动的独立部署实体，以 FDE 为核心帮助企业把前沿 AI 接入真实流程，初始资金超过 40 亿美元"
+definition: "OpenAI于2026-05-11宣布的多数持股并控制的部署公司，通过FDE与伙伴帮助企业构建及运行AI系统；公告初始投资超过40亿美元。"
 created: 2026-05-18
-updated: 2026-06-16
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,36 +27,26 @@ source_raw:
 # The-OpenAI-Deployment-Company
 
 > [!definition] 定义
-> **The OpenAI Deployment Company** 是 OpenAI 于 2026 年 5 月启动的独立部署实体/业务单元。它的职责不是继续做更强的模型，而是用 FDE 帮企业把前沿 AI 接入真实业务流程，并把落地经验沉淀成可复用的产品模式。
-
-## 战略定位
-
-这是 OpenAI 对“部署能力”单独建制的做法：
-- **研究与产品侧**：继续推进 frontier AI 能力。
-- **部署侧**：围绕 FDE、客户流程、治理约束和系统集成，解决企业从试验走向生产的问题。
-
-OpenAI 官方业务页把这条路线总结为 `build, prove, generalize`：先在真实客户场景里解决问题，再把重复出现的模式沉淀为产品能力。
-
-Caffein Chen 的解读将这一路线称为“capability gap arbitrage”：用 FDE 把前沿模型和普通企业可用能力之间的差距转化为商业价值。这个判断属于作者解释，不是 OpenAI 官方表述，但能解释为什么部署公司需要同时接近客户现场和前沿模型能力。
+> OpenAI于2026-05-11宣布的多数持股并控制的部署公司，通过FDE及合作伙伴帮助企业识别高价值流程、构建和运行AI系统；为独立业务单元，同时与OpenAI研究、产品和内部部署团队协同。
 
 ## 关键数据点
 
-- 启动时间：2026 年 5 月 11 日。
-- OpenAI 官方公告披露：该实体由 OpenAI `majority-owned and controlled`。
-- 初始资金：超过 `USD 4 billion`。
-- 与启动同步，OpenAI 同意收购 Tomoro，把约 `150` 名 experienced FDEs 和 Deployment Specialists 带入 DeployCo。
-- 官方公告还披露：这是 OpenAI 与 `19` 家投资机构、咨询公司和系统集成商共同构成的合作网络。
+[2026-05-11官方公告](https://openai.com/index/openai-launches-the-deployment-company/)及本地Raw L1–59：
+- 初始投资超过40亿美元，OpenAI与19家投资机构、咨询和集成伙伴合作；非估值、实际已支出金额或交付收益。
+- 公告称已同意收购Tomoro，预计引入约150名FDE和Deployment Specialists；正文明确after closing，不把公告时协议当交割完成证据。
+- 伙伴sponsor超过2000家企业、咨询与集成伙伴另服务数千家；并非DeployCo客户、在产用例或实际用户数。OpenAI过去数年超过100万企业采用产品及API也不是DeployCo客户数。
+- 公告典型engagement为diagnostic、少量优先工作流、design/build/test/deploy与客户数据、工具、控制及业务流程集成。是服务设计，不保证已实现收益。
+- [当前DeployCo站点](https://deploy.co/)展示build/prove/generalize与BBVA、John Deere案例；前者120K员工/25国为扩展范围，后者70%化学品使用减少/6x互动为厂商案例口径，非独立复现或全部由DeployCo导致。沿第56轮FDE实体的证据边界，不重复计。
+
+## 产品回流与客户控制
+
+[[Deployment-Product-Flywheel]]为产品化路径的解释，[[The Return of the Deployment Company]]提出capability-gap arbitrage及买方依赖风险，为作者观点非内部战略披露。客户应区分实际业务效果、供应商共用能力与专有资产、授权、评测、可移植性及退出；与[[Golden-Case]]、[[Tacit-Knowledge-Lock-In]]配合。不因投资额或伙伴规模推断服务必然高ROI、模型路线图兑现或行业竞争只有部署一条路径。
 
 ## 前提与局限性
 
-- **官方信息边界**：一手材料披露了 ownership、investment、partner network 和 acquisition，但没有披露估值或详细 unit economics。
-- **规模化依赖模式沉淀**：如果部署经验不能持续沉淀成 repeatable patterns，它就会停留在人力密集型交付层。
-- **既独立又紧耦合**：官方同时强调 standalone business unit 与 extension of OpenAI，这意味着它天然处在定制交付与产品复用之间的张力里。
-- **买方侧风险**：部署公司越能把客户隐性知识转化为评测集和通用模式，企业越需要明确哪些知识可回流为通用产品，哪些必须由客户专属保留。
+2026-11-28重核历史官方公告、当前站点，未核公司登记、收购最终交割记录、当前人员、估值、客户合同、财务及实际生产效果。保留历史公告时间与将来时；不把独立业务单元理解为全资子公司或与OpenAI独立控制。按实际需求比较自助、内部实施、集成商及FDE，不修改任何组织或采购计划。
 
 ## 关联概念
 
-- [[Forward-Deployed-Engineer]] — FDE 是部署公司的核心岗位
-- [[AI-Ready-Organization]] — 部署公司服务的核心场景
-- [[Tacit-Knowledge-Lock-In]] — 买方需要防范的部署依赖风险
-- [[Layered-AI-Sourcing]] — 企业评估 DeployCo 类服务时的分层采购框架
+- [[Forward-Deployed-Engineer]]、[[AI-Ready-Organization]]、[[Golden-Case]]
+- [[Deployment-Product-Flywheel]]、[[Tacit-Knowledge-Lock-In]]、[[Layered-AI-Sourcing]]

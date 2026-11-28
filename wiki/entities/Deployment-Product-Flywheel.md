@@ -5,7 +5,7 @@ aliases:
   - Deployment-Product Flywheel
   - 部署-产品飞轮
   - FDE 飞轮
-definition: "FDE 模式中的核心复利机制：客户现场的碎石路方案被抽象为平台能力，有望降低相近部署的重复成本、提高产品复用"
+definition: "将已验证局部部署中可合法复用的机制沉淀为共用产品能力，使相近任务可能减少重复工程；实际复用及净收益须独立验证。"
 created: 2026-05-22
 updated: 2026-11-28
 tags:
@@ -33,38 +33,31 @@ source_raw:
 # Deployment-Product Flywheel（部署-产品飞轮）
 
 > [!definition] 定义
-> **Deployment-Product Flywheel（部署-产品飞轮）** 是 FDE 模式中的核心复利机制：前线工程师在客户现场构建粗糙但有效的解决方案，再由产品团队抽象成可复用的平台能力，让后续客户部署不再从零开始。
+> 将已验证的局部部署经验中可合法复用的机制沉淀为共用产品能力，使相近任务可能减少重复工程。局部成功、共用能力形成、下一次真实复用与净经济收益须分别验证。
 
 ## 关键数据点
 
-- yan5xu 将真正的 FDE 定义为四要素：有平台、嵌入客户环境、做产品发现、产物回流平台。
-- 文章用 Palantir 的“碎石路 → 铺好的路”描述这个过程：FDE 先在客户现场铺出能走的临时路径，产品团队再把它抽象成稳定道路。
-- 候选验收方式是比较相近复杂度、质量、合规范围的部署成本与重复工作；“第 10 个客户比第 1 个更省力”只是启发式。项目交付本身也可能创造价值。
-- 宝玉文章也强调 Palantir FDE 的关键不只是交付，而是在客户端提炼通用需求，反馈回产品团队做成标准化功能。
-- Caffein Chen 文章提醒：从供应商看，客户现场经验回流是飞轮；从客户看，同一过程也可能把专有隐性知识、评测集和流程经验留在供应商侧。
-- Palantir 决策中心架构文（2026-04）给出飞轮的**数据形态**：end-to-end decision lineage 自动捕获每次决策的上下文、数据版本与执行路径，事后可作 fine-tuning 数据与 agent prompting 原则——FDE 回流的不再只是平台功能，还有决策语料。这是飞轮从"功能复利"到"语料复利"的升级。⚠️ 同一机制也是 [[Alpha-Transfer|alpha 转移]]的潜在通道：lineage 既是资产也是泄露面，买方需在合同中界定决策数据的归属与导出权。
+- [[当我们谈论 FDE 时，我们在谈论什么？]]第64轮：gravel road→paved road、首/第十客户投入比较为作者启发式，非可比样本或固定学习曲线。产品化有额外维护和验证成本，单次交付也可有价值。
+- [[Forward-Deployed-Engineer]]第56轮：OpenAI 2026-10-22自报共用Codex harness使每项目约90% bespoke code可移除，某用例第一团队两个月、第二团队一天；范围与环境未匹配，不是全部部署平均周期或90%成本降幅。[[The-OpenAI-Deployment-Company]]的build/prove/generalize是厂商方法，不证明全面成效。
+- [[20260730-palantir-ontology-connecting-agents-to-decisions]]（2026-04-28）提出data/logic/action/security及decision lineage：决策时的上下文、选项、数据版本、应用与行动记录可供组织学习、提炼提示原则或训练；训练用途为设计设想，非已实现自动完整记录、供应商自动获得客户语料或收益实证。Onyx为虚构示例。外部系统写回不享有Ontology内部事务全部保证，详见来源页当前官方合同。
+- [[20260901-openai-ai-native-company-workflows]]既有编译描述Basis onboarding skill、Clay workspace/subagent、Exa测试与人工审核的内部复用；本轮未重核原文，不新增核销。内部经验复用不直接证明跨客户产品化。
 
-## 内部工作流的复利形态
+## 复用合同（本库综合）
 
-OpenAI（2026-09）把部署-产品飞轮从供应商交付扩展到企业内部运营：Basis 将一次演示过的 onboarding 变成 reusable skill，Clay 用持久 workspace 和 subagent 保持 account context，Exa 把机会监测推进为带 tests 和 human review 的 tested artifact。六步清单要求把 context、permissions、evaluations、review points、owners、measures 和 enablement 保留下来，再复制到下一个 value surface。
+1. 核对局部任务结果、约束与失败，记录实际版本、来源及可复现条件。
+2. 识别其他目标环境共享问题；明确专有资产、许可、授权和不可迁移依赖。不能从日志存在推断可用于训练或跨客户复用。
+3. 选择已有功能、文档、Skill、组件或产品化；不为抽象而抽象。保护评测及适用边界，实际验证目标环境。
+4. 比较范围、质量、权限、异常与恢复条件相近的后续部署的时间、成本、人工、维护及业务结果；记录产品化投入，观察复用率与失败，不以代码行、客户数或平台采纳单独推断复利。
+5. 按需要修改、撤回或退役；客户能够实际接管与供应商通用能力积累可以同时发生。
 
-**判断**：飞轮真正回流的不是一个“成功案例”，而是下一次工作流可以直接继承的上下文、约束、评测和责任结构。
-- **证据**：[[20260901-openai-ai-native-company-workflows]]；[[20260730-palantir-ontology-connecting-agents-to-decisions]]
-- **边界**：OpenAI 的案例是组织内部实践，不证明跨组织复制必然成功；若原流程依赖个人判断、权限或未记录的例外，复用前仍需重新验证。
+决策语料的来源、权限、保留及再利用目的应区分。记录成功决策并不意味着该决策正确，已观察结果也不自动给出反事实；候选规则/训练数据须校准、去偏、独立验证并保持审批与撤销能力。
 
 ## 前提与局限性
 
-- 飞轮成立的前提是背后有平台级产品。平台能承载回流，但文档、共享组件、评测和培训也能形成复用；产品飞轮特指可复用能力进入产品，不能否定其他知识积累方式。
-- 飞轮需要产品团队把 FDE 也当作用户，为 FDE 提供足够强的通用能力；否则前线会持续 hack 一次性方案。
-- 飞轮转动通常有长过渡期。短期看起来像咨询，长期是否成立取决于复用率、毛利率和成熟客户的 FDE 投入是否下降。
-- 对客户来说，飞轮必须被合同和交付物约束：通用平台能力可以回流供应商，客户专有评测集、流程规则和敏感案例应可导出、可删除或专属保留。
+2026-11-28回核Palantir原文及Foundry事务、测试和分支文档，OpenAI公告/站点，其他已核资料沿56/64轮；未取得真实客户日志、迁移演练、独立成本及收益对照。飞轮为候选机制，不是必然正反馈或每个项目需平台团队。Git式版本控制不等同跨系统原子动作或自动回滚。未改变实际产品、权限或学习流程。
 
 ## 关联概念
 
-- [[Forward-Deployed-Engineer]] — 执行部署-产品飞轮的前线角色
-- [[Golden-Case]] — 飞轮启动时需要发现和推广的高价值用例
-- [[Integration-Wall]] — 客户现场的真实约束，是 FDE 必须穿越的墙
-- [[AI-Ready-Organization]] — 组织越清晰，部署经验越容易沉淀为能力
-- [[Ontology]] — Palantir 将现场差异抽象为平台能力的典型例子
-- [[Evaluation-Set]] — 现场经验回流和客户知识主权的核心载体
-- [[Tacit-Knowledge-Lock-In]] — 飞轮失衡时对客户形成的新锁定
+- [[Forward-Deployed-Engineer]]、[[Golden-Case]]、[[Integration-Wall]]
+- [[AI-Ready-Organization]]、[[Ontology]]、[[Evaluation-Set]]
+- [[Tacit-Knowledge-Lock-In]]、[[Alpha-Transfer]]、[[Validation-Pipeline]]

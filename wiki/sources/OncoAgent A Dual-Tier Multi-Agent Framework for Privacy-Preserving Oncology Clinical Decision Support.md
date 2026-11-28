@@ -4,46 +4,45 @@ title: "\"OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving On
 source_raw:
   - "[[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
+evidence_level: low
 ---
 
-# "OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support"
+# OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support
+
+> HF社区技术预印本/AMD开发者黑客松，2026-05。现网页标May 9，本地Raw标May 10；保留日期差异。证据low：原型作者自报，未完成大规模临床验证，不是经过验证的诊疗工具。
 
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: OncoAgent 的核心不是“一个更懂肿瘤学的模型”，而是把路由、检索、批评者、安全扫描和 HITL 串成可审计的临床决策工作流。
-  - 关键证据: 系统采用 8 节点 LangGraph 拓扑：Router、Ingestion、Corrective RAG、Specialist、Critic、HITL Gate、Formatter、Fallback。复杂问题由 Router 计算加权分数后路由到 Tier2；低复杂度问题走 Tier1；当 Tier2 或 RAG 置信度低于阈值时强制进入人工门控。
-- **核心结论2**: 临床 AI 的可靠性来自多层防线，而不是一次模型回答。
-  - 关键证据: Corrective RAG 先用 PubMedBERT 召回 top15，再做距离门控、cross-encoder rerank、上下文裁剪和可选 HyDE；失败文档触发一次 query reformulation。Critic 还要做 schema 校验、确定性安全扫描和 LLM entailment；最多重试 2 次，仍失败则安全拒答。
-- **核心结论3**: 隐私保护被前置为架构原则，而不是生成后的清洗步骤。
-  - 关键证据: Zero-PHI policy 在任何 LLM 调用前先去除可识别患者信息，原始输入被丢弃，只保留 thread_id 关联 PatientMemoryStore；推理、RAG 和 UI 均可在本地硬件运行，避免把 PHI 发送到云 API。
-- **核心结论4**: 医疗 Agent 的“性能”同时由模型、知识库、硬件和验证集决定。
-  - 关键证据: 作者使用 266,854 个真实与合成肿瘤病例，通过 QLoRA/Unsloth 在 AMD MI300X 192GB 上微调双层 Qwen 模型；知识库从 138 个 NCCN 页面抽取 77 个医师级 PDF，覆盖 70+ 指南，并用本地 ChromaDB 与医学 embedding 支撑检索。CRAG 修复后文档评分成功率从 0% 改为 100%，RAG confidence 达 2.3+。
+作者描述8节点LangGraph，9B/27B两级路由、输入去标识、CRAG、Specialist/Critic、HITL及fallback，目标是辅助专业人员。结构化检索、固定规则、LLM entailment、拒答与人工审查是不同检查，不保证独立、无绕过或临床准确。原文同时说Critic所有检查为确定性代码和包含LLM entailment，必须区分固定控制流与概率性判定。thread_id作为会话关联标识，不等同患者身份认证、访问隔离或无数据混淆。原文末尾要求所有临床输出由执业专业人员审查，不以Tier1为独立诊疗。
 
-### 2. 质疑
-- **关于“零幻觉”的质疑**: 文章用了强烈的可靠性表述，但其局限部分也承认尚无大规模 board-certified oncologist validation；36% 训练病例为合成数据；Tier1 只报告 checkpoint-1000；临床 benchmark 仍在计划中。因此更稳妥的说法是“多层防线降低幻觉风险”，不是“已证明零幻觉”。
-- **关于知识库覆盖的质疑**: 知识库主要来自 NCCN 英文医师指南，并计划扩展 ESMO 与其他语种。对非美国、非英文、不同医保或治疗可及性环境，建议可能不适配。
-- **关于硬件主权的质疑**: 单块 AMD MI300X 192GB 能证明本地部署可行，但这仍是高端硬件条件；多数医院还要面对采购、运维、模型升级、合规审计和灾备问题，不能把“单机可跑”直接等同于“生产可落地”。
-- **关于安全边界的质疑**: Zero-PHI、Critic 和 HITL 可以降低泄露和误诊风险，但临床责任仍在执业医生。系统自身不应被表述为 autonomous treatment recommender，而应是 clinician-reviewed decision support。
+知识库§4.1称从138个NCCN详情页识别77份医生指南PDF、覆盖70+指南；§8却写138 PDFs parsed。两种口径不一致，不擅自修正。摘要称NCCN/ESMO，而局限说明ESMO和非英文材料仍为未来工作，以已描述的主要NCCN英文范围为限。CRAG先召回、相关性筛选、重排及裁剪，可能拒答或重试；原文相关性grading成功0→100%是更换模型后的特定测试，RAG confidence 2.3+也非概率校准、临床正确率或零幻觉证据。
 
-### 3. 对标
-- **跨域关联1：分层模型路由**: [[Dual-Tier-LLM-Architecture]] 可迁移到法律、金融、客服和工程支持系统：低风险、高频问题走小模型，复杂、高风险问题走大模型或人工门控。关键是复杂度分数必须可解释、可覆盖 override。
-- **跨域关联2：Corrective RAG**: [[Corrective-RAG]] 的价值在于把“检索到了什么”变成可评分、可重试、可拒绝的流程。它比普通 RAG 更适合高风险知识工作，因为失败不是静默进入回答，而是触发修正或 fallback。
-- **跨域关联3：Reflexion 与确定性安全扫描**: [[Reflexion]] 不能单独承担安全职责，OncoAgent 的做法是把 LLM 批评者与确定性规则结合。这个组合可以迁移到任何需要 schema、引用、禁忌词、合规红线的 Agent 系统。
-- **跨域关联4：硬件主权与合规部署**: [[Hardware-Sovereignty]] 在医疗场景中不是性能偏好，而是合规边界。OncoAgent 为“敏感行业 AI 不必默认云 API”提供了具体架构样例。
-- **迁移判断**: 这篇文章应服务于 [[Verifiable-Agent-Engineering]]：高风险 Agent 的核心质量不在单次回答质量，而在路由、检索、验证、拒答、人工接管和数据边界是否组成闭环。
+## 性能数字与核验边界
 
-### 关联概念
-- [[Agent-Orchestration]]
-- [[Agent-Swarm]]
-- [[Agentic-Engineering]]
-- [[Dual-Tier-LLM-Architecture]]
-- [[Corrective-RAG]]
-- [[Reflexion]]
-- [[Zero-PHI-Policy]]
-- [[Hardware-Sovereignty]]
-- [[Evaluation-Set]]
-- [[Verifiable-Agent-Engineering]]
+| 作者报告 | 解释 |
+|---|---|
+| 266,854条训练语料，96,941合成（约36%） | 其余为病例/医学QA，非266k独立真实患者；90/10划分及去重自报，非独立临床评测 |
+| 6800 vs 120 cases/hr | 合成数据生成吞吐约56.7x，非训练加速或临床价值 |
+| 约50min vs 5h估计 | 作者称Tier1训练时间约6x压缩；对照为估计而非匹配实测 |
+| 1339 steps、11.3–16s/step | 若属同次运行，则约4.2–6h，与50min不一致；未提供日志区分口径 |
+| MI300X 192GB，约64GB显存、峰值约70% GPU | 原型配置及自报资源测量，非全栈并发或最低硬件要求 |
+| 8/8节点、6/6测试套件 | 非全部测试用例或临床正确率 |
+
+原文§5.4保留Featherless.ai fallback；本地BF16与远程路径并存，非air-gapped。预印本称全部开源，同时结尾代码/权重/语料will be released；未确认发布及许可。Tier1仅checkpoint-1000的报告，Tier2完整训练、临床benchmark和专家验证未充分展示。不能把训练loss、语料数、组件测试或拒答机制当临床安全或ROI。
+
+## 隐私与真实验收
+
+[HHS去标识指导](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)区分Expert Determination和Safe Harbor；仅删除姓名等示例字段不足以证明达到要求。[HHS云计算指导](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html)允许满足适用BAA、风险分析及安全义务的云服务；本地部署非HIPAA普遍硬要求，也不是合规保证。其他法域与合同需独立审查。原型去标识、checkpoint、日志/UI及实际外送路径未经过本轮验证；在禁止外传的环境中应阻断不获授权fallback，不能以可用性覆盖隐私约束。真实临床应用须经过适用监管、专业验证及责任流程，不凭本文进行临床决策。
+
+## 回核与局限（2026-11-28）
+
+本地Raw L1–383及[canonical技术文章](https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper) §3–9、结尾与HHS公开指导回核。未训练、运行原型、获取实际日志/代码/权重/完整评估集、检查网络及权限、复算临床效用或验证合规。保留矛盾和原数字，不用它证明主权或安全普遍效果。多层控制应按任务选择最小充分机制、独立测试及真实结果验收。
+
+## 关联概念
+
+- [[Agent-Orchestration]]、[[Dual-Tier-LLM-Architecture]]、[[Corrective-RAG]]
+- [[Reflexion]]、[[Zero-PHI-Policy]]、[[Sequence-Packing]]
+- [[Hardware-Sovereignty]]、[[Evaluation-Set]]、[[Verifiable-Agent-Engineering]]
