@@ -6,95 +6,45 @@ aliases:
   - Could I Explain This
   - Simon Willison Gold Standard
   - 可解释性金标准
-definition: "Simon Willison 提出的 AI 生成代码可上线判据——'Could I explain this code to somebody else?' 是判断生成代码是否真正可用的金标准，单纯测试通过不够，因为测试可与实现相洽但与意图脱节"
+definition: "Willison用于自查是否理解并愿意为AI辅助代码负责的个人发布判据：能否向他人解释其实际工作方式；不能替代正确性验证。"
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-11-28
 tags:
   - verification
   - agentic-engineering
   - code-review
-evidence_level: medium
-claim_type: extracted
+evidence_level: low
+claim_type: mixed
 related_entities:
   - "[[Agent-Verification]]"
   - "[[Rubric-Based-Evaluation]]"
   - "[[Code-Cleanliness-Agent-Footprint]]"
   - "[[Simon-Willison]]"
-  - "Verifier Mental Model（forward reference，未建 entity）"
 source_raw:
   - "[[20260820-talking-postgres-simon-willison-ai]]"
 ---
 
-# Explain Test Gold Standard（可解释性金标准）
+# Explain Test Gold Standard（可解释性自查）
 
 > [!definition] 定义
-> **Explain Test Gold Standard** 是 Simon Willison 在 Talking Postgres Ep 42 中提出的 AI 生成代码可上线判据：**"Could I explain this code to somebody else?"**——把"理解保真"作为生成代码可上线的金标准，单纯测试通过不够，因为测试可与实现相洽但与意图脱节。"解释能力"在 review 现场同时验证 reviewer 理解深度与意图保真度。
-
-## 核心逻辑
-
-```
-AI 生成代码 → 通过测试 → 可上线？
-    ↓
-不够。测试可与"看起来对"的实现相洽
-    ↓
-真正的金标准：能否向同等水平工程师清晰解释代码做什么、为什么这样做
-    ↓
-解释动作同时验证：
-  - reviewer 真的理解代码（不是表面 review）
-  - 代码与意图一致（不是过度复杂/缺意图的实现）
-  - 可维护性（能解释的代码才能被未来维护者改）
-```
-
-## 与传统判据的对比
-
-| 判据 | 测试什么 | 失效模式 |
-|------|----------|----------|
-| 测试通过 | 输出与期望匹配 | 测试可与"看起来对"的实现相洽，与意图脱节 |
-| Lint/type check | 形式合规 | 形式合规≠语义正确 |
-| LLM-as-judge | 与 ground truth 接近 | 校准错误、模型偏误 |
-| **Explain Test** | **理解保真 + 意图保真** | reviewer 先验差异；解释颗粒度模糊 |
-
-## 适用边界
-
-- **前提 1**: reviewer 与 author 是同等水平或以上的工程师
-- **前提 2**: 代码有清晰的"做什么"和"为什么这样做"可解释
-- **不适用**: trivial boilerplate（无解释价值）；高度依赖 framework 内部机制的代码（解释成本极高）
-- **不替代**: 测试是必要不充分条件——可解释代码仍需测试
-
-## 应用到非代码领域
-
-Simon Willison 的金标准适用于一切 AI 生成产物：
-
-- SQL query → 能向 DBA 解释 join 选择
-- Commit message → 能向 reviewer 解释为什么这样写
-- Agent trajectory → 能向 stakeholders 解释 agent 为什么走这条路
-- Documentation → 能向新人解释如何使用
-
-## 与现有 concept 的关系
-
-- [[Agent-Verification]] — Explain Test 是 verification 在"理解保真"维度的具象化
-- [[Rubric-Based-Evaluation]] — Explain Test 可作为 rubric 中的一项 binary check
-- [[Code-Cleanliness-Agent-Footprint]] — 可解释的代码通常也是结构整洁的；两者正相关
-- [[Slop-Proxy]] — Slop 是不可解释的伪装产出，Explain Test 是对抗 Slop 的关键工具
+> Simon Willison用于自查是否理解并愿意为AI辅助代码负责的个人发布判据：能否向他人解释其实际工作方式。它是理解与责任线索，不是正确性、意图一致性或可维护性的充分证明。
 
 ## 关键数据点
 
-- 提出者: Simon Willison（Talking Postgres Ep 42, 23:01 节）
-- 适用域: 一切 AI 生成代码与产物
-- 与 [[Code-Cleanliness-Agent-Footprint]] 同向：file revisitation −34% 与 explainability 高相关
+- [[20260820-talking-postgres-simon-willison-ai]] [官方转写](https://talkingpostgres.com/episodes/how-ai-is-changing-software-development-with-simon-willison/transcript) 00:22:51–00:23:22：受访者强调署名责任，能向他人讲清实现时才对发布更有信心；未限定听众必须同等资历，也没有量化评分或普遍发布标准。
+- 00:30:49–00:33:28：作者自述对大变更主动挑细节、修改、互动试验以促使自己认真理解；未比较盲读与修改的效果。无需为证明理解而强行改写每行。
+- 00:34:21附近作者提到未审查、未合并的Datasette性能分支，说明候选性能增益与可发布不同；数字为访谈自报，本轮未复测。
+- 将此原则用于SQL、文档或任务轨迹是本库迁移建议，非已验证普适性。解释能力与[[Code-Cleanliness-Agent-Footprint]]旧统计之间的相关性未经测量。
 
 ## 前提与局限性
 
-- **依赖 reviewer 先验**: 资深工程师 5 秒解释 vs 新人 5 小时——"同等水平"假设
-- **不适用 trivial 代码**: 重复样板不增加解释价值
-- **不替代 testing**: 解释不验证正确性，只验证意图保真
-- **解释颗粒度主观**: 解释到什么程度算"清晰"无统一标准
+- 按风险解释目标、重要行为、边界、失败处理、关键取舍及所依据证据；用反例、实际测试、交接或修改任务核实理解。可以由人或Agent提供解释，真实性需独立检查。
+- 流畅解释可能遗漏关键依赖或事后合理化；测试也可能缺失真实合同。二者互补，不把解释、测试通过或署名单独用作发布授权。
+- 粒度随风险、变更规模与读者任务调整。重复机械代码不需要同样解释深度，不强制每行人工审查或重写。
+- 未有理解测验、维护结果或对照效果证据，保留低证据实践。
 
 ## 关联概念
 
-- [[Agent-Verification]] — verification 的具体形态
-- [[Rubric-Based-Evaluation]] — explain 可作为 rubric 检查项
-- [[Simon-Willison]] — 概念提出者
-- [[Code-Cleanliness-Agent-Footprint]] — explainable code 通常也是 clean code
-- Verifier Mental Model（forward reference，未建 entity） — verifier 视角下 explain test 的价值
-- [[Slop-Proxy]] — 反面：不可解释的产出是 slop proxy
+- [[Agent-Verification]]、[[Rubric-Based-Evaluation]]、[[TDD-for-Agents]] — 相互补充的验收证据。
+- [[Slop-Proxy]]、[[Ownership]]、[[Simon-Willison]] — 贡献与责任。
+- [[Code-Cleanliness-Agent-Footprint]] — 相邻工程问题，不是相关性证据。
