@@ -5,10 +5,10 @@ aliases:
   - Shortification of Learning
   - 学习短视频化
   - 教育短内容化
-definition: "把学习压缩成顺滑短内容消费而削弱主动处理、复述、笔记、推理和认知负荷的趋势"
+definition: "学习活动被被动消费及熟悉感取代的风险；内容长度或认知负荷本身不能判定学习效果。"
 created: 2026-06-05
-updated: 2026-06-16
-evidence_level: medium
+updated: 2026-11-28
+evidence_level: low
 claim_type: mixed
 tags:
   - learning
@@ -26,60 +26,21 @@ source_raw:
 # Shortification of Learning（学习短视频化）
 
 > [!definition] 定义
-> **Shortification of Learning** 是把学习压缩成顺滑短内容消费的趋势。它的问题不在于短，而在于用 entertainment 的流畅感替代 learning 所需的主动处理、复述、笔记、推理、停顿和认知负荷。
-
-## 核心判断
-
-Karpathy 的判断可以压缩成一句话：
-
-> 看懂不等于学会，顺滑不等于理解。
-
-真正学习通常有摩擦：
-
-- 读长文本、文档、论文、手册。
-- 停下来做笔记。
-- 重读和复述。
-- 在脑中操纵材料，形成自己的结构。
-- 把知识用于任务、题目、项目或解释。
-
-短视频化教育容易让学习者获得“我已经接触过这个概念”的熟悉感，却没有形成可迁移的理解。
-
-## 对 LLM Wiki 的含义
-
-Shortification of Learning 是 [[Knowledge-Compilation]] 的认知层理由。Raw source 入库只是“看过/保存过”，不是“学过”。Wiki 编译才是主动加工：
-
-- Source summary 把原文压缩成可审查结论。
-- 质疑步骤暴露前提、边界和证据强度。
-- 对标步骤建立迁移关系。
-- Entity/topic/comparison 把一次性材料沉淀为可复用结构。
-
-因此，LLM Wiki 不能只追求剪藏数量。剪藏越多，如果不编译，越容易变成知识短视频化：看起来资料丰富，实际上未来仍要从头理解。
-
-## 与 Cognitive Surrender 的关系
-
-Shortification of Learning 和 [[Cognitive-Surrender]] 都是“顺滑感替代理解”的风险：
-
-- 刷教育短视频时，人把流畅解释误认为自己理解。
-- 用 AI 时，人把流畅输出误认为模型正确。
-
-两者都需要 [[Discernment]]：识别自己是否真的能复述、验证、迁移和承担后果。
+> 学习活动被被动消费及熟悉感取代的风险。媒介长短与学习成效并非一一对应；目标是形成可保持、可提取、可应用的理解，而不是最大化认知负荷或阅读时长。
 
 ## 关键数据点
 
-- Karpathy 将许多 YouTube/TikTok “教育”短内容归入 entertainment，而不是 learning。
-- 他强调真正学习需要 effort、processing 和 cognitive load，而不是顺滑观看。
-- 他建议优先使用 textbooks、docs、papers、manuals、longform，并配合笔记、重读、复述和主动操纵材料。
-- 对本库的迁移含义是：raw 剪藏只是资料保存，source-summary、质疑、对标和概念回填才是知识编译。
+- [[20260602-karpathy-shortification-of-learning]]：本地Raw记录Karpathy 2024-02-10帖（2026-06-02剪藏，内容为整理摘要而非逐字原帖）。作者区分娱乐与学习，建议长文本、笔记、重读、复述和主动处理。是个人学习观，未给视频与文本随机对照或长度阈值。
+- 外部对照：Dunlosky等2013年[学习技术综述摘要](https://pubmed.ncbi.nlm.nih.gov/26173288/)（DOI 10.1177/1529100612453266），评估十类学习方法；练习测试与分散练习为高utility，解释与交错练习等为中等，重读与摘要等总体低utility（不等于在所有条件下无效）。2026-11-28核摘要，未复核每项原始试验；该综述不直接检验短视频、AI或LLM Wiki。
+- 对本库的迁移是设计假设：剪藏、编译、结构化关系、实际检索复用和任务成效应分别检验；由Agent执行的编译不能直接计为用户学习。
 
 ## 前提与局限性
 
-- 短内容不是天然无效。它可以作为索引、激发兴趣或复习提示，但不能替代主动处理。
-- 不同学习目标需要不同深度；只为获得概览时，短内容可能足够。
-- 该概念来自 Karpathy 的判断帖，不是教育心理学实证综述，使用时应作为知识工作原则而非强实验结论。
+- 按目标选择媒介和方法：概览、定位、短提示、完整证据阅读、复述、延迟测验或实际应用。
+- 不将认知努力、阅读长文、笔记数量或顺畅解释单独当作理解证明；无关摩擦可减少，适当挑战与反馈可能有益。
+- Wiki编译要可回链、可纠错、可检索；知识效用还需实际复用或独立验收，不能用篇数、摘要质量、自评或知识图谱边数替代。
 
 ## 关联概念
 
-- [[Knowledge-Compilation]] — 用主动编译抵抗被动收藏。
-- [[LLM-Wiki]] — Wiki 的价值来自结构化理解，而不是 raw 堆积。
-- [[Cognitive-Surrender]] — 顺滑输出替代理解的 AI 使用风险。
-- [[Discernment]] — 判断是否真的理解、是否可验证、是否能迁移。
+- [[Knowledge-Compilation]]、[[LLM-Wiki]] — 外部知识加工与验证。
+- [[Cognitive-Surrender]]、[[Discernment]] — 主动判断与可核验理解。

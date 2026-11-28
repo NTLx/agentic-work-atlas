@@ -4,7 +4,7 @@ title: "Martin Fowler fragments on AI, laziness, TDD and restraint"
 source_raw:
   - "[[20260414-martin-fowler-fragments]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - AI
@@ -19,7 +19,7 @@ tags:
 - **核心结论1**: Fowler 借 Bryan Cantrill 的观点强调，程序员的"懒惰"不是偷懒，而是因为人类时间有限而追求抽象、简化和认知负担下降。
   - 关键证据: Cantrill 认为 laziness 驱动我们把系统做得尽可能简单但不过度简单，发展出强抽象，从而用更少代码达成更多功能。
   - Fowler 用自己的音乐 playlist generator 例子说明，他一度想让 LLM 直接实现新能力，但进一步思考后发现自己正在做不必要的复杂功能，应用 YAGNI 后几十行代码即可解决。
-- **核心结论2**: LLM 缺少这种由有限时间形成的懒惰约束，因此更容易让系统变大，而不是变好。
+- **核心结论2**: Cantrill警告低成本生成可能诱发不必要的复杂性；不是模型固有或经对照验证的普遍结果。
   - 关键证据: Cantrill 的警告是，LLM 不会为自己或未来维护者节约时间，工作对它几乎没有痛感，容易在已有垃圾层上继续堆东西。AI 生成能力越强，越需要人类守住抽象质量和系统简洁性。
   - 这不是反对 AI 写代码，而是提醒：若人只看"它很快完成了任务"，忽略是否引入不必要复杂性，未来维护成本会由人和后续 agent 一起承担。
 - **核心结论3**: TDD 的精神可以迁移到 agent prompting，先建立验证条件，再写或强化指令。
@@ -39,6 +39,10 @@ tags:
 - **与 [[Verifiability]] 对标**: TDD-for-agents 说明，agent 工作质量要靠可验证反馈闭环，而不是更长的指令文本。先有检查，再谈自动执行。
 - **与 [[AI-Restraint]] 对标**: 克制是 autonomy 的配套能力。系统越能自主执行，越需要知道何时停下、何时承认不确定、何时请求人类确认。
 - **与 [[Laziness-Virtue]] 对标**: 人类有限时间是一种设计压力。AI 让产出变便宜后，这种压力不会自然存在，必须通过架构原则、review、测试和文化重新引入。
+
+### 证据边界（2026-11-28）
+
+回读本地完整2026-04-14 fragments；分别归因Cantrill的懒惰观点、Fowler的playlist个案（未实际使用Agent完成该修改）、Kerr的文档校验例子、Little的开放系统克制论述。Fowler对AI可能过度设计的担忧为反事实问题，不是对照实验；reviewer agent不自动等于独立正确性检查。对克制的外部实证对照：[Al Hasan与Biswas v2](https://arxiv.org/html/2605.05427v2) §5.1及5.4，21个open-weight模型四个文本benchmark，ORR/HCR r=-0.032、p=0.89；HCR跨judge相关性低于ORR。不能外推统计独立、生产动作安全或审批疲劳因果；未复跑。不把科幻隐喻、开发经验或研究建议作为普遍定律。
 
 ### 关联概念
 
