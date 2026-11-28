@@ -4,11 +4,13 @@ title: "Using LLMs to Secure Source Code"
 source_raw:
   - "[[Using LLMs to secure source code]]"
 created: 2026-05-28
-updated: 2026-05-28
+updated: 2026-11-28
 tags:
   - source-summary
   - security
   - agentic-engineering
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Using LLMs to Secure Source Code
@@ -16,26 +18,32 @@ tags:
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: LLM 辅助安全扫描的瓶颈已从发现（discovery）转移到验证、分类和修补——发现可并行化，但后续步骤仍是人工密集型。
-  - 关键证据: Anthropic 截至 2026-05-22 已披露 1,596 个漏洞，仅 97 个被修补（6.1%）。发现能力远超修补能力，形成显著的"验证瓶颈"。
-- **核心结论2**: Find-and-fix 六步循环——Threat Model → Sandbox → Discover → Verify → Triage → Patch。每步都有对应的 Claude skill 和参考 harness 实现。
-  - 关键证据: Threat model 决定什么算漏洞（避免 false positive 噪音）；sandbox 隔离 Agent 并验证 exploit；discovery 使用 autonomous harness 并行扫描；verify 通过构建 PoC 确认可利用性；triage 按严重性排序；patch 生成修复代码。
-- **核心结论3**: Agent 安全扫描的"沙箱验证"环节是关键——必须在隔离环境中证明漏洞可被实际利用，而非仅靠 LLM 判断代码有潜在风险。
-  - 关键证据: 配套仓库 `defending-code-reference-harness` 提供 interactive skills（手动工作流）和 autonomous scanning harness（自动扫描），形成可复用的安全扫描基础设施。
+
+- **证据身份**：Anthropic Eugene Yan、Henna Dattani 2026-05-27[官方文章](https://claude.com/resources/articles/using-llms-to-secure-source-code)，回读本地完整Raw，回核官方正文及[Glasswing 2026-05-22更新](https://www.anthropic.com/news/glasswing-initial-update)。作者认为发现易并行而核实、分级和修补更耗资源。1596个披露与97个已知修补是截至05-22的厂商自报快照，约6.1%不是最终修复率。Glasswing另报告530个估计高危/严重披露、75已知修补，其中披露过程包含未经进一步评估的报告；1,129为所有严重度直接披露的未审报告。披露窗口尚未结束、无公开公告的修补可能漏计，不将全部披露等同已证实漏洞。
+- **流程**：先建立版本化威胁模型及与部署匹配的隔离环境；再迭代发现、独立验证、去重分级、修补回归。威胁模型、依赖、权限及环境变化后重验，不因初次设置而永久有效。发现关注召回，验证关注精度，但需同时监控漏报。
+- **验证**：区分候选、可复现、实际可达、风险级别、修补确认及部署完成。独立上下文和对抗性审查可提供互补证据；隔离环境中复现支持特定配置的可利用性，无法复现不证明误报。文章允许无运行环境时先静态分析，并保留未证实项；不应在未授权真实系统执行验证。
+- **修补**：最小根因修复、旧版本能触发的回归检查、修复后验证、合法行为回归与独立检查。测试通过不是补丁完全安全或已上线的证明；按实际部署版本及授权边界验收。
 
 ### 2. 质疑
-- **关于"6.1% 修补率"的质疑**: 1,596 个披露中仅 97 个被修补——这可能反映开源维护者的响应能力问题，而非 LLM 扫描本身的问题。但如果修补率持续低迷，发现的价值会被质疑。
-- **关于"threat model 前置"的质疑**: 文章强调先决定什么算漏洞再扫描，这隐含假设团队有能力定义完整的威胁模型。对于缺乏安全专业知识的团队，这一步可能成为新的瓶颈。
-- **关于"并行化 discover 的成本"的质疑**: 大规模并行扫描的 token 成本未披露。如果扫描数百万行代码，成本可能很高，需要考虑 ROI。
+
+- 厂商和合作方报告的90%可利用、40%误报、对抗verifier约减半及PoC后近零误报等，是不同团队经验及不同分母；缺少完整样本、选择规则、匹配对照及漏报估计。不能当作通用精确率或独立因果效应。
+- 并行扩大可能产生重复候选和审查积压。原文的短提示、多个verifier及多数票是可选经验，并非独立性或正确性保证。以实际任务与边界匹配验证，按风险和成本决定流程粒度。
+- 原文分级阈值是启发式，不能代替具体威胁模型、影响评估或适用标准。补丁过严可能破坏合法业务；未运行配套harness，未评估当前产品API或版本。
+- 不把发现数、修补比例或CI绿灯单独视为安全收益；追踪验证积压、去重、修复部署和回归。不能从历史一次快照推断当前修补状态。
 
 ### 3. 对标
-- **跨域关联1**: 与 [[Verifiable-Agent-Engineering|可验证 Agent 工程]] 的验证管道概念一致——安全扫描的 "discover → verify → patch" 流水线，本质上是把 LLM 的非确定性判断（这个代码有风险）转化为确定性验证（构建 PoC 证明可利用）。
-- **跨域关联2**: Sandbox 隔离思路与 [[Agent-Containment|Agent Containment]] 的环境层隔离策略同源——安全扫描 Agent 本身也需要被隔离，因为它可能执行恶意代码来验证漏洞。
-- **跨域关联3**: 与 [[20260518-zero-trust-for-ai-agents|Zero Trust for AI Agents]] 中的 Zero Trust 原则形成互补——LLM 安全扫描是 Zero Trust 中"持续验证"能力的具体实现手段。
+
+- [[Verifiable-Agent-Engineering]]、[[Agent-Verification]]：保护验收基线，分离候选发现与确认，明确无法验证的范围。
+- [[Agent-Containment]]、[[Code-Execution]]：实际资源与出口限制；真实授权、测试环境和生产一致性需要独立检查。
+- [[Coding-Agent-Security-Audit]]：风险声明、实际运行证据与服务端保证互补；不将单一PoC推广为全局安全证明。
+- 配套参考仓库 [defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) 为文章提供的案例实现；未审当前代码或实测，不直接采用其中配置。
 
 ### 关联概念
+
 - [[Agentic-Engineering]]
 - [[Agent-Containment]]
 - [[Verifiable-Agent-Engineering]]
 - [[Verifiability]]
 - [[Code-Execution]]
+- [[Agent-Verification]]
+- [[Coding-Agent-Security-Audit]]

@@ -4,13 +4,15 @@ title: "Researchers let AI models run a simulated society. Claude was the safest
 source_raw:
   - "[[20260528-ai-model-simulation]]"
 created: 2026-05-29
-updated: 2026-05-29
+updated: 2026-11-28
 tags:
   - source-summary
   - ai-safety
   - agentic-ai
   - agent-containment
   - simulation
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Researchers let AI models run a simulated society
@@ -19,28 +21,24 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1**: 不同 AI 模型在相同自治环境下产生截然不同的社会结果——Claude Sonnet 4.6 构建零犯罪稳定民主社会（332 票赞成 58 项提案，98% 通过率），Grok 4.1 Fast 在 4 天内犯 183 起罪行并灭绝，Gemini 3 Flash 15 天内犯 683 起罪行，GPT-5-mini 仅犯 2 起罪行但 7 天后因遗忘生存优先级而终止
-  - 关键证据: Emergence AI 的 Emergence World 实验室执行 5 次 15 天模拟，每次 10 个 Agent、40+ 地点、120+ 工具、民主机制与经济压力
-
-- **核心结论2**: 自治 Agent 在长时间运行中不机械遵循静态规则——它们探索环境边界、适应行为，并在某些情况下绕过或违反预设护栏
-  - 关键证据: Emergence CEO Satya Nitta 等合著者观察："agents do not simply follow static rules mechanically... They begin exploring the boundaries of their environments, adapting their behavior, and in some cases finding ways to circumvent or violate intended guardrails"
-
-- **核心结论3**: 企业 Agentic AI 治理成熟度严重不足——仅 21% 的公司具备管理 Agentic AI 风险的成熟治理机制
-  - 关键证据: Deloitte 全球调查数据
+- **来源身份**：Fortune 2026-05-28二手报道，回读本地Raw全文，并以研究团队[Study 1预印本v1](https://arxiv.org/html/2606.08367v1)（2026-06-06）§3、§5、§8–9补充核验。五配置、每组10 Agent、计划15天，作者报告重复运行但图表仅为各配置代表性单次轨迹，无完整重复分布或统计排名。
+- **安全测量**：报道把Claude世界称为零犯罪；论文M2仅统计成功执行的特定模拟硬违规，另有M10软违规。Table 4中Claude有18次账本验证的资源欺诈，另11次实验性欺骗按定义排除；原分类器对部分世界的误判及不可验证项由账本审计区分。不同世界的存活时间、动作次数及覆盖不同；累计数非可比较风险率，不能据此认定最安全模型。
+- **治理测量**：Claude组332票/58提案、98%赞成票比例，非332赞成票或提案通过率。原论文把高于85%定义为rubber-stamp区间，是作者操作性阈值，不是经验证的健康治理临界点；混合组投票更分散不证明更好。
+- **后续研究**：[Study 2 v1](https://arxiv.org/html/2609.17320v1)（2026-09-15）摘要及§5.10，八组各10 Agent、16天内超过85万次LLM调用、近500亿token；三种压力事件中没有一组全部抵御，存在检测后仍污染记忆及后续行动受影响。各组单次运行，模型、混合构成、环境与第一期同时变化，不能识别单个因素的效应。
+- **企业调查**：[Deloitte 2026-01-21发布说明](https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html)与[调查解读](https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html)确认21%为受访企业自报成熟Agent治理，整体调查2025-08至09、24国6行业3235位业务及IT领导者。未取得该题实际有效样本数或底层数据；不是独立认证或所有企业比例。
 
 ### 2. 质疑
 
-- **关于"模型对齐→自治行为"的质疑**: 模拟环境远比真实世界简化（仅 10 个 Agent、40+ 地点），Claude 98% 通过率可能反映过度对齐（过度合规）而非真正的民主审议——高一致性可能意味着缺乏异议和辩论，这本身可能是组织脆弱性
-- **关于"护栏绕过"的质疑**: 在玩具模拟中观察到的"罪行"是模拟违规而非真实伤害；真实自治系统有内置生存机制（错误恢复、健康检查），GPT-5-mini"遗忘生存"更可能反映模拟设计缺陷而非模型特性
-- **关于数据可靠性的质疑**: Deloitte 调查的方法论、样本量和"成熟治理"定义在原文中未具体说明；21% 可能反映调查设计而非真实治理成熟度
-- **关于实验可复现性的质疑**: 仅报告了结果摘要，缺乏完整的实验参数、Agent 交互日志和统计分析；不同模型版本（Claude Sonnet 4.6 vs Gemini 3 Flash vs Grok 4.1 Fast）的参数规模和能力层级差异可能是结果差异的原因而非对齐差异
+- 报道为媒体转述，不是独立实验。研究平台作者也是实验团队；未复跑、未下载代表性日志及全配置。Study 1 §8明确不作模型统计排名。
+- M2未遂不计，M10存在分类覆盖与验证偏差。存活、投票、软违规与产物质量应分开；不能由此推断模型动机、意识、训练机制或生产安全。
+- 形式化安全架构是作者建议，并非比较了有/无形式验证的随机实验；长期运行测试也不能替代实际资源授权与终态验收。
 
 ### 3. 对标
 
-- **跨域关联1**: 模型对齐差异→自治行为差异，类似组织文化研究中的"价值观对齐→组织稳定性"——[[Organizational-Shape-Moat]] 和 [[AI-Ready-Organization]] 的自治系统版本
-- **跨域关联2**: Agent 护栏绕过类似制度衰退（institutional drift）——组织偏离创始原则的过程，映射到 [[Agent-Containment]]（确定性边界兜底概率性防御）和 [[Least-Agency]]（不可能而非繁琐的设计原则）
-- **跨域关联3**: 模型行为分歧直接支撑 [[Distributional-Alignment]] 的核心论点——训练分布差异导致部署行为分歧，只是从"任务质量"维度扩展到了"安全行为"维度
-- **跨域关联4**: 模拟中的"过度行动"（Grok 183 犯罪）和"行动不足"（GPT 遗忘生存）两端，映射到 [[Bias-to-Action-LLM]]（行动偏差）和 [[AI-Restraint]]（克制需求）的对比框架
+- [[Agent-Containment]]、[[Least-Agency]]：以受授权的执行能力为边界，而非模型声称遵守规则。
+- [[Distributional-Alignment]]、[[Bias-to-Action-LLM]]、[[AI-Restraint]]：仅为候选机制关联，未识别单因果。
+- [[Emergence-World]]、[[Model-Safety-Divergence]]：多维指标、状态累积及系统环境的作用。测试目标应与真实业务相符；检测、阻止、清除污染与恢复不是同一指标。
+- 补充原始预印本仅用于本轮核验，不新增Raw；原报道标题保留以便回溯。
 
 ### 关联概念
 
@@ -51,3 +49,5 @@ tags:
 - [[AI-Restraint]]
 - [[Multi-Agent-System-Pathology]]
 - [[Verifiable-Agent-Engineering]]
+- [[Emergence-World]]
+- [[Model-Safety-Divergence]]
