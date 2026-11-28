@@ -4,7 +4,7 @@ title: "Forward deployed engineering at OpenAI"
 source_raw:
   - "[[Forward deployed engineering at OpenAI]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - enterprise
@@ -16,7 +16,7 @@ tags:
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: OpenAI 将 FDE 定义为把 AI 带进复杂真实企业环境的方法，而不是轻量售前、顾问建议或通用产品配置。
+- **核心结论1**: OpenAI 将 FDE 定义为把 AI 带进复杂真实企业环境的方法，角色在该公司强调实际生产交付，不意味着咨询、售前及通用产品配置不可互补。
   - 关键证据: 页面强调 FDE 面对的是 security models、permissions、governance、compliance requirements、operational controls、legacy infrastructure 等核心约束。这些不是 edge cases，而是真实企业生产环境的基本条件。
   - 因此 FDE 的对象不是"用一个通用产品覆盖所有客户"，而是在企业复杂性内部构建 bespoke AI systems，帮助组织从 experimentation 走向 reliable deployment。
 - **核心结论2**: OpenAI 的 FDE 方法论是 first principles、speed、domain expert collaboration 和 real-world impact。
@@ -26,7 +26,7 @@ tags:
   - 关键证据: 页面明确写，FDE 通过解决真实客户问题识别 repeatable patterns，再演化为产品能力，连接到 Agent SDK、AI-assisted authoring systems、model benchmarking、reliability tools 等。
   - 这表明 deployment 不只是收入通道，也是在真实约束下训练产品路线图的前线传感器。
 - **核心结论4**: BBVA 与 John Deere 是 OpenAI 展示 FDE 价值的两个 case，但它们承担的是成功样本作用。
-  - 关键证据: BBVA 案例从 ChatGPT Enterprise 早期部署扩展到 25 个国家 120,000 名员工，目标是 AI native bank；John Deere 案例通过领域专家审核真实案例、构建 custom evaluation systems、迭代模型性能，帮助农民降低化学品使用并提升 customer engagement。
+  - 关键证据: BBVA 案例从 ChatGPT Enterprise 早期部署扩展到 25 个国家 120,000 名员工，目标是 AI native bank；John Deere 案例通过领域专家审核真实案例、构建 custom evaluation systems、迭代模型性能，历史页自报化学品使用最多降低70%及客户参与提升，未披露样本、基线、范围及归因。
   - 两个案例共同说明 OpenAI 希望证明 FDE 可以进入高价值 workflow，而不是只做横向办公效率工具。
 
 ### 2. 质疑
@@ -40,6 +40,12 @@ tags:
 - **与 [[The-OpenAI-Deployment-Company]] 对标**: 该业务页可视为 Deployment Company 的方法论入口：为什么需要独立部署能力，如何把部署变成产品回流。
 - **与 [[Deployment-Product-Flywheel]] 对标**: `build, prove, generalize` 是部署到产品飞轮的最短表述。
 - **与 [[Integration-Wall]] 对标**: OpenAI 明确列出的 security、permissions、governance、compliance、legacy infrastructure，就是 AI demo 到 production 之间的集成之墙。
+
+## 版本与证据回核（2026-11-28）
+
+本地Raw L1–46是2026-05历史业务页剪藏，原URL现重定向至[Deploy Co.](https://deploy.co/)，仍描述特定问题、验证价值、抽象可复用模式。BBVA 120,000员工/25国是合作扩展范围，不是已活跃使用或完成AI转型人数。John Deere现页宣称减少70%与参与6倍，历史页为最多70%；保持时间及限定词差异，不合并为独立证据或独立验证。
+
+[OpenAI 2026-10-22 FDE负责人文章](https://openai.com/index/forward-deployed-engineering-means/)给出半导体案例及后续共用Codex harness、约90%定制代码减少、某次第二团队一天对比首次两个月的厂商自报；具体见[[Forward-Deployed-Engineer]]。任务、分母、质量、成本与客户条件需独立验证，不据此推导全部部署周期或商业化路径。未完整评估客户原始日志、长期采用与收益。新增文章作为证据补充，未改变Raw/Registry。
 
 ### 关联概念
 - [[Forward-Deployed-Engineer]]

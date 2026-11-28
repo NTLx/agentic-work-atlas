@@ -5,9 +5,9 @@ aliases:
   - Agent Ergonomics
   - Agent 人体工学
   - AXI
-definition: "将 Agent 视为工具的第一公民（first-class citizen），通过 token-efficient 输出格式、低延迟接口和结构化交互设计优化工具对 Agent 的效率。Kun Chen (2026) 提出 AXI 十原则，benchmark 显示 AXI 标准工具比传统 MCP server 节省 3x token 成本。"
+definition: "面向Agent实际任务和控制循环优化工具接口、发现、输出、错误、授权及可核验终态的设计视角；AXI为其中一个作者提出的CLI设计指南。"
 created: 2026-06-22
-updated: 2026-11-20
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,82 +25,48 @@ source_raw:
   - "[[20261022-latentspace-modal-d]]"
 ---
 
+# Agent Ergonomics（Agent 易用性）
+
 > [!definition] 定义
+> 面向Agent实际任务优化接口的可发现性、可理解性、可授权执行、效率与终态验收。应兼顾人类复核、权限和兼容性，不要求放弃面向人的界面。AXI（Agent eXperience Interface）是Kun Chen提出的具体设计指南，不是整个领域的同义词或通用标准。
 
-## Resend 的 Agent Experience：可发现性、准确理解与实际完成是三种不同质量（2026-11）
+## AXI的十项原则（作者指南）
 
-## Linear：MCP 接入是 Agent 可操作性入口，不一定就是产品护城河（2026-11）
-
-[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]（**20:00–34:40**）从 SaaS 产品经营角度提供 AX 的上层条件：MCP Server 让 Agent 更方便读写 Issue，但若产品内 Agent 工作流和人类协作界面没有额外价值，SaaS 会被商品化为第三方 Agent 的外部数据库。Linear 主张把 Agent 带进现有反馈、计划、身份、状态及代码协作流程，观察 Agent 活动与真人回到 App 的参与趋势。
-
-- **综合判断**：API/MCP 的工具成功率、响应体积、延迟之外，需要额外衡量 **用户复核效率、上下文关联完整性、执行后业务结果、外部 Agent 与内部 Agent 的一致性**。这与 Resend 的 Agent Experience 不同：Resend 优先减少 Agent 对 API/价格/认证的理解障碍，Linear 进一步讨论 Agent 使用后产品自身为何仍有存在价值。
-- **证据**：[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]；[Linear MCP 2025-05 发布](https://linear.app/changelog/2025-05-01-mcp)。
-- **边界**：这是产品经理/运营者观点，未验证内建 Agent 相对全部外部 Agent 集成的任务成功、成本或安全优势；不能仅由 UI 回访率推导用户经济价值。
-
-
-
-[[20261110-latentspace-resend-designing-for-agents]]（**05:02–06:54、37:55–49:53、58:28–1:12:14**）展示 Agent-first developer product 的几类独立障碍：coding agent 即使面对已有 Cloudflare Email 配置，也可能推荐新服务；Resend 的 JS 定价滑块让 Agent 错误计算 120 万封邮件价格，换成机器可读 Markdown 表后几天复测得到正确值；MCP 中 Contacts 单次返回太大造成上下文容量问题。团队同时保持 API、CLI、SDK、UI 和 Remote MCP 等不同的消费表面。
-
-- **判断（综合）**：Agent Ergonomics 不止要求 token-efficient，还需要 **准确发现/选择、机器可读事实、明确权限、任务级完成与可核验终态**。HTML 与 Markdown 价格不应双维护，应从同一事实源生成；应在相同任务下比较 80+ 命名 MCP tools 和 Code Mode 2-tool 方案的成功率、总 tokens、轮次和响应体积。
-- **证据**：[[20261110-latentspace-resend-designing-for-agents]]；与 [[20261022-latentspace-modal-d]] 的 Agent benchmark/API 兼容债、[[20261028-latent-space-supabase-agents]] 的文件化状态相互补充。
-- **边界**：Resend 受访者自报 MCP 增长、定价修复是单个前后对比，不能因增长或一次答对断言 llms.txt/.md 必然改变所有模型的推荐；80+ 和 2-tool 未做对照测评。
-
-
-> Agent Ergonomics 是一种工具设计哲学：不为人类优化界面，而为 Agent 优化接口。核心指标是 Agent 完成同一任务所需的 token 数、turns 数和成功率。
-
-## 核心原则（AXI 十原则摘要）
-
-Kun Chen 在 AXI（axi.md）中提出 10 条 Agent-first 工具设计原则，核心要点：
-
-1. **Token-efficient 输出格式**：不用 JSON，用紧凑格式可节省约 40% tokens
-2. **低延迟接口**：减少 round-trip，batch 操作优于逐条调用
-3. **结构化交互**：给 Agent 可直接解析的结构化数据，而非人类可读的自由文本
-4. **确定性语义**：工具返回值含义明确，Agent 无需猜测或二次确认
-5. **错误信号清晰**：错误信息包含足够上下文让 Agent 自行修复
-
-## Agent 成为 API Consumer 后：文档也是未来行为接口（Modal，2026-10）
-
-[[20261022-latentspace-modal-d]] 把 Agent Ergonomics 从“单次工具调用效率”扩展到 **API lifecycle**。Modal 会让真实 Agent 自主完成部署、启动 sandbox 等任务，并观察它是否自然选择 Modal、是否能正确完成任务；这比只测人类 developer experience 更接近 Agent-first 产品的真实消费方式。
-
-更值得注意的是 deprecation 问题：Erik Bernhardsson 说，公开网络中存在大量旧 Modal syntax，而这些代码会进入模型训练数据；即使官方文档已经升级，Agent 仍可能反复生成旧调用方式。因此 Modal 需要更谨慎地下线 feature，并尽可能更新公开 examples。
-
-这形成一种新的技术债：**model-memory compatibility debt**。
-
-```text
-public docs / examples / repos
-        ↓ enter training corpora
-model learns API habits
-        ↓ months / years later
-agent generates old syntax
-        ↓
-provider must preserve compatibility
-or supply strong correction signals
-```
-
-**判断**：面向 Agent 的接口稳定性不只由当前 docs / SDK 决定，还受历史公开代码在模型参数中的滞后记忆约束。Agent-first API 因此需要同时优化：可发现性、machine-readable semantics、legacy compatibility、examples consistency，以及 task-level Agent benchmark。
-
-访谈还指出，sandbox 这类 Agent workload 更自然的接口可能是 imperative SDK：launch → act → tear down，而不是只为人类基础设施工程师设计的声明式 DSL。这里的核心不是“imperative 永远优于 declarative”，而是 **ACI 应匹配 Agent 实际控制循环**。
-
-- **证据**：[[20261022-latentspace-modal-d]]，Transcript 52:30–57:00；来源描述 Agent benchmark、旧 syntax、公开代码训练数据及 SDK 形态。
-- **边界**：这是单一基础设施厂商的一手观察，没有公开 benchmark 量化旧 syntax 的失败率；基础模型的具体训练数据不可完全观测，“进入训练数据”应理解为公司基于行为的机制判断，而非逐样本 provenance 证明。
+[AXI原文](https://axi.md/)组织为紧凑输出、最小默认字段、带提示的截断、预计算聚合、明确空结果、结构化错误和退出码/幂等、opt-in会话上下文、内容优先、情境下一步提示、统一按需帮助。可按接口需求采用，不必强制TOON、CLI、固定字段数量或每次注入会话hook。TOON约40%节省为作者设计主张，依内容、tokenizer、字段选择和格式，不能视为端到端成本改善。
 
 ## 关键数据点
 
-- GitHub MCP server vs GitHub CLI benchmark：同一任务，MCP 花费 **3x token 成本** + **2x 延迟**，无明确收益
-- Token-efficient 输出格式相比 JSON 可节省约 **40% tokens**
-- Chrome DevTools AXI 相比其他浏览器工具：更少 turns、更少 tokens 完成相同任务
-- AXI 工具在 ProgramBench 评测中显示最高成功率 + 最低成本
+GitHub [作者公开研究](https://raw.githubusercontent.com/kunchenguid/axi/main/bench-github/published-results/STUDY.md)（2026-03-21）：同一仓库17任务、5配置、每任务5重复，共425次。执行及judge均Claude Sonnet 4.6，成功按LLM判分，非生产终态oracle。
+
+| 配置 | 成功率 | 平均API成本 | 平均时长 |
+|---|---:|---:|---:|
+| gh-axi | 100% | `$0.050` | 15.7s |
+| gh CLI | 86% | `$0.054` | 17.4s |
+| MCP eager | 87% | `$0.148` | 34.2s |
+| MCP ToolSearch | 82% | `$0.147` | 41.1s |
+| MCP code-mode | 84% | `$0.101` | 43.4s |
+
+主表与后文ToolSearch段87% vs98%表述不一致，保留主表82% vs87%，未核逐运行记录。AXI贡献概述误写两组各7配置，GitHub研究实际5配置。
+
+浏览器研究：14任务×7配置×5重复=490次，公开网站读取及导航、同执行/判分模型。AXI 100%、`$0.074`、21.5s、4.5 turns；普通MCP 99%、`$0.100`、26s、6.2 turns；compressed MCP与code-mode也100%，dev-browser 99%、`$0.078`。工具能力、专用命令、输出字段及上下文配置均可能不同，不能隔离协议本身的因果贡献。ProgramBench是L8视频中另一个Skill测试，不是AXI这两组评测。详见[[20260620-l8-principal-agentic-workflow]]。
+
+## 兼容性、发现与业务终态
+
+- [[20261022-latentspace-modal-d]] 54:53–57:08：区分Agent构建/运行应用与自由选择或推荐服务的测试。CEO将旧语法生成归因于历史训练数据和示例，未独立隔离因果。API版本、迁移文档、机器可读事实与真实任务回归需分别维护；imperative与declarative按控制循环选择。
+- [[20261110-latentspace-resend-designing-for-agents]] 05:02–06:54、37:55–49:53、58:28–1:12:14：原编译记录定价滑块与Markdown表示、过大返回、不同入口及权限的厂商案例；可发现或被推荐不等于理解、授权、实际交付。统一事实源是本库候选建议，不能由单次案例证明所有模型均有收益。80+工具与2-tool Code Mode未做匹配比较。
+- [[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]] 20:00–34:40：MCP让Agent读写Issue，不自动建立产品护城河；创建Issue、接受、实际完成、人类复核与业务成效各自计量。厂商观点非内建Agent普适优势。
+- 本轮对Resend及Linear仅回读已有编译相关段落，未重新取得完整访谈；不新增该两来源的核销。
+
+## 本库综合：任务级验收
+
+同一权限、任务、模型与数据快照，分别测试成功判据、终态、误操作、完整性、总费用、延迟、工具调用数及恢复。截断应可见并可在权限内回查；空结果区分未找到、未授权、请求失败及未完整查询，不泄露不可见对象。提示下一步不等于授予新权限。优先改进既有原生工具合同，确有重复成本或功能缺口才引入包装层；不为降低Token牺牲证据与执行正确性。
 
 ## 前提与局限性
 
-- AXI benchmark 由作者自行设计和执行，methodology 和 dataset 未公开，需独立复现验证
-- Token-efficient 格式（非 JSON）可能增加 Agent 的解析错误率，尤其在模型能力较弱时
-- AXI 原则适用于 CLI/API 工具，对需要丰富上下文的 MCP 工具（如需要 schema 描述的工具）适用性待验证
-- 工具设计优化是**一次性投入**，需要评估 ROI：高频使用的工具（如 GitHub、浏览器）优化价值高，低频工具不值得专门优化
+2026-11-28回核L8本地Raw、AXI及GitHub研究方法和结果，未复跑、逐轨迹核查、测试授权写入或验证当前所有实现。单模型和LLM judge存在偏差；浏览器公开读取任务非复杂业务写入。低成本、成功率和安全需分别验收，不能以工具推荐或API调用成功替代。工具设计有持续维护成本，按真实使用和净收益选取。
 
 ## 关联概念
 
-- [[ACI-Agent-Computer-Interface]] — Agent-Computer Interface，更广义的 Agent 友好接口设计
-- [[Agentic-Workflow-Token-Efficiency]] — Token 效率在 agent 工作流中的系统性优化
-- [[Tool-Use-Architecture]] — 工具使用的系统架构设计
-- [[Progressive-Disclosure]] — 工具信息的按需加载，减少 system prompt 膨胀
+- [[ACI-Agent-Computer-Interface]]、[[Tool-Use-Architecture]] — 接口合同与执行。
+- [[Agentic-Workflow-Token-Efficiency]]、[[Progressive-Disclosure]] — 工作集与按需信息。
+- [[Agent-Harness]]、[[Capability-Map]]、[[Agent-Infra]] — 任务与工具发现。
