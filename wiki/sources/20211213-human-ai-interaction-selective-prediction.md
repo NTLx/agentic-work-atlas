@@ -10,7 +10,7 @@ source_locator:
   - "factorial manipulation: show deferral status / show AI prediction"
   - "human judgement accuracy changes with handoff message"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-28
 tags:
   - source-summary
   - governance
@@ -21,31 +21,29 @@ claim_type: mixed
 
 # Role of Human-AI Interaction in Selective Prediction
 
+> Bondi等，AAAI 2022；预印本2021-12-13，v2 2022-05-16。high证据对应局部受控实验，非生产Agent外推。
+
 ## 编译摘要
 
-### 1. 浓缩
+基于Serengeti相机陷阱动物/空图分类，以模型分数区间选择交由人判断的样本。历史平衡数据个体人准确率96.1%、模型97.2%、理想选择oracle99.4%；作者选1% deferral budget。不是人机实验实际端到端准确率。实验198名Prolific参与者，每人80幅已defer图（各条件20），平衡TP/FP/TN/FN，因此该子集模型准确率50%；随机分配图像条件，不向人披露所有图已defer。2×2×2被试内ANOVA：是否显示转交、是否显示模型预测、模型是否正确。
 
-- **核心结论 1：handoff 不是透明传输；消息本身会改变接收者。**
-  - 关键证据：实验直接操纵“告诉人系统选择了 defer”与“展示 AI prediction”两个因素，人类判断准确率随之变化。
-- **核心结论 2：更多模型信息不一定更好。**
-  - 关键证据：研究中展示错误模型预测会把人带偏；最佳条件是传达 deferral status 而不展示 AI prediction。
-- **核心结论 3：不能用离线 human/model accuracy 直接估计 human-AI team accuracy。**
-  - 关键证据：人类行为会因为自己处于 AI 协作/deferral 场景而改变。
+| 实验结果 | 口径 |
+|---|---|
+| DO仅转交状态61.9% vs NM无信息58.4% | p<.001；全部实验图 |
+| 显示/不显示转交状态60.4%/57.4% | p<.001 |
+| 显示/不显示预测57.8%/60.2% | p=.003 |
+| 模型错误图PO仅预测41.9% vs 其他条件均值50.6% | p<.001；条件子集 |
+| PO相对NM，模型错误图-8.7pp、正确图+5.1pp | 不对称影响 |
+| conformity均值0.08 | 图像层面呈现预测后与模型一致比例的增量，非逐人观察到8%改变 |
+| 低/高自信conformity .116/.045 | p=.014，非自信的随机干预 |
 
-### 2. 质疑
+作者另观察两位领域专家，结果细节不同；不能断言所有任务隐藏预测最佳。人和模型可能在相同困难样本出错，离线人/模型准确率不能直接确定实际协作质量。
 
-- 固定 receiver，无法回答“交给谁”。
-- 分类消息不是长程 investigation handoff packet。
-- 不含 queue、waiting time、tool trace 或 receiver workload。
+## 回核与局限（2026-11-28）
 
-### 3. 对标
-
-- 对 EX-003：这是当前证据簇中最直接的 **packet/message 因果操纵**。
-- 对 [[Escalation-Based-Human-Oversight]]：升级事件至少要记录向人展示了什么；“已升级”不是充分审计字段。
-- 对 [[Human-Governor-Agent-Operator]]：Governor 的独立判断可能被 Agent conclusion anchoring 污染，因此 handoff packet 应区分 evidence 与 model recommendation。
+本地Raw L1–41为定位摘要，核[论文v2 HTML](https://arxiv.org/html/2112.06751v2) Deferral Mechanism、Experiment Design、Results及Discussion。未下载聚合数据或复算ANOVA、未分析PDF。分类与固定接收者，不测多步工作流、接收者选择、队列负荷、实际授权及长期学习。对EX-003只作为消息呈现的局部因果证据。**本库综合**：高影响转交可比较独立先判、告知原因、展示原证据、再呈现模型建议的不同顺序，并核实际成功、时间和错误；不隐藏必须提供的事实，不一律剥夺建议。
 
 ## 关联概念
 
-- [[Escalation-Based-Human-Oversight]]
-- [[Human-Governor-Agent-Operator]]
-- [[Human-Signal]]
+- [[Escalation-Based-Human-Oversight]]、[[Human-Governor-Agent-Operator]]
+- [[Human-Signal]]、[[Decision-Quality]]
