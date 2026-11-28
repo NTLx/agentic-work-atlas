@@ -7,9 +7,9 @@ aliases:
   - Context Layer
   - 上下文层
   - Organization Brain
-definition: "让组织对 Agent 可读的共享上下文层——folder 树结构 + markdown 文件，Agent 可搜索、检索和写回。通过 Capture → Curate → Store → Execute → Experience 循环持续进化，让 Agent 拥有对组织的 20/20 视野。核心指标：Agent 能否在几分钟内产出基于真实数据的个性化提案。"
+definition: "让获授权的人和Agent能够检索、理解、核验并适当更新组织知识的设计视角；按实际来源、权限、时效及反馈验收，不绑定特定存储。"
 created: 2026-06-23
-updated: 2026-09-05
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -32,71 +32,42 @@ source_raw:
   - "[[20260902-meta-organizational-second-brain]]"
 ---
 
+# Company-Brain（组织知识基础设施）
+
 > [!definition] 定义
-> Company Brain 不是数据库或知识库产品的名字，而是一种**组织设计原则**：把公司的一切（策略、会议记录、决策、产出、客户信号）转化为 Agent 可读、可搜索、可写回的 folder + markdown 结构，让 Agent 拥有对组织的 20/20 视野。
+> 让获授权的人和Agent能够检索、理解、核验并适当更新组织知识的设计视角。LCA的folder/Markdown是一个实现；不要求复制公司所有信息、唯一存储技术或完美覆盖。
 
-## Capture → Curate → Store → Execute → Experience 循环
+## 知识生命周期
 
-| 阶段 | 职责 | 实现方式 |
-|------|------|---------|
-| **Capture** | 从 Slack/会议/邮件/Linear 收集信息 | Cron job 每小时运行 |
-| **Curate** | 像图书馆员一样决定什么该留、什么该忽略、什么该触发行动 | Agent 审查 + 规则过滤 |
-| **Store** | 存入 Brain（folder 树 + markdown 文件） | Agent 可搜索、检索、写回 |
-| **Execute** | Agent 利用 context 执行工作（skill chains、prototypes） | 基于 context 的个性化产出 |
-| **Experience** | 客户体验 → 信号回流（买更多？流失更快？） | 市场反馈回流进系统 |
+| 阶段 | 可验证合同（本库综合） |
+|---|---|
+| Capture | 按实际授权与保留策略收集必要源材料，记录身份、来源和时间；允许覆盖缺口 |
+| Curate | 区分事实、观点、决定、历史与候选经验，检查冲突、敏感性和有效范围 |
+| Store | 以适当结构保存权威版本、来源及权限；索引/向量与原文可互补 |
+| Execute | 按任务和访问权限加载最小充分上下文，核验当前规则及真实业务状态 |
+| Experience | 记录实际结果、纠正及待证假说；候选反馈可受控保存，晋升知识和规则需独立验证 |
 
-## Organizational Second Brain：把专家纠正编译回系统
+[[20260608-become-ai-native-org]]的原型与提案链只支持咨询方实例：约3–4min生成假想提案草稿，人工审核发送；未证明所有组织视野完整或客户价值增长。Capture/Curate/Store/Execute/Experience是组织描述，非必需每小时cron、全部痕迹永久回流或无差别共享。原始未审反馈可以隔离记录，不自动成为可信知识或操作指令。避免丢失有价值反例或泄露敏感信息。
 
-Meta 的合规领域案例补充了 Company Brain 的关键闭环：高密度、高频的组织立场和决策框架进入结构化知识层；稀疏、情境化的材料保留在 RAG 中按需取用；专家的纠正经过根因诊断、最小编辑、对抗审查、回放和回归测试后，才回写为可复用资产。
+## 两种专业领域实现
 
-这意味着 Company Brain 不应只是“把信息收集起来”。它还需要把知识文件与推理 recipes 分离，记录依赖关系，并把每次人工纠正转化为未来更新必须通过的测试。综合判断：组织记忆的复利来自可验证的回流，而不是来自存储更多文档。
+**Meta合规Second Brain**（[[20260902-meta-organizational-second-brain]]）：200+文件区分position、taxonomy/vocabulary、routing index、gateway，YAML显式依赖；高频高密度的组织立场进wiki，长尾情境证据用RAG按需检索。recipes引用知识并描述程序，checkpoint及escalation保留专家决策。提取反馈与归因分离，最小编辑→独立上下文审查与lint→原场景盲回放/回归→专家批准→加入测试集。作者以材料是否含答案区分知识缺口、程序错误及专家歧义；还需检查检索遗漏、陈旧冲突、权限、模型执行和判据本身，不能强制唯一归因。路由规则非资源授权，fresh context非无共享偏差，旧回归集也可能失效。
 
-## Traces / Exhaust（决策痕迹）
-
-执行过程中产生的决策、探索和中间产物是"cutting room floor"素材，必须回流进 Brain：
-
-- 为什么做了这个决策
-- 探索了哪些替代方案
-- 哪些 skill 被触发了、为什么
-- 客户反馈的原始信号
-
-这些不是"文件坟墓中无人查看的文档"，而是可复用知识。Brain 将这些 traces 转化为 lessons、artifacts 和更新后的 skills。
-
-> **关键约束**: 不能让 Agent 的未审核产出直接回流进 Capture。必须经过人类判断（Experience 层），确保只有"好"的 context 进入系统。
-
-**跨域印证（07-29）**：LangChain 数据栈的 endorsement 治理（[[20260727-langchain-agent-data-stack]]）是同一约束在数据域的实例——只有数据团队可标记 trusted 资产、endorsed 资产变更需评审，且"if everything is endorsed, the signal stops being useful"（信任信号与上下文注意力同为零和资源，通胀即失效）。两源独立收敛于同一回流纪律：可信 context 必须经人类守门，且守门信号本身必须稀缺。
+**LangChain数据栈**（[[20260727-langchain-agent-data-stack]]）：dbt表/列及grain定义、语义模型、Git管理workspace guides、endorsements、dbt实现追溯、observability反馈。endorsement由数据团队维护，变更需review，是来源偏好信号而非访问授权、数据正确或时效证明；覆盖不足/过度均需治理。文章明确evals与自动化context suggestions为后续计划，不将当前反馈等同回归门禁。
 
 ## 关键数据点
 
-- LCA (Late Checkout Agency) 的 Brain 支撑提案 skill chain：从过去会议记录中提取个人化时刻（如 Maya 的唱片店隐喻），几分钟内生成品牌化提案微站
-- "20/20 Vision": Agent 拥有对组织的完美视野——不需要发 14 条消息或等几天才能回答"谁两周前入职了"
-- Context bootstrapping: 对新项目，通过 Mobbin MCP（设计模式库）+ 外部设计系统 + 自建 skills 快速建立初始 context
-- Brain 是 folder 树结构，不是向量数据库——markdown 文件可被人直接阅读和编辑
-
-## 与其他知识系统的区别
-
-| 维度 | Company Brain | LLM Wiki | 向量数据库 |
-|------|--------------|----------|-----------|
-| 结构 | Folder 树 + Markdown | Entity/Topic/Comparison | Embedding 向量 |
-| 可读性 | 人 + Agent 双可读 | Agent-first | Agent-only |
-| 写入者 | 人 + Agent | Agent（人审查） | 自动索引 |
-| 回流机制 | Experience 层过滤 | 回填检查 | 无 |
-| 目的 | 组织 20/20 视野 | 知识编译和复用 | 语义检索 |
+- Meta 2026-09-02自报重构后每turn消耗Token约降80%，非整任务、总成本或匹配质量实证；六周三个sprint、专家称几乎总是有用、单次评估days→minutes、zero regressions，缺样本、判据、失败重试、完整测试集及独立对照。30秒review为作者概括，非普适验收时限。
+- LangChain 2026-07-27自报Agent约承接3人数据团队可直接处理量40倍的请求，近100% provisioned用户（约公司1/3）过去30天使用、约2200 conversations、月均23/用户，六周迁离旧BI；约70% read-only/30% Agent access。权限与活跃口径近似且不同，不能说全公司均用Agent，40x不是等质量问题的净产能/成本测量。80%高频覆盖是建议，不是达成率。
+- 以上不同案例支持可读、可版本化、来源明确的知识与反馈回路设计，非独立验证同一系统收益。
 
 ## 前提与局限性
 
-- **质量衰减风险**: 随着信息累积，curator 如何防止 context 腐烂？这与 [[Context-Rot]] 问题同构
-- **捕获覆盖度**: 如果关键对话发生在 Brain 未覆盖的渠道（如微信、电话），context 会有盲区
-- **Curator 质量**: 如果 curator 过于激进地过滤，可能丢失有价值的弱信号
-- **安全与权限**: Brain 包含敏感信息（客户数据、内部策略），需要精细的访问控制
-- **冷启动成本**: 从零搭建 Brain 需要大量前期投入（连接工具、定义 schema、训练 curator）
-- **不是向量数据库**: Folder + markdown 结构不支持语义搜索，检索依赖 Agent 的搜索能力
+2026-11-28复核Meta官方正文、LangChain Raw及官方正文；LCA沿60轮转录。未取得私有知识库、评估样本、内部权限/治理日志或独立复跑。存储、检索、授权、证据与知识晋升是不同职责；Markdown可配语义索引，向量库可含可读原文及权限，LLM Wiki也支持人阅读与编辑，非互斥类别。共享上下文范围以任务和风险决定，不默认所有人/Agent可访问所有组织知识。撤销需处理源、索引、缓存、衍生知识和版本；Git可回滚文件非自动撤销业务后果。现有Wiki结构优先，未引入新Schema或基础设施。
 
 ## 关联概念
 
-- [[Context-Engineering]] — Company Brain 是 Context Engineering 在组织层面的应用
-- [[Knowledge-Compilation]] — Brain 的 Store 阶段本质上是持续的知识编译
-- [[Progressive-Disclosure]] — Agent 按需检索 Brain 中的信息，不一次性加载
-- [[LLM-Wiki]] — Wiki 是 Brain 的一种实现形式，但 Brain 更强调组织级覆盖面
-- [[Skill-Chains]] — Skill chain 的产出质量直接依赖 Brain 的丰富度
-- [[AI-Native-Engineering-Org]] — Company Brain 是 AI Native Org 三层架构的基础层
+- [[Knowledge-Compilation]]、[[LLM-Wiki]]、[[Progressive-Disclosure]]、[[RAG-vs-LLM-Wiki]] — 知识与检索。
+- [[Context-Engineering]]、[[Context-Rot]]、[[Shared-Memory-Contamination]] — 时效、来源及污染。
+- [[Skill-Chains]]、[[Lessons-MD-Self-Improvement]]、[[Validation-Pipeline]] — 反馈晋升与验收。
+- [[AI-Native-Engineering-Org]]、[[Agentic-Analytics]] — 组织与领域应用。

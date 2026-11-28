@@ -7,7 +7,7 @@ original_raw_file: "20260825-emerge-enterprise-ai-adoption.md"
 original_body_sha256: "75fd37e8492249c6cfd792f376022bc9c4d07b4faf2c1f50803be5f0b49466a6"
 indexed_at: "2026-08-26T14:00:00+08:00"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-11-28
 tags:
   - source-summary
   - enterprise-ai
@@ -16,43 +16,31 @@ tags:
 evidence_level: medium
 claim_type: mixed
 ---
-> Raw 生命周期：Emerge VC 原文已降级为可恢复索引；精确引用时从 canonical URL 回到原文核验。
-
 
 # Enterprise AI adoption: are 'forward deployed engineers' the whole solution?
 
-> Emerge VC（2026-02）从市场分析视角回答企业 AI 采纳 gap 的结构成因与机会空间。核心立场：采纳 gap 是激励与组织结构的产物，不是技术成熟度问题；更强模型不会自动收紧它。
+> Emerge VC，2026-02-17。投资者市场论述，原Raw为index，保留canonical及哈希。
 
 ## 编译摘要
 
-### 1. 浓缩
+作者认为组织采用障碍包括激励与责任、流程、人才、数据和治理，提出流程重设计、系统集成、培训、in-workflow enablement、专业服务及FDE等市场机会。市场地图声称分析2500+公司，未取得完整分类、样本及收益验证。Apprenticeship Loop是作者对操作者向监督者角色变化的命名，不是已验证的组织模型。技术成熟度、成本及易用性也可能改变部署门槛，原文的上行情景承认这一点；不将结构因素与技术因素互斥。
 
-- **核心结论1**: 企业 AI 采纳 gap 是**结构性**的——由激励、流程、数据与治理问题产生，而非技术成熟度问题；更强模型不会自动闭合该 gap。
-  - 关键证据: 近 90% 公司在至少一个业务功能用 AI，但仅约 5% 在规模化实现价值（McKinsey / BCG）；"pilot trap"= 永续实验、极少部署。
-- **核心结论2**: 个体采纳速度远快于组织采纳：54% 员工即使用未授权也会用 AI（BCG）；88% 员工工作中用 AI，但仅 5% 是 advanced users（EY，advanced = 效率提升 >20%）。Shadow AI（Menlo：+68% 同比）是底向上采纳的公开显现。
-- **核心结论3**: Agentic AI 不降低采纳门槛——它反而依赖"已重设计的流程、可访问的数据、可运行的治理"；人从 operator 走向 supervisor（Apprenticeship Loop）。因此服务层（FDE、流程重设计、in-workflow enablement）是结构性机会。
+## 原始数据回核（2026-11-28）
 
-### 2. 质疑
+- McKinsey 2025调查的88%是受访者报告组织至少一职能规律使用AI；约6%同时满足≥5% EBIT贡献与显著价值，沿第60轮原文校准。
+- [BCG AI Value 2025](https://www.bcg.com/publications/2025/are-you-generating-value-from-ai-the-widening-gap)：5% future-built、35% scaling且开始获得价值、60%很少获得实质价值。Emerge近90%使用/仅5%规模化/其余95%卡在试点拼接不同来源和定义，不是同队列转化率。
+- [BCG 2025-06-26工作调查公告](https://www.bcg.com/press/26june2025-beyond-ai-adoption-full-potential)：54%表示即使未授权也会使用，意愿不等于实际违规。
+- [EY 2025 Work Reimagined](https://www.ey.com/en_uk/insights/workforce/work-reimagined-survey)：88%受访员工某种程度使用AI、37%每日使用、5% advanced users组合多工具且获得约一周1.5天时间收益；未证Emerge所写单一>20%效率阈值是分类定义。约15000员工数据的自报关联中，81+小时年培训组每周节省14h、<4小时组3h，12%受访者达到前者；非随机培训效应或实际可变现工时。
+- [Menlo 2025-08-04新闻稿](https://www.menlosecurity.com/press-releases/menlo-securitys-2025-report-uncovers-68-surge-in-shadow-generative-ai-usage-in-the-modern-enterprise)：标题68% surge，正文68%为员工通过个人账号使用免费AI工具；正文访问量2024-02至2025-01约7B→10.53B（约50%）。未获完整报告分母及方法，不能确认同比shadow AI +68%。
+- 原文2026–2030三情景base65%、upside15%、downside30%，合计110%；若视为互斥穷尽概率不自洽，保留原数字及缺陷，不自行归一化。推理成本12月内下降>80%是上行情景观察指标，非已实现的成本或充分触发条件。其他市场规模、供应商营收、培训收益、监管解释与预测未逐项复核，不作本页确定证据。
 
-- 关于"更强模型不会闭合 gap"：这是基于 2023–2026 组织实践的归纳判断；作者自己也承认上行情景（reasoning 成本 >80% 下降）可能让 agent 自主解决部分集成难题，需保持开放。
-- EY 的"88% 用 AI / 5% advanced"：advanced 定义依赖自评效率提升，口径未完全公开。
-- 数据主体是美国大型企业与上市咨询公司；中小组织或非发达市场是否同样"结构性"存疑。
+## 前提与局限性
 
-### 3. 对标
+回核canonical正文关键段及上述一手HTML/公告，未重算统计、获微观数据、完整市场地图或逐项核对文中所有二手数字。投资者及服务商有商业立场；不同调查的员工、企业、自报与遥测口径不能合成同一采用漏斗。未核原文监管条款当前适用性，不据此给出合规结论。
 
-- **跨域类比（ERP 实施顾问）**：作者引历史模式"数据库实施顾问没消失，而是演化为 ERP、云迁移、数据工程"——AI 采纳的人机翻译/集成需求会持续，只是随 agent 世代迁移形态。可迁移判断：中间服务层从"教人用工具"转向"配置并监督 agent"。
-- **与 [[AI-Adoption-Barbell]] 的跨域链接**：本文的"bottom-up 采纳领先、top-down 战略滞后"是 Barbell 分层的时间演化维度——Barbell 是横截面（谁用得好），本文补充其动态力量（shadow AI 推动底层、in-workflow enablement 承接）。
+**本库综合**：从实际任务与流程、信息质量、权限、技能、成本及结果判断部署瓶颈；培训、工具改善、直接集成、自助与专业交付均是候选。模型改进可能减少部分集成成本，不能取消实际授权、质量及生产验收；不因FDE或后台化标签预判ROI。与ERP顾问为历史类比，非市场必然演化。
 
 ## 关联概念
 
-- [[AI-Adoption-Barbell]]
-- [[Forward-Deployed-Engineer]]
-- [[Agent-Adoption-Curve]]
-- [[Standard-AI-Product-Adoption]]
-- [[AI-Ready-Organization]]
-
-## 重要综合判断
-
-- **判断**：企业 AI 采纳 gap 主要不是技术成熟度问题，而是组织结构性约束（激励、流程、数据、治理）的产出；模型能力提升只提高"能力上限"，不降低达到价值所需的"流程与治理下限"投入。
-  - **证据**：[[20260825-emerge-enterprise-ai-adoption]]
-  - **边界**：适用于规模化企业组织内采纳；个体消费级采纳（shadow AI 的底向上部分）不在此判断内；若推理成本 >80% 下降并让 agent 自主解决集成难题，部分结构性约束可能松动。
+- [[AI-Adoption-Barbell]]、[[Agent-Adoption-Curve]]、[[AI-Ready-Organization]]
+- [[Forward-Deployed-Engineer]]、[[Standard-AI-Product-Adoption]]
