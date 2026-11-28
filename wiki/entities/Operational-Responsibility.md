@@ -5,9 +5,9 @@ aliases:
   - Operational Responsibility
   - OR
   - 运营责任制
-definition: "写代码的团队拥有其生产行为的组织机制：最先被 paging 的人就是最适合修复的人，以 deployment agreements 和 paging hygiene 保证告警直达责任人"
+definition: "为生产服务明确拥有者、运行反馈、响应与修复责任，优先将可操作告警路由到有能力且获授权的响应者；具体组织分工依环境。"
 created: 2026-07-30
-updated: 2026-07-30
+updated: 2026-11-28
 tags:
   - software-engineering
   - sre
@@ -25,48 +25,39 @@ source_raw:
   - "[[20260819-anthropic-claude-tag-oncall]]"
 ---
 
-# Operational-Responsibility（运营责任制）
+# Operational-Responsibility（生产运营责任制）
 
 > [!definition] 定义
-> **Operational Responsibility（OR）** 是 Palantir 的生产所有权机制：每个部署的软件片段归属一个团队，该团队被认定为代码的 expert 并首先响应告警。核心原则一句话——"always page the person best equipped to fix the problem first"。自我定位为反中心规划、反去中介化、反官僚主义，是 DevOps "you build it, you run it" 的联邦制版本。
+> 为生产服务明确拥有者、运行反馈、响应及修复责任，并把可操作的告警优先路由至有能力且获授权的响应者。Palantir OR为一个实现，不是生产运维的唯一组织模型。
 
-## 三大支柱
+## Palantir实践（2024-06-18）
 
-| 支柱 | 机制 | 目的 |
-|------|------|------|
-| 持续部署基础设施 | Apollo 把年度高风险人工升级转为每日数千次无感升级 | 频繁升级降低遗留代码风险，调试时开发者更熟悉代码 |
-| Production Ownership | 团队签 deployment agreements（承诺不看前端/不直读数据）换取直接告警访问权 | 让写代码的人直接获得生产行为反馈 |
-| Paging Hygiene | first person paged 不是最佳修复者 = anti-pattern；误报 = bug | 提高 firefighting 的信噪比，而非追求稳定性本身 |
+| 机制 | 目的及边界 |
+|---|---|
+| 持续部署与共享基础设施 | 缩短升级周期，减少手工协调；仍需兼容、测试、灰度、监测与恢复 |
+| Production ownership | 每个部署软件片段有责任团队；deployment agreement限制前端登录/客户数据访问，同时授予适用告警访问权 |
+| Paging hygiene | 尽量首次通知适当响应者，纠正误路由及不可操作告警；未知或跨域故障需分诊与升级 |
+| NOC及专业支持 | 受限网络中由专门团队提供持续现场支持、远程调试协助、软件包扫描与用户初级支持；并非取消中心专业团队 |
 
-## 关键机制
-
-- **Put the Pebble in the Right Shoe**：同一问题反复 page 同一开发者，使其成为问题的"最后一站"，获得根除问题的强动机。开发者开始"为自己的调试而写代码"，形成高效反馈环。
-- **三条操作纪律**：(1) Assume alerts are actionable——不可操作的告警视为 bug（air-gapped 网络中进一次设施的成本极高，误报代价放大）；(2) 每次重大事故都是改进机会——分析根因与漏过的低优先级告警；(3) 告警量大时引入 secondary rotation，防止 firefighting follow-up 被丢弃。
-- **Rotation 规模约束**：单 rotation 至少 3 名有访问权的人，4-5 人舒适，超过 6 人因 on-call 频率太低而失去熟练度；引入 secondary rotation 时人数翻倍。达不到规模不如暂缓，避免 burnout。
-- **Air-gapped NOC 模式**：为 classified 网络设 24/7 Network Operations Center 做远程调试、磁盘扫描新软件包、一线终端支持；on-call 人员夜间可回家信任 NOC 兜底。
-- **文化中心职责 = editing, not authoring**：持续最小化中心协调的必要性，因为中心化 prioritization 天然是瓶颈。
+作者强调反复出现的问题应反馈给能够根除原因的团队。不能把持续叫醒同一个人当作问责方式；应降低告警噪声、保护轮值和休息，必要时使用secondary rotation保护并发事件处置与后续改进。
 
 ## 关键数据点
 
-- 核心原则："always page the person best equipped to fix the problem first"
-- Apollo 把年度高风险人工升级转为每日数千次无感升级
-- Rotation 规模约束：单 rotation 至少 3 人有访问权，4-5 人舒适，超过 6 人因频率过低失去熟练度；引入 secondary rotation 时人数翻倍
-- 适用域：air-gapped classified 网络 + 24/7 NOC 远程调试
+- [Palantir官方文章](https://blog.palantir.com/operational-responsibility-is-the-only-way-to-deliver-software-8331676a2163)自报Apollo每天数千次升级，开发者无需主动监控、用户不受影响；无独立升级成功率、事件对照或成本数据。
+- 作者对单一轮值的经验值为通常至少3名有访问权且懂系统的人员，4–5较舒适，约超过6人可能不够熟练；增设secondary时可加倍。非通用最低人数、最大人数或硬性排班公式。还举出夜间P0中断后暂停后续轮值的恢复政策。
+- [[20260819-anthropic-claude-tag-oncall]]的历史编译记录提供Agent初步调查辅助的候选案例，本轮仅定向回读摘要，未重核原文、指标和事故日志，不据此断言完全替代first responder或自动根因正确。
+
+## Agent场景的责任闭环（本库综合）
+
+告警/任务→确认服务及影响范围→责任人确认接收→获授权的调查与处置→实际恢复及业务验收→根因/改进任务及复验。工具调用权限、风险分流、事故指挥、值守和对外承诺需要分别落实。Agent可辅助关联、收集证据、提出修复方案；告警发送、领取、修复PR、实际恢复是不同状态。共享服务或未知根因须有明确升级路线，不假设首次路由总能知道真正修复者。不要因提高告警准确率而忽视漏报及未被监测的服务。
 
 ## 前提与局限性
 
-- **成立条件**：每个部署片段能归属一个足够小、边界清晰的团队。平台型组织（一个底层服务被数百团队依赖）中 ownership 会被稀释为 on-call 轮役。
-- **隐性前提**：持续部署依赖强测试覆盖与回滚能力；原文只谈组织意愿，未谈工程基础。
-- **文化转型成本**：让高使命感工程师"unlearn heroics"（不再盯着升级看、不babysit服务）比制度设计更难，多数组织 도입 OR 失败于此。
-- **排他性主张过强**："OR 是唯一道路"不成立——Google 专职 SRE 模式在超大规模下同样有效；OR 与 SRE 是同一问题的两种分工解。
-
-## Agent 时代的延伸
-
-当 agent 成为生产环境的行动者，"first person paged = 最佳修复者"必须重新映射：agent 出错时 page 谁？OR 的 paging hygiene 原则预言了 agent 治理的责任路由问题——tool 调用的 runtime validation 与显式 authorization grants（见 [[Decision-Centric-Architecture]]）可视为机器侧的 paging hygiene：每次越界调用都被精确路由到能修复它的人或策略。
+2026-11-28回读Raw L1–101及canonical完整正文；文章为厂商员工经验，未证明OR优于所有SRE或独立生产支持模式。原文明确同时采用中心运维、专业团队、NOC。不同团队规模、SLO、权限、数据驻留及业务风险决定分工；不存在必须取消中心团队、文化因素导致多数转型失败的证据。未测实际轮值、服务恢复或独立成本。本库不更改现有自动化、生产部署或排班。
 
 ## 关联概念
 
-- [[AI-Native-Engineering-Org]] — OR 是 AI 原生工程组织的运维文化原型
-- [[Organization-as-Agent-Harness]] — OR 的人力责任路由是 agent 责任治理的参照系
-- [[Secure-Paved-Path]] — 安全侧的共享所有权与 OR 同构
-- [[Deployment-Product-Flywheel]] — OR 保证现场反馈真正回流给写代码的人
+- [[AI-Native-Engineering-Org]]、[[Organization-as-Agent-Harness]] — 组织与责任分配。
+- [[Secure-Paved-Path]]、[[Constraint-Infrastructure]] — 强制控制与授权。
+- [[Deployment-Product-Flywheel]] — 运行反馈与产品学习。
+- [[Validation-Pipeline]] — 生产终态及修复验收。

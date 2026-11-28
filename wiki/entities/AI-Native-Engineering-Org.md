@@ -5,9 +5,9 @@ aliases:
   - AI-Native Engineering Org
   - AI-native engineering organization
   - AI 原生工程组织
-definition: "把 AI coding agent 作为默认工作基础设施后，围绕验证、review、安全、产品判断、JIT planning 和 dogfooding 重写的软件工程组织"
+definition: "将Agent作为适用工程工作的基础设施，按实际瓶颈调整计划、执行、验证、安全与责任分工的组织模式；不要求统一工具或全面自治"
 created: 2026-06-05
-updated: 2026-11-26
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -42,14 +42,14 @@ source_raw:
 
 [[20261015-meta-forum-ai-native-engineering]] 是 Meta 的独立 Facebook Groups 应用 Forum 案例。团队把 AI Agent 视为工程流程参与者，让其规划、实现、编译、测试、修复和复测，工程师负责指定目标、监督偏离、决定架构，并在上线前签核。Meta **明确表示 human-on-the-loop 是演进方向而非所有阶段均已自治的现状**。
 
-- **判断（跨来源综合）**：AI-native 工程组织应按可审核的生产成果（通过测试和视觉检查、附验证记录并由工程师签核）而不是生成代码量计产出；组织学习应将重复出错沉淀成 Rules、Skills、自动检查 Agents、Commands 和 Hooks。
-- **证据**：[[20261015-meta-forum-ai-native-engineering]] 的「From Human-In-The-Loop to Human-On-The-Loop」「The Operating Model」「Did It Work?」。Meta 自报八周达到核心功能对齐，并通过自动压力测试使某次内存增长与 page faults 约减半。
+- **判断（跨来源综合）**：AI-native 工程组织应按可审核的生产成果（通过测试和视觉检查、附验证记录并由工程师签核）而不是生成代码量计产出；重复错误可作为候选规则、技能或自动检查的发现信号，须核实原因、有效性、风险和维护成本再晋升。
+- **证据**：[[20261015-meta-forum-ai-native-engineering]] 的「From Human-In-The-Loop to Human-On-The-Loop」「The Operating Model」「Did It Work?」。Meta自报八周达到核心功能对齐，另一次压力测试定位并修复内存问题后内存使用及page faults约减半；不是自动测试本身直接降低资源使用。
 - **边界**：这是单一产品团队经验，尚无对照组、工程总成本或独立统计评估；八周的产品里程碑不是 AI 加速因果效应。产品与架构判断、外部副作用和真实责任仍由人承担。
 
 
 
 > [!definition] 定义
-> **AI-Native Engineering Org** 是把 AI coding agent 作为默认工作基础设施后重写的软件工程组织。它不是“每个人都用 AI 写更多代码”，而是承认生成瓶颈下降后，组织重心迁移到验证、review、安全、产品判断、JIT planning、dogfooding 和责任边界。
+> **AI-Native Engineering Org** 是将Agent作为适用工程工作的基础设施、按实际瓶颈调整计划、执行、验证、安全与责任分工的组织模式。它不是“每个人都用 AI 写更多代码”，而是承认生成瓶颈下降后，部分团队的瓶颈可能转移到验证、review、安全及产品判断；实际调整应依任务、质量和成本证据，保留适用的规划与责任边界。
 
 ## 核心变化
 
@@ -96,7 +96,7 @@ Whatnot（2026-08，Tom Verrilli CPO）提供了 AI 原生工程组织的另一�
 - PM 层压缩到极致（20 PM / 1200+ 员工），PM **映射到问题而非工程经理**——senior PM 横跨 listings/logistics/payments 三个系统。
 - 无 manager/IC 区分的 title 与 comp；管理的 PM 90%+ 时间也在做 IC。
 - **人人 ship**：CEO 亲自处理 Zendesk 升级、cofounder 亲手 onboard 澳洲首个卖家、CPO 自己 vibe code——自上而下示范"身份不豁免执行"。
-- 速度是组织原则本身："Speed is the entire premise. Once it's lost, it never comes back."（750 实验/年，每决定快 3 天 → 卖家 2 年 `$1.1B` 增量收益）。
+- 速度是组织原则本身："Speed is the entire premise. Once it's lost, it never comes back."（历史访谈编译的实验数量及收益估算，未经本轮重核；不作为速度带来收益的因果证据）。
 
 与 Claude Code 团队样本的关系：后者靠"验证/review/安全/产品判断"成为新瓶颈（能力约束视角）；Whatnot 靠"谁拥有问题 + 谁对结果负责"扁平化（责任结构视角）。两者共同点：角色边界变薄（PM 写代码、CPO vibe code），而责任落到具体问题 owner 上。
 
@@ -112,7 +112,7 @@ Anish Acharya 对“公司是一系列 Loop”的描述，为 AI 原生工程组
 
 ## 生成吞吐已经开始撞上验证吞吐（Jellyfish / Tessl，2026-10）
 
-[[20261021-tessl-coding-agent-chaperones]] 给“review 成为新瓶颈”补了一组生产环境数据锚点。Jellyfish 称其可见约 30 万工程师、1,300 家公司和 1 亿+ PR：中位公司约 22% 的 merged PR 已由 autonomous agent 参与作者工作，90 分位达到 53%；但真正由 Agent review 并在无人工 review 情况下 merge 的 PR，中位数只有约 0.6%，前 10% 公司约 9%。
+[[20261021-tessl-coding-agent-chaperones]] 给“review 成为新瓶颈”补了一组生产环境数据锚点。据历史Tessl编译转引，Jellyfish称其可见约30万工程师、1,300 家公司和 1 亿+ PR：中位公司约 22% 的 merged PR 已由 autonomous agent 参与作者工作，90 分位达到 53%；但真正由 Agent review 并在无人工 review 情况下 merge 的 PR，中位数只有约 0.6%，前 10% 公司约 9%。
 
 同一来源还报告，2026 年 PR 数约增长 2×，而 features shipped 等产品输出只增长约 40–50%；agent-authored PR abandon rate 约 40%，人类 PR 约 20%，成功 merge 的 agent PR 所需 human reviews 在一年内增加到两倍以上。
 
@@ -121,7 +121,7 @@ Anish Acharya 对“公司是一系列 Loop”的描述，为 AI 原生工程组
 - **证据**：[[20261021-tessl-coding-agent-chaperones]]。
 - **边界**：Jellyfish 数据来自其客户/观测样本，指标归因方法未完整公开；PR 数、abandon rate 与 product output 之间是观察性关系，不应直接解释为 Agent 造成了产品效率损失。
 
-因此，提升 autonomy 的正确顺序不是先删除 human gate，而是先扩大可自动验证的低风险区域：risk routing、sandbox/staging、自动化测试和 staged deployment。这个证据与 [[Software-Development-Autonomy-Levels]] 的 Level I → Level II 边界直接对齐：代码自治扩散得快，流水线自治仍被 trust 与 oracle coverage 卡住。
+本库候选原则：提升自治前先证明适用范围的验证与安全控制有效，而非先删除必要human gate：risk routing、sandbox/staging、自动化测试和 staged deployment。这个证据与 [[Software-Development-Autonomy-Levels]] 的 Level I → Level II 边界直接对齐：代码自治扩散得快，流水线自治仍被 trust 与 oracle coverage 卡住。
 
 ## MetaHarness：AI-native SDLC 的 durable context layer（Tenex，2026-10）
 
@@ -141,7 +141,7 @@ Tenex 还说明 outcome-based compensation 本身需要重新设计：模型越�
 
 ## Modal：降低 coordination gate，但把 accountability 压回 owner 与 CI（2026-10）
 
-[[20261022-latentspace-modal-d]] 提供了另一种 AI-native engineering org 样本。Erik Bernhardsson 描述 Modal 尽量让 manager / IC 在 prestige 上对等，很多 former managers 回到 IC；包括 CEO 在内的技术人员持续写代码，一些非技术角色也开始提交代码。这里的组织变化与 AI 带来的 coding-cost 下降相互强化：角色边界继续变薄，manager 不再天然等于“晋升后的工程师”。
+[[20261022-latentspace-modal-d]] 提供了另一种 AI-native engineering org 样本。Erik Bernhardsson 描述 Modal 尽量让 manager / IC 在 prestige 上对等，很多 former managers 回到 IC；包括 CEO 在内的技术人员持续写代码，一些非技术角色也开始提交代码。CEO表示不确定GenAI是否造成组织变化，认为可能加速IC回归；不能将相关组织变化直接归因于coding-cost下降。角色安排与晋升是该组织的选择。
 
 更有争议但也更值得记录的是 code review。Bernhardsson 认为 review 在一些组织里会变成分散 merge accountability 的机制，因此 Modal 把 code review 视为可按情况使用，而更强调 CI/CD、测试与明确 owner。
 
@@ -174,23 +174,17 @@ Modal 的案例与 Jellyfish 数据并不矛盾：Jellyfish 说明当前 industr
 - Claude Code 团队所有成员，包括 cross-functional roles，都使用 Claude Code / Claude Cowork 进行 dogfooding。
 - 原文提到 onboarding ramp、PR cycle time 和 Claude-assisted commits 是观察信号，但明确警告不能把吞吐等同于产品成功。
 
-## 反例：Meta 的"能力替代型"路径
+## 组织风险：Meta不同层级与时点的证据（2026-11-28校准）
 
-Meta（2026-05/06）的工程文化解构提供了 AI-native 转型的**反面教材**：
+[[20260616-why-is-meta-destroying-its-engineering]]是Gergely Orosz 2026-06-16的报道与评论，不是审计或完整内部数据。部分团队人员调动比例、绩效Token及士气描述主要来自受访者，不能外推至全公司。Reuters 6月2日报道员工跟踪计划已缩减部分范围；Meta 6月5日给缅因州AG的通知称Instagram账户恢复事件涉及另一代码路径的身份校验缺陷，称AI支持工具按设计运行；缺乏导致缺陷的提交、审查及组织变动因果证据。CISO于6月2日宣布未来数月离任，不是次日立即辞职，动机未证。详见修订来源页。保留对激励失真、专业能力流失和资源端授权缺口的警示，不使用确定的组织崩溃叙事。
 
-| 维度 | Claude Code 团队（能力构建型） | Meta（能力替代型） |
-|------|-------------------------------|---------------------|
-| 转型主体 | 全员用 AI 做更高价值工作 | 30-50% 工程师调去做数据标注 |
-| 激励机制 | 安全感 + 正向激励 + 质量反馈 | 裁员恐慌 + token 纳入绩效 = 博弈行为 |
-| 安全机制 | verification shift-left | 安全团队 50% 被抽调 → 零认证漏洞上线 |
-| 角色演变 | PM 写代码、工程师做验证（角色融合） | 工程师做标注（角色降级） |
-| 结果 | 全员 dogfooding，质量可控 | 安全灾难 + CISO 辞职 + 人才流失 |
+同公司10月Forum官方工程案例是特定小团队、不同时间的正面实践，自报且无对照。不能据此否认6月报道，也不能用6月报道否定全部Meta团队。对组织进行比较须按业务单元、风险、实际工作负载、时间及验收口径匹配。
 
-核心教训：**AI 转型存在两条路径——能力构建型（让人做更高价值的事）和能力替代型（让人做 AI 的燃料）。Meta 选了后者的极端版本，导致自残式管理失败。**
+## 验证与组织学习（本库综合，2026-11-28）
 
-区分信号：
-- ✅ 能力构建型：所有人用 AI，角色边界变薄但责任更清晰
-- ❌ 能力替代型：部分人被降级做 AI 训练数据，token 使用量成为绩效指标
+[Fiona Fung 2026-06-03官方文章](https://claude.com/resources/articles/running-an-ai-native-engineering-org)描述Claude Code团队JIT、专家审查与dogfood；第一周真实代码交付及四个月未见非Claude-assisted commit为个人观察，不是团队绩效保证。 [Claude Code团队11月16日验证实践](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)进一步强调受保护的REVIEW.md、commit绑定、固定测试集与真实历史缺陷、稳定变更对照，规则晋升和清理；详见[[Validation-Pipeline]]。文中commit gate有放行例外，不是不可绕过安全保证。组织应测需求到真实验收时间、返工、缺陷、事故、正常任务效用、审查及维护成本；保护责任、专业判断和必要审批，而非按Token、PR数或使用Agent比例奖惩。未实施实际组织变更。
+
+本轮回核上述Claude/Meta canonical正文、Palantir OR及Iouri材料；Whatnot、Jellyfish、Tenex、Acharya等其他历史样本保留为已有来源编译口径，未全面复核其访谈及数据，不重复核销或提高证据定级。
 
 ## 前提与局限性
 
@@ -198,7 +192,7 @@ Meta（2026-05/06）的工程文化解构提供了 AI-native 转型的**反面�
 - 高合规、高安全和强审计场景不能简单删除旧流程，必须先证明新验证层更可靠。
 - 角色模糊会提高速度，也会制造责任漂移风险。
 - AI 原生组织的质量上限仍取决于人类 taste、系统理解、风险判断和 owner 机制。
-- Meta 案例是极端个例；其他公司（Google、Apple、Microsoft）的 AI 转型策略可能更接近能力构建型路径。
+- 组织、团队及时间段之间差异可能很大；不能把不同公司的整体转型划为两个固定类型。
 
 ## 关联概念
 

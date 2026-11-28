@@ -5,9 +5,9 @@ aliases:
   - Validation Pipeline
   - 验证管线
   - No Mistakes Pipeline
-definition: "将 Agent 产出的 first-pass code 自动推进到 clean PR 的端到端管线——包含意图理解、隔离 worktree、对抗性审查、e2e 验证、证据生成、文档更新和 PR babysitting。核心理念：人类不审 diff，而是通过管线生成的高质量证据做判断。"
+definition: "把需求、实现、审查、测试、发布及生产反馈连接为有明确验收条件、独立检查、版本绑定与真实终态证据的交付过程。"
 created: 2026-06-22
-updated: 2026-10-05
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,80 +25,47 @@ source_raw:
   - "[[20260914-iouri-khramtsov-ai-code-quality]]"
 ---
 
+# Validation Pipeline（验证管线）
+
 > [!definition] 定义
-> Validation Pipeline 不是传统 CI/CD（跑测试和 lint），而是将**对抗性代码审查**自动化为管线一环——Agent 在新 context window 中以审查者身份 review 另一个 Agent 的代码，生成证据（截图/视频/日志），并在低风险变更中免除人类审查。
+> 将需求、实现、变更审查、运行测试、发布及生产反馈连接为可验证的交付过程。No Mistakes是作者的一种实现；不要求固定工具、人类不看diff或所有任务都以PR为终点。
 
-## 管线步骤（No Mistakes 实现）
+## No Mistakes历史实现
 
-1. **创建分支 + commit** — 如果不存在分支则自动创建
-2. **隔离 worktree** — 在独立 worktree 中执行验证，不影响当前 repo
-3. **意图理解** — 分析原始 agent session，理解变更的真实意图
-4. **Rebase** — 在最新 remote main 上 rebase 并解决 merge conflict
-5. **对抗性审查**（Adversarial Review）— 在全新 context window 中审查代码；明显问题自动修复，有产品影响的歧义问题升级给人类
-6. **端到端测试** — 基于原始意图测试变更，**记录证据**（截图/视频/日志）
-7. **文档更新** — 自动更新相关文档以反映最新变更
-8. **Lint 检查** — 确保无 lint 问题
-9. **Push + PR** — 推送分支并创建 PR
-10. **PR Babysitting** — 持续监控 PR 直到 merge，处理后续 merge conflict 和 CI 失败
+[[20260620-l8-principal-agentic-workflow]]中Kun Chen描述：建分支/commit→独立worktree→分析会话意图→基于最新main rebase→新上下文审查→E2E及记录证据→相关文档→lint→push及PR→持续处理CI/冲突。低风险时作者选择少看diff，高风险进一步复核，最终需其判断。Worktree分离文件目录，不隔离凭据、网络、仓库元数据或共享服务；rebase或自动修复后必须重新绑定版本及验收。PR合并和生产发布是不同状态。
+
+## 生命周期控制
+
+| 阶段 | 核验重点 |
+|---|---|
+| 需求与设计 | 目标、限制、可判定验收、反例及不变量 |
+| 实现前后 | 真实故障复现、需求导出的测试、单元/集成/属性/差分/E2E等适用检查 |
+| 变更审查 | 按风险选取静态规则、语义审查和独立专家；保护oracle、验证器与审批条件 |
+| 发布 | 绑定实际commit/制品、环境及配置；验证授权、兼容、灰度及恢复 |
+| 生产 | 可操作监测、真实用户/业务终态、事故分诊、修复与复验 |
+
+[[20260914-iouri-khramtsov-ai-code-quality]]将实践分为需求审查、单元测试、人工测试、E2E、专项AI检查、PR review和生产监测七层。先写测试有助绑定需求，不保证oracle独立；>95% coverage是作者目标而非可靠性证明，E2E也有覆盖缺口。不同模型可能共享错误需求和盲点。
 
 ## 关键数据点
 
-- 作者（Kun Chen）日常 ship 40-50 production commits/天，依赖此管线扩展 velocity
-- 低风险变更不看 diff——经验证后管线已覆盖人类能发现的问题
-- 管线生成 PR 摘要包含：原始意图、变更内容、测试方式、管线发现的问题及修复
-- 风险评估（risk assessment）指导人类决定审查深度：低风险 → 不看 diff；高风险 → 详细审查
+- Kun Chen自报日常交付40–50项变更（转录单位不明确，Raw头注称commit），非独立测量或管线的因果效果。
+- Iouri Khramtsov自报个人产出约2–3倍（原文开头写2-2x，正文明确2-3x），额外AI质量检查估计5–15分钟，无独立任务分母、缺陷率或总成本对照。
+- [[20261015-meta-forum-ai-native-engineering]]：每项已发布结果仍有工程师签核；八周达到核心功能对齐、某次内存与page faults约减半为不同的团队自报指标。
+- [Claude Code团队2026-11-16验证文章](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)自报约90%代码由Claude编写并review；39条可靠性检查通常按diff触发其中3–10条，检查持续失败3轮升级给人。候选规则来自至少两次PR中的可识别模式，3个Agent尝试反证后由人审批；另一路复放3个bug finder、至少2个识别才视为可检出的历史缺陷。以上是局部策略，并非普适阈值或独立安全保证。
 
-## 从 PR 验证扩展到全生命周期质量防线（2026-10）
+## 验证器的验证（本库综合）
 
-Iouri Khramtsov 的实践（[[20260914-iouri-khramtsov-ai-code-quality]]）把 Validation Pipeline 的边界从“first-pass code → clean PR”向两端扩展：
+将发布门禁与被判定变更隔离，受保护分支的REVIEW.md、独立规则与必要资源端授权不能由待验对象随意降级。绑定实际SHA、制品与配置，旧通过证据不自动覆盖新版本。以真实历史事故、拒绝变更和大小匹配的稳定变更评估漏报、误报及重要性，分离调优集与冻结集，并观察原始发现到最终评论的召回损失。差分测试基线可能有历史错误，属性测试依赖不变量，E2E依赖环境和断言；不能互相替代。
 
-~~~text
-requirements / tech design review
-        ↓
-requirements-derived test cases
-        ↓
-implementation + unit tests
-        ↓
-manual exploration + E2E
-        ↓
-specialized AI quality passes
-        ↓
-risk-based human / AI PR review
-        ↓
-production monitoring
-        ↓
-diagnosis / repair PR
-~~~
-
-**判断**：高吞吐 AI coding 的质量控制更像 **defense-in-depth 的生命周期管线**，而不是 merge 前的一道 gate。左移到 requirements 的价值是提前形成部分 correctness contract；右移到 production telemetry 的价值是把未知 edge case 和真实运行环境重新接回修复循环。
-
-- **证据**：[[20260914-iouri-khramtsov-ai-code-quality]]；作者按七层列出需求审查、unit test、manual test、E2E、AI quality pass、PR review 与 monitoring。
-- **边界**：这是单一团队实践，没有独立 bug-rate / change-failure-rate 对照；>95% coverage、简单变更免人工 review 等阈值不能机械复用。若测试、review 与实现由同一 Agent/同一错误需求共同生成，多层形式仍可能产生 correlated failure。
-
-这也改变了“验证瓶颈”的位置：代码生成速度提高后，manual testing、复杂变更的语义审查和生产诊断更容易成为新瓶颈。Pipeline 的设计目标因此不是最大化自动化比例，而是把人工注意力保留给**低可判定、高后果**的错误空间。
+Claude Code文中commit gate的off/observe/enforce包含例外（解释未验证、同会话阻止两次后放行下一次）；因此不能当成不可绕过的安全门禁，也不能直接用于不可逆生产操作。新规则observe只能在现有必要控制继续生效且不产生未授权副作用时使用。规则或测试退役需明确影响及审批，不能让待验变更自行删测试以通过。证据含输入、预期、实际结果、版本及未覆盖范围；不能把截图/日志、模型判分或lint单独当作完整正确性证明。
 
 ## 前提与局限性
 
-- **依赖隔离环境**：必须在 worktree 中运行，否则验证过程可能影响工作目录
-- **对抗性审查可能产生 false positive**：新 context window 的审查者可能误判，需要人类仲裁
-- **e2e 测试覆盖率取决于测试基础设施**：如果项目没有好的 e2e 测试框架，管线的验证能力受限
-- **证据质量不均**：截图和视频对 UI 变更有效，对后端逻辑变更可能只有日志，证据说服力不一
-- **PR babysitting 增加 token 消耗**：持续监控直到 merge 可能消耗大量 tokens，需要设定上限
-
-## 与传统 CI/CD 的区别
-
-| 维度 | 传统 CI/CD | Validation Pipeline |
-|------|-----------|-------------------|
-| 审查 | 人类审 diff | Agent 对抗性审查 + 人类仲裁 |
-| 测试 | 单元测试 + 集成测试 | 基于意图的 e2e 测试 |
-| 证据 | 测试通过/失败 | 截图/视频/日志等直接证据 |
-| PR 维护 | 人类处理 conflict/CI | 自动 babysitting |
-| 人类介入 | 每 PR 必须 | 仅高风险变更 |
+2026-11-28回核第56轮L8原转录、Iouri canonical、Meta Forum及Claude Code验证文章；未运行其管线、独立重现性能或完整验证器评测，新文仅作补充证据未晋升Raw。按任务风险、现有基础设施、验证成本与真实效果配置，不强制No Mistakes、E2E优先于所有单元测试或所有PR相同review。PR持续监控需预算、停止条件、权限和冲突处理。本轮未改变Wiki验证工具或生产系统。
 
 ## 关联概念
 
-- [[Agent-Verification]] — Agent 自主验证的底层能力，Validation Pipeline 是其系统化实现
-- [[Agent-PR-Review]] — Agent 审查 PR 的具体实践
-- [[Captain-Mindset]] — 人类从审 diff 转向看证据的角色转型
-- [[Adversarial-Distillation]] — 对抗性审查的知识蒸馏原理
-- [[Skill-Chains]] — QA skill 约束幻觉是 Validation Pipeline 的轻量版本
+- [[Agent-Verification]]、[[Agent-PR-Review]] — 任务及PR验收。
+- [[Captain-Mindset]]、[[AI-Native-Engineering-Org]] — 委派与责任。
+- [[Secure-Paved-Path]]、[[Operational-Responsibility]] — 安全门禁与运行反馈。
+- [[Skill-Chains]]、[[Adversarial-Distillation]] — 候选检查和学习机制。
