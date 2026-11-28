@@ -6,7 +6,7 @@ source_raw:
 canonical_url: "https://openai.com/index/ai-native-company-workflows/"
 raw_state: full
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-28
 tags:
   - source-summary
   - AI-adoption
@@ -24,7 +24,7 @@ claim_type: mixed
 
 - **核心结论1**：AI-native 组织的差距不只是使用次数，而是能否把 Agent 接入公司上下文和工具、委托实质工作，并把成功路径变成可重复的工作流。OpenAI 引用的 Enterprise Signals 显示，frontier firms 的每活跃用户 output tokens 是 typical firms 的 8.3 倍，1 月为 2.6 倍；文章同时提醒领导者要把这种深度转成可被信任、衡量和改进的工作。
   - 关键证据：原文开头 `Enterprise Signals` 段，以及 `Six steps to experiment now and scale what works` 段的 framing。
-- **核心结论2**：三个案例展示了逐级扩张的工作流模板：Basis 把演示过的 onboarding 变成有 trigger、步骤、工具和 done 定义的 reusable skill；Clay 用每个 account 的持久 workspace、subagent、刷新节奏和近身证据维护动态上下文；Exa 把机会发现推进到带工具、测试和人工 review 的 bounded execution。
+- **核心结论2**：三个不同公司案例展示了可组合的工作流模式（并非同一组织的纵向演化或必经阶段）：Basis 把演示过的 onboarding 变成有 trigger、步骤、工具和 done 定义的 reusable skill；Clay 用每个 account 的持久 workspace、subagent、刷新节奏和近身证据维护动态上下文；Exa 把机会发现推进到带工具、测试和人工 review 的 bounded execution。
   - 关键证据：`Basis`、`Clay`、`Exa` 三个案例及其后的综合段；三个案例都保留例外处理或人在决策节点上的职责。
 - **核心结论3**：规模化的最小操作单元不是“部署一个 Agent”，而是围绕一个 consequential value surface 同时定义 outcome、owner、KPI、baseline、guardrails、job description、权限、证据、停机点和反馈回流，再把经过验证的上下文、评测、review points 和责任结构带到下一个工作面。
   - 关键证据：`Six steps to experiment now and scale what works` 的六项清单，尤其是 `Write the agent’s job description`、`Build the human system around the agent` 和 `Carry the operating pattern forward`。
@@ -46,7 +46,7 @@ claim_type: mixed
 
 ## 证据边界
 
-8.3 倍、2.6 倍以及案例中的时间节省是 OpenAI 文章引用或转述的材料；文章没有在本页完整展开 Enterprise Signals 的方法细节，也没有提供三家 startup 的独立对照。关于“工作流是组织能力的最小复利单元”属于本次综合判断。
+2026-11-28回查[原文](https://openai.com/index/ai-native-company-workflows/)开头、三个案例及六步清单：frontier firms按AI使用强度定义为前10%，8.3倍（1月2.6倍）比较每活跃用户output tokens，分组本身与使用深度有关；未核Enterprise Signals完整方法，非因果或业务价值。Basis首日入职2小时→30分钟、Clay单名GTM工程师每晚约省1小时邮件分诊为来源转述，不是全员工或全流程节省；Exa生成PR、测试与草拟沟通，保留出货前审核和外部承诺决策，未报告生产成功率或净收益。Clay共享以现有账户权限为条件，未核实际缓存、衍生内容、定时身份及权限撤销。三家是选定startup，无独立对照；关于工作流复用形成组织能力是综合判断，不是已证明的因果规律。
 
 ### 关联概念
 
