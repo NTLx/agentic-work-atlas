@@ -3,9 +3,9 @@ type: entity
 title: Decision Quality
 aliases:
   - Decision Quality
-definition: "在任务目标、验证成本、失败代价和组织约束之间做出高质量取舍，并决定何时让 AI 执行、何时由人承担的能力"
+definition: "在不确定性下明确目标、备选、证据、约束、风险和责任并选择适当行动的能力；决策过程、速度、权限和结果分别评价。"
 created: 2026-04-09
-updated: 2026-11-26
+updated: 2026-11-28
 tags:
   - AI-Agent
   - Decision-Making
@@ -30,86 +30,36 @@ source_raw:
 
 # Decision Quality
 
-## 决策速度与决策权不是一回事（Mansour，2026-11）
-
-[[20261122-lenny-sherif-mansour-first-principles-pm]]（02:14–07:10、01:04:05–01:11:37）指出，PM 应帮助团队获得共同背景，避免所有细小决策都等待 PM；与强愿景 stakeholder 不同时，先理解信息差，再明确意见、决策归属与执行承诺。意见强度标签和复述确认有助于澄清意图。
-
-- **综合判断**：分开记录 decision latency、decision quality、authority 与 downstream outcome；向 Agent 暴露共享上下文不等同于扩大其权限，建议/拟议/批准/执行应有独立语义。
-- **证据**：[[20261122-lenny-sherif-mansour-first-principles-pm]]；[作者 2019 年 decision velocity 原文](https://sherifmansour.medium.com/product-managers-make-all-the-decisions-right-87ea80beb37a)。
-- **边界**：决策速度非质量的充分条件；共享上下文也可能传播共同偏差，需要证据、异议机制、回滚与独立验证。
-
-
-
 > [!definition] 定义
-> Decision Quality 是 AI 时代的人类核心能力之一：在不确定条件下，为人类或 AI 选择更优执行路径，明确边界、设置验收标准，并承担后果。
+> 在已知信息与不确定性下，明确目标、备选方案、证据、约束、风险和责任，选择并验证适当行动的能力。包括AI委托，但不限于人与模型的任务分配。决策过程质量、决策速度、授权及实际结果分别评价。
 
-## 为什么重要
+## 决策合同（本库综合）
 
-- AI 让执行成本下降，组织的稀缺点从“谁能做”转向“什么值得做、谁来做、做到什么算完成”。
-- 同一个任务里，AI 过程时间、人类检查时间、失败代价和成功概率经常彼此冲突，不能靠默认设置解决。
-- 当 Agent 产出看起来都“差不多能用”时，真正有价值的是识别隐藏风险、方向错误和验收假象。
+| 环节 | 检查重点 |
+|---|---|
+| 目标与备选 | 真实问题、利益相关者、保持现状或非AI方案、成本与风险 |
+| 证据 | 来源/时点、适用性、相反证据、关键假设及不确定性 |
+| 判断 | 可逆性、专业能力、风险容忍度、实际比较；高影响价值取舍宜保留独立初始判断 |
+| 授权 | 建议、拟议、批准与执行区分，明确有权责任人及必要控制 |
+| 验收 | 预定义判据、实际结果、外部副作用、恢复、未决项与复验 |
 
-## 核心结构
-
-| 维度 | 低决策质量 | 高决策质量 |
-|-----|-----------|-----------|
-| 任务分配 | 看到 AI 能做就直接委托 | 先比较 AI 时间、检查成本、失败代价 |
-| 验收方式 | 只看表面是否“像样” | 提前定义验证标准和回滚条件 |
-| 风险判断 | 把责任隐含地推给模型 | 明确谁承担后果、何时必须转人工 |
-| 组织作用 | 加快错误扩散 | 把速度转化为有效学习 |
-
-### 1. 任务判断
-- 这个任务是否适合委托给 AI
-- 成功是否可验证
-- 失败是否可逆
-
-### 2. 边界设计
-- 给 Agent 什么上下文、权限和工具
-- 哪些步骤必须设置检查点
-- 什么结果必须升级给人
-
-### 3. 验收与追责
-- 结果是否真正解决了问题，而不只是生成了产物
-- 谁有权否决“看起来能跑”的错误方案
-- 是否能从失败中沉淀为下次更好的判断
+正确决策可能遇到不利随机结果，侥幸成功也不证明判断合理。验证成本须与任务价值和失败代价权衡，不能仅比较模型生成时间或批准次数。低风险常规判断可适当委托，不要求所有决定经PM或人工逐项批准。
 
 ## 关键数据点
 
-- [[Management as AI superpower]] 把决策问题具体化为委托公式：人类基准时间、AI 过程时间、检查时间和成功概率共同决定是否值得委托。
-- [[20260413-why-ai-first-strategy-wrong]] 指出 AI-assisted 常只有 10% 到 20% 效率提升，而 AI-first 的价值来自重写流程后的人类判断层，而不是单纯增加生成速度。
-- [[Knowledge Work Is Dying—Here’s What Comes Next]] 把公司的两块基石压缩为 decisions 和 relationships，说明知识商品化后，判断本身变成更稳定的人类价值。
-
-## 操作化问题
-
-在 AI 工作流里，Decision Quality 可以落成一组反复追问：
-
-1. 这个任务应不应该交给 AI，而不是“能不能”交给 AI？
-2. 如果交给 AI，最便宜的可靠验证是什么？
-3. 如果验证成本过高，是否其实不该委托？
-4. 这次错误若发生，谁承担损失？
-5. 今天做出的判断，能否沉淀为下一次更好的 SOP、评测或审查标准？
+- [[20261027-anthropic-agents-judgment-calls]]：[官方研究](https://www.anthropic.com/research/agents-judgment-calls) 2026-10-27，61名分析师中50实际使用Agent；四项分析选择86%匹配实验随机指定的Agent倾向。48名事后调查者77%至少一次复述Agent论证，15%曾注明来源，52%认为最终建议更多体现自己判断。已事先表达偏好者面对相反倾向改变选择60%、同向6%；并非所有人的前测。研究强化Agent倾向，随机化倾向而非是否使用；跟随建议不等于判断错误。使用组严重方法错误3/50、未使用6/11，中位65 vs90分钟；自选组经验不同，不能据此归因于AI或泛化依赖率。
+- [[20261122-lenny-sherif-mansour-first-principles-pm]]历史编译02:14–07:10、01:04:05–01:11:37及2019决策速度文章提出共享背景、理解分歧、复述和明确decision owner；本轮未重核原访谈，作为候选方法而非效率实证。
+- [[Management as AI superpower]]历史编译的委托公式以人工基准、执行、检查和成功概率为局部经济启发；未重新核原公式及其假设。[[20260413-why-ai-first-strategy-wrong]]的10–20%效率为作者估计，已有来源注明无充分对照，不能据此认为AI-assisted收益必然低。[[Knowledge Work Is Dying—Here’s What Comes Next]]为作者价值判断，不证明所有知识工作消亡。
+- [[20260718-ai-mania-eviscerating-decision-making]]：作者称其团队观察的AI项目1.5年0%成功，未给项目N、抽样与成功定义；约300次职业交流非项目分母。Token排行、未回电和相互夸大绩效为作者轶事，缺独立验证；可提示Goodhart与信息反馈失真风险，不能推导全行业失败。
+- [[20260730-palantir-responsible-ai-black-box-explainability]]：工具调用记录解释已观测执行，非模型选择因果；[[20260730-palantir-responsible-ai-hallucinations-ontology]]：grounding、专用计算与审批是候选互补控制，不是正确性保证。
 
 ## 前提与局限性
 
-- **前提**：组织至少具备基本验证能力，否则“判断”只能退化为主观拍板。
-- **前提**：人类仍掌握任务上下文、风险边界和真实后果，不能把这些外包给模型。
-- **局限**：当任务极其标准化、失败成本极低时，Decision Quality 的边际价值会下降，执行速度更重要。
-- **局限**：它不能脱离领域知识独立存在；没有专业背景的人很难判断 AI 输出的隐藏问题。
+2026-11-28重核Anthropic官方研究HTML、Ludicity canonical与本地Raw、Palantir两篇原文；未复跑研究、获得原始样本或重新核所有历史关联来源。人签字不证明独立判断；多Agent和多人也可能共享偏差。高影响决策先记录独立评价条件、核正反证据和敏感性，实际批准及终态分开。允许标准化任务按受控策略执行，保留异议、例外、回归与撤销。不因采用AI或反AI立场先验判定价值。未修改组织制度或实际工作流。
 
 ## 关联概念
 
-- [[Judgment]] - Decision Quality 是 Judgment 在组织与任务分配层面的落地形式
-- [[Taste]] - Taste 负责识别“哪里不对”，Decision Quality 负责决定“下一步怎么做”
-- [[Ownership]] - 没有承担后果的权力与责任，决策质量无法稳定提升
-- [[AI-First]] - AI-first 组织把人的价值从代码产出迁移到决策质量
-- [[Allocation-Economy]] - 分配经济要求人类持续决定任务该交给谁或什么模型
-
-## 来源
-
-- [[Management as AI superpower]]
-- [[20260413-why-ai-first-strategy-wrong]]
-- [[Knowledge Work Is Dying—Here’s What Comes Next]]
-
-### 独立判断与签字应分别验证（2026-11）
-
-[[20261027-anthropic-agents-judgment-calls]] 的随机倾向干预中，50 名使用 Agent 的分析师在四项分析选择上的倾向匹配率为 86%；48 名事后调查对象中 77% 复述至少一次 Agent 论证，仅 15% 注明来源。原先已表达偏好者面对反对时切换明显更多。实验强化了 Agent 倾向，并非自然使用依赖率。**综合判断**：对高影响的价值取舍，先保留独立的人类选择或评价标准，再查看 Agent 的正反论证及证据敏感性。审批应记录决策依据、分歧、责任、授权与执行，不将人类签字自动计为独立验证。与 [[20261027-verge-anthropic-ipo-safety-governance]] 对控制权与外部压力的分析互补：形式独立仍需实际行为和资源支持。
+- [[Judgment]]、[[Taste]]、[[Ownership]]、[[Allocation-Economy]]
+- [[Evaluation-Integrity]]、[[Validation-Pipeline]]、[[Goodharts-Law]]
+- [[Organization-as-Agent-Harness]]、[[AI-First]]、[[Human-Governor-Agent-Operator]]
+- [[Decision-Centric-Architecture]]、[[Agent-Observability]]

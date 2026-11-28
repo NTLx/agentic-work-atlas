@@ -4,7 +4,7 @@ title: "Reducing Hallucinations with the Ontology in Palantir AIP (Engineering R
 source_raw:
   - "[[20260730-palantir-responsible-ai-hallucinations-ontology]]"
 created: 2026-08-02
-updated: 2026-08-02
+updated: 2026-11-28
 tags:
   - source-summary
   - palantir
@@ -14,36 +14,32 @@ evidence_level: medium
 claim_type: mixed
 ---
 
-# Reducing Hallucinations with the Ontology in Palantir AIP — 三层防御：Grounding / Handoff / HITL
+# Reducing Hallucinations with the Ontology in Palantir AIP
 
-> 来源：Palantir Blog（2024-07-09，约 11 分钟阅读，Engineering Responsible AI 系列 #1）。**证据定级 medium**：核心论点（next-token 预测 ≠ 真相检索；幻觉是生成能力的内禀副产品而非可训练消除）属于 LLM 本质属性共识，不依赖 Palantir 产品；产品包装集中在 AIP Logic 的三种缓解机制。案例为虚构（Titan Industries），无 benchmark / 失效率数据，编译定位为 "vendor pattern extraction" 而非 "empirical validation"。注 [1] 主动去拟人化（responding/replying/reasoning 皆为隐喻），是负责任叙事的工程姿态。
+> Palantir，2024-07-09，Engineering Responsible AI #1。Titan Industries虚构教学示例，无独立benchmark或失效率，medium为设计模式而非普遍效果。
 
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**：幻觉是 LLM 生成能力的**结构性副产品**，不可靠 retrain 消除——训练目标是预测"统计上最像的下一个 token"，而非返回 truthful/accurate 答案；使文本流畅有创造力的特性与产生幻觉的特性是同一特性
-  - 关键证据: "the job of an LLM is to just produce text that is statistically likely to *look* plausible"；"aspects of hallucinations are part and parcel of the generative capability"；且即使相关信息在训练数据中，模型仍可能预测不出正确答案——grounding 因此是必需而非可选。
-- **核心结论2**：架构答案是**按幻觉机制分层的三层防御**，每层对应一类幻觉成因：(a) **Query Ontology grounding**——企业私有数据不在训练集中 → 让 LLM 经 search-query 间接访问 Ontology（Palantir 命名为 OAG，Ontology-Augmented Generation，RAG 的领域特化）；(b) **Tool handoff to trusted logic**——next-token 预测是错误的计算类型（用算术模拟距离）→ handoff 给确定性函数（Haversine）；(c) **Human-in-the-loop review**——前两层仍可能漏 → AI 提案 "queue up" 等待 domain expert approve/reject，不直接写回外部系统
-  - 关键证据: Titan Industries 三组递进演示：(a) 询问分销中心城市 → 凭空列出错误城市 → 加 Query Ontology 工具后正确；(b) 卡车抛锚最近中心 → 返回 Albany（应为 Providence）→ 加 Haversine Function 后正确；(c) 库存短缺工单 → 提取 → 检索 → 提议补货/调拨 → 入审核队列。
-- **核心结论3**：三层防御的隐含前提是"承认模型一定会幻觉"——因此最后一层不是技术层而是**组织层**（human review + ledger-style audit），且三层都建在同一个 Ontology 的 data / logic / action 三要素上
-  - 关键证据: "no matter how well we design our use of LLMs, hallucinations are a potential side-effect"；Human-AI teaming 被定位为同时解决 accountability、outcome 可解释与 human-centric 三个问题的设计模式，不止是防幻觉。
+作者指出生成目标不要求输出真实，缺少信息及生成错误可导致幻觉；明确承认模型改进可能降低幻觉概率，非训练无法改善或已证明不可消除。后训练、检索、工具、约束与人审可互补，不必采用单一产品。
 
-### 2. 质疑
-- **关于"结论1"的质疑**: "幻觉不可训练消除"在 2024-07 是合理立场，但表述偏绝对——RLHF/Constitutional AI 等后训练手段已能显著降低特定类型幻觉（虽未消除）。准确的弱表述应为"不可仅靠 retrain 解决"，文中"not feasible"的框架 conveniently 把解决方案导向了 Palantir 的产品层。
-- **关于"结论2"的质疑**: 三组演示都是虚构公司 Titan Industries 的玩具场景，无失效率、无消融、无对照——"OAG 减少幻觉"是机制论证而非实证论证。且 grounding 层有效性完全依赖 Ontology 建模质量与数据新鲜度（见 [[Ontology]] 前提与局限性）：ABox 事实延迟或缺失时，grounding 只会给出"有据可查的错误"。
-- **关于"结论3"的质疑**: 文章把 human review 当作兜底灵药，但库内已有反向证据：[[Human-Governor-Agent-Operator]] 记录的 Anthropic 数据显示 93% 权限提示被批准，CUA Oversight 论文显示高风险任务成功阻止率仅 12.8%——**审批在安全需求最高的场景中表现最差**。vendor 展示了 queue 的理想形态，未讨论 queue 的退化形态（橡皮图章化）。
-- **数据可靠性**: 无学术引用支撑机制主张（注 [1] 仅为拟人化警告 + 综述链接）；核心机制可独立验证，产品效果声明不可。
+| 缓解机制 | 示例及边界 |
+|---|---|
+| Query Ontology / OAG | 访问企业对象及元数据后，虚构分销中心列表示例由错变对；权限、源事实、检索覆盖、时效及结果解释仍需核验 |
+| Trusted logic handoff | 以专用距离函数替代模型估算；原文将Haversine称travel distance，但公式估计球面大圆距离，不是道路距离、时间或实际可达性，业务判据必须区分 |
+| Review queue | 库存短缺提案交专家批准/拒绝；不能证明所有审批正确、独立、有权或生产写回成功 |
 
-### 3. 对标
-- **系列互补结构**：本篇（#1）处理*事实正确性*，[[20260730-palantir-responsible-ai-black-box-explainability|#2]] 处理*推理路径透明性*，[[20260730-palantir-responsible-ai-evals-prototype-to-production|#3]] 处理*开发期评测*——三篇共用同一个 Titan 分销中心案例但取三个截面：#1 用 Haversine handoff 修**正确性**，#2 用同案例演示 LLM Debugger 的**可解释性**，构成 "correctness + transparency + evals" 三脚架。
-- **与 [[Deterministic-Retrieval]] 同族**：OAG 与确定性检索、DoorDash "RAG 倒置"（LLM 从检索列表选取而非生成）属于同一设计家族——"把 LLM 关进无聊可靠的空间"；差异在于 OAG 的检索对象是企业 Ontology 的对象/属性元数据，而非领域数据库隧道。
-- **HITL queue 与 Governor 模式的对偶**：AIP 的 "queue up for approval" 是 [[Human-Governor-Agent-Operator]] 的 vendor 正面实现，而库内该条目记录的四层根因模型（tempo 错配 / 偏差正常化 / System 1 接管 / 有限理性）正是其退化路径——正面模式与失败模式应在同一视图内对照，见 [[Escalation-Based-Human-Oversight]]。
-- **约束分析（3c）**：硬约束——LLM 输出是概率性的，私有数据不在训练集中（世界规律）；软约束——Ontology 建模完备性、tool 接口设计、queue 审批粒度（工程选择）；自设约束——"幻觉只能靠模型改进解决"被本文证伪，但"加了 human review 就安全"在高风险高频场景中是自设安慰。
+原文明确即使提供工具也可能因模糊工单或参数错误产生不当建议。三组例子不是三层防御的独立消融、真实生产实验或覆盖全部失败模式。错误来源还有数据质量、查询语义、工具选择与结果转述；有出处的错误仍然是错误。确定性计算也可能使用错误公式、参数或过时数据。
 
-### 关联概念
-- [[Ontology]]
-- [[Transparent-Tool-Handoff]]
-- [[Human-Governor-Agent-Operator]]
-- [[Deterministic-Retrieval]]
-- [[Escalation-Based-Human-Oversight]]
-- [[Decision-Centric-Architecture]]
+## 本库综合与验收
+
+按实际失败模式核任务契约、数据及授权、计算语义和真实结果。引用、调用成功、模型解释、审批与执行各为不同状态。选择合适的独立判据，分别测正常效用、错误、误拒/误放及成本；对外部写回核状态、授权、异步结果和补偿，见[[20260730-palantir-ontology-connecting-agents-to-decisions]]第65轮。HITL需适当信息、权限、时间、否决与升级，不把签字数当安全证明。其他历史人审比例本轮未重核，不从不同研究推导“审批在高风险场景最差”的普遍因果。
+
+## 回核与局限（2026-11-28）
+
+本地Raw L1–119及[官方原文](https://blog.palantir.com/reducing-hallucinations-with-the-ontology-in-palantir-aip-288552477383)三组示例与结尾；未验证实际坐标、工具源码、运行日志、模型版本、测试集或真实客户结果。Haversine距离定义的校准为本库数学方法意见，未复跑案例；不否定示例具体结果但不能从其确认业务最优路线。与同系列#2透明工具交接、#3开发期eval为互补主题，#3本轮未重核，不称三篇为独立效果验证。不新增基础设施。
+
+## 关联概念
+
+- [[Ontology]]、[[Transparent-Tool-Handoff]]、[[Deterministic-Retrieval]]
+- [[Human-Governor-Agent-Operator]]、[[Escalation-Based-Human-Oversight]]
+- [[Decision-Centric-Architecture]]、[[Validation-Pipeline]]

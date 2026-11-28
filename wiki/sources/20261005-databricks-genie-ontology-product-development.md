@@ -7,7 +7,7 @@ original_raw_file: "raw/20261005-databricks-genie-ontology-product-development.m
 original_body_sha256: "8f112a1e40e1241f21118e131f16ace15c4758f05773dd22293a26118efc6761"
 indexed_at: "2026-10-21T12:40:02+08:00"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-11-28
 tags:
   - source-summary
   - ontology
@@ -25,39 +25,26 @@ source_locator:
 
 # How Genie Ontology powers product development at Databricks
 
+> Nicole Esibov，2026-10-05。Databricks内部PM案例与产品演示，保留low效果证据、原index及哈希。
+
 ## 编译摘要
 
-### 1. 浓缩
+周度采用分析利用已有Google Doc模板；Genie查认证metric views、Pages、learned snippets，再搜索Drive/Jira并运行usage SQL，形成待审核文档。OntoRank依据认证、使用、作者等信号排序；引用展示来源和语义信息。作者追问增长原因、预测趋势、定时报告、生成共享Agent及follow-up ticket。未给分析准确、因果识别、预测误差、复用率、节省时间、成本或实际写入完整日志。认证与权威排序不是事实正确或风险授权；预测须明确假设、时间窗及回测，不能由相关资料确定因果。
 
-- **核心结论1**：Genie Ontology 在产品经理的实际工作流中，把 Unity Catalog 中人工治理、认证的核心语义，与从组织 dashboards、documents、queries、notebooks 和连接应用中学习的组织上下文组合起来；OntoRank 使用 certification、usage、authorship 等信号衡量权威性，产品演示称 Genie 优先采用 certified assets。
-  - **关键证据**：原文开篇说明 curated context 与 learned knowledge 的组合及 OntoRank 信号；`Genie finds the right data` 描述先找数据资产和 curated Pages，再查看 ontology snippets，并举 certified weekly active users metric view 为例。
-- **核心结论2**：该工作流把上下文检索与实时计算放在同一交互中：先跨受治理数据资产、Google Drive 与 Jira 搜索，再对 usage tables 执行 SQL；回答引用和可展开的 ontology snippets 展示定义、来源、作者及 authority score，使用户能检查上下文从何而来。上下文按用户权限过滤。
-  - **关键证据**：`Genie finds the right data` 描述 MCP 搜索 live Google Drive/Jira 后运行 SQL；`Review Genie’s citations` 描述 metric views、Pages、snippet 定义/来源/作者/authority score；前文明确 permission-aware。
-- **核心结论3**：一次产品分析交互可以延展为预测、定时任务和可分享的 Genie Agent，使临时分析成为团队可重复调用的工作流。
-  - **关键证据**：`Ask a follow-up question and forecast the trend`、`Schedule the workflow`、`Turn the conversation into a shareable agent` 展示追问、forecast、schedule 和分享 Agent。
+## 当前文档新增的权限边界（2026-11-28）
 
-### 2. 质疑
+[Genie Ontology官方文档](https://docs.databricks.com/aws/en/genie/genie-ontology)更新于2026-11-25：modeled knowledge（受治理语义）优先于learned snippets，冲突未解决可澄清；snippet权威评分还考虑新鲜度。不能直接编辑learned snippet，需改源资产或定义更权威的modeled knowledge。普通snippets按Unity Catalog源资产权限过滤，**External knowledge sources (Beta)生成的snippets对账户所有用户可见**；这项功能与Genie Search索引Google Drive/Jira/Confluence不同，不能将例外推广至全部外部文档。Genie Code不使用Genie Search内容。文档明确ontology snippets不支持customer-managed keys。当前配置、许可、范围、刷新延迟、撤销传播、缓存及衍生内容须另验；并非已发现客户实际数据泄露，也不能仅凭10月演示的permission-aware描述批准全部功能。
 
-- **关于治理语义与学习上下文的组合**：这是 Databricks 对自身产品机制的描述；文章展示了 PM 的单一内部用例，没有给出 ontology snippets 的准确率、错误率、覆盖率或权威排序校准结果。认证优先能约束已治理的核心指标，但不保证学习到的长尾上下文无误。
-- **关于权限与 provenance**：文章说明访问会遵循 Unity Catalog 和连接来源权限，并展示 snippets 的出处和作者信息；未提供权限边界测试、跨连接器一致性或 provenance 信息完整率的独立审计结果。可见来源有助于检查，不等同于来源本身正确。
-- **关于 general-purpose agent 的时间与 token**：作者称通用 Agent 可能需要爬 schema、采样表、读文档并重复查询来弥补业务语义缺失，因而消耗时间和 tokens；文章没有独立 benchmark、对照实验、任务分布或量化结果，不能据此断言 Genie Ontology 已被证明带来性能因果提升。
-- **关于可调度和可分享工作流**：演示说明同一产品可把分析转成 schedule 或共享 Agent，但未评估后续维护、数据/定义漂移、Agent 行为一致性及团队复用效果。
+## 本库综合
 
-### 3. 对标
+将权威事实、自动学习候选、实际数据查询和文档证据分层；对错误/冲突追溯源及版本，独立验证修订效果。按用户和运行身份核实真实权限，尤其共享Agent、后台schedule及外部写入；原交互成功不证明复用者或后台身份得到同样合法结果，也不授权写入。对定时任务核依赖变化、实际终态、失败和通知，保留适当成本/风险控制。已有可靠指标定义及数据接口优先，不因产品功能引入新架构。
 
-- **相对既有 Ontology 编译**：与 [[20260901-databricks-genie-ontology-data-stack]] 已覆盖的语义资产和治理成熟度不同，本篇增量在于运行时产品体验：人工认证语义与自动学习的组织上下文共同参与检索，用户可见来源与 authority，并在一个对话里连接文档/工单搜索和 live SQL。
-- **跨域关联（综合判断）**：这体现了“上下文准备”与“工作流执行”在产品交互中的合流：Ontology 给出组织可理解的候选资产和出处，搜索补充变化中的协作记录，SQL 提供当前数据计算，随后 schedule/分享把一次性问答变成可复用入口。它可作为企业 Agent 产品设计的机制假设；该单一厂商案例不能证明通用效果。
+## 回核与局限
 
-## 证据定位
+[原文](https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks)正文、Genie finds the right data、citations、forecast、schedule及shareable agent段，并核11-25官方文档HTML。历史截图及完整session视频未重放，未取得实际租户、原始数据、query日志、评分器、调度与写入授权或独立测试；不确认所有功能历史和当前同一状态。无对照支持通用Agent必然更慢或昂贵。与[[20260901-databricks-genie-ontology-data-stack]]第62轮互补而非独立效果互证。
 
-- 治理与学习上下文、OntoRank 信号：原文开篇第 3–4 段（`Genie Ontology` / `OntoRank`）。
-- 资产选择、搜索与 SQL、权限：`Genie finds the right data`。
-- 引用、snippet provenance 与权威性：`Review Genie’s citations`。
-- 工作流定时与分享：`Schedule the workflow`、`Turn the conversation into a shareable agent`。
-- 时间/token 主张及其限制：`Genie finds the right data` 后半部分；文章未给独立 benchmark。
+## 关联概念
 
-### 关联概念
-
-- [[Enterprise-Ontology-Application]]
-- [[Ontology]]
-- [[20260901-databricks-genie-ontology-data-stack]]
+- [[Enterprise-Ontology-Application]]、[[Ontology]]、[[Agentic-Analytics]]
+- [[20260901-databricks-genie-ontology-data-stack]]、[[Company-Brain]]
+- [[Validation-Pipeline]]、[[Decision-Quality]]
