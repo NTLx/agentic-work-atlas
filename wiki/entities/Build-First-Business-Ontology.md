@@ -5,9 +5,9 @@ aliases:
   - Build First Business Ontology
   - Business Ontology
   - 业务本体
-definition: "本库从两个同源文章系列综合出的企业 AI 建模方法：在构建 Agent 前区分 TBox（概念框架）与 ABox（事实数据），再用本体/推理机表达和检查业务语义；其工程收益取决于场景、数据质量与推理部署"
+definition: "先理解业务概念、关系与事实，再按任务选用本体或其他语义模型表达、推理及验证的候选方法；形式推理不替代数据校验及实际授权。"
 created: "2026-08-17"
-updated: "2026-08-17"
+updated: 2026-11-28
 evidence_level: low
 claim_type: synthesized
 tags:
@@ -16,7 +16,7 @@ tags:
   - enterprise-AI
   - method
 related_entities:
-  - "[[Ontology-Meets-Agent]]"
+  - "[[Ontology-Agent]]"
   - "[[Harness-Engineering]]"
 source_raw:
   - "[[20260420-build-first-business-ontology]]"
@@ -29,70 +29,39 @@ source_raw:
 # Build First Business Ontology（先建业务本体）
 
 > [!definition] 定义
-> **Build First Business Ontology** 是本库对两组同源文章的综合命名：在构建 Agent 前先把业务概念/约束（TBox）与具体事实（ABox）分开，再让本体工具和推理机参与语义判断。订单可加急等结果是教学示例，不是跨企业部署效果的实证。
+> 本库对两组同源文章的综合命名：先理解业务对象、关系、概念与事实，再按任务选择本体或其他语义模型表达、推理及验证。形式本体是候选工程方式，不要求所有Agent先建设OWL系统。
 
-> [!warning] 证据边界
-> 五个 `source_raw` 并不代表五个独立研究：2026-04 的三篇来自同一发布方的连续系列，2026-06 的两篇来自同一作者的本体论系列。它们共同支持概念解释、工具示例和方法论主张，但没有独立企业对照来证明 Agent 准确率、成本或交付效果普遍改善。
+## 概念与事实的分离
 
-## 核心要点（跨源综合）
+| 概念 | 含义及边界 |
+|---|---|
+| TBox | 术语、公理、类别及概念关系；不是普通数据库DDL或可执行审批条件 |
+| ABox | 关于个体、关系和属性的断言；断言不自动成为真实、最新且获授权的数据 |
+| RDF/RDFS/OWL | RDF图可表达事实和schema；OWL可表达术语与个体断言，RDFS也有语义；不能以语言划分TBox/ABox |
+| Reasoner | 根据采用的形式语义及公理计算蕴含/一致性等；不独立核验现实事实、业务完整性或授权 |
+| 数据校验 | 对具体数据及约束检查，例如关系库约束或RDF的SHACL；区别于逻辑蕴含 |
+| 业务动作 | 适用策略、实时库存/质检、资源端授权、并发及状态回读；不是由类成员关系自动执行 |
 
-### TBox vs ABox 分离
+[W3C OWL 2 Primer](https://www.w3.org/TR/owl2-primer/) §2–3：开放世界下缺少断言不等于否定；OWL不是用于规定所有必填事实的schema校验语言。属性domain/range可用于推断类型，而非一律拒绝不符合预期的数据。存在性限制可以被未显式命名的对象满足，不证明实际库存记录完整。用[SHACL](https://www.w3.org/TR/shacl/)或适用数据验证检查指定图/约束的符合性，仍不证明现实正确或实际授权。
 
-- TBox = 类层级 + 属性 + 约束 = schema 层面
-- ABox = 具体实例 + 实例间事实 = data 层面
-- 推理发生在 TBox 给"什么条件成立" + ABox 给"现在有什么事实" 的结合处
+## 教学实例与具体测试盲点
 
-### 工具链
+[[20260420-build-first-business-ontology]]：订单、库存占用、发货、客户与VIP，ReadyToShipOrder按存在质检通过的库存占用定义，ExpediteEligibleOrder按可发货且VIP分类。作者使用Protégé/HermiT和Owlready2演示；原Raw中的可发货条件没有明确数量充分、全部分配质检通过、时间或状态原子性等业务门槛，不得将其当生产发货规则。
 
-- RDF（主谓宾三元组）适合 ABox 表达
-- OWL（RDF 之上）适合 TBox（类层级、属性约束、等价类、逻辑限制）
-- HermiT/Pellet 等 reasoner 自动推导
-- GraphDB/Jena 适合 RDF/OWL/SPARQL；Neo4j 更适合显式关系分析
-
-### 运行时加载
-
-- Owlready2 示例：本体不是停留在建模工具的图，可在运行时加载、注入事实、调用推理机、返回结论
-- 业务规则从自然语言改写为可推理模型（如 ReadyToShipOrder = "存在库存占用且质检通过"）
-
-## 跨域同构
-
-- **Just do less ↔ 复用 TBox primitives**：Ian Silber 的"Just do less"在数据/规则层的对应是"复用 ontology primitives 而非硬编码规则"
-- **Build-First vs Build-Later**：ontology 优先于 UI；类似"schema 优先于 view"在传统软件工程中的位置
-- **Harness-Engineering ↔ Harness Schema**：harness 中 agent 调用工具的 schema 定义，本质上是 ontology 的工程化
-
-## 立场偏见提醒
-
-- ontology 工程的成本/收益比在不同业务规模下差异大
-- 简单业务场景可能不需要完整 ontology（用硬编码规则就够）
-- 该方法论对推理机性能有依赖，需评估 query 延迟
-
-## Source
-
-- [[20260420-build-first-business-ontology]] — 核心 raw
-- [[20260420-ontology-enterprise-ai-agent]]
-- [[20260420-ontology-meets-agent-case-study]]
-- [[20260613-ontology-for-agent-optimization]]
-- [[20260613-ontology-tokenmaxxing]]
+[原作者demo-ontology仓库](https://github.com/pingcy/demo-ontology)及[test_reasoning.py](https://raw.githubusercontent.com/pingcy/demo-ontology/main/test_reasoning.py)：固定A1024负样本以不在instances()判定，代表该次实现未列入正类，而非逻辑已蕴含否定或所有不满足条件的订单均被拒。新增订单设置availableQty=10/requiredQty=5并计算ready与expedite，末尾只对expedite断言；数量对比是否进入实际公理不能从测试输入推知。原OWX直取失败，未验证实际全部公理或执行测试。对生产应分别验证肯定资格、显式否定/未知、缺失或冲突、库存不足、多占用、变更及权限；未知不能自动视为已授权。
 
 ## 关键数据点
 
-- TBox = 类层级 + 属性 + 约束（schema 维度）；ABox = 具体实例（data 维度）；推理发生在两者结合处
-- 工具链分工：RDF 适合 ABox、OWL 适合 TBox、reasoner（HermiT/Pellet）自动推导、GraphDB/Jena 适合 RDF/OWL/SPARQL、Neo4j 适合显式关系分析
-- Owlready2 示例：本体可运行时加载、注入事实、调用推理机、返回结论——业务规则从自然语言改写为可推理模型
-- 5 个 raw 条目支撑该方法论，但实际是两个同源文章系列（20260420 × 3 + 20260613 × 2），不能按 5 个独立证据族计数
+- 五个source_raw实为两个同源系列（2026-04三篇、2026-06两篇），日期前缀为剪藏组织方式，不代表五个独立试验。原教程发布2026-03-02、剪藏04-20，Raw L1–373。本轮原微信不可达，基于完整本地材料与W3C、公开仓库测试文件核验；其他4篇沿已有编译/此前核验，不另核销。
+- 教程固定订单两例及新增一例，不是跨企业准确率、成本、吞吐或安全研究。仓库README的成功示例非本轮实际运行结果。
+- [[20260901-databricks-genie-ontology-data-stack]]的核心人工建模+长尾推断是厂商语义资产及检索机制，非OWL推理机证明；可按域、实际风险及已有能力渐进建设，不用此案例证明全面形式本体必需。
 
 ## 前提与局限性
 
-- ontology 工程成本/收益比随业务规模非线性——简单业务场景可能不需要完整 ontology（硬编码规则就够）
-- 对推理机性能有依赖——query 慢时延迟不可接受
-- 模型/规则的边界判定需要本体工程专家——团队需要特定技能
-- 与 vector DB/RAG 路线有方法论竞争；不必然互斥，但优先级冲突需要选边
+业务事实需要来源、时效、授权、身份消歧、适用范围及变更控制；逻辑一致不表示信息完整或流程可安全执行。RDF库、属性图、关系schema、指标层、普通规则与检索可互补，按实际能力及测试选择；不能由存储类型推断必然支持完整OWL、推理性能或许可。简单场景可用已有关系约束和明确规则，不强制完整本体工程。2026-11-28未实际安装reasoner、取得OWX文件或重放推理；未全面重核其他四篇原始材料，不声称已验证教学结果或生产部署。保留low证据等级，形式语义引用规范与方法实际收益证据分开。
 
 ## 关联概念
 
-- [[Ontology]] — 本体论的一般概念
-- [[Harness-Engineering]] — Harness schema 与 ontology 工程同源
-- [[Systems-Thinking]] — ontology 是系统 schema 的形式化
-- [[Enterprise-AI-Model-Sourcing]] — 企业 AI 落地中 ontology 是数据底座
-- [[Just-Do-Less]] — "复用 ontology primitives 而非硬编码规则" 是 Just do less 在数据层
-- [[Knowledge-Work]] — 知识工作中"理解系统全貌"的需求与 ontology 共建
+- [[Ontology]]、[[Ontology-Agent]]、[[Harness-Engineering]] — 语义与运行接口。
+- [[Agentic-Analytics]]、[[Machine-Readable-Processes]] — 指标及业务契约。
+- [[Constraint-Infrastructure]]、[[Validation-Pipeline]] — 实际约束和验收。

@@ -4,46 +4,43 @@ title: "How Anthropic enables self-service data analytics with Claude"
 source_raw:
   - "[[20260603-anthropic-self-service-data-analytics]]"
 created: 2026-06-05
-updated: 2026-06-05
+updated: 2026-11-28
 tags:
   - source-summary
   - data-analytics
   - context-engineering
   - enterprise-ai
+evidence_level: medium
 ---
 
 # How Anthropic enables self-service data analytics with Claude
 
+> Anthropic数据科学与工程团队，2026-06-03。内部系统案例和离线实验自报，未公布可独立复算的完整数据。
+
 ## 编译摘要
 
-### 1. 浓缩
+### 业务语义与技能
 
-- **核心结论 1**: 自助数据分析的瓶颈不是 SQL 生成，而是把业务问题映射到正确、最新、可治理的数据语义。
-  - 关键证据: Anthropic 指出，直接把 Claude 接到数据仓库会制造“精确错觉”；分析任务通常只有一个正确答案，关键是找对实体、指标、数据模型和使用方式。
-- **核心结论 2**: 可靠的 analytics agent 需要数据基础、语义层、skills、评测和在线校正共同构成 harness。
-  - 关键证据: 体系包括 canonical datasets、semantic layer、lineage graph、query corpus distillation、company knowledge graph、domain skills、dashboard evals、长尾 evals、correction harvesting 和 CI。
-- **核心结论 3**: 结构化知识比原始语料访问更重要。
-  - 关键证据: 给 agent 访问数千个历史 SQL 文件只让准确率提升不到 1 个百分点；80% 错误答案的答案其实存在于 corpus 中，但 agent 没有正确使用。没有 skills 时准确率不超过 21%，有 skills 后整体超过 95%，部分 domain 接近 99%。
-- **核心结论 4**: 知识维护必须进入工程流程，否则 analytics skill 会快速腐烂。
-  - 关键证据: Anthropic 称 skills 若不维护，准确率可能一个月从约 95% 掉到约 65%；他们把 skill markdown 与数据转换代码 colocate，并用 code review hook 要求 reporting model 变更同步改 skill，约 90% 数据模型 PR 包含 skill 变更。
+直接接入仓库仍可能选错实体/指标、使用陈旧定义或找不到材料。作者区分数据基础（模型、测试、canonical datasets）与语义来源（指标、lineage、历史SQL、组织业务上下文）、按需加载的knowledge skill及runbook skill。自动生成的语义定义在其eval中不如较小的人审语义层；建议AI起草文档、人负责定义。语义层优先是skill instruction要求，不等同不可绕过的查询权限门禁。表grain、范围、排除条件、默认过滤、join及例外须可核验。SQL执行仍可能错，不是所有分析问题只有一个正确答案。
 
-### 2. 质疑
+### 原文数据与不同分母
 
-- **关于可迁移性的质疑**: Anthropic 具备高模型能力、强工程文化、内部数据规范和业务团队配合；普通企业复制时最大风险是低估 canonical datasets 和评测维护成本。
-- **关于准确率的质疑**: 95% aggregate accuracy 很有价值，但 aggregate 可能掩盖高风险指标、低频长尾和沉默失败；原文也承认 silent failures 仍未完全解决。
-- **关于 skills 的质疑**: Skills 提升巨大，但也会成为新型技术债；如果维护流程没有和数据模型变更绑定，文档腐烂会把错误固化进 agent 行为。
+- 95%业务分析查询由Claude自动化、aggregate约95%准确，为厂商概括；完整查询分母、采样与在线判分方法未披露。
+- 内部离线eval无skill时≤21%、加入后aggregate>95%、部分域约99%。未给完整样本、重复次数、模型/任务匹配与置信区间，非通用增益。
+- 固定离线集的历史SQL消融：开放数千份SQL、trace确认读取，准确率变化任一方向<1个百分点；错误题约80%的答案存在于corpus，存在答案不预测改对。不是证明所有RAG无效或所有错误只因结构；原文建议提炼领域参考与分析模式。三轮继续细化文档净负；较便宜reviewer损失大部分收益且无实质提速。
+- 离线准确率上线约95%→一个月约65%，属该历史维护漂移。约90% data-model PR含skill改动；review hook flags reporting-model改动未触及skill，非所有PR均须改Skill或已证明硬阻断。merge后同步不同运行入口，不等于各入口已实测答案完全相同。
+- 对抗审查在eval中准确率增加6%（原文未说明相对百分比还是百分点），Token+32%、延迟+72%；不是匹配任务TCO或保证高风险正确。
 
-### 3. 对标
+### 评估、反馈与沉默失败
 
-- **Context Engineering**: 该文把 [[Context-Engineering]] 从“喂更多上下文”升级为“设计可验证语义入口”。原始 warehouse、历史 SQL 和松散文档不是上下文工程，canonical semantic layer + skills + evals 才是。
-- **Enterprise AI Learning Gap**: Anthropic 的 correction harvesting、skill PR、telemetry 和 CI 是跨过 [[Enterprise-AI-Learning-Gap]] 的具体机制。
-- **LLM Wiki / Fat Skills**: 该文与 [[Thin-Harness-Fat-Skills]] 呼应：agent harness 可以薄，但 domain skills 必须承载经过编译的业务程序性知识。
+Dashboard-based问题自动生成后人验证，长尾题从业务上下文生成，用户纠正为候选题。按日期/稳定事实或查询判据锚定真值，记录skill版本、Git SHA、model ID、逐断言结果及成本/耗时，变更按依赖复跑。初始约90%域发布门槛、几打题目、离线接近100%是作者经验/目标，不是统一生产安全标准。线上监测语义层命中及纠正措辞，定时Agent提文档PR给owner，候选纠正也进eval；需防错误反馈、答案泄漏和过拟合，独立留出题。provenance footer展示来源层级、时效和owner，原文明确不提高答案正确性本身。领导层使用前人签核、每日KPI与认可dashboard核对仍不能完全解决沉默失败；共享错误基准会漏报。
 
-### 关联概念
+## 回核与本库综合（2026-11-28）
 
-- [[Agentic-Analytics]]
-- [[Context-Engineering]]
-- [[Enterprise-AI-Learning-Gap]]
-- [[Machine-Readable-Processes]]
-- [[Knowledge-Compilation]]
-- [[Thin-Harness-Fat-Skills]]
+本地Raw L1–33是短摘编，不是全文；重新取得[canonical全文](https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude)，核正文Data foundations/Sources of truth/Skills/Validation/Ablation/Online及附录起始的角色/查询边界。未取内部数据、完整eval、生产日志或复跑。先小范围可靠数据集、知识skill与验收问题，再按失败模式、风险和净收益改进；业务语义、资源授权、查询正确、实际结果、版本与人工复核分别验收。现有可靠接口优先，不把数据仓库迁移、固定层级或全量对抗审查作为必要条件。
+
+## 关联概念
+
+- [[Agentic-Analytics]]、[[Context-Engineering]]、[[Company-Brain]]
+- [[Knowledge-Compilation]]、[[Enterprise-AI-Learning-Gap]]、[[Thin-Harness-Fat-Skills]]
+- [[Validation-Pipeline]]、[[Agent-Verification]]

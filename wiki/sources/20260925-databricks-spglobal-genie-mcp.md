@@ -7,14 +7,14 @@ original_raw_file: "20260925-databricks-spglobal-genie-mcp.md"
 original_body_sha256: "1097ae46d403d1aa54452c52fef255b28b42dc3eb34cf2c1d5679a48719ca751"
 indexed_at: "2026-09-28T16:34:39+08:00"
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-28
 tags:
   - source-summary
   - agentic-analytics
   - mcp
   - semantic-layer
   - enterprise-data
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 source_locator:
   - "The challenge: Structured data is easy to store, hard to converse with"
@@ -28,43 +28,23 @@ source_locator:
 
 # From Data to Dialogue
 
-## 1. 浓缩
+> Databricks/S&P Global Energy，2026-09-25，厂商与客户共同案例。架构自述可定位；收益和治理未经独立实测，evidence medium。
 
-- **核心结论 1：企业 Agentic Analytics 的语义层应该由 domain expert 直接拥有，而不是通过工程 backlog 间接维护。**
-  - S&P Global Energy 让 SMEs 按 dataset group 建立窄范围 Genie Agent，并直接维护表/列说明、business definition、trusted examples。
-  - **判断**：semantic layer 不只是数据平台资产，也是组织 ownership 设计；最懂业务定义的人应该能直接发布机器可消费的语义。
-- **核心结论 2：MCP 在该架构中的价值不是“让 Agent 会查 SQL”，而是成为统一、受治理的 access contract。**
-  - 每个 Genie Agent 直接暴露为 managed MCP server，并继承 Unity Catalog 的 auth/permission/audit；没有再建一套平行安全层。
-  - **判断**：MCP 最有价值的企业形态是把既有 governance 投射到 Agent access，而不是绕过治理建立新的 AI 数据通道。
-- **核心结论 3：窄 Agent + MCP composition 优于巨型全域 Agent。**
-  - dataset-group Agent 保持语义聚焦，高层用 FastMCP proxy 组合成 commodity/cross-domain endpoint。
-  - **判断**：应该在语义层保持局部边界，在协议层组合广度。这样既降低单 Agent 的 context/ontology 复杂度，又避免消费者配置大量 server。
-- **核心结论 4：质量闭环应由 SME benchmark 驱动，而不是只看 latency。**
-  - SMEs 定义代表真实问法的测试问题和 verified answer，修改 instructions/data/business logic 后可重复跑 benchmark。
-  - **判断**：Agentic Analytics 的“信任”可以部分操作化为 domain owner agreement + regression eval，而不是依赖 demo impression。
+## 编译摘要
 
-## 2. 质疑
+以数据组为粒度，SME选择native或Lakehouse Federation表，维护定义、字段说明、可信资产和SQL例子，创建窄范围Genie Agent；不是所有行业必须一Agent一数据组。联邦查询减少新ETL，不能由此保证无缓存、网络传输、源负载、性能或身份传播问题。
 
-- 这是 Databricks/S&P 客户案例，time-to-market 和质量收益没有独立 benchmark。
-- “一 agent 一 dataset group”是该数据域的经验，不应机械推广成固定粒度。
-- Unity Catalog inherited governance 依赖数据权限模型本身已经正确；MCP 不会修复错误或过宽的数据授权。
-- FastMCP composition 减少客户端复杂度，但上层路由错误、跨域语义冲突和 tool explosion 仍需要 eval/observability。
+每个Genie Agent暴露managed MCP，原文描述genie_query_space提交自然语言查询、genie_poll_response以conversation/message ID轮询结果及SQL。实际运行依版本、认证、资源端授权、SQL warehouse与任务生命周期；返回ID并不授予读取他人结果权限，超时与取消不等价。作者通过FastMCP proxy组合多个数据组endpoint，prefix命名空间，LLM选择路由或fan-out并综合结果。原代码为illustrative snippet，查询工具名称示例有query_space/query_agent差异，不作为当前可直接运行接口；无部署代理/auth实测。
 
-## 3. 对标与约束
+Unity Catalog权限、native/federated治理及审计为作者所述设计；代理须验证实际最终用户身份或委派范围、资源端执行、轮询ID归属、租户隔离、缓存/衍生数据、聚合与撤销、审计和查询预算。MCP标准与工具命名不独立提供这些保证。跨域结果还需核验时间、粒度、单位、实体、重复与缺失，不能仅凭局部SQL通过推断整体结论。
 
-- **与 [[Agentic-Analytics]]**：Anthropic/LangChain 已表明 semantic layer + domain skills + evals 是可靠分析入口；本案例补上第三个独立组织，并把 domain owner 从“维护文档”推进到“直接发布 conversational endpoint”。
-- **与 [[Model-Context-Protocol-MCP]]**：Pinterest/Cloudflare 证明 MCP 需要领域 server + governance；S&P 进一步证明 MCP 可作为**组合层**，把多个 narrow semantic agents 暴露为一个稳定业务 endpoint。
-- **与 [[Context-Engineering]]**：答案质量不是靠更大 context，而是把 business semantics 放进小而清晰的 domain surface。
-- **与 [[Machine-Readable-Processes]]**：业务定义、trusted query 和 benchmark 被编码为 agent 可执行/可验证的资产。
+## 数据与证据边界（2026-11-28）
 
-## 证据边界
+[canonical](https://www.databricks.com/blog/data-dialogue-how-sp-global-energy-made-its-structured-data-estate-conversational-databricks) L38–137及Layer 1–3、What changed、Lessons回核，保留index及原hash。作者称此前交付需数月/完整开发周期，现新数据域数日上线；缺匹配工作量、实际周期分布、成本、样本或独立收益。Benchmarks允许多种问法与verified answers，SME curation时追踪对生成SQL的认可；未公布认可率、跨域正确率、错误与重试分母，非全部答案准确或真实业务信任的直接度量。未运行代理、查询、基准或验证端到端权限。证据由high降medium，保留具体设计而撤回窄Agent必然优于全域、继承治理等已证明结论。
 
-- 第一方客户案例；技术架构证据强于业务收益幅度。
-- Raw 为公开页面 evidence snapshot；canonical 页面可恢复。
+**本库综合**：业务语义维护、发布授权、工具接入、跨域组合、独立质量验收可分别落实职责，按实际需求选择单域入口、原生查询或代理组合。SME确认定义不代替数据事实和安全验收；避免为复用强制再建一层。
 
 ## 关联概念
 
-- [[Agentic-Analytics]]
-- [[Model-Context-Protocol-MCP]]
-- [[Context-Engineering]]
-- [[Machine-Readable-Processes]]
+- [[Agentic-Analytics]]、[[Model-Context-Protocol-MCP]]
+- [[Context-Engineering]]、[[Machine-Readable-Processes]]、[[Validation-Pipeline]]

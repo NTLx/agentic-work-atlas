@@ -4,52 +4,33 @@ title: "20260420-build-first-business-ontology"
 source_raw:
   - "[[20260420-build-first-business-ontology]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - ontology
   - enterprise-AI
+evidence_level: low
 ---
 
-# 20260420-build-first-business-ontology
+# 手把手带你构建第一个业务本体（Ontology）：为 Agent 绘制业务地图
+
+> AI大模型应用实践，原Raw发布2026-03-02，剪藏2026-04-20。教学案例与方法观点，非企业生产对照。
 
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: 构建业务本体的第一步是把概念框架和事实数据分开，也就是区分 TBox 与 ABox。
-  - 关键证据: TBox 描述业务世界中有哪些类、关系、属性和约束，类似数据库 schema 或 OOP class；ABox 描述具体业务事实，如张三、Order001、库存占用实例，类似表数据或对象实例。
-  - 推理发生在两者结合处：TBox 给出"什么条件成立"，ABox 给出"现在有什么事实"，推理机据此得到新的隐含分类或结论。
-- **核心结论2**: RDF/OWL、Protégé、推理机、三元组库和 SPARQL 共同构成本体工程的基本工具链。
-  - 关键证据: RDF 用主语、谓语、宾语三元组表达事实，更贴近 ABox；OWL 建立在 RDF 之上，表达类层级、属性约束、等价类和逻辑限制，更贴近 TBox；HermiT、Pellet 等 reasoner 用于自动推导和一致性检查。
-  - 文章明确区分 RDF 三元组库和属性图数据库。GraphDB、Jena 等更适合 RDF/OWL、SPARQL 和语义推理；Neo4j 更适合显式关系分析和图算法。
-- **核心结论3**: 文章用"订单加急交付"构建最小业务本体，展示如何把业务规则从自然语言改写成可推理模型。
-  - 关键证据: 模型定义了 Order、InventoryAllocation、Shipment、Customer、VIPCustomer 等类，hasAllocation、fulfills、dependsOn、hasCustomer 等对象属性，以及 qcPassed 等数据属性。
-  - ReadyToShipOrder 用"存在库存占用且质检通过"定义；ExpediteEligibleOrder 用"具备发货条件且客户为 VIP"定义。推理机运行后，满足条件的订单实例会自动归入可加急订单类。
-- **核心结论4**: Owlready2 示例说明，本体不是停留在建模工具里的图，而可以在运行时加载、注入事实、调用推理机并返回业务结论。
-  - 关键证据: 程序加载 OWL 文件，创建新的订单、库存占用和客户实例，设置 hasAllocation、hasCustomer、qcPassed 等事实，再调用 `sync_reasoner()`，最后检查订单是否进入 ExpediteEligibleOrder。
+TBox表达术语、公理和概念关系，ABox记录关于具体个体的断言；推理依据公理及断言计算蕴含和一致性。与数据库schema/data的类比有限，RDF可承载schema和事实，OWL亦可表达个体断言，不应把RDF与ABox、OWL与TBox等同。Protégé/HermiT/Owlready2是作者教学工具；三元组库、属性图及SPARQL支持范围按实现核验。
 
-### 2. 质疑
-- **关于示例复杂度的质疑**: 订单加急案例只有少量概念和规则，适合教学，但企业规则往往涉及时间窗口、合同条款、例外审批、区域政策和跨系统状态。OWL 等价类能覆盖一部分规则，但不一定覆盖所有过程性逻辑。
-- **关于工具链落地的质疑**: Protégé 适合开发期建模和验证，不等于生产部署方案。生产环境通常还要处理本体版本、三元组库容量、推理性能、权限隔离、监控和与业务系统的数据同步。
-- **关于 TBox/ABox 边界的质疑**: 文中强调 ABox 注入事实，但真实系统的事实数据可能质量不稳定、字段口径不一致、更新频率高。TBox 再正确，如果 ABox 错误或延迟，推理结论也会错。
-- **关于建模门槛的质疑**: 本体工程需要业务专家、数据工程和系统工程协同。如果只由技术团队抽象概念，容易把现有字段误认为业务现实，反而固化错误语义。
+教程将Order、InventoryAllocation、Shipment、Customer/VIP及hasAllocation、hasCustomer等建模。ReadyToShipOrder按存在库存占用且该占用质检通过定义，ExpediteEligibleOrder进一步要求VIP。A1024关联普通客户且质检false，A1025关联VIP且true；作者称HermiT将后者分类。Python示例创建新订单、注入库存及客户事实，运行reasoner，再检查类成员；未展示实际完整OWL文件及全部发货条件。存在一个合格占用不保证库存总量、全部分配、当前状态或并发锁定充足。
 
-### 3. 对标
-- **与数据库 schema 对标**: TBox 像 schema，但比 schema 多了语义约束和可推理关系；ABox 像数据行，但可以通过 TBox 被自动归类，生成数据库本身没有显式存储的结论。
-- **与类型系统对标**: ReadyToShipOrder 和 ExpediteEligibleOrder 类似由条件自动推导出的类型。开发者不手动标记对象属于某类，而是让推理机根据事实和规则分类。
-- **与规则引擎对标**: 本体把规则嵌入概念定义，强调统一语义和可解释的分类；传统规则引擎更直接表达 IF/THEN，适合过程动作，但可能在概念复用和口径治理上更弱。
-- **与 Agent 工程对标**: 这篇文章补齐了 ontology 如何进入 [[Ontology-Agent]] 的技术基础：Agent 不直接让 LLM 猜业务规则，而是调用语义层和推理机得到可解释结论。
+## 形式语义与验证边界（2026-11-28）
 
-### 关联概念
-- [[Ontology]]
-- TBox
-- ABox
-- RDF
-- OWL
-- Protégé
-- HermiT
-- Owlready2
-- GraphDB
-- SPARQL
-- [[Enterprise-Ontology-Application]]
-- [[Ontology-Agent]]
+[W3C OWL 2 Primer](https://www.w3.org/TR/owl2-primer/) §2–3：开放世界语义下未知道事实不等于事实为假，OWL不是强制必填字段的schema语言，domain/range可产生类型推断。类成员未被推出不等于其补类成员已被推出。逻辑一致性也不等于业务数据完整、真实、当前或获授权。对具体数据图的约束可用[SHACL](https://www.w3.org/TR/shacl/)验证，或沿用现有数据库、程序规则和实际业务事务；SHACL通过也不是现实事实或授权证明。
+
+本地Raw L1–373回读；[原微信](https://mp.weixin.qq.com/s/zbBZJQ2MFBn-OcetV4fg5Q)不可达。[原作者仓库](https://github.com/pingcy/demo-ontology) README及[实际测试文件](https://raw.githubusercontent.com/pingcy/demo-ontology/main/test_reasoning.py)已读：固定订单负例检查not in instances()，只能证明该次结果未列入正类，非显式否定；新订单设availableQty=10/requiredQty=5，同时计算ready/expedite但末尾只断言expedite，不能从输入推出数量比较确实属于本体公理。OWX原文件直取失败，未核全部公理、安装Owlready2/HermiT或执行测试。README成功示例为作者结果，非本轮复现。原文Python片段也非可独立直接运行的完整脚本。
+
+**本库综合**：业务资格、未知/否定、数据校验及执行授权分离；按实际任务验证库存不足、缺失/冲突、多占用、状态变更、负样本及并发。对发货等真实动作须依当前业务策略、明确授权和资源端状态，不能把未获正分类视为逻辑否定或把分类当执行权限。形式本体仅一种语义建模候选，既有schema/规则足够时不强制新增推理服务；其他同源文章未在本轮全部重核，不据此称五项独立实证。
+
+## 关联概念
+
+- [[Build-First-Business-Ontology]]、[[Ontology]]、[[Ontology-Agent]]
+- [[Enterprise-Ontology-Application]]、[[Constraint-Infrastructure]]、[[Validation-Pipeline]]
