@@ -3,9 +3,9 @@ type: entity
 title: Agent Workflow Patterns
 aliases:
   - Agent Workflow Patterns
-definition: "构建 Agentic 系统的模式集合，从简单组合到自主 Agent 的渐进式架构"
+definition: "构建Agentic系统的可组合控制流模式；按任务选择固定流程、动态委派及自主执行，不是必须逐级升级的成熟度阶梯。"
 created: 2026-04-10
-updated: 2026-11-17
+updated: 2026-11-28
 tags:
   - AI-Agent
   - architecture
@@ -51,11 +51,11 @@ Google 从优秀参赛作品中提炼出四个工作流模式的工程化变体�
 | 同标准 fallback | 主模型和降级模型共享同一验证函数 | 任何路径都不能绕过质量门 |
 | 分层路由 | regex/廉价分类先处理可判定请求，再升级复杂任务 | 路由误判可能挡住需要深推理的请求 |
 
-这四种模式说明，工作流设计的核心不是堆叠 Agent 名称，而是安排状态流转、并发、降级和验证，使不同执行路径仍受同一契约约束。
+这些模式来自Google匿名优秀参赛作品的观察总结，非排名因果或统一性能比较；同一质量门仍可能共享盲区。双向MCP指应用同时承担client/server角色，不是协议权限扩展。工作流设计应安排状态、并发、降级及验证，使所有路径满足实际授权与验收契约。
 
 ## 定义
 
-**Agent Workflow Patterns** 是 Anthropic 总结的构建 Agentic 系统的模式集合，从最简单的构建块到完全自主的 Agent。
+**Agent Workflow Patterns** 是可组合的Agentic控制流模式。Anthropic 2024-12-19文章区分预定义代码路径workflow和由模型动态决定过程的agent；两者可混合，不是线性成熟度。2026-11-28回读既有已回核[[building-effective-agents-complete]]、[[20260902-google-ai-agents-challenge-patterns]]与Always-on编译，保留历史设计模式，不当作当前SDK接口清单。
 
 ## 架构层级
 
@@ -170,7 +170,7 @@ Generator ← 改进
 **适用场景**：
 - 开放性问题，无法预测步数
 - 无法硬编码固定路径
-- 信任其决策能力
+- 任务级能力、授权和反馈经验证，错误可控
 
 **关键设计**：
 - 工具集和文档清晰
@@ -201,17 +201,17 @@ Generator ← 改进
 
 ## 关键数据点
 
-- Anthropic 与数十个团队跨行业合作构建 LLM Agent，最成功的实现使用简单、可组合模式而非复杂框架
-- Coding agents 和 customer support 是两个最有前景的应用场景
+- Anthropic根据与数十个团队合作经验推荐简单、可组合模式；未披露匹配框架对照或成功率。
+- Coding agents与customer support是该文作者举例，不是当前市场或跨领域排名。
 - 五种 Workflow 模式：Prompt Chaining、Routing、Parallelization、Orchestrator-Workers、Evaluator-Optimizer
 - Parallelization 有两种形式：Sectioning（拆分子任务）和 Voting（多次运行取共识）
 
 ## 前提与局限性
 
 - 模式选择应遵循"从简单开始，只在需要时增加复杂性"原则
-- 自主 Agent 适合开放性、无法预测步数的任务，但需要信任其决策能力
+- 自主Agent仅在动态决策有净收益、权限及反馈可控时采用。用匹配任务比较单次调用、固定流程、独立并行及动态委派，测同质量成本、延迟、错误与恢复。Voting不可代替独立事实核验；evaluator可能被过拟合；fallback必须验证实际终态。
 - 框架（如 Claude Agent SDK、Rivet、Vellum）可能增加抽象层，使调试变难
-- 多数应用只需优化单次 LLM 调用 + retrieval + in-context examples，不需要 agentic 系统
+- 单次LLM调用、retrieval及examples是作者推荐的起点，不是经普遍统计验证的多数比例。Always-on的持久化、重放、授权和通知是正交运行时问题，不要求每项功能独立微服务。
 
 ## 关联概念
 
