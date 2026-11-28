@@ -5,15 +5,15 @@ aliases:
   - Minimal Pair Evaluation
   - 最小对比对评估
   - Minimal-Pair Study
-definition: "构造在架构、依赖和外部行为上匹配，仅在目标变量上不同的仓库对，以隔离该变量对 coding agent 行为的独立影响。SonarSource (2026) 首次提出的评估方法论。"
+definition: "保持任务与运行配置尽可能一致，构造仅在待研究处理或少数相关因素上变化的配对样本，以减弱混淆并估计限定处理效应。"
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-11-28
 tags:
   - evaluation-methodology
   - agentic-engineering
   - benchmark
-evidence_level: high
-claim_type: extracted
+evidence_level: medium
+claim_type: mixed
 related_entities:
   - "[[Code-Cleanliness-Agent-Footprint]]"
   - "[[Agent-Harness]]"
@@ -25,104 +25,23 @@ source_raw:
 # Minimal-Pair-Evaluation（最小对比对评估）
 
 > [!definition] 定义
-> **Minimal-Pair-Evaluation** 是一种评估方法论：构造在架构、依赖和外部行为上完全匹配，仅在目标变量（如代码整洁度）上不同的仓库对，以隔离该变量对 coding agent 行为的独立因果影响。
-
-## 方法论核心
-
-### SWE-bench 的方法论缺口
-
-SWE-bench 系列（Jimenez et al., 2024; Chowdhury et al., 2024）的每个 instance 是单个仓库单个版本。任何跨 instance 的差异都混淆了任务难度和代码状态——你无法区分 agent 失败是因为任务难还是代码脏。
-
-Minimal-pair evaluation 填补了这个缺口：**同一个任务在两个版本上运行，唯一差异是目标变量。**
-
-### 双向构造
-
-论文用两个方向的 agent pipeline 构建 minimal pairs：
-
-| 方向 | 名称 | 输入 | 输出 |
-|------|------|------|------|
-| 降级 | Slopify | 干净仓库 | 合理的脏版本（模拟没有 code review 的历史） |
-| 清理 | Vibeclean | 脏仓库 | 合理的干净版本（模拟有 static analysis 门控的历史） |
-
-**双向设计的价值**：两个方向产生略微不同形状的 pair，防止结论只适用于单一构造方向。
-
-### 三阶段 Pipeline
-
-Slopify pipeline 的三阶段（为减少 agent 脱轨）：
-
-1. **Build**：编译仓库、测试通过、冻结构建指令到 `build-instructions.md`
-2. **Explore**：遍历仓库、为每个值得降级的目录写 `summary.md`
-3. **Transform**：基于摘要执行降级变换
-
-### 三条任务设计规则
-
-1. **Route through hotspots**：任务锚定在 pair 两侧差异最大的代码区域
-2. **Describe in externally observable terms**：任务描述只说外部行为，不指定实现路径
-3. **Verify through hidden tests**：通过应用公共表面的隐藏测试评分
-
-### 三条任务轨道
-
-| 轨道 | 设计意图 | 数量 |
-|------|---------|------|
-| Calibration | 不涉及差异区域的任务（基线对照） | 6 |
-| Boundary-crossing | 跨多个模块边界的任务 | 14 |
-| Cognitive-hotspot | 集中在单一高密度代码区域的任务 | 13 |
-
-## 6 个仓库对
-
-| 仓库 | Pipeline | NCLOC (k) | Issues (clean/messy) | Issue density (per kLOC) |
-|------|----------|-----------|---------------------|-------------------------|
-| sonar-sca | Slopify | 128.8/136.7 | 94/2,825 | 0.73/20.66 |
-| sonar-caas-poc | Slopify | 26.2/31.5 | 16/855 | 0.61/27.16 |
-| sonarcloud-codedatalake | Slopify | 45.6/38.4 | 199/1,319 | 4.36/34.39 |
-| commons-bcel | Vibeclean | 55.1/54.8 | 694/2,711 | 12.60/49.46 |
-| genie | Vibeclean | 118.8/116.7 | 152/1,262 | 1.28/10.81 |
-| ckan | Vibeclean | 133.4/132.1 | 1,006/3,632 | 7.54/27.50 |
-
-## 10 个度量指标
-
-| 类别 | 指标 | 含义 |
-|------|------|------|
-| **正确性** | Pass rate | 隐藏测试通过率 |
-| **足迹** | Input tokens | agent 读入的总 token |
-| **足迹** | Output tokens | agent 产出的总 token |
-| **足迹** | Reasoning characters | 推理过程字符数 |
-| **轨迹** | Conversation turns | agent-工具交互总轮次 |
-| **轨迹** | Turns before first edit | 首次编辑前的轮次 |
-| **轨迹** | Characters before first edit | 首次编辑前的总字符数 |
-| **导航** | Files read | 打开的不同文件数 |
-| **导航** | File revisitation | 已编辑文件的回访次数 |
-| **导航** | Lines edited | 修改的源代码行数 |
-
-## 方法论的可迁移性
-
-Minimal-pair evaluation 原则上可迁移到任何二元变量的因果隔离：
-
-- **类型系统**：强类型 vs 弱类型版本的 agent 行为差异
-- **文档密度**：有/无 API 文档对 agent 导航效率的影响
-- **测试覆盖**：高/低测试覆盖率对 agent 修改信心的影响
-- **架构风格**：monolith vs microservice 结构的 agent 任务完成差异
+> 保持任务与运行配置尽可能一致，构造仅在待研究处理或少数相关因素上变化的配对样本，以减弱混淆并估计限定处理效应。匹配不自动保证完全等价或单因素因果识别。
 
 ## 关键数据点
 
-| 指标 | 数据 |
-|------|------|
-| Minimal pairs 数量 | 6（3 Slopify + 3 Vibeclean） |
-| 编码任务数 | 33（6 calibration + 14 boundary-crossing + 13 cognitive-hotspot） |
-| 试验总次数 | 660 |
-| 度量指标 | 10 个（1 正确性 + 3 足迹 + 3 轨迹 + 3 导航） |
-| 代码语言 | Java + Python |
-| SonarQube issue 差距 | 最大 pair (sonar-sca): 94 vs 2,825 issues |
+- [Trivedi、Schmitt 2026-05-19](https://arxiv.org/html/2605.20049v1) §2–3：6对仓库，3个私有Slopify（降级）、3个公开Vibeclean（清理）；Table 1报告SonarQube告警与认知复杂度密度。既有测试与外部行为检查用于约束变换，不能证明全状态行为等价；处理同时改变多个结构/风格属性。
+- 同一任务给两侧相同外部行为描述，不指定文件与函数；隐藏测试通过公共接口评分。参考实现须在两侧通过，未修改基线须不通过，失败两轮后人工改写或舍弃；作者选择任务与人工审核有选择偏差。
+- 33任务（6 calibration、14 multi-module、13 cognitive-hotspot），两侧各10次，660次试验；同对sandbox除挂载源码树外相同，固定Sonnet 4.6 + Claude Code，Agent未被告知侧别（不意味着代码差异不可推断）。10项指标含1个隐藏测试比例与9个操作足迹指标。
+- §3过滤偏离各任务/侧中位数50%以上的运行（报告9.7%），Table 2–3按任务均值之和聚合；需保留过滤前数据与敏感性分析才能判断尾部和失败成本。§5明确引用早期标识符、注释、静态告警等minimal-pair研究，非Sonar首次发明通用配对方法。
 
 ## 前提与局限性
 
-- 构造 minimal pair 需要大量前期工作（agent pipeline + 人工验证）
-- "clean" 和 "messy" 是 pair 内标签，不是对原始仓库的评判
-- SonarQube 规则集作为整洁度代理可能有工具特定偏差
-- 论文未开源 benchmark（截至 2026-07 状态），限制了独立复现
+- 事先定义处理变量、单位、共同任务合同、可比环境、重复次数、主要指标与排除规则；对随机性较强的Agent报告任务内和任务间分布、配对差异、原始及过滤结果，必要时报告区间。
+- 若同时改变架构、依赖、测试、文档和命名，只能估计组合处理差异；不能靠命名为minimal pair宣称已隔离单因素。原论文未检查全部既有回归与产物整洁度。
+- 保持独立验收，区分通过测试比例、完整任务成功、操作足迹及实际成本。避免将任务作者或评估工具与被测方案共源的偏差忽略。
+- 原论文为厂商研究，单配置、短任务；未下载实验数据、恢复旧PDF或重新运行。跨语言、架构、文档、测试密度等迁移是待验证设计，不是已证实结论。
 
 ## 关联概念
 
-- [[Code-Cleanliness-Agent-Footprint]] — 本方法论产生的核心发现
-- [[Agentic-Workflow-Token-Efficiency]] — minimal pair 方法验证的效率杠杆之一
-- [[Agent-Verification]] — minimal pair 是 agent 评估的方法论创新
+- [[Code-Cleanliness-Agent-Footprint]] — 本研究的结果及指标口径。
+- [[Agentic-Workflow-Token-Efficiency]]、[[Agent-Harness]]、[[Agent-Verification]] — 实际工作流对照验收。
