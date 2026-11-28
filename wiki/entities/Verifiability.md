@@ -6,7 +6,7 @@ aliases:
   - 可验证性
 definition: "任务的声明、产物或行为能否在指定范围内依据可信规范和可获得证据加以检验；训练奖励、推理选择、交付验收及运行时授权是不同用途。"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -39,7 +39,7 @@ source_raw:
 - Huang等[From Accuracy to Robustness](https://arxiv.org/abs/2505.22203) 2025-05-28摘要：数学任务中作者报告规则验证器可能拒绝等价答案，模型验证器静态准确度较高却在RL优化下可能出现错误接受。这里只核摘要，未读实验表或复跑，不作定量结论；支持将静态准确、训练时稳健性、最终质量分开。
 - Zhou等[Reinforcing General Reasoning without Verifiers](https://arxiv.org/abs/2505.21493) 2025-05-27摘要：VeriFree使用参考答案概率作为训练目标，作者报告多个评测可比或超越其verifier-based基线。并非无监督或无评估，也未证明开放任务无须验证；仅核摘要。至少不应把规则验证器设为所有模型改进的必要条件。
 - [[20260801-lean-kernel-soundness-bug-postmortem]]（已核编译回读）：Lean及旧外部检查器同时接受错误证明依赖不同实现缺陷，版本影响结果；不证明独立缺陷概率或AI蓄意利用。形式证明保证依赖规范、可信计算基、实现及版本，不能从单例推出连续概率函数。
-- [[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]] 本轮仅回读编译，OCR特定benchmark是可测量采购案例候选，未复核训练/成本原始研究，不引用数值或推广必胜论。
+- [[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]（第80轮核原论文）：496样本OCR benchmark以文本相似度及退化判据比较模型，商业端未测退化率，成本为历史价格与设施估算；可测量采购案例不证明可验证性本身导致专业化收益，详见[[Specialized-Small-Models]]。
 
 ## 前提与局限性
 

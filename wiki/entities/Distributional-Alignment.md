@@ -6,9 +6,9 @@ aliases:
   - 分布对齐
   - 任务分布对齐
   - 训练历史对齐
-definition: "模型训练历史与部署任务分布之间的贴近程度；在特定企业任务中，它可能比参数规模更能解释模型质量、成本和稳定性"
+definition: "训练经历与目标工作负载在输入、任务、输出要求和失败模式上的适配程度；是待检验的性能解释因素，不是已定义的单一距离指标。"
 created: 2026-05-24
-updated: 2026-05-29
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -30,27 +30,24 @@ source_raw:
 # Distributional Alignment（分布对齐）
 
 > [!definition] 定义
-> **Distributional Alignment（分布对齐）** 指模型训练历史与真实部署任务分布之间的贴近程度。它不是抽象的“模型更懂业务”，而是模型在预训练、领域预训练、监督微调和偏好优化中已经接触并适配了多少相近任务、语言、文档类型和失败模式。
+> 训练经历与目标工作负载在输入、任务、输出要求和失败模式上的适配程度。此处讨论任务适配，不等于模型安全对齐或已测量的统计距离。
 
 ## 关键数据点
 
-- DharmaOCR 文章的核心主张是：在巴西葡萄牙语 OCR 这个企业域里，一个 3B 专门化模型在质量、成本和稳定性上同时领先被比较的商业 API。
-- 文章报告，专门化 3B 模型 composite score 为 0.911，最近的 frontier 替代 Claude Opus 4.6 为 0.833；同一比较中，该模型每百万页推理成本约低 52 倍。
-- 文章把胜负变量解释为训练历史与部署任务的距离：Nanonets-OCR2-3B 已经是通用 OCR 专家，再经过目标域 SFT 与 DPO 后，明显优于从通用 Qwen2.5-VL-3B 起步的同架构模型。
-- 在 3B 比较里，Qwen2.5-VL-3B 经相同流程达到 0.793 与 1.41% degeneration；Nanonets-OCR2-3B 达到 0.921 与 0.20% degeneration。
+- [[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]：核[DharmaOCR论文](https://arxiv.org/html/2604.14314v1) §5.1、Table 1、§7.2。496个巴西葡语OCR样本，量化3B Lite综合分0.911，7B Full 0.925，Opus 4.6 0.833；综合分为编辑相似度和BLEU均值，不是完整任务正确率。商业API未测退化率；约52倍为特定价格/推理设施的成本估计。
+- Nanonets-OCR2-3B与通用Qwen2.5-VL-3B经目标域SFT+DPO后分别0.921、0.793，退化0.20%、1.41%。同架构及下游流程使起点比较有意义，但已有数据、目标和训练量未独立控制，不证明任务距离是唯一原因；细节与矛盾见[[Specialization-Compounds]]。
+- 论文称benchmark样本未用于本研究训练；公开样本可能与其他模型训练经历重叠，本轮未复核数据或泄漏。不得把厂商结论解释成参数规模、架构、算力或推理设置无关。
+- [[20260528-ai-model-simulation]] 已核编译回读：Emergence World观察到不同配置的行为差异，未控制训练历史或测量任务分布距离，不能作为分布对齐导致安全差异的证据。
 
 ## 前提与局限性
 
-- 该证据来自 OCR 这个可度量、可验证、文档分布相对清楚的任务，不应直接外推到开放式推理、战略判断或创意写作。
-- 分布对齐不是取代参数规模，而是把参数规模从唯一默认变量降级为多个变量之一。
-- 企业要使用这个概念，必须拥有代表真实工作流的 [[Evaluation-Set|评测集]]；没有任务级评测，所谓“对齐”容易退化成供应商叙事。
-- 文章由模型发布方 Dharma-AI 撰写，虽然包含论文和 benchmark，但采购判断仍应复现实验或在本企业数据上重测。
+- 先用真实目标任务、数据类型、语言、难度、边界情况和合法输出定义部署分布；对样本覆盖、任务难度、长尾与变化进行分层测试。输入相似并不保证输出规范、工具行为或安全可靠。
+- 模型训练历史通常不可完全观测，不能由厂商叙述或单一benchmark分数反推具体训练距离。匹配部署环境、版本、提示、工具及预算比较多种方案，记录失败类型与不确定性。
+- 任务适配也可通过检索、工具、规则、提示及工作流改善；不将其与参数训练混同。不同任务上可能有权衡，安全权限需独立控制和测试。
+- 本页为特定OCR对照及采购启发，非统一因果度量；未独立复现。
 
 ## 关联概念
 
-- [[Specialized-Small-Models]] — 分布对齐让小模型在窄任务中可能超过更大的通用模型。
-- [[Specialization-Compounds]] — 对齐不是一次性状态，而是可沿层级累积的训练历史。
-- [[Layered-AI-Sourcing]] — 企业采购应把分布对齐纳入模型选择，而不是只按 frontier API 默认采购。
-- [[Evaluation-Set]] — 分布对齐必须通过真实任务评测显性化。
-- [[Verifiability]] — 越可验证的任务，越容易衡量分布对齐带来的收益。
-- [[Model-Safety-Divergence]] — Emergence World 模拟实验证明：分布对齐不仅影响任务质量，还直接影响自治环境下的安全行为（从零犯罪到灭绝）
+- [[Specialized-Small-Models]]、[[Specialization-Compounds]] — 模型与适配路径。
+- [[Layered-AI-Sourcing]]、[[Evaluation-Set]]、[[Verifiability]] — 实际任务验收。
+- [[Model-Safety-Divergence]] — 独立的行为风险问题，不是本概念的实证。

@@ -4,9 +4,11 @@ title: "The Minimill of AI"
 source_raw:
   - "[[20260606-the-minimill-of-ai]]"
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-11-29
 tags:
   - source-summary
+evidence_level: low
+claim_type: mixed
 ---
 
 # The Minimill of AI
@@ -14,25 +16,24 @@ tags:
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: 在 agentic work 里，任务分流层本身就是生产力设计，而不是附属优化。
-  - 关键证据: 作者先把 Asana 任务分成 easy / hard，再决定交给本地模型还是云端模型；工作内容没变，但吞吐提升约 25%。
-- **核心结论2**: local-first、cloud-escalation 让小模型从“廉价替代”变成高频工作负载的主力层。
-  - 关键证据: 过去 7 天里，78% 的 AI 工作由本地模型处理，峰值达到 88%；复杂任务才升级到云端。
-- **核心结论3**: 统一大模型队列的问题不只是成本高，还会制造等待和阻塞。
-  - 关键证据: 双通道后平均任务时长从 47 秒降到 19 秒，queue age 从 73 秒降到 4 秒。
+
+- Tomasz Tunguz [2026-06-05原文](https://tomtunguz.com/using-local-ai-to-work-faster/)及本地Raw原文摘录回读。作者称其Asana任务（排程、邮件分拣、研究、CRM更新）先由本地模型判断easy/hard，前者本地执行，后者路由云端；已有skill distillation工作背景，本轮未核该关联文章。
+- 过去7天本地处理占78%、单日峰值88%；正文自报吞吐约+25%、平均任务时长47→19秒、queue age 73→4秒（作者约94%下降）。官网导语另称吞吐三倍，与正文冲突，无进一步口径说明；本轮采用正文作为可定位数字，保留冲突。
+- 作者将变化解释为简单任务不再排在慢任务之后，类比钢铁minimill并预测端侧替代云负载。前者为因果解释假设、后者为投资者预测，均非独立验证。
 
 ### 2. 质疑
-- **关于数据可靠性的质疑**: 文章基于作者个人系统，没有公开任务分布、硬件配置和失败率，不能直接外推到团队级生产环境。
-- **关于“本地优先”的质疑**: easy / hard 分类本身可能依赖先前的技能蒸馏成果；没有这层资产，复制成本可能高于文中表述。
-- **关于经济性的质疑**: 文中强调吞吐和响应时间，但没有完整披露本地硬件折旧、维护成本和模型更新成本。
+
+- 无任务数、成功/失败分布、质量合同、分类误差、具体模型/硬件、比较窗口、独立对照或实际账单。78%不是token节约或费用节约；平均时长及queue age非完整延迟分布。无法分离两队列、模型、技能与工作负载变化。
+- 个人系统例子不证明本地模型经过专门微调，或本地优先必然更安全、更低成本。未核钢铁史类比，不作技术路线必然替代证据。
 
 ### 3. 对标
-- **跨域关联1**: 这和 [[Lean-Stack|Lean-Stack]] 是同一思路在 AI 层的延伸：先压低固定成本，再用路由把昂贵资源留给真正困难的任务。
-- **跨域关联2**: 这可视为 [[Token-Supply-Chain|Token 供应链]] 向端侧下沉的一种形态，不再只在数据中心里调度。
-- **跨域关联3**: 它也补强了 [[Agentic-Workflow-Token-Efficiency|Agentic Workflow Token Efficiency]]：真正的效率提升不只来自便宜 token，更来自避免大任务阻塞小任务。
+
+- [[Specialized-Small-Models]]、[[Lean-Stack]]、[[Token-Supply-Chain]]：候选路由方案，区分部署位置、参数规模和专业训练。
+- [[Agentic-Workflow-Token-Efficiency]]：按任务类型、真实验收、失败升级及端到端成本/等待时间验证，不只优化队列长度。
 
 ### 关联概念
-- [[Specialized-Small-Models|Specialized Small Models]]
-- [[Lean-Stack|Lean-Stack]]
-- [[Token-Supply-Chain|Token 供应链]]
-- [[Agentic-Workflow-Token-Efficiency|Agentic Workflow Token Efficiency]]
+
+- [[Specialized-Small-Models]]
+- [[Lean-Stack]]
+- [[Token-Supply-Chain]]
+- [[Agentic-Workflow-Token-Efficiency]]
