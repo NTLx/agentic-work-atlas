@@ -5,9 +5,9 @@ aliases:
   - Stacked Pull Requests
   - stack
   - 堆叠 PR
-definition: "把巨型 pull request 按逻辑分层拆成依赖链栈（stack）的方法——每个 PR 限定单一关注点、CI 对统一栈基评估、可配不同审查者受众；反馈沿依赖链级联传播，专为 AI 生成的大 diff 恢复可审查性"
+definition: "把较大变更按逻辑关注点拆为有序依赖的多个PR，分别审查、按依赖顺序集成并验证实际版本；GitHub native stack为特定实现。"
 created: 2026-08-13
-updated: 2026-08-13
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,55 +26,39 @@ source_raw:
 # Stacked-PRs（堆叠 PR）
 
 > [!definition] 定义
-> **Stacked PRs** 是 GitHub（2026-08）推广的巨型 PR 拆解方法：把大型特性按逻辑分层（data → API → wiring → UX）拆成一个栈（stack），每个 PR 限定**单一关注点（single concern）**、小到能在审查者脑中容纳，并自然承接上一个 PR 已审过的上下文。CI 与合并规则针对**栈基（stack base）**评估，反馈沿依赖链级联传播。
+> 按逻辑关注点将较大变更拆为有序依赖的多个PR，使每层可分别理解与审查、按依赖顺序集成。不限AI生成，也不要求GitHub专用扩展；GitHub native stack是特定平台实现。
 
-## 核心机制
+## 结构与审查
 
-### 两难：难审查 vs 难维护
-- 巨型 PR（1,000+ 行 / 案例 1,721 行）：reviewer 被"长的 AI 描述"劝退 → 搁置、反馈质量下降
-- 手工小 PR 链：手动同步 + 解冲突难维护
-- Coding agents 放大选择的需要："they can't take away the choice of how you structure your pull requests. They amplify the need to make it."
+[[20260804-stacked-prs-giant-ai-generated]]以购物助手为例：
 
-### 栈结构（购物助手示例）
-| Layer / Branch | What to ship | Depends on |
+| 层 | 关注点 | 依赖 |
 |---|---|---|
-| L1 `feat/catalog-data` | 类型化 catalog + 种子数据 + 验证 | main（栈基） |
-| L2 `feat/search-api` | 已验证的 `/api/products/search` | `feat/catalog-data` |
-| L3 `feat/chat-grounding` | Chat 调 API 基于真实产品作答 | `feat/search-api` |
-| L4 `feat/grounded-ui` | 产品引用卡片 + 状态 | `feat/chat-grounding` |
+| L1 | 数据模型、种子数据、校验 | main |
+| L2 | 产品查询API与契约 | L1 |
+| L3 | Chat与API接线、失败行为 | L2 |
+| L4 | UI与引用、状态 | L3 |
 
-独立关注点（data/API/wiring/UX）可为每层配不同审查者受众（data owner / UI owner）。
+自顶向下理解完整意图、自底向上审核依赖及检查点是作者建议；可按专业分工但不强制每层不同owner或Agent。每层的diff、累计变更、集成状态和部署边界分别考虑。无法安全独立交付的中间状态需保护或保持不发布。按需求耦合、回归、CI资源和冲突成本选择单PR、独立PR或stack，不按行数硬拆。
 
-### 工具链
-- `gh extension install github/gh-stack` + `gh skill install github/gh-stack`（或 `npx skills add`）
-- `gh init stack` → `gh stack add` → `gh stack push` / `gh stack submit` → 栈地图导航
-- 反馈向上传播：`gh stack sync` 从 origin 拉取、对底层之上每个分支级联 rebase、推送并同步 PR 状态
+## 当前GitHub合同（2026-11-28）
 
-### 已知坑：Web rebase
-Web 端 rebase 按钮在 GitHub 服务器运行，committer 被重置为点击者、commits 不签名——对签名提交强制的团队是 silent-breaking；文档推荐终端执行 `gh stack rebase && gh stack push`。
-
-## 审查纪律
-
-- **自顶向下阅读**获取上下文（"哦，所以想在聊天界面展示产品卡片"）
-- **自底向上审查**在已确定的检查点（checkpoints）上构建
-- 底层发现的问题修复后沿链向上传播，无需手工 cherry-pick
+- [合并文档](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-stacked-pull-requests)：从最低未合并层向上、可合并连续组；不能孤立合并中间层。要求下层审批与检查通过、线性历史、栈基分支保护；merge queue中下层移出会移出其上各层。
+- [CI文档](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/optimizing-ci-for-stacked-pull-requests)：每个PR按栈基触发工作流，提供stack.number/size/position/base.ref/base.sha；可为最低未合并层或顶层选取适用昂贵检查。触发条件、实际checkout、检查对象及覆盖需分别核验；不能将省CI等同放宽必要门禁。
+- 8月教程警告Web rebase重置committer并产生未签名提交；当前合并文档明确Rebase stack生成签名提交，并在diff未变时保留审批（含dismiss stale approvals配置）。这是公开文档时间/操作口径差异；未测实际账户或确定变化日期，不将当前stack专用按钮结论推广至普通rebase或所有签名策略。签名仍要按组织策略验收。
+- [gh-stack README](https://github.com/github/gh-stack)现描述sync、rebase、push、submit。sync包含fetch、协调远端栈、更新trunk、按条件级联rebase、push及PR/stack同步；非交互分歧可成功退出而未推送/更新，故必须回读实际终态。冲突时文档描述恢复原分支并要求交互处理。push默认原子Git分支更新并使用lease保护，允许显式关闭原子性；submit的PR/stack API动作不在Git push原子范围内。不要把命令成功、部分提交或PR存在当全栈完成。未安装或执行CLI。
 
 ## 关键数据点
 
-- 触发场景：AI 生成 1,000+ 行 diff（案例 1,721 行）
-- 栈分层：data → API → wiring → UX 四层，每层单一关注点
-- 工具：`gh-stack` extension（`gh stack add/push/sync`）
+1721行diff、四层购物助手是演示例；Gartner 2028年各SDLC阶段50%增长为转引预测，本轮未重核、非stack效果。没有匹配团队的总审查时间、合并周期、返工、CI或维护成本数据。原教程命令与当前README有差异，以实际版本及官方命令合同为准，不照抄旧命令。
 
 ## 前提与局限性
 
-- **总轮次成本未量化**：每层单独过 CI + 单独审查往返，多层叠加开销高于单 PR；小团队/单人项目管理栈的复杂度可能吞掉收益
-- **依赖线性假设**：纯线性依赖链才适合级联 rebase；交织耦合的变更冲突成本非线性上涨
-- **平台依赖**：依赖 `gh-stack` 扩展与 GitHub 平台，非 GitHub 环境可迁移性存疑；自动 rebase 同样可能产生未签名提交（真正的修复是签名集成，文档未给出）
+线性栈简化依赖表达但不消除交叉耦合、共享状态或冲突。重写提交后检查实际SHA、签名、权限、审批及新基线，受影响测试重新验收。仅检查各层不能证明完整应用与部署正确；运行时仍需实际集成/恢复测试。2026-11-28回读本地Raw L1–192（摘编）、GitHub canonical及当前文档、README关键章节，CLI命令参考页超时；未测试仓库、验证所有命令或改变实际分支。按现有Git/CI选择最小充分流程。
 
 ## 关联概念
 
-- [[Git-Fluent-Agents]] — stack 是 agent 掌握高级版本控制的具象（级联 rebase / sync）
-- [[Agent-PR-Review]] — 栈化是巨型 AI PR 的 reviewability 修复；每层不同 owner = 关注点匹配审查
-- [[Agent-Generated-PRs]] — AI 生成 1,000+ 行 diff 是 stack 的触发场景
-- [[Agent-Unit-of-Work]] — 工作单元粒度在审查维度的实例化
-- [[Agent-Harness]] — "agent 放大但结构选择由人定"的编排层含义
+- [[Git-Fluent-Agents]]、[[Agent-Unit-of-Work]] — 依赖与变更粒度。
+- [[Agent-PR-Review]]、[[Agent-Generated-PRs]] — 风险分层审查。
+- [[Validation-Pipeline]]、[[Secure-Paved-Path]] — 版本绑定及门禁。
+- [[Agent-Harness]]、[[History-Rewriting]] — 执行合同与提交重写。

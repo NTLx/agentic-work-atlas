@@ -5,9 +5,9 @@ aliases:
   - Skills as Products
   - 技能即产品
   - Agent Skills Governance
-definition: "把 agent skill 当长期维护的产品而非一次性文档治理的方法——标准化目录（SKILL.md/OWNERS/EVAL.yaml）+ check-in CI 管线 + 持续评估（on-submit 与每周，2x2 矩阵度量 accuracy×efficiency uplift）+ 责任到人（skill owner 应对 API 变化与质量退化）"
+definition: "将持续复用的Agent Skill作为有适用范围、依赖、维护责任和验收证据的可演进资产；治理强度依风险和规模，非固定目录或技术栈。"
 created: 2026-08-13
-updated: 2026-08-13
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -31,60 +31,38 @@ source_raw:
 # Skills-as-Products（技能即产品）
 
 > [!definition] 定义
-> **Skills-as-Products** 是 Google Agent Skills（2026-08）的核心立场："a skill is a living product, not a one-off document."——把 agent skill 当作需要长期维护、评估、归属的产品来治理，而非写一次就完的指令文档。这是 skill 从开发资产变成产品资产的治理框架。
+> 将需要持续复用的Agent Skill视为有明确适用范围、依赖、维护责任与验收证据的可演进资产。Google Agent Skills的内部治理是实例，不是通用格式或所有小团队必需流程。
 
-## 标准化目录（Anatomy）
+## 规范、组织约定与运行时权限
 
-```
-{skill-name}/
-├── SKILL.md       # Required: 主指令 + frontmatter 元数据
-├── OWNERS         # Required: skill 维护者（内部）
-├── EVAL.yaml      # Required: 评估 prompt 套件 + rubrics（内部）
-├── reference/     # Optional: 技术文档与 schemas
-├── scripts/       # Optional: 可执行辅助脚本
-├── assets/        # Optional: 静态资源
-└── _internal/     # Optional: 测试 mocks（内部）
-```
+| 层次 | 证据 |
+|---|---|
+| [Agent Skills规范](https://agentskills.io/specification) | 最小目录含SKILL.md，YAML的name/description必需；scripts/、references/、assets/为可选约定，允许其他文件；allowed-tools实验性且支持依客户端 |
+| Google内部布局（2026-08） | SKILL.md、OWNERS、EVAL.yaml内部必需，reference/等可选；对外导出剥离内部维护及评测文件 |
+| 实际执行授权 | 工具、资源、身份及动作按运行时和服务端控制；Skill文档、allowed-tools或远程MCP不自动授予权限，也不保证安全 |
 
-架构原则：**优先引用 remote MCP tools**（obtain 内置 auth 和 IAM 治理），必要时才退到 CLI/API；公开发布通过自动化 export 规则剥离内部资产。
+Google作者建议优先remote MCP，属其产品场景选择。根据已有可靠工具、权限、延迟、维护、可移植性与副作用决定原生工具、CLI/API/MCP；不为满足目录或技术偏好增加包装。规范推荐渐进披露，不强制固定长度或每个客户端相同行为。
 
-## 质量治理机制
+## 生命周期与可核验价值
 
-### Check-in CI/CD（每次提交）
-- Linter：frontmatter / 行数 / 目录布局 / 命名规范
-- Link checker（推荐 lychee）：消灭 404 与幻觉链接
-- AI-assisted checklist：校验指令结构模式与 guardrail
-
-### 持续评估（on-submit & weekly）
-- **On-submit**：作者必须提供显式 prompt 套件 + 评分 rubrics，内部先验证
-- **Weekly**：全库定时回归，catch API/model/harness 变化导致的退化
-- **度量维度**：accuracy（响应质量/任务完成率）× efficiency（token 数 + 完成时间）
-- **对照法**：对比 agent 有/无 skill 的表现，跨多 agent 框架重复跑取统计显著 → 2x2 矩阵判定是否带来可测 uplift
-
-### Ownership 责任制
-- Repo maintainers：库健康 / CI / 架构标准
-- Skill owners：长期维护（API 变就更新、eval 发现退化就修）
-- 作者支持：内部 authoring skills + 基于 ADK 的多 agent 自批判循环
+1. 明确真实复用任务、适用条件、成功判据及禁止行为；有现成兼容能力时优先直接复用。
+2. 明确维护责任和版本、依赖、来源/许可；静态格式、链接、依赖与可执行脚本检查互补。链接可访问不证明内容正确，格式校验不证明实际效果。
+3. 对比有/无Skill的匹配任务，控制模型、harness、权限、环境、数据快照及重复次数；评估真实成功、关键错误/越权、token、时延及总成本。激活失败计入提供Skill条件总体表现，条件性激活诊断另报。
+4. 候选改动通过适用回归及审批后发布，核验实际版本生效；监控依赖漂移及正常效用，按风险/变更/实际频次复评，修正、撤回或退役。评估规则与被验Skill隔离，防止靠削弱oracle提升成绩。
 
 ## 关键数据点
 
-- Google Agent Skills 启动即获 15,000+ GitHub stars（生态热度，非质量证据）
-- 2x2 矩阵（accuracy × efficiency）是 skill 价值的判定标尺
-- DevRel Skills 并行项目把内部流程（内容转换/SEO/内部报告）编码为 skill
+- [[20260803-google-agent-skills-build-test-scale]]（2026-08-03）作者自报初期15K+ stars；非质量或使用收益证据。描述提交评估、每周全库回归、准确性/效率二维矩阵和多框架重复评测，但没有样本量、统计检验、置信区间、失败率或成本对照，不证明显著uplift。
+- [[20260819-google-ai-evals-inspect-skill]]已有2026-11-28编译校准：两个solver、两个skill与baseline，2 epochs、逐事实二元评分及量化聚合；小样本教学设计，未证明普遍统计显著。五种诊断非完备互斥分类，质量和成本不能合并替代关键安全判据。本轮完整回读该编译页但未重新核对原文/代码，不新增核销。
+- Google公开[仓库](https://github.com/google/skills)README和目录可查看；内部OWNERS、EVAL及评测流水线并非都公开。原博客示例的skills-ref安装未固定包版本，遍历目录没有匹配项时nullglob使循环不执行，不能仅凭通过证明存在且校验了目标Skill；为本库代码阅读意见，未执行示例CI。
 
 ## 前提与局限性
 
-- **重治理成本**：OWNERS/EVAL.yaml/CI/每周回归/跨框架统计面向库级多团队协作；单项目/小团队 ROI 未论证——这是平台方预算，不是使用者预算
-- **作者偏差**：写 skill 的人同时写"有/无 skill"对照的 eval prompt 与 rubric，作者评自家 skill
-- **依赖漂移规律**：skill 会随 API/model/harness 变化而腐烂，持续 eval 是必须而非可选
-- **MCP 攻击面**："remote MCP 优先"把 auth/IAM 外包给 server 端，但 MCP server 是新攻击面（tool 注入/权限放大），文章未谈安全模型
+2026-11-28回读原Raw L1–203、作者canonical、公开仓库README及当前Agent Skills规范。未逐项验证内部导出、所有Skill/CI或复跑评测。作者兼写eval与Skill可能引入选择偏差，跨框架重复不自动证明显著；适用任务、误报/漏报及独立判据需核验。Google的治理频率和文件布局为局部设计，个人或小团队按风险与真实维护成本选取最低充分形式。与[[Lessons-MD-Self-Improvement]]一致，经验记录、规则变更、实际发布和效果分别验收。本库不增加目录、规则或实际Skill。
 
 ## 关联概念
 
-- [[Skill-Chains]] — 链式组合是 skill 之上的 workflow 形态
-- [[Skill-Internalization]] — 吸收而非安装，是 skill 产品质量的消费侧
-- [[Thin-Harness-Fat-Skills]] — skill 是 fat skills 的治理载体
-- [[Validation-Pipeline]] — skill eval 是验证管线在指令资产域的实例
-- [[Agent-Verification]] — with/without 对照是验证命题的资产域应用
-- [[Progressive-Disclosure]] — description 预扫描 + 按需装载是渐进式披露的工程化
-- [[Model-Context-Protocol-MCP]] — skill 优先引用 remote MCP 与 [[Skills-as-Products|技能质量]] 绑定
+- [[Skill-Chains]]、[[Skill-Internalization]]、[[Thin-Harness-Fat-Skills]] — 技能复用与组合。
+- [[Validation-Pipeline]]、[[Agent-Verification]]、[[Minimal-Pair-Evaluation]] — 对照与验收。
+- [[Progressive-Disclosure]]、[[Model-Context-Protocol-MCP]] — 信息加载与接口。
+- [[Lessons-MD-Self-Improvement]]、[[Shared-Memory-Contamination]] — 晋升及纠错。
