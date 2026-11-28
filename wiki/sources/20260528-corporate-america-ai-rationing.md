@@ -4,12 +4,14 @@ title: "Corporate America Is Starting to Ration AI as Cost Skyrockets"
 source_raw:
   - "[[20260528-corporate-america-ai-rationing]]"
 created: 2026-05-31
-updated: 2026-05-31
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-cost
   - enterprise-ai
   - token-economics
+evidence_level: low
+claim_type: mixed
 ---
 
 # Corporate America Is Starting to Ration AI as Cost Skyrockets
@@ -18,23 +20,22 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1**: 企业 AI 推理成本飙升，大公司被迫从"鼓励全面实验"转向"配给制"管控
-  - 关键证据: Uber 4 个月烧完 2026 财年全部 AI 编码工具预算；Microsoft 撤销开发者对 Anthropic Cloud Code 的访问，迁移到内部 Copilot CLI；某客户单月 AI license 支出 `$500 million`
-- **核心结论2**: Agentic AI 将导致 token 消耗量级爆炸，企业面临前所未有的成本压力
-  - 关键证据: Goldman Sachs 预测 2030 年 token 消耗增长 24 倍至每月 120 quadrillion；行业术语"Token Maxing"描述无差别 token 燃烧
-- **核心结论3**: AI 的投资回报率追踪成为企业最关键的战略挑战，幻觉问题加剧经济损失
-  - 关键证据: 47% 的企业基于 AI 幻觉做关键决策，年经济损失 `$67.4 billion`；AI 顾问 Ali Ansari 直言"AI 目前只真正适用于编码"
+- Bradley Olson，WSJ 2026-05-28 21:00 ET。[Dow Jones转载](https://www.itiger.com/news/2639887610)与[Mint转载](https://www.livemint.com/ai/corporate-america-is-starting-to-ration-ai-as-cost-skyrockets-11780018833950.html)正文回核。本地Raw为摘要式剪藏，不是完整新闻原文；原始档案保持不变。
+- 报道描述部分企业在鼓励实验后加强支出、工具和生产率管理。Uber高管称截至3月年度agentic AI预算已用完；Microsoft限制部分员工Claude Code访问，发言人称为统一工具而非成本原因；Salesforce引入使用到业务结果的跟踪，Meta CTO在4月备忘录反对只为使用而使用。均为媒体转述，并未取得内部财务、备忘录或访问策略原件。
+- Factory CEO转述金融机构每月使用数十万美元token的案例；Google称当时月处理3.2 quadrillion tokens、同比7倍。EntelligenceAI报告汇总2000多企业后称18%的token支出对应最终到达真实用户的代码产物；后者为厂商指标，未披露抽样、定义、成本分配或归因，不能解释为其余82%无价值。
+- 报道亦有投资者及技术高管对企业需求持续增长的观察；部分组织节流不等同全球需求收缩。未核后续实际政策及支出。
 
 ### 2. 质疑
 
-- **关于"AI 只适用于编码"的质疑**: 这个结论来自单一顾问视角，可能忽略了法律、客服、内容生成等其他高价值场景。样本和时间范围不明确
-- **关于"Token Maxing 是问题"的质疑**: 无差别 token 消耗可能是学习曲线的一部分——企业在早期实验阶段天然会广泛使用，后期会收敛到高价值场景。Goldman Sachs 的 24 倍增长预测可能高估了持续无节制使用的程度
-- **关于数据可靠性的质疑**: `$67.4 billion` 幻觉损失数据来自 Deote Data，来源可信度需验证；`$500 million` 单月支出是咨询师转述的匿名案例
+- 旧Raw/编译中单月500 million美元、Microsoft 6月30日迁移、Goldman 24倍/120 quadrillion、725 billion美元资本支出、47%幻觉及67.4 billion美元损失、顾问称AI只适用编码等，在本轮核得转载正文中未找到；不再归属于该来源，不等同证明其他来源不存在。
+- 纠正「Uber四个月耗尽编码工具预算」的口径为报道所称截至3月的年度agentic AI预算；Microsoft标准化不应改写为成本单独驱动。报道不提供整体行业趋势、企业政策效果或可归因ROI。
+- Tokenmaxxing是报道中的使用行为描述，不是经过验证的统一管理定义；真实效率需分别核验成功、价值、全部成本和失败。
 
 ### 3. 对标
 
-- **跨域关联1**: 类似早期云计算的"账单冲击"（Bill Shock），企业从"上云"热情转向 FinOps 成本管控。AI 配给制可能催生"AI FinOps"新职能
-- **跨域关联2**: 类似 Jevons Paradox（杰文斯悖论）——效率提升反而增加总消耗。模型效率提升可能不会降低成本，反而刺激更多使用
+- [[Enterprise-AI-Rationing]]、[[Token-Maxing]]：区分预算、工具治理与活动代理指标。
+- [[Agentic-Workflow-Token-Efficiency]]、[[Token-Supply-Chain]]：成本优化、合法供应、风险与验收同时管理。
+- [[AI-First]]、[[Input-Output-Outcome]]：价值结果不由消耗量直接推出。
 
 ### 关联概念
 
@@ -43,3 +44,4 @@ tags:
 - [[Agentic-Workflow-Token-Efficiency]]
 - [[Token-Supply-Chain]]
 - [[AI-First]]
+- [[Input-Output-Outcome]]

@@ -44,7 +44,7 @@ source_raw:
 - Lite退化率0.20%，按达到输出上限且重复文本的条件识别；商业API未直接测此指标。52倍成本优势是作者按L40S推理时间和2026-03商业价格估算的百万页成本之比，不是完整TCO或当前报价。并非全场最低成本。实验及表格矛盾详见对应Source。
 - [[20260606-the-minimill-of-ai]]：Tunguz 2026-06-05个人系统自报过去7天78%工作由本地处理、单日峰值88%；吞吐约+25%、平均任务时长47→19秒、queue age 73→4秒。官网导语称吞吐三倍，与正文冲突，采用正文并保留歧义。未给任务数、质量、硬件细节或对照；不能推出专业训练或本地部署单独因果。
 - [[20260606-thousand-token-wood]]：Lester Leong hackathon的Qwen2.5-3B模拟，5角色、15轮代表性运行75/75有效JSON；作者指出语义决策仍弱，使用规则、示例、计算短缺清单及解析修复。未与其他模型对照，未证明模型经过专门微调或有实测成本优势。
-- [[20260915-intelligent-artifact-code-review-model-routing]] 仅回读旧编译：厂商50 PR、植入缺陷、模型参与核验；不是小参数或专业微调的直接对照，不引用具体倍率。[[Improving token efficiency in GitHub Agentic Workflows]] 已核编译只支持具体工作流降本观察，不证明专业化训练。
+- [[20260915-intelligent-artifact-code-review-model-routing]]（第81轮核本地Raw与公开二手整理，厂商原报告不可访问）：50 PR植入缺陷加额外发现、参赛模型参与核验、非完整真值；不是小参数或专业微调的直接对照，不引用具体倍率。[[Improving token efficiency in GitHub Agentic Workflows]] 已核编译只支持具体工作流降本观察，不证明专业化训练。
 
 ## 前提与局限性
 

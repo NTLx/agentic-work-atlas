@@ -5,9 +5,9 @@ aliases:
   - Enterprise AI Rationing
   - AI 配给制
   - AI Rationing
-definition: "企业因 AI 推理成本失控，从鼓励全面实验转向限制员工 AI 使用权限和额度的管理实践"
+definition: "企业为控制支出、资源容量、工具重叠或风险而设置AI使用额度、访问限制或资源分配规则；不必然意味着全面紧缩。"
 created: 2026-05-31
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,44 +26,23 @@ source_raw:
 # Enterprise AI Rationing（企业 AI 配给制）
 
 > [!definition] 定义
-> **Enterprise AI Rationing** 是企业因 AI 推理成本飙升，从"鼓励全员实验"转向"限制使用权限和额度"的管理实践。这是 AI 从技术红利变成财务负担的转折点标志。
-
-## 核心机制
-
-AI 配给制不是简单的"禁止使用"，而是一套成本管控体系：
-
-1. **权限收缩**：撤销外部 AI 工具访问（如 Microsoft 禁止使用 Anthropic Cloud Code）
-2. **工具统一**：强制迁移到内部可控工具（如 Microsoft 内部 Copilot CLI）
-3. **预算上限**：为部门/团队设定 AI 使用额度
-4. **ROI 追踪**：要求 AI 使用必须证明投资回报
+> 企业为控制支出、资源容量、工具重叠或风险而设置AI使用额度、访问限制或资源分配规则。与采购标准化、效率优化及全面削减支出有关但不等同。
 
 ## 关键数据点
 
-- Uber 的 COO 公开质疑 AI 编码工具支出的合理性——4 个月烧完全年预算
-- Microsoft 2026 年 5 月撤销开发者对 Anthropic Cloud Code 的访问权，6 月 30 日前完成向内部 Copilot CLI 的迁移
-- 某企业客户单月 AI 支出达 `$500 million`
-- AI 顾问 Ali Ansari："AI 目前只真正适用于编码"——暗示大量非编码场景的 AI 使用缺乏 ROI
-- 四大超大规模云厂商 2026 年合计资本支出 `$725 billion`
-
-## 配给制的组织影响
-
-| 维度 | 变化 |
-|------|------|
-| 工具选择 | 从"自选最佳工具"到"统一内部工具" |
-| 决策权 | 从"工程师自主"到"管理层审批" |
-| 信号传递 | 从"我们拥抱 AI"到"我们理性使用 AI" |
-| 竞争格局 | 外部工具厂商失去企业客户，内部工具崛起 |
+- [[20260528-corporate-america-ai-rationing]]：Bradley Olson，WSJ 2026-05-28 ET，回核[Dow Jones转载](https://www.itiger.com/news/2639887610)及[Mint授权转载](https://www.livemint.com/ai/corporate-america-is-starting-to-ration-ai-as-cost-skyrockets-11780018833950.html)。报道引用Uber高管称截至3月已耗尽年度agentic AI预算（非明确4个月/仅编码工具）；Microsoft限制部分员工Claude Code访问，但发言人明确称为工具标准化而非成本；Salesforce引入结果跟踪，Meta CTO反对为使用而使用。均为特定时间的媒体报道及当事人陈述，未取得内部预算或政策原件。
+- 本地Raw为浓缩摘录，旧500 million单月、June30迁移、Goldman 24倍及120 quadrillion、725B资本支出、47%幻觉和67.4B损失、顾问只适用编码等数字/归属未在核得转载正文中找到；撤回作为该Source的证据，不断言其他来源不存在。Google月token 3.2 quadrillion/同比7倍是当时厂商陈述，非企业成本。
+- [[20260828-uber-software-factory]] 已核编译回读：Uber后来报告采用量增长、成本较峰值降低等不同口径，不能用来推断五月预算政策是否取消或账单因果。
+- [[Agentic-Workflow-Token-Efficiency]]：工作流降本与限额可并行，过程指标不能代替真实结果；[[Token-Maxing]]是可能的行为风险而非企业配给唯一原因。
 
 ## 前提与局限性
 
-- 配给制可能是阶段性的——企业在学习如何衡量 AI ROI 后可能重新开放
-- 严格配给可能导致人才流失——顶级工程师期望使用最好的 AI 工具
-- 内部工具的效能可能不及外部前沿工具，形成"成本降低但效率也降低"的困境
-- WSJ 报道可能过度渲染——单一数据点（Uber、Microsoft）不一定代表普遍趋势
+- 先区分实际预算超支、配额容量、低价值重复、合规、工具标准化与采购问题；查真实费用和任务价值，而不是以token数或员工使用排名作单一考核。
+- 可按团队、项目、工作流及风险设预算/并发/审批，保留必要业务和高价值探索的升级路径。软告警与硬停止分别设计，考虑在途请求、异常循环、业务连续性及例外批准。
+- 衡量成功验收成本、用户实际结果、延迟、返工及机会损失；限制过严可能阻塞有价值工作，统一工具也可能减少维护或降低能力，需按代表性任务实测。不要推断必然人才流失或供应商市场变化。
+- 现有媒体报道只支持部分组织治理动作，不提供全球趋势、干预因果或当前政策。未核企业内部账单、后续政策或采访原录音。
 
 ## 关联概念
 
-- [[Token-Maxing]] — AI 配给制的直接原因：无差别 token 消耗导致成本失控
-- [[Agentic-Workflow-Token-Efficiency]] — 配给制的技术替代方案：优化而非限制
-- [[AI-Ready-Organization]] — 配给制与 AI-Ready 组织的张力：成本管控 vs. 能力建设
-- [[AI-First]] — 配给制暴露了 AI-First 战略的成本侧盲区
+- [[Token-Maxing]]、[[Token-Supply-Chain]]、[[Agentic-Workflow-Token-Efficiency]] — 资源与成本控制。
+- [[AI-Ready-Organization]]、[[AI-First]]、[[Input-Output-Outcome]] — 组织价值及治理。
