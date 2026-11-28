@@ -6,9 +6,9 @@ aliases:
   - On-Call First Responder
   - agent on-call
   - CI/CD on-call agent
-definition: "agent 作为事故 first responder 直接承担 production incident 的检测/分诊/响应——以 Slack-resident 身份常驻 on-call channel、独立查询监控/日志/工单系统、按 markdown skill 执行流程，并与人协同验证与修复"
+definition: "辅助生产事故检测、分诊、调查、处置建议、恢复验收与复盘的Agent；执行权限与生产责任需按实际部署分别控制。"
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-11-28
 tags:
   - agentic-engineering
   - sre
@@ -31,56 +31,35 @@ source_raw:
 # On-Call Agent
 
 > [!definition] 定义
-> **On-Call Agent** 是 agent 担任事故 first responder 的运维形态：常驻 on-call 频道，跨事故保有记忆，能并行查询 Datadog/Grafana/GitHub/K8s/PagerDuty 等 source of truth，按 markdown skill 文件执行分诊/调查/修复，并以 SITREP 形式回写给人。Anthropic CI 团队的 Claude Tag 是当前公开最完整的实例。
+> 辅助生产事故检测、分诊、调查、缓解建议、恢复验收及复盘的Agent；按实际授权参与值守流程，不必常驻Slack或独立拥有生产写权限，不替代责任人。
 
-## 核心能力
+## 执行合同（本库综合）
 
-| 能力 | 描述 | Anthropic 实例 |
-|------|------|----------------|
-| 检测 | 分析 alerts，按 standing rule 决定 page 或 defer | Claude 监控每个 alert channel，按 oncall.md criteria 判断 |
-| 分诊 | 启动 dynamic workflow，并行查多个 source of truth | orchestrator + executor 子 agent 模式 |
-| 调查 | 按 investigation skill 顺序提假设、查数据、合成 SITREP | 617-line shadow divergence skill 编码完整流程 |
-| 修复 | 提 PR 由人 review 合并；或在 feature flag 场景渐进式 ramp | Claude Code 子 agent 操作部署 |
-| 验证 | 复用 MCP tools 验证 fix 生效 | revert 后 3 分钟内 Slack 验证告警恢复 |
-| 复盘 | 写 post-mortem 到 lessons.md | 自动 append root cause/fix/gotcha |
-| 通信 | 多事故聚合给团队"what's wrong with CI?" | ci-weather agent 新闻室风格报告 |
-| 交接 | 每日/每周 summary 让轮班者接力 | "run CI handoff every Monday at 9:00am EST" |
-
-## 关键设计决策
-
-- **deterministic alerting + agentic escalation 双路径**：alert rule 仍由人写（确定性），但 page 还是 defer 由 agent 判断（agentic）。这避免"AI 完全决定谁被叫醒"的失控风险
-- **multi-player 模式**：人和 agent 共享 Slack 频道，可实时 steer 或加假设。不是"agent 独自完成 + 通知人"，而是"agent 和人一起"
-- **skill-driven workflow**：所有 standing instructions 在 markdown 文件中，commit 到 GitHub 仓库，多人协作迭代
-- **lessons.md 跨事故累积**：每个事故自动 append，新事故先读 lessons.md，形成首假设；多次出现的模式 promote 到 investigation skill
-- **服务账号身份**：agent 用自己的 service account 操作工具，独立审计与权限边界（[[Distinct-Principal-Identity]]）
+| 阶段 | 验收与责任 |
+|---|---|
+| 检测与分流 | 确定性监测与适用的Agent语义判断互补，必要强制通知不得被Agent任意抑制；区分未触发、误通知、漏通知及未确认接收 |
+| 调查 | 获授权查真实状态，记录时间、范围、证据及反证；候选根因不冒充确认结论 |
+| 决策/执行 | 建议、PR、审批、实际动作分别记录，绑定资源、权限、版本及预期结果 |
+| 验证 | 回读关键业务状态、监测窗口及回归；错误率恢复不自动证明所有任务恢复 |
+| 复盘与交接 | 记录已证事实、未决事项、候选lesson，保护数据范围，独立审核规则晋升 |
 
 ## 关键数据点
 
-- Anthropic CI 团队 Claude Tag 几个月运行
-- 首份 SITREP 中位 14 分钟、最快 4 分钟定位根因
-- Revert 后 3 分钟验证告警恢复
-- 单条 investigation skill 617 行（shadow divergence bugs）
-- 8x 代码量增长推动 on-call agent 化（与 Anthropic 自身 recursive self-improvement 数据共享）
+[[20260819-anthropic-claude-tag-oncall]]：2026-08内部团队自报首次分析中位14分钟，最快首份报告4分钟指出根因，单次人工回退后3分钟回读恢复。最近有报告的事故均由Claude出首份SITREP，不说明所有事故均检测成功。没有完整样本、误报漏报、实际MTTR、成本或独立对照。自动渐进部署为单独Claude Code Agent，主要修复仍是人review、merge、deploy；开源kit明确不自动缓解。
+
+[公开回放协议](https://raw.githubusercontent.com/anthropics/oncall-kit/main/eval/replay.md)规定5–10未用于挖掘playbook的已解决事故；应覆盖故障类型与高严重性通知，盲化初始输入、只读调查、独立会话判分并由人确认。四类等级：正确、部分正确、错误、有害；最后一类包括错误缓解与误通知/漏通知。安装门槛为正确+部分正确至少70%且无有害；shadow退出为连续至少10次有帮助且全程无有害，最多两周必须评审（可延长、修复或放弃）。这些是参考kit默认门槛，非生产安全概率或普适上线标准。
+
+## 回放及运行评估
+
+协议要求检查证据链接可打开且指向相应事实，及不知背景者能理解；跟踪首次诊断耗时、人工同意率、升级率、值守/误通知、无记录核验即接受建议的比例、逃逸坏变更。实际运行还应记录真实恢复时间、漏报及未知覆盖。回放输入虽盲化，但若真实连接能读取事后日志、PR或复盘，可能泄漏答案；本库综合建议按事故时点约束可访问证据，核验留出集未进入技能和记忆。新会话判分不自动独立，人工确认仍可能有共同盲点。小样本零有害不意味着零风险。系统迁移后应使用迁移后的案例并按风险重新验收，不只按日历晋升。
 
 ## 前提与局限性
 
-- **基础设施依赖**：MCP server 必须覆盖团队的监控/工单/部署工具集；缺失 connector 等于空载
-- **skill 维护成本**：investigation skill 需要由熟悉该类 bug 的工程师持续维护（参考 [[Skills-as-Products]] 的 ownership 责任）
-- **责任仍归人**：multi-player 模式意味着 engineer 仍需在场 override 与判断；agent 不能完全替代 on-call rotation
-- **alert tuning 仍需人工**：新服务上线前几天 Claude 协助分析数据建议阈值，但最终规则由人 review
-- **业务范围有限**：当前公开实例限定 CI/CD 事故；通用 incident response 是否可同形态扩展未验证
-
-## 与 Operational Responsibility 的边界
-
-[[Operational-Responsibility]] 是 Palantir 的生产所有权文化（"first paged = best fix"）；on-call agent 不是替代 OR，而是**承担 OR 流程中被 paging 后的 agentic 部分**——alert 仍要路由到正确的团队或人，但人在收到 page 后由 agent 协助分诊/调查/写 PR。责任主体清晰度不下降，但工作量分布改变。
+2026-11-28回核Anthropic CI文章、kit README及replay全文，未运行模板、验证hooks、检测器或实际事故。可按工具能力记录缺口，MCP与Slack均非必要技术栈；高风险动作需真实资源端授权、事故指挥与恢复，不能仅靠Prompt。8倍代码量为另一厂商报告的历史口径，不证明必须采用Agent值守。与医疗告警闭环仅为结构类比，不能外推到临床判断。未改变Wiki实际任务或通知机制。
 
 ## 关联概念
 
-- [[Claude-Tag]] — Anthropic 的产品实现，是 on-call agent 当前最公开的实例
-- [[Alert-Closed-Loop]] — 医疗 AI 闭环六节点结构在 CI 场景的工程变体
-- [[Operational-Responsibility]] — "first paged = best fix" 在 on-call agent 时代的延伸
-- [[Agent-Harness]] — on-call agent 是 harness 在 SRE 域的应用形态
-- [[Lessons-MD-Self-Improvement]] — on-call agent 的跨事故自改进机制
-- [[Skills-as-Products]] — investigation skill 是 skill 治理的产品化实例
-- [[Forward-Deployed-Engineer]] — on-call engineer 是 FDE 在生产维护阶段的角色延伸
-- [[Agent-Verification]] — on-call agent 的 SITREP + PR review 是 verification 在 CI 域的体现
+- [[Claude-Tag]]、[[Agent-Harness]] — 实现与执行合同。
+- [[Operational-Responsibility]]、[[Alert-Closed-Loop]] — 责任与状态反馈。
+- [[Lessons-MD-Self-Improvement]]、[[Skills-as-Products]] — 候选知识及审批。
+- [[Agent-Verification]]、[[Validation-Pipeline]] — 真实结果与回归。

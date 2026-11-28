@@ -4,7 +4,7 @@ title: "Agent pull requests are everywhere. Here's how to review them."
 source_raw:
   - "[[Agent pull requests are everywhere. Here's how to review them.]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - AI-Agent
@@ -18,10 +18,10 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1**: Agent PR 的核心风险不是代码看起来糟，而是代码看起来太容易被批准。
-  - 关键证据: GitHub 文章引用 2026 年 1 月研究 "More Code, Less Reuse"，指出 agent-generated code 每次变更引入更多冗余和技术债务，而 reviewer 对这类代码的批准感受反而更好。
+- **核心结论1**: 作者警示表面合理的Agent PR仍可能包含冗余、语义错误及维护风险。
+  - 关键证据: GitHub 文章引用 2026 年 1 月研究 "More Code, Less Reuse"，报告特定数据集的语义相似度代理较高及review评论情感差异；没有测量实际批准感受、合并率或长期维护成本。
   - 这说明审查问题从"能否看出明显错误"转向"能否识别安静的债务"。测试通过、风格整洁和 diff 清晰不再足以证明 PR 值得合并。
-- **核心结论2**: Agent PR 正在冲击传统 review 带宽，人类审查必须从逐行扫描转为风险分层和关键路径追踪。
+- **核心结论2**: Agent PR 正在冲击传统 review 带宽，作者建议按风险分层及追踪关键路径，必要时仍需详细阅读diff。
   - 关键证据: GitHub Copilot code review 已处理超过 6000 万次 review，且一年内增长 10 倍；超过五分之一的 GitHub code review 涉及 agent。一个开发者午饭前就能启动多个 agent session，但代码所有者的审查时间不会同比增长。
   - 因此 reviewer 的任务应聚焦于机器难以替代的系统上下文、事故历史、边界条件、权限语义和运营约束。
 - **核心结论3**: 审查 Agent PR 有五个高价值红旗：削弱 CI、重复造轮子、幻觉式正确、agentic ghosting、不可信输入进入 LLM workflow。
@@ -41,8 +41,14 @@ tags:
 
 - **与 [[Agent-PR-Review]] 对标**: 这篇 source 可作为 Agent PR review 的操作清单，特别是 CI hard stop、new utility search、critical path tracing 和 untrusted input workflow review。
 - **与 [[Verifiability]] 对标**: 对非平凡逻辑变更要求"新增一个在变更前会失败的测试"，是把 agent 声称的修复转成可验证证据。
-- **与 [[Technical-Debt-Avoidance]] 对标**: Agent 重复造轮子会污染未来 prior art，后续 agent 又会复制这些坏模式。早期 review 必须阻止重复逻辑进入代码库。
+- **与 [[Technical-Debt-Avoidance]] 对标**: Agent 重复造轮子会污染未来 prior art，后续 agent 又会复制这些坏模式。按语义等价性、依赖、兼容及净维护成本决定是否复用，避免无关合并或重构。
 - **与安全工程对标**: LLM workflow 中的 prompt injection、write-scoped token、secrets 泄露和模型输出执行，本质是 CI/CD 安全边界被 agent 扩大后的新审查面。
+
+## 回核（2026-11-28）
+
+本地Raw L1–136及[GitHub官方文章](https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/)（2026-05-08），60M+ reviews/不到一年10倍/超过1/5 review涉及Agent为历史厂商口径，不等于Agent PR作者比例。10分钟及超过5个无关文件为作者启发式。CI门禁削弱需明确授权及替代验证；新增功能不一定有可失败旧bug复现，按需求验收。不可信输入需隔离权限、受限执行及必要独立审批，清理文本或引号本身不能消除注入。避免原文安全反例演化为绕过指引。
+
+回核[More Code, Less Reuse v1](https://arxiv.org/html/2601.21276v1)（2026-01-29）§2–3、6：AIDev中500+ stars Python项目3858 PR为静态/情感分析，crewAI 617 PR子集为冗余分析。以CodeSage-Large embedding新旧函数最大余弦相似度为PR级MRS，PyRef排除已识别移动/重命名；AMR Agent 0.2867 vs Human 0.1532、约1.87倍、Mann-Whitney p<0.001。传统静态指标差异较小；相似度并非经逐条语义验证的克隆数，最大值可能受新增函数数、候选池大小和识别误差影响。Emotion English DistilRoBERTa-base排除bot及超过512 token评论、PR级平均情感；Agent PR更多中性/喜悦/悲伤，非直接测批准率或盲测偏好。限Python及单repo冗余研究，观察性非因果，未复跑或重算。详见[[Agent-PR-Review]]。
 
 ### 关联概念
 

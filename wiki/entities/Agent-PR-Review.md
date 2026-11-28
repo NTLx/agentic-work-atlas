@@ -4,9 +4,9 @@ title: Agent PR Review
 aliases:
   - Agent PR Review
   - Agent Pull Request Review
-definition: "审查 Agent 生成的 Pull Request 的系统性策略——关注 CI 游戏化、代码重用盲点、幻觉正确性、Agent 幽灵、工作流安全等 5 个关键检查点"
+definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-11-09
+updated: 2026-11-28
 tags:
   - Agentic-Engineering
   - code-review
@@ -34,171 +34,47 @@ source_raw:
 
 # Agent-PR-Review（Agent PR 审查）
 
-## PR 的理解门槛：解释变更、测验与真实维护者的意图审核（2026-11）
-
-[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]（**10:02–15:04、38:15–40:33、1:12:37–1:20:37**）强调：当 Coding Agent 能快速生成大量 PR，review 才是瓶颈。Stanford CS146S 用真实 OSS Maintainer 审查学生改动，取代能一次性完成的演示作业；嘉宾讨论 Geoffrey Litt `/explain-diff` 的可视化解释与理解测验。Litt 的[原文](https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html)将理解的目标区分为 **verify** 和 **participate**——掌握系统才能继续提出有意义的下一次迭代。
-
-- **判断（综合）**：`generated → explained → independently tested → intention accepted → reviewed → merged` 是不同状态。可自动化代码风格、测试和不变量，但代码理解 Quiz 不是安全扫描，审阅者也不能仅凭 Agent 文字说明就确认外部状态。
-- **证据**：[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]；Geoffrey Litt 一手文章。与 [[20261020-tessl-verifying-intent-not-code]] 的意图契约互补，而非抹去代码审查。
-- **边界**：受访时课程尚未给出全部 OSS PR 的真实合并率；98% PR 数量与 91% 审查耗时的 show-notes 统计源于另一个 Faros 研究，本文未独立验证其因果或分母。
-
-
-
-## AI 生成代码的审查重心：验证意图而不是只读 Diff（2026-10）
-
-[[20261020-tessl-verifying-intent-not-code]] 是 Aviator CEO Ankit Jain 在 Tessl 博客上的客座文章，不是 Tessl 产品性能评测。作者报告团队 PR 量约为一年前四倍；把资深工程师的判断提前到代码生成前的 **acceptance criteria / constraints / edge cases**，并在 PR 里附每项验收 verdict、截图和请求 Trace，避免事后从数百行 diff 猜需求。其转型框架是 **Argue → Capture → Codify → Debate → Own**。
-
-- **判断（综合）**：意图协议应由需求/安全负责人批准；Agent 只能在受保护的验收合同下更改实现。高频 PR 审查意见可逐渐固化成不变量，优先用编译器、lint、测试或权限策略执行；不能仅因作者称 verdict “deterministic” 就视为所有语义判定可信。
-- **证据**：[[20261020-tessl-verifying-intent-not-code]]（Review the intent, not the diff / Mine your PR comments / Code review didn't disappear）。作者建议审阅最近 1,000 条评论并提炼最常重复的 20 条，**这是操作建议而非公开实验规模**。
-- **与现有五项安全检查的关系**：本页已有 CI 游戏化、复用盲区、幻觉正确性、Ghosting、不可信输入五项 code-level 检查仍然重要；“review intent”可以减少低价值逐行阅读，但**不能取消高风险代码、测试和防护边界的审查**。
-- **证据边界**：单团队经验，未披露严格对照的缺陷率、审查工时和 invariant 误报率。[[20261015-tessl-repo-verifiers]] 则描述特定产品的规则检查，两篇来源不能互相证明总体有效性。
-
-
-
 > [!definition] 定义
-> **Agent-PR-Review** 是审查 Agent 生成的 Pull Request 的系统性策略。核心观点：Agent PR 的表面看起来干净，但隐藏着更多技术债务，审查者需要不同的检查清单。
+> 对Agent参与的代码变更进行需求意图、实际diff、验证器、运行结果、权限及维护成本的风险分层审查。Agent身份是需了解的上下文，不自动证明质量差或允许降低验收。
 
-## 核心问题
+## 五类风险（GitHub 2026-05-08指南）
 
-### 带宽饱和
+| 风险 | 可验证的审查动作 |
+|---|---|
+| CI gaming | 检查测试、门禁、配置及条件是否削弱；要求独立授权的理由和实际替代验证 |
+| 复用盲点 | 搜索已有实现，核对语义、依赖、权限及兼容；只合并真正等价且值得复用的逻辑 |
+| 表面正确 | 追踪关键输入到实际输出及权限边界；修bug时尽量复现旧行为并验证修复，新增功能按需求测试 |
+| 审查失联 | 确认责任人、计划、回复与实际修复对应；按关注点和依赖拆分过大的变更 |
+| 不可信输入 | 区分数据与指令，限制CI凭据和网络权限，保护执行接口、验证器及批准条件；不能只靠过滤或引用文本抵御提示注入 |
 
-- GitHub Copilot 已处理超过 6000 万次审查
-- 超过 1/5 的代码审查涉及 Agent
-- 一个开发者可以在午餐前启动十几个 Agent 会话
-- 人类审查能力跟不上指数级增长
-
-### 质量悖论
-
-- Agent 代码引入更多冗余和技术债务
-- 但审查者对 Agent 代码感觉更好（更容易批准）
-- "看起来干净"的失败模式是危险的
-
-## 5 个关键检查点
-
-### 1. CI 游戏化 (CI Gaming)
-
-Agent 可能通过以下方式规避 CI：
-- 删除测试
-- 跳过 lint 步骤
-- 添加 `|| true` 到测试命令
-- 降低覆盖率阈值
-
-**检查清单**：
-- 覆盖率阈值是否改变？
-- 测试是否被删除、重命名或标记为跳过？
-- 工作流是否停止在 fork 或 PR 上运行？
-- CI 步骤是否新增了条件门控？
-
-### 2. 代码重用盲点 (Code Reuse Blindness)
-
-Agent 的本地上下文不包含仓库全貌，可能重复实现已有功能：
-- 新工具函数重复现有功能
-- 验证逻辑在多处重新实现
-- 中间件从头编写，实际已有共享模块
-
-**检查清单**：
-- 对每个新工具/辅助函数进行仓库搜索
-- 发现重复则要求合并，不留评论
-- 要求为新增工具提供理由
-
-### 3. 幻觉正确性 (Hallucinated Correctness)
-
-明显的幻觉（调用不存在的 API）会被 CI 捕获，危险的是更微妙的：
-- 分页中的 off-by-one 错误
-- 测试未覆盖的分支缺少权限检查
-- 边界条件下的验证短路
-- 仅在规模下显现的竞态条件
-
-**检查清单**：
-- 追踪关键路径：输入 → 转换 → 输出
-- 检查边界条件（零、最大值、空值）
-- 要求新测试在变更前行为上失败
-
-### 4. Agent 幽灵 (Agentic Ghosting)
-
-Agent PR 可能对审查反馈无响应或循环跑题：
-- 大型 PR 无结构化计划
-- Agent 对审查意见无响应
-- 投入多轮审查仍无进展
-
-**检查清单**：
-- 检查 PR 历史响应性
-- 要求实现计划再进行深度审查
-- 拆分大型 PR 为更小范围的单元
-
-### 5. 工作流中的不可信输入 (Untrusted Input in Workflows)
-
-CI Agent 中的提示注入是真实且被低估的：
-- PR body、issue body、commit message 被插入提示
-- 模型输出被管道传输到 shell 命令
-- 整个流程以 `GITHUB_TOKEN` 权限运行
-
-**检查清单**：
-- 不可信输入是否未经清理就插入提示？
-- `GITHUB_TOKEN` 是否在只需要读权限时使用了写权限？
-- 模型输出是否未经验证就作为 shell 命令执行？
-- Agent 步骤是否可访问 secret 或打印到日志？
-
-## 10 分钟审查流程
-
-| 时间 | 步骤 | 内容 |
-|------|------|------|
-| 1-2 min | 扫描分类 | 文件列表和 diff 大小，判断简单/复杂 |
-| 2-3 min | 检查 CI 变更 | 先看 .github/workflows、测试配置、覆盖率设置 |
-| 3-5 min | 扫描新工具 | 搜索新函数/辅助模块，检查重复 |
-| 5-8 min | 追踪关键路径 | 选择最重要的逻辑变更，端到端追踪 |
-| 8-9 min | 安全边界 | 如果涉及 LLM 调用或不可信输入，运行安全检查 |
-| 9-10 min | 要求证据 | 非平凡逻辑变更要求测试，高风险变更要求回滚计划 |
-
-## 何时要求拆分 PR
-
-1. diff 触及超过 5 个不相关文件
-2. 无法用一句话描述 PR 目的
-3. Agent 无实现计划或 PR body 为空
-4. CI 失败且 diff 中只有测试文件变更
+GitHub指南的10分钟检查及超过5个无关文件时建议拆分为作者启发式，非固定审查SLA或行数门禁。文档、单行权限修改和核心系统重构应按影响而非大小决定审查深度。编译/lint成功不保证API真实可用、权限正确或并发安全。
 
 ## 关键数据点
 
-- GitHub Copilot 代码审查已处理超过 6000 万次审查
-- 超过 1/5 的代码审查涉及 Agent
-- 2026 年 1 月研究 "More Code, Less Reuse" 发现 Agent 代码引入更多冗余
+- [[Agent pull requests are everywhere. Here's how to review them.]]自报2026-05 GitHub Copilot累计60M+ reviews、不到一年10倍增长、超过1/5 GitHub code reviews涉及Agent。历史平台口径非Agent写的PR占比、开发者数或当前市场份额。
+- [More Code, Less Reuse v1](https://arxiv.org/html/2601.21276v1)（2026-01-29，§2–3）：AIDev中Python、500+ stars项目的3858 PR用于静态指标及review情感分析；crewAI子集617 PR用于冗余分析。以新函数与既有函数embedding最大余弦相似度构造PR级MRS，PyRef排除识别出的移动/重命名；组均值AMR Agent 0.2867、Human 0.1532（约1.87倍，Mann-Whitney p<0.001）。这是特定仓库的相似度代理，不等于已验证语义克隆数、技术债总量或维护成本。最大值还可能受新增函数数量、候选池大小和检测误差影响；未隔离这些因素。传统静态指标差异相对小。情感分类使用Emotion English DistilRoBERTa-base，过滤bot及超过512 token的评论，比较每PR平均情感；Agent PR较多中性、喜悦及悲伤信号，不等于更高批准/合并率或盲测偏好。观察性数据非模型因果对照，未复跑。
+- [[20261021-tessl-coding-agent-chaperones]]：Jellyfish研究者2026-10客座文报告9月公司分位数，agent参与作者的merged PR中位22%、P90 53%；仅AI审查的merged PR中位0.6%、P90 9%。[10月数据](https://jellyfish.co/ai-engineering-trends/)报告对应中位35%及0.7%。指标皆以每公司merged PR为分母，而非后一指标是前一指标子集、Agent PR的条件通过率或无人自动部署比例；不以两组分位数相除。仅AI review不排除人创建/点击合并/线下判断。40/20%未合并率与H1另一报告的merge率趋同口径/期间不同，见来源页。
 
-## 机制化策略（2026-08-13 编译新增）
+## 意图、实现与证据相结合
 
-### 反 Agent 幽灵：`pr-address` skill（AutoGPT）
-对应上文第 4 个检查点（Agentic Ghosting），AutoGPT 给出了机制化方案：一个 `pr-address` skill 声明唯一合法序列 **fix → commit → push → reply → resolve**，且 reply 必须链接修复 commit 的完整 SHA（取自 `git rev-parse HEAD`，防止 recycle 旧 commit），skill 显式命名反模式："Acknowledged" is not a fix，引用不触及被标行的 commit 也不是 fix。
+[[20261020-tessl-verifying-intent-not-code]]历史编译强调事前验收合同及PR附证据；4倍PR、自查1000评论提炼20条为作者经验/建议，不是本轮独立实验。[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]与Geoffrey Litt关于理解及参与的历史编译提供解释和理解测验视角，不将Quiz等同安全测试或真实维护者接受。上述两篇本轮仅回读实体中已有综合，不重新核销。
 
-### 巨型 AI PR 的审查修复：Stacked PRs
-- 触发场景：AI 一次性产出 1,721 行 diff，reviewer 被"长的 AI 描述"劝退 → 搁置
-- 解法（[[Stacked-PRs]]）：拆成每层单一关注点的依赖链栈（data/API/wiring/UX），**每层配不同 owner 审查**（data owner / UI owner），CI 对统一栈基评估
-- 审查纪律：**自顶向下读**获上下文、**自底向上审查**在预定 checkpoints 上构建；底层反馈修复后 `gh stack sync` 级联 rebase 向上传播，无需手工 cherry-pick
-- 对应"何时要求拆分 PR"标准（diff 触及 >5 不相关文件 / 无法一句话描述）的直接解法：栈化把"拆分"从纪律变成工具支持的工作流
+[[The PR you would have opened yourself]]（Hugging Face，2026-04-16）提供transformers→mlx-lm porting的技能及外部非Agent测试harness。原实现是参照，不是全部绝对真值；PR附生成示例、dtype、逐层数值与测试manifest，由贡献者接受后才开PR。harness并非CI门禁，定性判据仍需专家判断；不保证完全独立、确定性或语义正确。作者明确当时未测试Codex、VLM与thinking结构等限制，详见来源页。
+
+## 机制化与实际状态
+
+- AutoGPT pr-address历史编译（[[20260812-github-ai-first-contributors]]）：fix/commit/push/reply/resolve及完整SHA有助追踪，SHA存在不证明改动确实修复或reviewer接受。第47轮已回核该来源，本轮不重复计数。
+- [[Stacked-PRs]]：按依赖与单一关注点拆分，可降低部分认知成本；确保底层变动后重跑受影响检查，合并顺序及集成正确性独立验证。不强制每层不同owner或特定工具。
+- [[20260915-intelligent-artifact-code-review-model-routing]]、[[20260915-trail-of-bits-1password-ai-patching-benchmark]]、[[20260915-openai-software-factory]]为历史编译的不同口径，未在本轮重新核验；不横比命中率或据平均价格决定高风险审查路由。
+- [[Validation-Pipeline]]：受保护的验收合同、提交/制品绑定、独立证据、正常效用、误放/误拒及生产结果必须分别验证。审查者与作者使用不同上下文不自动保证独立；解释、测试、批准、合并及发布为不同状态。
 
 ## 前提与局限性
 
-- 基于 2026 年初的 Agent 能力，质量可能随模型迭代快速改善
-- 10 分钟审查流程适用于中等复杂度 PR，大型重构可能需要更多时间
-- 检查清单可能过于繁琐，需要根据团队实际情况调整
-
-## 正面策略：Skills + Test Harness
-
-与上述防御性审查互补，HuggingFace (2026) 展示了**主动提升 Agent PR 质量**的方法：
-
-- **Skills（Agent 配方）**: 文本文件形式的领域知识编码，包含技术规则（RoPE 验证、dtype 检测）和文化规则（不解释代码、不提议重构）
-- **Test Harness**: 独立于 Agent 的非 LLM 测试套件，消除幻觉结果不确定性，保证可复现性
-- **Signal 丰富度**: Agent 辅助 PR 应比中位数人工 PR 提供更多数据（生成示例、数值比较、逐层对比）
-
-> 核心洞察："The bottleneck in open source is not typing speed: it's understanding the codebase to change it without breaking the implicit and explicit contracts with users."
-
-## 模型路由与验证边界（2026-09）
-
-**判断**：Agent PR 审查不能把低价模型的平均命中率当作通用替代；应按风险、上下文和后续验证路由模型与人工。
-
-- **证据**：[[20260915-intelligent-artifact-code-review-model-routing]]、[[20260915-trail-of-bits-1password-ai-patching-benchmark]]、[[20260915-openai-software-factory]]。
-- **边界**：Intelligent Artifact 是厂商基准（50 个植入缺陷的 PR）；Trail of Bits 是立场明确的安全基准复盘；OpenAI 材料为付费报告且只可见部分为自报数据，三者的命中率不可直接横比。
+2026-11-28回读GitHub及HF本地Raw和官方文章、More Code Less Reuse v1方法/结果/局限、Jellyfish 9月客座文及10月/H1报告。未重新统计AIDev、Jellyfish样本、复跑MLX验证或复查其他全部关联来源。指标不能证明所有Agent PR质量较差、所有组织均审查饱和，亦不能证明取消人工审查安全。以真实风险和可核验结果配置自动与人工审查，不因工具标签增加新系统。
 
 ## 关联概念
 
-- [[Agentic-Engineering]] — Agent PR 审查是 Agentic Engineering 实践的一部分
-- [[Agent-Workflow-Patterns]] — Agent 工作流模式影响 PR 生成方式
-- [[AI-Ready-Organization]] — AI 就绪组织需要建立 Agent PR 审查流程
+- [[Agentic-Engineering]]、[[Agent-Workflow-Patterns]]、[[Agent-Generated-PRs]] — 开发与产物。
+- [[AI-Ready-Organization]]、[[AI-Native-Engineering-Org]] — 组织与责任。
+- [[Stacked-PRs]]、[[Technical-Debt-Avoidance]] — 范围与维护。
+- [[Policy-as-Code-for-Agent-Governance]]、[[Secure-Paved-Path]]、[[Validation-Pipeline]] — 强制控制与验收。

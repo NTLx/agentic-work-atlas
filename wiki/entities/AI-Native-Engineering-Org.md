@@ -112,16 +112,16 @@ Anish Acharya 对“公司是一系列 Loop”的描述，为 AI 原生工程组
 
 ## 生成吞吐已经开始撞上验证吞吐（Jellyfish / Tessl，2026-10）
 
-[[20261021-tessl-coding-agent-chaperones]] 给“review 成为新瓶颈”补了一组生产环境数据锚点。据历史Tessl编译转引，Jellyfish称其可见约30万工程师、1,300 家公司和 1 亿+ PR：中位公司约 22% 的 merged PR 已由 autonomous agent 参与作者工作，90 分位达到 53%；但真正由 Agent review 并在无人工 review 情况下 merge 的 PR，中位数只有约 0.6%，前 10% 公司约 9%。
+[[20261021-tessl-coding-agent-chaperones]] 为Jellyfish研究负责人2026-10-21客座文，报告9月平台观测公司分位数。Agent参与作者的merged PR中位22%、P90 53%；仅AI审查的merged PR中位0.6%、P90约9%。30万工程师、1300家公司、1亿PR是平台可见范围，不是每项统计的实际样本。第58轮回核[10月月报](https://jellyfish.co/ai-engineering-trends/)及定义，中位分别35%和0.7%，按Agent作者/committer身份及仅AI审查活动识别。两比例均以每公司merged PR为分母，非子集关系，不可相除推算Agent PR免审率；仅AI审查不等于自动合并或部署。
 
 同一来源还报告，2026 年 PR 数约增长 2×，而 features shipped 等产品输出只增长约 40–50%；agent-authored PR abandon rate 约 40%，人类 PR 约 20%，成功 merge 的 agent PR 所需 human reviews 在一年内增加到两倍以上。
 
 **判断**：AI 原生工程组织的扩容问题已经从“有没有 coding agent”变成 **production throughput 是否能同步扩展 verification throughput**。如果每增加一份 Agent 产出都线性增加高级工程师 review，组织只是把 bottleneck 从键盘迁到了人类注意力。
 
 - **证据**：[[20261021-tessl-coding-agent-chaperones]]。
-- **边界**：Jellyfish 数据来自其客户/观测样本，指标归因方法未完整公开；PR 数、abandon rate 与 product output 之间是观察性关系，不应直接解释为 Agent 造成了产品效率损失。
+- **边界**：Jellyfish 数据来自其客户/观测样本，指标归因方法未完整公开；PR数、abandon rate与product output之间是观察性关系，不应直接解释为Agent造成产品效率损失。H1另一报告的Claude Code agentic workflow分类下后段merge率差距收敛，群体、期间与定义不完全一致；见第58轮修订来源页。
 
-本库候选原则：提升自治前先证明适用范围的验证与安全控制有效，而非先删除必要human gate：risk routing、sandbox/staging、自动化测试和 staged deployment。这个证据与 [[Software-Development-Autonomy-Levels]] 的 Level I → Level II 边界直接对齐：代码自治扩散得快，流水线自治仍被 trust 与 oracle coverage 卡住。
+本库候选原则：提升自治前先证明适用范围的验证与安全控制有效，而非先删除必要human gate：risk routing、sandbox/staging、自动化测试和 staged deployment。可与[[Software-Development-Autonomy-Levels]]的生成、审查与交付自治概念对照，但以上两个观测指标不能直接映射级别或证明trust/oracle为唯一瓶颈。
 
 ## MetaHarness：AI-native SDLC 的 durable context layer（Tenex，2026-10）
 
@@ -162,7 +162,7 @@ Tenex 还说明 outcome-based compensation 本身需要重新设计：模型越�
 - **可编码验证**：tests、type/static checks、security scans、deployment checks，应尽量机器化并前移；
 - **不可完全编码判断**：architecture、security boundary、product semantics、cross-team contracts，仍需要独立人类判断。
 
-Modal 的案例与 Jellyfish 数据并不矛盾：Jellyfish 说明当前 industry 仍高度依赖 human review；Modal 则展示一种试图通过更强 CI/CD 和 owner accountability 降低低风险 review burden 的组织策略。
+Modal 的案例与 Jellyfish 数据并不矛盾：Jellyfish观测样本显示仅AI审查比例较低；Modal 则展示一种试图通过更强 CI/CD 和 owner accountability 降低低风险 review burden 的组织策略。
 
 - **证据**：[[20261022-latentspace-modal-d]]，Transcript 61:30–66:00；manager/IC、人人写代码、code review 与 CI/CD 的访谈段落。
 - **边界**：这是 Modal CEO 的组织观点，来源没有提供 defect rate、change-failure-rate 或事故对照；Modal 是基础设施公司，高技术密度与自动化能力可能显著高于普通组织。不能把该实践外推为取消 review 的一般建议。
