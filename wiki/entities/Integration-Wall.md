@@ -5,10 +5,10 @@ aliases:
   - Integration Wall
   - 集成之墙
   - AI 集成之墙
-definition: "AI 项目从 demo 到生产落地时遇到的遗留系统、权限、SSO、数据驻留、合规、流程改造和组织采纳约束"
+definition: "AI从演示进入真实业务时面临的技术、数据、权限、流程、合规、运行及组织约束；解决方式依实际任务选择。"
 created: 2026-05-22
-updated: 2026-11-03
-evidence_level: high
+updated: 2026-11-28
+evidence_level: medium
 claim_type: mixed
 tags:
   - AI-deployment
@@ -35,59 +35,35 @@ source_raw:
 # Integration Wall（集成之墙）
 
 > [!definition] 定义
-> **Integration Wall（集成之墙）** 是 AI 项目从演示进入生产时遇到的真实企业约束：遗留系统、权限模型、SSO、数据驻留、合规、业务流程、人际协作和组织采纳。FDE 的大量价值就在于穿越这堵墙。
+> AI从演示进入真实业务时面临的技术、数据、身份权限、流程、合规、运行及组织约束的综合描述。FDE是候选解决方式，不是约束存在的唯一原因或必需角色。
 
 ## 关键数据点
 
-- yan5xu 文章指出，许多 AI 项目失败不是因为模型不够强，而是因为无法接入客户的遗留系统、认证、数据驻留和工作流。
-- 文章将沙盒 demo 与企业现实区分开：让 demo 跑起来只是一小部分工作，大量工作发生在生产环境约束中。
-- 宝玉文章也强调，FDE 的核心不是写模型，而是把模型真正接进企业业务：调接口、现场 debug、处理客户环境中的复杂要求。
-- OpenAI、Anthropic 和 Google 对 FDE 的投入，反映了 AI 行业从“模型竞赛”转向“落地竞赛”的结构性变化。
-- Caffein Chen 文章把集成之墙扩展到治理层：FDE 进入客户现场后，数据、提示、评测集、员工经验和业务规则都会重新划定边界，传统 DLP 和审计流程未必能覆盖。
-- Google Research 的水文框架说明，开源也不会自动越过集成之墙。真正让模型进入运营的是 CHMI 开发 Delft-FEWS 适配器，使模型能在水文机构的标准工作流中运行。
-- NEJM AI（2026）临床案例给出集成之墙的时间尺度：RWJBarnabas 先在一家学术医疗中心把 Epic Deterioration Index 集成进 EHR，打磨告警送达、自动通知和培训数年，评估后才快速铺向其余 10 家医院——穿墙是持续工程，不是一次性切换；墙后真正运转的是 [[Alert-Closed-Loop]] 而非模型本身。
+- [[当我们谈论 FDE 时，我们在谈论什么？]]称demo/现场工作20/80、主要失败原因在集成、2028年70% FDE项目被迫放弃；这些是作者估计或转引预测，未取得样本及预测方法，不作为实际比例。
+- [OpenAI 2026-05-11 DeployCo公告](https://openai.com/index/openai-launches-the-deployment-company/)明确多数持股及控制、初始投资超过40亿美元、已同意收购Tomoro（预计约150名工程师与部署专家）；非5月4日同日成立或全资子公司。公告的工作流重构与交付目标不是实际收益或对全行业趋势的因果验证。[Anthropic 2026-05-04公告](https://www.anthropic.com/news/enterprise-ai-services-company)为另一服务公司面向中型企业的合作计划，既有集成商网络仍继续投入；无普遍自助模式失效的证明。
+- [[The Return of the Deployment Company]]的四类风险（知识流向、数据边界、议价及退出能力）及分层sourcing是买方风险分析，不是合同统计或当前监管结论。
+- Google水文适配及NEJM AI告警部署在既有[[Open and closed models are on different exponentials]]、[[20260729-nejm-ai-triggered-rapid-response-mortality]]编译中描述实际工作流集成与长期改进；本轮未重核原始研究、临床时间线及指标，不将其作为新增效果证据。
+- [[20261102-latent-space-legora-legal-agents]]历史编译引用28:42–32:24，叙述律所已有Microsoft供应商审批和减少DPA供应商的设计选择；本轮读完整编译、原Raw已index，未重新取得转录，不核销该来源，不据此确认现行供应商、DPA条款或所有律所偏好。
 
-## 受监管行业的 Vendor Graph：每个新 API 都是一条新的数据处理路径（2026-11）
+## 实际部署的最小充分合同（本库综合）
 
-[[20261102-latent-space-legora-legal-agents]] 把 Integration Wall 的“合规”进一步落到供应商拓扑。Legora CTO Jacob Lauritzen 回顾，早期律所已经完成 Microsoft 365 的安全与供应商审查，因此 Azure 是容易被接受的既有 trust boundary；当时新增 AWS/Google 等云边界会遇到更大阻力。这个具体偏好后来发生变化，但机制没有消失：企业采购不是在真空中选择技术，而是在既有 approved-vendor graph 上增加或减少数据处理路径（28:42–29:36）。
+| 维度 | 需查实际状态 |
+|---|---|
+| 接口与语义 | 版本、身份映射、数据grain、时间、格式及异常；任务真实可执行 |
+| 权限与数据流 | 资源端认证授权、最小权限、实际处理方及位置、留存/删除、子处理方、审计与撤销 |
+| 工作流 | 业务owner、输入输出、交接、例外、人工或自动验收与失败恢复 |
+| 运维 | SLO、成本与预算、监控/告警、版本升级、恢复和可移植性 |
+| 采用及价值 | 真实结果、质量、失败/返工、人力及维护成本；与实际基线比较 |
 
-DPA 约束更直接。访谈称 Legora 刻意让 data processing agreement 中的 vendors 保持很少；某个专用模型或语音 API 即使单项能力更强，也会新增数据处理方、合同和治理面。相反，已批准的大型平台如果能覆盖多个任务，即使不是每项都绝对 SOTA，也可能在整体系统上更优（31:15–32:24）。
-
-可以把企业 Agent 的集成成本扩展为：
-
-```text
-Integration Cost
-= system/API integration
-+ identity & permission mapping
-+ data residency / retention
-+ vendor review & DPA
-+ audit / revocation path
-+ operational fragmentation
-```
-
-**判断**：受监管 Agent 的架构优化目标不是简单的 `best model per task`，而是**在能力增益与 vendor graph 扩张之间做多目标优化**。每引入一个新的模型、MCP server、语音服务或数据处理器，都应视为新增 trust edge；它带来的能力收益要覆盖额外的 DPA、安全审查、数据流向、撤销和故障责任成本。
-
-这也解释了为什么“mostly good enough but already governed”的平台能力有时会战胜 best-of-breed point solution。它不是模型能力判断，而是 Integration Wall 在组织/合规层对技术 Pareto frontier 的重新排序。
-
-- **证据**：[[20261102-latent-space-legora-legal-agents]]（28:42–32:24）。
-- **边界**：Azure/Microsoft 的客户接受度来自 Legora 的客户经验，不代表所有律所或司法辖区；减少 vendors 也会提高 concentration risk、平台锁定和共享故障域，本来源没有系统比较这些反作用。
+把vendor graph作为数据处理路径及责任检查清单，不将所有新API一律等同于新法律处理方（同供应商不同服务也可能有不同合同与处理范围）。已有供应商审批不能自动覆盖新产品、目的或地域；新增供应商也可能降低集中故障和依赖。逐实际数据流、合同、身份与动作核验，权衡能力、时延、成本、监管及退出，不仅按模型排名或供应商数量。集成成本各项有交互，非直接可加的已测财务公式。必要控制与真实验收不能用部署速度或供应商承诺替代。
 
 ## 前提与局限性
 
-- 集成之墙不是单纯技术问题。许多阻力来自组织目标不清、权限不明、流程未建模和用户不采纳。
-- FDE 可以穿墙，但不能替代客户组织自身能力建设；如果每次都依赖外部 FDE，产生的是依赖而非能力。
-- 开源框架可以把更多控制权交给本地机构，但也把集成、评测、维护和值班责任交给本地机构；开放代码只改变穿墙方式，不会让墙消失。
-- 集成之墙会随平台成熟而部分降低，但不会完全消失，因为企业环境、监管和组织政治本身持续变化。
-- 对受监管行业来说，集成之墙还包括评测集归属、推理位置、数据驻留、跨境传输和供应商能否把现场知识复用于同业客户。
+2026-11-28回读两篇FDE原Raw、Caffein canonical及OpenAI/Anthropic公告，Stripe和Flybridge核对见Golden-Case；其余关联案例沿已编译材料且未逐项重核，Legora原转录仍待。本实体证据high降medium，表示广义集成问题有多源叙述，非所有因果、比例或FDE优越性已证。没有实际迁移试验、客户合同、法律合规审计或生产权限验证。按目标环境选择原生集成、内部人员、专业服务或外部FDE，不要求单一方法，不修改实际系统。
 
 ## 关联概念
 
-- [[Forward-Deployed-Engineer]] — 穿越集成之墙的关键角色
-- [[AI-Ready-Organization]] — 组织越不清晰，集成之墙越厚
-- [[Machine-Readable-Processes]] — 将流程变成 Agent 可执行结构，是降低集成摩擦的路径
-- [[Deployment-Product-Flywheel]] — 对集成问题的抽象回流能让下一次部署更容易
-- [[Hardware-Sovereignty]] — 临床、金融等场景中，本地部署和数据主权是集成之墙的一部分
-- [[Evaluation-Set]] — 集成约束必须进入评测集，才能被系统性验证
-- [[Layered-AI-Sourcing]] — 根据集成厚度和数据敏感度决定本地化、FDE 或 cloud API
-- [[Open-Source-Operational-AI-Framework]] — 通过开放训练管线、文档和适配接口，让本地机构穿越集成之墙
-- [[Alert-Closed-Loop]] — 穿墙穿的不是模型接口，而是告警通知、责任人接收与复盘节点的嵌入
+- [[Forward-Deployed-Engineer]]、[[AI-Ready-Organization]]、[[Machine-Readable-Processes]]
+- [[Deployment-Product-Flywheel]]、[[Golden-Case]]、[[Tacit-Knowledge-Lock-In]]
+- [[Hardware-Sovereignty]]、[[Layered-AI-Sourcing]]、[[Open-Source-Operational-AI-Framework]]
+- [[Evaluation-Set]]、[[Validation-Pipeline]]、[[Alert-Closed-Loop]]
