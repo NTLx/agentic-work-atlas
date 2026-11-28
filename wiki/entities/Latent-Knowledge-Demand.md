@@ -5,9 +5,9 @@ aliases:
   - "Latent Knowledge Demand"
   - "隐性知识需求"
   - "隐藏知识需求"
-definition: "组织中长期存在但被检索摩擦、社交成本和流程门槛压住的知识需求；当 AI 降低访问摩擦后，需求会突然显现"
+definition: "因检索、等待、社交或权限等摩擦未被观察到的知识需求；降低访问成本可能释放既有需求或产生新需求，需按真实任务验证。"
 created: 2026-05-23
-updated: 2026-06-16
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -28,26 +28,25 @@ source_raw:
 # Latent Knowledge Demand（隐性知识需求）
 
 > [!definition] 定义
-> **Latent Knowledge Demand** 是组织中长期存在但被检索摩擦、社交成本和流程门槛压住的知识需求。AI 的作用不是凭空制造需求，而是把原来“想问但懒得问、不敢问、找不到人问”的需求显性化。
+> 因检索、等待、社交或权限等摩擦而未被观察到的知识需求。降低访问成本可能释放既有需求，也可能产生新需求、重复提问或低价值试用；需用实际任务和结果区分。
 
 ## 关键数据点
 
-- P&G 的一个中心团队用 AI 建立领域知识数据库，上线第一个月收到的查询量超过该团队过去 10 年收到的总查询量。
-- Alfredo Colas 将这个现象解释为：知识一直在 P&G 内部，需求也一直存在，只是访问摩擦太高。
-- P&G 的 askPG 将 curated internal unstructured data 提供给员工，insightsPG 则让业务人员用生成式前端直接和业务数据交互。
-- Project Genie 汇总文章和帮助文档，为 800 多名客服代表提供信息，降低问题处理时间。
-- 这个现象说明企业知识系统的瓶颈常常不是“没有知识”，而是知识没有处在可访问、可调用、可复用的形态。
+- [[From Strategy to Shelf How P&G Is Deploying AI]]：Alfredo Colas在2026年1月播客及4月文章摘要中称某中央团队将领域知识提供给员工后，第一个月查询量超过过去10年团队收到的查询总量。未给绝对数、活跃员工、问题定义、人工/系统计数方式、质量、重复或持续使用数据；是访问摩擦假说的案例，不足以证明所有新增查询都是旧需求、访问完全无摩擦或业务价值同比增长。
+- [[How Procter & Gamble Uses AI to Unlock New Insights From Data  Thomas H. Davenport and Randy Bean]]描述askPG的内部非结构化资料、insightsPG的业务数据入口；未证明所有员工获得相同权限、所有知识完备或分析结果正确。不能确认上述中央团队数据库就是askPG。
+- [P&G CIO官方博客](https://canary.us.pg.com/blogs/keys-to-successful-digital-transformation/)明确Project Genie为800+客服代表提供信息，改善处理时间；未给具体降幅、活跃覆盖或答案准确率。该项目与中央团队数据库不可擅自认作同一用例。
+- [[20260727-langchain-agent-data-stack]]（第61轮回核）：约40倍请求量为相对3人数据团队直接承接量的自报，非同任务净产能或潜在需求占比；存在被抑制需求只是候选解释。
+
+## 评估与应用（本库综合）
+
+比较上线前后匹配的可访问用户、真实问题、不同入口的请求计数、去重后的任务、等待/完成时间、成功解决率、错误纠正、转人工、业务结果及全成本。将原来无法查询、原本人工解决、新增工作方式、失败后反复提问分别识别；同一用户的多轮会话不自动等于多个业务任务。共享知识需遵守真实授权、敏感性、来源、时效、冲突及撤销，不能把低检索摩擦理解为扩大访问权。缺少可靠来源时可识别知识空白并反馈，不能自动编造答案或直接晋升推测。
 
 ## 前提与局限性
 
-- 查询量暴增不等于所有查询都产生业务价值；仍需要质量评估、权限治理和反馈机制。
-- AI 降低访问摩擦后，也可能放大旧知识、错误知识或上下文不完整的知识，因此需要 [[Knowledge-Compilation|知识编译]] 和来源追溯。
-- 隐性知识需求只在组织有足够知识沉淀时成立。缺少高质量 source 的组织，AI 只会更快暴露知识空洞。
+2026-11-28回读P&G相关Raw和[Wharton文章](https://knowledge.wharton.upenn.edu/article/from-strategy-to-shelf-how-pg-is-deploying-ai/)、[播客页面](https://knowledge.wharton.upenn.edu/podcast/where-ai-works/from-strategy-to-shelf-ai-in-the-consumer-goods-sector/)及CIO博客；未听播客音频或取得查询日志、权限/质量、前后比较及独立业务结果。MIT SMR直访受限，以本地原始剪藏为基础。知识需求可存在于尚未形成可靠知识资产的组织，需求存在与供给可满足不同。知识编译、传统检索、专家答疑、数据入口可互补，不将Wiki作为唯一方式。保持medium支持宽泛机制假说，不等于已量化因果或永久需求。
 
 ## 关联概念
 
-- [[AI-Factory]] — factory 提供安全、权限和数据接入层，让隐性知识需求可以被规模化满足。
-- [[Agent-Knowledge-Management]] — 将知识组织为 Agent 可检索、可使用的结构，是释放隐性需求的基础。
-- [[LLM-Wiki]] — LLM Wiki 把原始材料编译成可复用语义层，降低未来查询成本。
-- [[Knowledge-Compilation]] — 没有编译，AI 只是搜索；经过编译，知识才进入可复用状态。
-- [[Progressive-Disclosure]] — 在需要时加载相关知识，避免把全部组织知识一次性塞进上下文。
+- [[AI-Factory]]、[[Agent-Knowledge-Management]]、[[Company-Brain]]
+- [[LLM-Wiki]]、[[Knowledge-Compilation]]、[[Progressive-Disclosure]]
+- [[Agentic-Analytics]]、[[Jevons-Paradox-for-Knowledge-Work]]

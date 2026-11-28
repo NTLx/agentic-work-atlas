@@ -4,46 +4,29 @@ title: "Building an AI Factory at Procter & Gamble"
 source_raw:
   - "[[Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School]]"
 created: 2026-05-23
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - enterprise-AI
   - AI-factory
+evidence_level: low
 ---
 
 # Building an AI Factory at Procter & Gamble
 
+> 元数据与研究入口，不是案例正文或独立效果评价。
+
 ## 编译摘要
 
-### 1. 浓缩
+本地Raw L1–80保存HBS Case Collection目录页。作者Iavor I. Bojinov、Karim R. Lakhani、Alexis Lefort；Harvard Business School Case 625-015，March 2025，英文23页（历史目录元数据）。Raw的2025-03-01是月份归一化，不代表确切发布日期。公开记录包括引用、购买入口与相关作者研究，无案例全文。
 
-- **核心结论1**: 这篇 raw 只能证明 P&G AI Factory 已成为 HBS case，而不能证明其内部机制。
-  - 关键证据: HBS 页面列出标题 "Building an AI Factory at Procter & Gamble"、作者 Iavor I. Bojinov、Karim R. Lakhani、Alexis Lefort、案例编号 625-015、发布时间 March 2025、页数 23 页，并给出 citation 与购买入口。
-  - 页面没有公开 case 正文，因此它是强元数据 source，弱机制 source。Wiki 中不能从这页直接推导 P&G AI factory 的架构、治理、指标或组织成效。
-- **核心结论2**: HBS case 化本身是一个成熟度信号，说明 P&G 的 AI Factory 已被视为可教学、可分析的企业 AI 转型对象。
-  - 关键证据: HBS Case Collection 收录通常意味着案例可用于管理教育，讨论对象不只是技术 demo，而是组织、运营、决策和复制路径。
-  - 对本库而言，这篇 source 的价值是为 [[AI-Factory]] 和 [[Enterprise-AI-Factory]] 提供"存在性证据"与研究入口，而不是提供完整事实链。
-- **核心结论3**: 该 source 应与 P&G 访谈、MIT SMR、Davenport/Bean 等更高正文密度材料配合使用。
-  - 关键证据: 页面 "More from the Authors" 关联到关于 AI knowledge worker productivity、Lovable、travel 等后续研究，但没有展开 P&G 具体内容。若要论证 P&G 如何 operationalize AI，需要补读完整 case 或其他一手材料。
-- **核心结论4**: 这类低正文密度 source 在 Wiki 中应明确证据边界，避免把 metadata 当成机制描述。
-  - 关键证据: raw 中存在 iframe、导航、作者简介、购买链接等页面残留，正文事实主要集中在 citation 与 case metadata。编译时应将其标记为"case metadata / research pointer"。
+2026-11-28 [原目录页](https://www.hbs.edu/faculty/Pages/item.aspx?num=67129)直访403；[HBS Working Knowledge公开文章](https://www.library.hbs.edu/working-knowledge/from-pg-to-microsoft-how-companies-speed-ai-adoption)的文末案例引用再次确认作者、编号及月份。[P&G招聘页](https://www.pgcareers.com/us/en/us-datascience)亦列举该案例，但非案例内容或独立验证。23页沿本地原目录记录，未重新获取全文或购买。
 
-### 2. 质疑
+## 证据边界
 
-- **关于证据密度的质疑**: 这篇 raw 不包含完整 case 内容，不能支撑 P&G AI factory 的具体运行机制、组织结构、ROI、数据平台或治理流程。
-- **关于日期的质疑**: 页面只显示 March 2025。frontmatter 使用 `2025-03-01` 是月级发布日期归一化，不代表精确发布日期。
-- **关于商业内容的质疑**: HBS case 需要购买，公开页面天然只展示元数据。若 Wiki 后续要深入，应把"完整 case"列为 source 需求，而不是在现有材料上扩写假设。
-- **关于权威性的质疑**: HBS 收录提高了案例可信度，但不代表案例中所有管理叙事都已被外部验证。商学院 case 常用于讨论决策，不等同于审计报告。
+案例被收录仅支持案例存在和可供教学研究，不证明平台成熟度、部署效果、治理覆盖、ROI或管理安排的成功。HBS相关访谈及P&G介绍可作另有来源的背景，不自动补成案例正文。目录元数据可充分核销该来源页的实际范围；完整付费案例仍为未取得材料。具体P&G机制与结果使用另外三份来源及其限定词，不将本页列作独立效用证据。证据等级low指对机制和效果的支持有限，不否定引用元数据可靠性。未更改原Raw或登记状态。
 
-### 3. 对标
+## 关联概念
 
-- **与 [[AI-Factory]] 对标**: AI factory 进入 HBS case 说明它已从公司内部项目上升为可被教学和比较的管理对象。
-- **与 [[Enterprise-AI-Factory]] 对标**: 本页适合放在企业 AI factory 证据链的入口层，提醒后续研究需要区分"案例存在"和"机制已经清楚"。
-- **与证据分层对标**: 类似论文 metadata，HBS 页面可证明对象存在、作者、编号和时间，但不能替代正文阅读。
-- **与组织复利对标**: 一个 AI factory 如果能被 case 化，说明讨论焦点已经从单点模型应用转向企业如何制度化、复制和治理 AI 生产能力。
-
-### 关联概念
-
-- [[AI-Factory]]
+- [[AI-Factory]]、[[Business-Embedded-AI-Organization]]
 - [[Enterprise-AI-Factory]]
-- [[Business-Embedded-AI-Organization]]
