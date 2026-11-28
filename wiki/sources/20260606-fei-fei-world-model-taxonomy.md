@@ -4,11 +4,13 @@ title: "A Functional Taxonomy of World Models"
 source_raw:
   - "[[20260606-fei-fei-world-model-taxonomy]]"
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-11-29
 tags:
   - source-summary
   - world-model
   - simulation
+evidence_level: low
+claim_type: mixed
 ---
 
 # A Functional Taxonomy of World Models
@@ -16,25 +18,26 @@ tags:
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: “world model” 不是一个单一物种，至少应按功能拆成 renderer、simulator、planner 三类。
-  - 关键证据: 文中把三类输出分别对应为 observation、state、action，并用 POMDP 回路统一解释它们的边界。
-- **核心结论2**: simulator 是三者中最关键、也最被低估的一层，因为它同时支撑 render 和 plan。
-  - 关键证据: 文中强调 renderer 的契约是视觉保真，planner 的契约是行动建议，而 simulator 的契约是几何、物理和动力学的结构正确性。
-- **核心结论3**: unified world model 是合理终点，但当前瓶颈在 3D/物理数据稀缺、sim-to-real gap 和生成几何错误。
-  - 关键证据: 作者明确指出显式几何、材质和物理注释数据远少于互联网视频，且生成式 simulator 还会带来自交、尺度错误等新风险。
+
+- Fei-Fei Li与World Labs团队的观点文章，[作者Substack全文](https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models)标2026-06-03；本地Raw为X长文部分摘录及剪藏判断，并非完整原文。本轮回核作者全文（不含评论），不修改历史Raw。
+- 以POMDP交互回路区分环境state、部分可见observation和action，按系统输出职责提出renderer、simulator、planner。Renderer着重观测/视觉，simulator着重可计算几何与状态动力学，planner给定目标及观测产生动作；类别可以重叠，并非每系统只能属于一类。
+- 作者认为simulator桥接视觉与规划、目前获得关注不足；Marble输出Gaussian splats与collision meshes为World Labs自身产品说明，不等于完成物理动力学验证。生成几何可能有尺度或自交错误，数据供给、sim-to-real及多物理成本是作者指出的挑战。
+- 统一基础模型同时支持三类输出是研究方向；视觉目标与精确控制可能冲突。文章中具体产品市场、数据数量级、机器人演示范围及商业前景属于作者判断或转述，未提供独立对照，不提升为实测。
 
 ### 2. 质疑
-- **关于分类边界的质疑**: 现实系统常同时兼具 render、simulate、plan，多数产品不是纯单一类别，分类更适合作为分析框架而非硬边界。
-- **关于证据类型的质疑**: 这是一篇定义型长文，不是实验报告；它提升了概念清晰度，但没有直接给出经验比较。
-- **关于工作语境迁移的质疑**: POMDP 视角天然偏向具身或环境交互任务，把它迁移到知识工作 Agent 仍需额外中间层。
+
+- 功能合同是消歧工具，不是完备分类或架构定理。传统模型式RL的环境预测与广义世界模型称谓不同；策略可以不显式预测下一状态，隐式表示不由视觉效果直接证明。
+- 作者自身经营相关产品；simulator最关键、统一模型为终点是战略观点。必须分别实测观测质量、几何、状态转移、干预、控制、现实迁移及安全。未核引用历史论文、产品实现、机器人部署或市场数据，证据low。
 
 ### 3. 对标
-- **跨域关联1**: 这直接补强 [[World-Model|World Model]] 页面，把“内部表示”进一步切成 observation、state、action 三种输出职责。
-- **跨域关联2**: 它与 [[Tool-Use-Architecture|Tool-Use Architecture]] 的关系在于：planner 负责给出动作，工具系统负责把动作真正落到世界中。
-- **跨域关联3**: 对 [[Scientific-Discovery-AI|Scientific Discovery AI]] 和机器人类 Agent 来说，simulator 的价值类似实验环境或可计算假设空间。
+
+- [[World-Model]]：明确预测对象、输出与验证合同。
+- [[Tool-Use-Architecture]]、[[Scientific-Discovery-AI]]：模拟及规划是不同职责，真实执行和实验仍需独立证据。
+- [[Continual-Learning]]：表示、预测与更新机制分开，不强制耦合。
 
 ### 关联概念
-- [[World-Model|World Model]]
-- [[Tool-Use-Architecture|Tool-Use Architecture]]
-- [[Scientific-Discovery-AI|Scientific Discovery AI]]
-- [[Continual-Learning|Continual Learning]]
+
+- [[World-Model]]
+- [[Tool-Use-Architecture]]
+- [[Scientific-Discovery-AI]]
+- [[Continual-Learning]]
