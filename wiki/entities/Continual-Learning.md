@@ -43,6 +43,8 @@ source_raw:
 - [[20260911-dwarkesh-recursive-self-improvement-debate]] 本轮定点核Raw L410–614：Millidge/O’Neill讨论部署数据进入下一代训练及模块化LoRA/cartridge，Schulman指出真实反馈奖励及商业激励问题。O’Neill描述连续小样本SFT及on-policy distillation可能遗忘，RL写入显式知识亦有困难；为研究者经验/观点，无公开匹配实验或统一结论。不得由访谈断定各厂商未经授权训练、在线更新已普及或RL普遍优于SFT。完整长访谈尚未核销。
 - [[20261009-latentspace-periodic-synthesis-superintelligence]] 已核编译回读（00:53:16–01:06:06）：团队描述保存实验状态、对话、计算、仪器条件和负结果，以及按时间冻结当时可见证据训练决策；为数据与训练流程设计，不是每次物理实验结束即更新权重的验证。负结果需绑定具体条件。
 
+- [[20260717-schema-harness-arc-agi]] 第85轮核[正式论文](https://arxiv.org/html/2609.39140v1) Appendix D.3：MazeBench单条轨迹学得运动规则后24852动作、至少35次compaction，在新房间保留58个顶层函数及类、补入几何并完成38步预测匹配路径。这是可执行外部知识的长程复用实例，不是跨独立任务、在线参数更新或普遍持续学习证据。
+
 ## 前提与局限性
 
 | 机制 | 更新对象 | 验收 |

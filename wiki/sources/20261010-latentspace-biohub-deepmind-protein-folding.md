@@ -7,7 +7,7 @@ original_raw_file: "20261010-latentspace-biohub-deepmind-protein-folding.md"
 original_body_sha256: "e670ed95a95f08ef79312510327f744ed52b182bdd7369cb3c570000abea3483"
 indexed_at: "2026-10-10T09:04:36+08:00"
 created: 2026-10-10
-updated: 2026-10-10
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-for-science
@@ -25,73 +25,28 @@ source_locator:
 
 # Why AlphaFold Didn't Solve Protein Folding
 
-> Latent Space 生物建模圆桌，嘉宾为 Google DeepMind 的 Pushmeet Kohli 与 Biohub 的 Sal Candido。用户提供了完整 216 行 Transcript。本文适合支持两位一线研究者对 AlphaFold 问题边界、AI-for-Science 数据策略、归纳偏置和可信使用方式的判断；但它是会议对谈而非系统实验，许多路线判断、未来预测和经验性例子未在现场给出可独立复核的定量结果，因此按 medium / mixed evidence 处理。
+> Pushmeet Kohli（Google DeepMind）、Sal Candido（Biohub），Brandon Anderson主持。现[canonical公开Transcript](https://latent.space/p/biohub-deepmind/)标Oct 9，本地10-10；本轮核00:01:00–00:31:46主要段落。保留历史source_locator及hash，未恢复原始剪藏或重听音频。medium/mixed。
 
 ## 编译摘要
 
-### 1. 浓缩
+### 1. 问题、数据及模型
 
-- **核心结论 1：科学 AI 的“bitter lesson”不是盲目 scale，而是先找到一个真正存在 scaling law 的问题表述。**
-  - Candido 明确区分“scaling law 到处都天然存在”和“研究工作本身就是找到那个可扩展区间”：只有数据包含解决目标问题所需的 information statistics，继续增加 data / compute 才会稳定转化成能力（Transcript L20-L44）。
-  - Kohli 将这一点进一步抽象成 problem-first：不要先把自己定义成“modeler”或“data-generation person”，而应先问要解决什么问题，再决定资源应该投到 modeling、compute、data generation 还是 domain expertise（L48-L74）。
-  - **综合判断**：Scientific Discovery AI 的第一层设计变量不是模型架构，而是 `problem specification → information requirement → feasible data/measurement → model/compute`。Scaling 是这个链条成立后的放大器，不是替代问题定义的万能策略。
+- 00:01:00–00:08:47：Candido主张寻找有效的scaling关系而非假定任何数据量均能提升能力；metagenomic序列可改善蛋白LM为未量化经验，部分序列可能不完整，不意味着低质量数据无需治理。Kohli以PDB既有资源及细胞×基因数据不足为例，按目标问题选择数据、模型、算力和领域专家，而非预设唯一方法。
+- 00:10:48–00:16:00：Kohli以残基相互作用说明科学先验可能提高数据效率，并强调数据覆盖而非重复量；Candido认为少数据时先验有用、规模扩大后错误先验可能限制表现。两者为研发经验与条件性判断，未给跨任务受控收益、最优阈值或证明scale必然替代craft。
 
-- **核心结论 2：科学先验与 scale 不是二选一；数据稀缺时 inductive bias 提高样本效率，数据扩大后错误先验反而可能成为上限。**
-  - Kohli 以 AlphaFold 为例说明，biophysics / biochemistry 中已知的 residue interaction 应被显式利用，因为这让模型不必重新从有限数据中学习全部结构；同时他强调 data curation 本身也是“art”，重复更多同质数据不会产生新信息（L76-L90）。
-  - Candido 则给出条件性边界：小数据下更多 inductive bias 往往必要；数据增大后，模型可能发现人类此前未知的结构，而不准确的先验可能限制模型。即使进入大规模阶段，architecture、infra、inference efficiency 和“下一批真正提供新信息的数据”仍需要大量工程与研究 craft（L94-L106）。
-  - **综合判断**：更准确的资源分配问题不是 `craft vs scale`，而是每一规模下重新判断 **新增一单位先验、数据、算力或架构工作，哪一个带来的信息增益最大**。
+### 2. 科学任务与测量边界
 
-- **核心结论 3：“AlphaFold 解决了 protein folding”是一个过宽的传播压缩；AlphaFold 解决的是更窄、但非常有用的结构预测任务。**
-  - Kohli 明确说，团队并不知道蛋白真正的 ground-state distribution；他们实际优化的问题是：已有研究者获得并存入 PDB 的 structure，模型能否重现同类 structure。这个目标非常有用，但不等于理解 protein dynamics、context-dependent conformations、disorder、function 或完整 folding distribution（L108-L124）。
-  - Candido 用“spoke → wheel → bicycle”的类比说明，当前模型可能把一个局部对象建得越来越好，但真正的生物问题常要求把蛋白放回更大的细胞/系统上下文；单一结构模型并不自动扩展成对整个 biological system 的理解（L138-L146）。
-  - **综合判断**：科学模型的成功必须绑定其 **measurement target / reference distribution / operating scope**。把 benchmark contract 的成功升级成“领域问题已解决”，会把模型最重要的未覆盖变量从研究议程里抹掉。
+- 约00:16:00–00:19:00：Kohli将AlphaFold2目标限定为预测与PDB中实验解析结构对应的构象；未知完整构象分布、动力学、环境依赖及功能。结构预测突破不等于解决全部折叠过程，也不否定其科学价值。Cryo-EM micrograph较接近原始测量，尝试直接学习分布/动力学尚需研究，并非已证明优于PDB训练。
+- 00:19:09–00:23:48：Candido以辐条/车轮/自行车比喻局部模型与系统生物学差异，认为蛋白LM内部含结构/功能/运动信息；内部可解码信息与可靠预测、机制或实验结果不等同。设计成功也不意味着完整理解。
+- 00:23:53–00:27:04：Kohli以AF2约90 GDT及假想95 GDT但置信失准说明行为边界的重要性；访谈未给具体评测集/校准曲线，95是反事实，不是版本实测。更大模型解释小模型为猜测。机制解释与行为表征、经验校准各自需要验证。
+- 补核EMBL-EBI [pLDDT](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/)及[PAE](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/pae-a-measure-of-global-confidence-in-alphafold2-predictions/)指南：pLDDT估计残基局部结构置信度，0–100不是正确概率；低于50可因无序/柔性或信息不足，不能单独确诊无序。高局部置信不保证域相对定位，PAE是对齐某残基时另一残基的预期位置误差（Å）。EBI示例4E-BP2高置信条件性折叠构象，其结合态已在训练集；不能由此推出所有游离态/配体/环境下结构正确。指南不是本访谈的校准实验，也不覆盖所有AF版本和输出。
+- 00:28:08–00:31:46：受访者讨论药物研发不同阶段及10x/100x加速目标，未给具体临床实现时间；10%与10x路径均有价值。不能把结构/分子设计指标转换成临床疗效或总研发加速。
 
-- **核心结论 4：更接近原始测量的数据可能保留被人工结构标签压缩掉的科学信息。**
-  - Kohli 以 cryo-EM micrographs 为例：与其只训练 PDB 中已经推断出的结构，是否可以直接在更接近观测源头的 micrographs 上建模，从中恢复结构的 distributional / dynamic information；他明确说自己尝试过，但模型和数据规模仍需要更多工作（L126-L136）。
-  - **综合判断**：在 AI-for-Science 中，derived labels 往往是高价值但有损的 projection。模型越接近 raw measurement，理论上越可能学习到标注流程没有保留的 latent structure；代价是数据规模、噪声、计算量和识别问题显著增加。
+### 3. 质疑与对标
 
-- **核心结论 5：科学模型“可理解”的最低要求首先是 behavioral characterization 与 uncertainty calibration，而不是人类能够逐神经元解释机制。**
-  - Kohli 用 AlphaFold 的 pLDDT 做反例：即使结构精度很高，如果 confidence / uncertainty 完全失准，研究者可能在错误预测上投入一年，因此模型给出什么、在哪些条件下可靠、哪里不可靠，是使用模型前必须知道的行为契约（L172-L186）。
-  - 他区分两类 interpretability：一类是人类能否理解模型为什么这样算；另一类是用户是否理解模型的 strengths / limitations。前者可能受人类认知和计算能力限制，后者则是安全、可行动使用的必要条件；他甚至提出未来更强模型可能比人类更能解释另一个模型的内部行为，但这只是开放猜想（L176-L190）。
-  - **综合判断**：对于科学 world model / predictor，可信使用的最小合同是 `capability boundary + calibrated uncertainty + known failure modes + external validation`。Mechanistic interpretability 有价值，但不能替代这套操作性合同。
-
-- **核心结论 6：AI 的临床价值不应被压缩成“是否已有全 AI 药物”，而应按研发链条上的实际 outcome acceleration 来测量。**
-  - Kohli 指出 AI 已进入药物发现多个阶段，但“什么时候 10x/100x 加速”取决于问的是 target discovery、lead optimization、preclinical、tox 还是别的环节；真正的大幅提速仍需要解决基础生物学难题（L192-L200）。
-  - Candido 同样反对只追逐一个象征性终点，主张从 first principles 反问“怎样做到 10x 而不是 10%”，以迫使团队扩大解空间，同时保留增量路径的价值（L204-L214）。
-
-### 2. 质疑与证据边界
-
-- **“AlphaFold 没解决 protein folding”本身也是传播标题，不应反向过度纠正。** Kohli 的核心是任务边界：AlphaFold 对 PDB-style structure prediction 做出了重大突破，但不能推出对 dynamics / function / distribution 的完整理解。本文不能据此否定 AlphaFold 在结构生物学中的真实效用。
-- **problem-first / scaling-law 论述主要是方法论。** Transcript 没有提供跨项目实验去证明这种资源配置总是优于 model-first 或 data-first；它更适合作为研究设计原则。
-- **metagenomic “低质量数据仍提升 protein LM”是 Candido 的经验例子。** 现场没有给模型、数据版本、指标和 effect size，因此只支持“非 pristine 数据也可能含有有用 information statistics”，不能量化收益。
-- **cryo-EM raw-data route 是研究方向，不是已完成系统。** Kohli 明确说自己尝试过且仍需更多工作；不能把“原始测量保留更多信息”直接推出“端到端 raw model 已优于 PDB-based model”。
-- **pLDDT calibration 的原则性例子很强，但本文没有给 calibration curve。** 若要写具体 ECE、coverage 或版本间比较，必须回到 AlphaFold 原论文/技术资料核验。
-- **“更大模型可以解释较小模型”是推测。** 它没有在本对谈中被实验证明，更不能当作 mechanistic interpretability 的替代方案。
-- **临床时间线刻意保持不确定。** 两位嘉宾都拒绝给出“纯 AI 药物何时出现”的确定时间，因此不应从本文生成具体临床落地预测。
-
-### 3. 对标与知识连接
-
-- **与 [[Scientific-Discovery-AI]] 对标**：本文把库内已有“搜索 / objective / simulation / experiment”框架再向前推一步：先判断问题真正缺的是模型、数据、测量还是 domain knowledge。它也修正了“AlphaFold = protein folding 已解决”的宽泛表达，把成功重新绑定到 PDB-like structure prediction 的 reference contract。
-- **与 [[World-Model]] 对标**：protein language model / structure model 可能压缩出 structure、function、motion 等内部表示，但“内部含信息”不等于“可安全行动”。行为边界和 uncertainty calibration 是 world model 对外成为科学工具前的最小使用合同。
-- **与 [[20260826-latent-space-anima-physical-world-models]] 对标**：Anima 强调物理域必须利用结构先验；本访谈给出更动态的边界——小数据时先验提高 sample efficiency，数据增大后错误先验可能限制 discovery。两者共同反对把 generic transformer scaling 当成无条件默认。
-- **与 [[20261009-latentspace-periodic-synthesis-superintelligence]] 对标**：Periodic 强调现实实验是 ultimate truth；本访谈进一步说明输入 reality evidence 也有层级：PDB 是科学流程产生的 derived representation，cryo-EM micrograph 更接近 raw measurement。验证链不仅要“回到现实”，还要知道现实是经过什么观测/压缩过程进入模型的。
-- **与 [[20260923-latentspace-eric-biosecurity]] 对标**：Radical Numerics 强调 domain-native biological representation；本访谈补充 representation 的评价标准：不仅看 task score，还要问数据是否包含目标问题所需的信息、模型 confidence 是否校准、行为边界是否已知。
-
-## 结论
-
-这场对谈最重要的修正不是“AlphaFold 成功还是失败”，而是把 Scientific Discovery AI 的设计顺序重新排列：
-
-```text
-problem / desired outcome
-  → what information would resolve it?
-  → what measurement / data actually contains that information?
-  → what scientific priors remain reliable at this data scale?
-  → what architecture / compute extracts it efficiently?
-  → how is uncertainty calibrated and failure behavior characterized?
-  → does the result change the real scientific / translational outcome?
-```
-
-**Scale 只有在这条链条成立后才是杠杆。** 对科学 AI 来说，最大风险之一恰恰是把一个清晰、可测、可扩展的代理问题做得极好，然后把代理问题的胜利误写成原始科学问题已经被解决。
+- 按科学问题、测量来源、参考分布、预测输出、适用边界、独立实验及真实结果评价；不因原始信号更丰富而假定可辨识所有隐变量或一定比派生标签有效。
+- [[Scientific-Discovery-AI]]、[[World-Model]]、[[Agent-Verification]]：任务正确性、局部/全局置信、经验校准及下游实验分层验收；pLDDT字段不保证校准，不替代独立验证。
+- [[20260826-latent-space-anima-physical-world-models]]、[[20261009-latentspace-periodic-synthesis-superintelligence]]、[[20260923-latentspace-eric-biosecurity]]：科学先验、测量lineage和领域数据的相邻来源，不作为本访谈独立实证。未复现AlphaFold、核全部模型论文、数据或临床研究；新增官方指南仅作解释补证。
 
 ## 关联概念
 

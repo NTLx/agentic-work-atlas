@@ -57,19 +57,20 @@ source_raw:
 - §6.1受控Sim RL：Tool Decathlon普通仿真32.4→31.5，加入控制+3.7分、MCPMark+12.3；WideSearch受控虚构世界35B F1 Item 34.02→50.31、Row 13.72→24.21；Fig9前60步受控Sim与live Search训练Item 50.3 vs45.6。控制指令有意改变信息分布和行为反馈，不是通用仿真优势或无真实数据需求。
 - §6.2同一35B学生经单轮LWM RL warm-up后直接评多轮任务：Terminal-Bench2.0 33.25→39.55、SWE Verified 64.47→67.86、BFCL v4 avg 62.29→71.25；作者报告7基准改善，评测scaffold、重复次数及SWE Pro修订口径不同，非在线学习、因果理解或一般AGI证明。未复跑/核完整数据。
 
-### 其他既有来源及待核边界
+### 可执行环境模型及物理/科学验证（第85轮）
 
 - [[20260529-gemini-co-leads-origins]] 第82轮核：Omni联合训练方向是研发人员观点，未说明与Genie关系或物理预测准确性。Hassabis访谈亦非世界模型必要性证明。
-- [[20260925-latentspace-runway-world-models]]、[[20261014-latentspace-dyna-world-action-model]]：原编译提出counterfactual failure fidelity、交互延迟、视觉/动作联合预测及传感器限制；本轮未复核原访谈，保留为待核研究线索，不引用公司规模/性能数字或推断纯视觉必然无法恢复任何隐变量。
-- [[20261010-latentspace-biohub-deepmind-protein-folding]]：原编译所述pLDDT及行为边界为待核线索；置信分数、经验校准、机制解释和科学实验不是同一问题。未核访谈或校准曲线。
-- [[20260717-schema-harness-arc-agi]]：尚待原文核验；Public与Semi-private不能直接计算同任务提升倍数，不把旧14倍当证据。
+- [[20260717-schema-harness-arc-agi]]：七月25公开游戏的98.98%（Opus/Fable）与95.35%（Sol xhigh/max）均逐游戏择优；不能与Semi-private 7.78%构造14倍。9月30日[论文](https://arxiv.org/html/2609.39140v1) §4.1同模型coding baseline→Schema：Fable 58.7→99.2%、Sol max62.3→96.7%、Sol xhigh57.4→91.8%、Opus45.4→86.1%。RHAE混合完成与环境动作效率，不计内部推理/搜索；均为公开集。10难游戏Opus消融full72.9、prose58.8、无certification62.3、无planning59.2、无verified execution52.4。程序回测、规划、逐步对照真实观测、偏差即停止是候选反馈闭环；不是历史一致即未来正确。MazeBench单条36h轨迹在至少35次compaction后复用先前规则完成38步，外部程序更新非参数学习。详见Source。
+- [[20260925-latentspace-runway-world-models]]：原访谈重点段及[2026-02-27研究](https://runway.com/research/accelerating-robot-policy-evaluation)。八种policy同Franka Panda桌面任务，1450模拟rollout、16000+人工评分，八policy聚合仿真/真实分Pearson r=.95、MMRV=.033。作者明确相对排序而非绝对成功率校准；不是95%单次准确率、安全或全场景替代真实硬件。WorldPrompt及神经UI是研究预览/愿景，未来预测及失败反事实需实测。
+- [[20261014-latentspace-dyna-world-action-model]]：访谈及[2026-08技术报告](https://www.dyna.co/dyna-2) §3–4，WAM可联合预测视频和动作，传感与身体形态约束、低层控制与高层技能调度分工。四个预训练尺度（1K/10K/100K/1M小时人类视频）经任务机器人数据适配，14个内部任务归一平均20→28→45→53%，非整体成功率；百万小时9/14最好。早期WAM vs Dyna-1 VLA匹配数据/超参7任务×3 checkpoint，汇总成功率比1.55/grade1.12；不是最终百万小时模型、普遍优于VLA或安全证明。未核真实客户部署和训练日志。
+- [[20261010-latentspace-biohub-deepmind-protein-folding]]：回核访谈及[AlphaFold DB FAQ](https://alphafold.ebi.ac.uk/faq)与EMBL-EBI指南。pLDDT为局部结构置信估计，低分可因无序或信息不足，高分不保证域相对位置/真实游离态；PAE估计残基间相对定位误差。置信、校准、预测质量、机制解释及实验不同；未核校准曲线。AlphaFold结构预测不等于完整动力学、功能或疾病治疗，cryo-EM原始测量路线为待验证方向。
 
 ## 前提与局限性
 
 - 预测、模拟与真实工具调用分别标记；真实状态可能部分可见，代理观测非唯一完整状态，预测准确不等于干预/反事实有效。检验多步误差累积、罕见失败、分布外、延迟及代价。
 - 先明确应用合同：训练环境可容许受控近似，但真实执行、科学实验及物理安全需独立验证和权限。模拟器生成的文件、工具响应、搜索结果不得当真实证据。确定性模拟也可能规格错。
 - 观测和动作空间、数据、模型、环境及反馈共同决定能力；不要求所有Agent具备独立世界模型，也不由外部记忆规模推出因果理解。知识工作中的项目状态、假设及工具结果是应用类比，需核实际预测。
-- 本轮核原论文指定段落及功能分类全文，未复现模型或核余下长访谈；high降medium，不把各领域结果合并为通用世界模型排名。
+- 第84轮核Qwen及功能分类；第85轮补Schema原页/后续论文及三访谈相关原段、公司实验和官方指南。未恢复历史索引全文hash、重听、复现模型或核全轨迹、真实机器人及科学实验。维持medium，不将不同指标合并排名。
 
 ## 关联概念
 
