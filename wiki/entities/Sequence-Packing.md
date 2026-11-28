@@ -3,9 +3,9 @@ type: entity
 title: Sequence Packing
 aliases:
   - 序列打包
-definition: "把多条短训练样本拼接进固定长度上下文以减少 padding 浪费的 LLM 训练优化技术"
+definition: "将多条训练序列组织进长度预算内以减少padding或无效计算的技术；须正确处理样本边界、位置和loss mask，实际收益取决于实现及数据。"
 created: 2026-05-10
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,45 +21,26 @@ source_raw:
   - "[[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]]"
 ---
 
+# Sequence Packing（序列打包）
+
 > [!definition] 定义
-> 序列打包是 LLM 监督微调中的训练优化技术：通过 `packing=True` 配置将多条短训练样本拼接成单个固定长度序列（如 2048 tokens），消除传统填充（padding）带来的计算浪费，大幅减少前向传播次数，显著提升 GPU 利用率和训练吞吐量。
+> 将多条训练序列组织进长度预算内以减少padding或无效计算。不同框架的拼接、切分、注意力隔离及无padding实现不同，不保证显存、速度或质量固定改善。
 
 ## 关键数据点
 
-- **OncoAgent 实践**: 在 AMD MI300X 上实现 266,854 样本全量微调约 50 分钟（原预估 5 小时），约 6 倍训练时间压缩
-- **GPU 利用率**: 峰值 ~70%，稳定吞吐量 ~11.3 s/iteration
-- **配置**: `SFTConfig(packing=True, max_seq_length=2048)`
-- **合成数据加速**: 从 ~120 cases/hr 提升至 ~6,800 cases/hr（56 倍）
-- **VRAM 使用**: Unsloth 优化后 ~64 GB / 192 GB（约 60% 峰值 VRAM 降低）
-- **适用训练**: 常见于 SFT、instruction tuning、领域微调和小模型专门化训练
-- **工程位置**: 属于训练管线优化，不直接提升模型能力，但显著降低获得专门化模型的时间和硬件成本
-
-## 为什么它值得保留为 Entity
-
-Sequence Packing 看起来像局部训练参数，但在本库主题下有更大的结构意义：它降低了“企业自己训练或微调专门模型”的门槛。
-
-在 OncoAgent 案例中，真正的部署能力不是单一模型，而是本地硬件、双层模型、RAG、隐私前置和安全验证组成的系统。Sequence Packing 与 Unsloth、QLoRA、MI300X 一起，让 266,854 个肿瘤病例训练不再是遥远的大厂工程，而变成单卡可执行的本地实验。
-
-这直接连接两条主线：
-
-- 对 [[Hardware-Sovereignty]] 来说，它降低本地训练的成本和等待时间。
-- 对 [[Enterprise-AI-Model-Sourcing]] 来说，它让企业更有机会测试专门化小模型，而不是默认采购 frontier API。
-- 对 [[Dual-Tier-LLM-Architecture]] 来说，它使多个层级的模型可以更快迭代和重训。
+- [HF TRL SFTTrainer文档](https://huggingface.co/docs/trl/en/sft_trainer)（2026-11-29查阅，未固定历史版本）：SFTConfig支持packing=True，以max_length定义长度，并区分bfd、bfd_split、wrapped策略；后两种可切分，wrapped可能截断样本边界。padding-free路径依实现/attention backend支持；训练与eval packing可分别配置。不能把旧max_seq_length或一组配置当所有版本兼容的命令。
+- [[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]] 已核Source及Raw §5.4、§8：作者将短病例拼到2048 token，报告Unsloth kernels+packing组合使Tier1 266,854条语料约50分钟完成（5小时是预估而非实际未packing基线），约6倍不是packing单因素实测。GPU峰值约70%、11.3–16s/step、Unsloth约64GB/192GB；另报告1339 steps，若均属同次运行约4.2–6小时，与50分钟矛盾，未获日志区分。不可作为单卡训练预算。
+- 6,800 vs 120 cases/hr约56.7倍是合成数据生成吞吐，非SFT训练加速；96,941合成样本约占语料36%，不是266,854独立真实患者。未证实临床效果或Tier2完整训练。
 
 ## 前提与局限性
 
-- **前提**: 需要训练框架支持（SFTConfig 的 packing 参数）
-- **前提**: 样本长度差异较大时效果更显著；等长样本的收益较小
-- **局限性**: 打包后不同样本之间可能存在注意力泄漏（attention leakage），需要框架正确处理
-- **局限性**: 与 QLoRA 等其他优化技术配合时需要调试兼容性
-- **局限性**: 它优化的是吞吐和显存，不会弥补训练数据质量、标签噪声、评测缺失或任务定义错误
-- **局限性**: 如果框架没有正确隔离样本边界，模型可能学习到跨样本伪关联，反而损害微调质量
-- **局限性**: 训练速度提升可能诱导团队过度依赖合成数据扩张，而忽视临床或业务专家验证
+- 保持目标语义：样本边界、EOS、position IDs、attention mask、label/loss mask及长样本切分正确；仅拼接不能保证跨样本无注意力或标签泄漏。按具体框架版本查实现，并用小样本比较packed与unpacked的有效token和loss。
+- 比较相同数据、训练目标、有效token数、batch/梯度累积、硬件、精度和版本，记录tokens/s、显存峰值、wall time、截断比例、独立评测结果。不把steps减少直接等同训练成本同倍下降。
+- 长度较短且差异大时可能更节省；注意力计算、内核支持、packing算法和额外处理成本均影响收益。配合LoRA/量化/内核优化时应分开消融，避免归因混淆。
+- 本轮查文档并回读已核原型章节，未运行训练、验证框架边界行为或获得原型日志。吞吐提升不能代替数据治理、专业评审及任务验收。
 
 ## 关联概念
 
-- [[Dual-Tier-LLM-Architecture]] — 序列打包使双层模型的快速微调成为可能
-- [[Hardware-Sovereignty]] — 本地训练可行性依赖吞吐、显存和成本优化
-- [[Specialized-Small-Models]] — 专门化小模型需要低成本、可重复的微调流程
-- [[Enterprise-AI-Model-Sourcing]] — 企业模型采购应考虑内部微调和部署能力
-- [[Verifiable-Agent-Engineering]] — 训练优化必须和评测集、验证闭环一起看，不能只看速度
+- [[Dual-Tier-LLM-Architecture]]、[[Specialized-Small-Models]] — 可选训练管线。
+- [[Hardware-Sovereignty]]、[[Enterprise-AI-Model-Sourcing]] — 资源与采购。
+- [[Verifiable-Agent-Engineering]]、[[Evaluation-Set]] — 质量与真实验收。

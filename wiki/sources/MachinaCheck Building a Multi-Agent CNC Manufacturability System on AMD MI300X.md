@@ -4,11 +4,13 @@ title: "MachinaCheck: Building a Multi-Agent CNC Manufacturability System on AMD
 source_raw:
   - "[[MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-29
 tags:
   - source-summary
   - manufacturing
   - multi-agent
+evidence_level: low
+claim_type: mixed
 ---
 
 # MachinaCheck: Building a Multi-Agent CNC Manufacturability System on AMD MI300X
@@ -17,29 +19,23 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1**: MachinaCheck 把 CNC 可制造性审查从人工经验流程改造成“确定性几何解析 + 选择性 LLM 推理”的领域 Agent 流水线。
-  - 关键证据: 文章描述小型 CNC 车间通常需要每张图 30 到 60 分钟检查 STEP/CAD 文件、材料、公差和工具可得性；MachinaCheck 上传 STEP 文件并输入材料、公差、螺纹规格后，在 30 到 40 秒内生成 manufacturability report。
-  - 关键机制: 系统不是把整件事交给 LLM，而是先用 pure Python、cadquery、OpenCASCADE 精确解析几何特征，再把需要语义判断的部分交给 Qwen 模型。
-- **核心结论2**: 该案例的多 Agent 价值不在“Agent 越多越聪明”，而在把不同风险类型拆给不同组件。
-  - 关键证据: 架构包含 STEP Parser、Agent 1 Operations Classifier、Agent 2 Tool Matcher、Agent 3 Feasibility Decision、Agent 4 Report Generator。Agent 2 是纯 Python deterministic database query，不使用 LLM；LLM 只用于操作分类、可行性判断和报告表达。
-  - 关键含义: 这是一种可验证工程取向：数学几何和工具匹配保持确定性，LLM 负责模糊推理和解释，减少幻觉影响核心事实链的机会。
-- **核心结论3**: AMD MI300X 的本地推理能力让制造业客户的 IP 保护成为架构前提，而不是部署之后的附加项。
-  - 关键证据: 文章强调 STEP 文件包含专有几何 IP，制造业客户和 NDA 通常不允许文件离开本地；系统用 MI300X、ROCm、vLLM、本地 Qwen 推理，目标是实现 zero bytes of geometry leaving the workstation。
-  - 对本库的意义: 这补强了 [[Hardware-Sovereignty]] 主线：在制造、医疗、金融等高敏感场景，AI 部署不是单纯模型选择，而是数据驻留、推理位置、审计和客户信任共同决定架构。
+- Syed Muhammad Sarmad、Sabari Doss R，AMD Developer Hackathon，2026-05；[HF社区文章](https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/machinacheck)标05-10，本地Raw标05-11。回读完整Raw及官方页面。目标为CNC可制造性初审，输入STEP、材料、公差与螺纹信息。
+- 五组件顺序流水线：cadquery/OpenCASCADE几何解析、Qwen2.5-7B操作分类、Python库存查询、同模型可行性判断、同模型报告。不是双模型路由；确定性部分降低了将结构化事实交给LLM生成的必要性，不证明整个系统可靠。
+- 作者报告GrabCAD测试，50特征内解析少于1秒、端到端25–40秒、模型调用平均少于3秒；所有测试零件评估正确但未公布样本数、分布、专家判据或错误记录。人工30–60分钟/图、每周10–20 RFQ为背景估计，非匹配实测。
+- 作者示例按圆柱面半径取整及计数；不能由此确认所有圆柱面是孔、孔深或加工语义。示例有省略项，非可直接执行的完整实现，未证明几何提取100%正确。报告confidence HIGH非校准概率。
+- 使用MI300X、ROCm、vLLM及Qwen2.5-7B；memory utilization 0.5是显存预算/分配配置，约96GB非GPU计算利用率或最低硬件要求。文章提及Developer Cloud quickstart及公开Space，不能直接视为客户物理隔离部署。作者称无几何外传，未提供网络审计；72B更强为未测预期。
 
 ### 2. 质疑
 
-- **关于正确性的质疑**: 文章称测试零件全部给出正确 manufacturability assessment，但没有披露测试集规模、零件复杂度、材料范围、与资深 machinist 的盲测对照，也没有说明失败案例。
-- **关于场景覆盖的质疑**: 当前输入主要覆盖材料、公差和螺纹规格，真实制造报价还涉及表面处理、热处理、装配约束、夹具、供应链、设备排期和客户风险偏好；demo 还不能直接等同于生产级 quoting system。
-- **关于硬件 ROI 的质疑**: MI300X 提供隐私和吞吐优势，但小型车间是否愿意承担本地 GPU、运维、模型更新和安全维护成本，需要和云 API、私有云、第三方 MES/CAM 插件方案比较。
-- **关于多 Agent 命名的质疑**: 该系统更像领域流水线或 typed workflow，并非自由协商的 agent society。其成功恰恰来自限制 Agent 自由度，而不是放大自主性。
+- 确定性不等于正确性；需验证单位、几何拓扑、刀具及工艺语义、设备能力、公差、库存时效和最终专家验收。未测复杂件、真实报价及生产事故率。
+- 本地推理是数据治理候选路径，不保证无数据外传或合规；NDA是否允许外部处理取决于具体合同、权限和实际链路。不能把公开demo当私有部署的隐私证据。
+- 原型作者自报，无可归因生产节省和TCO。未运行[仓库](https://github.com/SyedMuhammadSarmad/Manufacturing-Agent)或Space、审查完整实现、实测或核实际客户合同，证据low。
 
 ### 3. 对标
 
-- **对标 [[MachinaCheck]]**: 本文是该 entity 的原始来源，提供了具体问题、架构组件、硬件选择和性能指标，适合作为制造业 Agent 案例的主证据。
-- **对标 [[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]]**: 两者都把隐私敏感数据留在本地，并用多组件结构处理专业判断；区别是 OncoAgent 面向医疗决策，MachinaCheck 面向制造可行性和报价前审查。
-- **对标 [[Verifiable-Agent-Engineering]]**: STEP 解析和工具匹配保持确定性，是“不要把可计算事实交给 LLM 猜”的直接案例。可制造性判断仍需模型，但输入事实链应尽可能由结构化代码生成。
-- **可迁移场景**: CAD/CAE 审查、医疗影像前处理、法律合同风险分拣、保险理赔初审、企业采购合规检查。共同模式是：敏感数据本地处理，确定性抽取事实，LLM 只做需要推理和解释的环节。
+- [[MachinaCheck]]、[[Agent-Orchestration]]、[[Verifiable-Agent-Engineering]]：可计算部分与模型推理分离，各自核验，不以模型自述作终态。
+- [[Hardware-Sovereignty]]：部署位置与真实数据权限独立核验。
+- [[Dual-Tier-LLM-Architecture]]：相邻的任务分工思路，不是本文实现两种模型的证据。
 
 ### 关联概念
 

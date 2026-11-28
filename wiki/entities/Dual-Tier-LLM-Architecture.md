@@ -4,9 +4,9 @@ title: Dual-Tier LLM Architecture
 aliases:
   - 双层 LLM 架构
   - 分层模型路由
-definition: "按任务复杂度在小模型与大模型之间路由请求的 LLM 系统架构"
+definition: "按任务、缓存命中、能力需求或成本选择两条模型执行路径的架构；模型规模、人工审查、部署位置和风险授权是独立设计变量。"
 created: 2026-05-10
-updated: 2026-07-29
+updated: 2026-11-29
 tags:
   - AI-Architecture
   - Multi-Agent
@@ -27,60 +27,33 @@ evidence_level: medium
 claim_type: mixed
 ---
 
+# Dual-Tier LLM Architecture（双层 LLM 架构）
+
 > [!definition] 定义
-> 双层 LLM 架构是一种模型路由模式：通过加权复杂度评分器（如肿瘤类型、分期、突变数量等因子）量化查询复杂度，低于阈值的路由到速度优化的小模型（如 9B），高于阈值的路由到深度推理的大模型（如 27B），实现速度与质量的最优平衡。
+> 按任务、缓存命中、能力需求或成本选择两条模型执行路径。可采用不同模型、不同推理预算或离线教师与在线学生；不要求两个不同规模模型或均微调，也不把风险直接等同复杂度。
 
 ## 关键数据点
 
-- **复杂度评分公式**: `S = w_cancer + w_stage + w_mutations + w_treatment`
-- **决策边界**: S >= 0.5 → Tier 2（27B 深度推理）；S < 0.5 → Tier 1（9B 速度分诊）
-- **OncoAgent 实例**: 罕见癌 +0.40、未知原发 +0.30、IV 期 +0.25、>=2 突变 +0.30、既往治疗 +0.10
-- **验证案例**: IV 期胰腺癌 + KRAS + BRCA2 突变 → S = 0.80，正确路由到 Tier 2
-- **人工覆盖**: 临床医生可通过 UI 手动覆盖层级选择
-- **模型选择**: Tier 1 = Qwen 3.5-9B，Tier 2 = Qwen 3.6-27B
-- **人工门控**: OncoAgent 对 Tier 2 查询和低 RAG 置信度查询触发 HITL，说明大模型路由常常也意味着更高审查等级
-- **训练基础**: 双层模型由 266,854 个真实与合成病例微调，依赖 QLoRA、Unsloth 与 [[Sequence-Packing]] 提高训练效率
-
-## 设计逻辑
-
-双层架构的目标不是“省钱用小模型”，而是把不同风险、复杂度和成本的任务放进不同执行路径。
-
-| 路径 | 适合任务 | 主要收益 | 主要风险 |
-|------|----------|----------|----------|
-| Tier 1 小模型 | 高频、常见、低风险、边界清楚 | 低延迟、低成本、可本地运行 | 复杂病例误判、罕见场景覆盖不足 |
-| Tier 2 大模型 | 罕见、复杂、高风险、多条件推理 | 更强推理与综合能力 | 成本高、延迟高、更需要人工审查 |
-| HITL | 高风险或置信度不足 | 保留临床责任和最终判断 | 吞吐下降，需要专业人员介入 |
-
-这个模式可以迁移到企业 AI：客服、合规审查、工程支持和采购分析都可以先由复杂度评分器分流，而不是默认把所有请求交给最大模型。
-
-## 工业案例：Instacart head/tail 切分（07-29 扩展）
-
-Instacart 的搜索查询理解层（[[20260728-bytebytego-llm-search-integration-depth]]）是双层架构的第三个案例，且**路由键不同**——不是任务复杂度评分，而是流量分布：
-
-| 层 | 路由依据 | 执行路径 | 特征 |
-|----|---------|---------|------|
-| 头部 | 高频查询（见过的问题） | 离线 RAG + 缓存管线 | 延迟容忍、深度 context engineering |
-| 尾部 | 冷启动查询（底部 2%） | 实时微调 Llama-3-8B（adapter merging + H100 + autoscaling，<300ms） | 低延迟、领域知识烧进权重 |
-
-效果：query rewrite 覆盖率 50%→95%+（精度 90%+）；尾部 scroll depth -6%、投诉减半。"预计算只对会重复的查询划算"——这正是按流量分布路由的经济学。
-
-至此双层路由的键有三种形态：**任务复杂度**（OncoAgent 评分器）、**风险等级**（OncoAgent HITL 门控）、**流量分布**（Instacart head/tail）。共同结构：把不同经济性的请求放进不同执行路径，而非默认所有请求走同一条最贵的路。
+- [[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]]：回读已核Source及Raw §3.2、§5.4、§8。作者原型用加权复杂度阈值0.5选择9B或27B路径，报告一个路由案例与人工覆盖，未验证权重、阈值、误分流率或独立临床效用。此为历史原型描述，不作诊疗规则。所有临床输出仍需专业审查；高复杂/低置信度另有HITL，远程fallback须受数据权限约束。266,854条语料非独立真实患者，Tier2完整训练未充分展示。
+- [[20260728-bytebytego-llm-search-integration-depth]]：回核[Instacart官方Intent Engine](https://company.instacart.com/tech-innovation/building-the-intent-engine-how-instacart-is-revamping-query-understanding-with-llms) SRL段。离线RAG教师生成并校验标签，既填充高频缓存又形成LoRA训练集；在线cache miss走已微调的Llama-3-8B学生，不是请求时训练。Fig5学生相对教师/基线precision 96.4% vs 95.4%、recall 95% vs 96.2%、F1 95.7% vs 95.8%，非严格等效检验。A100约700ms→合并adapter加H100约300ms；FP8进一步省10%延迟但召回略降，选择未量化。作者称底部2%查询的SRL A/B平均scroll depth少6%、相关投诉减半；无完整分母/区间，不能从中推出所有tail流量占2%。rewrite覆盖50%→95%+及precision 90%+是另一查询理解任务，非SRL学生指标。
+- [[MachinaCheck]]：单一Qwen2.5-7B加确定性解析/数据库，是异构流水线而非两个LLM层的实证。不能与复杂度路由混同。
+- [[20260606-the-minimill-of-ai]] 第80轮核验个人本地/云路由报告，正文吞吐+25%与导语三倍有冲突，无独立质量/成本对照。
 
 ## 前提与局限性
 
-- **前提**: 需要明确定义的复杂度因子和权重，这依赖领域专家知识
-- **前提**: 需要两个不同规模的模型，且都需要经过领域微调
-- **局限性**: 加权评分是线性的，可能无法捕捉因子间的非线性交互
-- **局限性**: 阈值和权重需要根据实际效果持续调优
-- **局限性**: 如果复杂度评分器过粗，小模型会接到不该接的高风险任务，大模型也可能被低价值问题淹没
-- **局限性**: 双层架构增加了评测复杂度，需要分别评估路由准确率、各层模型质量、人工覆盖率和端到端安全性
+| 路由信号 | 候选执行路径 | 必须核验 |
+|---|---|---|
+| 可复用输入及缓存 | 已验证缓存 vs 在线生成 | 新鲜度、命中、错误与更新成本 |
+| 任务能力与预算 | 轻量模型 vs 深度路径 | 分流误差、真实质量、升级及失败成本 |
+| 数据及权限 | 允许的本地/远程端点 | 不允许的fallback应阻断 |
+| 风险及证据不足 | 独立检查/人工接管/拒绝 | 审查覆盖及真实终态，不由模型大小决定 |
+
+- 先设业务合同和硬约束，再比较单模型、双路径、缓存、规则及人工基线；不预设复杂路由更优。分别测路由错误、每条路径及全系统验收、延迟分布、返工、缓存失效、全部成本和关键失败。
+- 高风险且容易的任务也可能需要审查，低风险且复杂的任务可探索；模型升级不是授权，不保证正确。路由器不能以自身置信度代替校准。
+- 本轮回核原型相关章节及厂商公开SRL结果，未运行原型、训练或复算A/B，不作临床建议或通用最优架构证明。
 
 ## 关联概念
 
-- [[Agent-Orchestration]] — 双层路由是 Agent 编排中的请求分发模式
-- [[Agentic-Engineering]] — 分层架构是 Agentic 工程中优化资源利用的关键策略
-- [[Corrective-RAG]] — CRAG 为两个层级的模型提供质量可控的上下文
-- [[Sequence-Packing]] — 训练优化让双层专门模型更容易本地微调
-- [[Layered-AI-Sourcing]] — 企业模型采购也需要按任务层级分配能力来源
-- [[Evaluation-Set]] — 路由阈值和模型层级必须用真实任务集校准
-- [[Verifiable-Agent-Engineering]] — 分层路由必须与拒绝、HITL 和验证闭环一起设计
+- [[Agent-Orchestration]]、[[Agentic-Engineering]]、[[Corrective-RAG]] — 工作流与上下文。
+- [[Sequence-Packing]]、[[Model-Distillation]]、[[Specialized-Small-Models]] — 可选训练机制。
+- [[Layered-AI-Sourcing]]、[[Evaluation-Set]]、[[Verifiable-Agent-Engineering]] — 采购及验收。

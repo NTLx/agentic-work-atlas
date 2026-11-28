@@ -3,10 +3,10 @@ type: entity
 title: MachinaCheck
 aliases:
   - MachinaCheck
-definition: "基于多 Agent 流水线的 CNC 可制造性分析系统，通过 STEP 文件解析和选择性 LLM 推理，30 秒内完成原本 30-60 分钟的人工评估"
+definition: "AMD开发者黑客松的CNC可制造性审查原型，以STEP解析、确定性库存查询与单一LLM串联生成报告，实际生产准确性及隐私仍待验证。"
 created: 2026-05-11
-updated: 2026-06-16
-evidence_level: medium
+updated: 2026-11-29
+evidence_level: low
 claim_type: mixed
 tags:
   - Multi-Agent
@@ -22,68 +22,31 @@ source_raw:
   - "[[MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X]]"
 ---
 
+# MachinaCheck
+
 > [!definition] 定义
-> MachinaCheck 是一个领域专用多 Agent 系统，解决 CNC 小型车间的可制造性分析痛点。用户上传 STEP 文件（标准 CAD 格式）并输入材料、公差、螺纹规格，30 秒内获得完整可制造性报告。核心架构决策：选择性 LLM 使用（仅在需要推理处用 Qwen 2.5 7B，数据库查询用纯 Python）+ 本地推理（AMD MI300X，数据不出域）。
-
-## 五组件流水线架构
-
-```
-STEP 文件上传
-    ↓
-[Component 1] STEP 文件解析器（纯 Python / cadquery + OpenCASCADE）
-    ↓ 几何特征（孔径/深度/平面/倒角/包围盒）
-[Agent 1] 操作分类器（Qwen 2.5 7B / MI300X）
-    ↓ 所需 CNC 操作和工具列表
-[Agent 2] 工具匹配器（纯 Python / 数据库查询）
-    ↓ 匹配结果（可用/缺失）
-[Agent 3] 可行性决策 Agent（Qwen 2.5 7B / MI300X）
-    ↓ 结构化决策（JSON）
-[Agent 4] 报告生成器（Qwen 2.5 7B / MI300X）
-    ↓
-完整可制造性报告
-```
+> AMD开发者黑客松的CNC可制造性审查原型，以STEP解析、确定性库存查询与单一LLM串联生成报告，不是已验证的生产报价或制造安全系统。
 
 ## 关键数据点
 
-- **人工耗时**: 30-60 分钟/图 × 10-20 RFQ/周 = 5-20 小时/周人工投入
-- **MachinaCheck 耗时**: 30 秒端到端（全流水线 25-40 秒）
-- **特征提取精度**: cadquery 直接读取数学几何，Ø6.0mm 孔就是 Ø6.0mm，无 OCR/视觉近似
-- **特征提取速度**: < 1 秒（50 个特征以内的零件）
-- **推理栈**: Qwen 2.5 7B → vLLM → ROCm → AMD MI300X（192GB HBM3）
-- **GPU 利用率**: gpu-memory-utilization 0.5（约 96GB），留充足余量
-- **推理延迟**: < 3 秒/Agent 调用
-- **隐私**: 零字节 STEP 几何数据外传
-- **测试结果**: 所有测试零件可制造性评估正确（未公布样本量和复杂度）
-
-## 选择性 LLM 使用
-
-这是 MachinaCheck 最值得学习的架构决策：
-
-| 组件 | 是否用 LLM | 原因 |
-|------|-----------|------|
-| STEP 文件解析 | 否 | 数学几何提取，100% 确定性 |
-| 操作分类 | 是 | 需要制造领域推理（材料→刀具映射） |
-| 工具匹配 | 否 | 数据库查询，LLM 只会增加延迟和幻觉 |
-| 可行性决策 | 是 | 需要综合推理（多因素权衡） |
-| 报告生成 | 是 | 需要语言组织能力 |
-
-**原则**: 数据库查询不需要 LLM，用 LLM 是浪费且危险的。只在需要推理的地方使用 LLM。
+- [[MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X]]：本地全文及[HF社区原文](https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/machinacheck)（网页2026-05-10，本地05-11）回核。五组件：cadquery/OpenCASCADE STEP解析 → Qwen2.5-7B操作分类 → Python库存匹配 → 同模型可行性判断 → 同模型报告。单一模型与代码组成流水线，不是双模型路由或自由协商多Agent。
+- 作者以人工30–60分钟/图、10–20 RFQ/周为情境估算；GrabCAD测试报告50特征内解析少于1秒、端到端25–40秒、模型调用平均少于3秒、全部测试零件判断正确。未给样本数、盲测、日志、错误类型或实际人工对照，不能计算准确率置信区间或真实节省。
+- 代码示例仅按圆柱面半径取整并计数；圆柱面不是完整孔特征，未展示深度、凹凸、拓扑、单位、螺纹、公差及全部几何提取。确定性计算不保证算法或输入正确，撤回100%准确。示例结构化报告中的HIGH confidence不是校准概率。
+- 作者使用MI300X 192GB、vLLM memory utilization 0.5，约96GB预算/分配口径非实测GPU忙碌率或模型最低显存；AMD Developer Cloud quickstart与本地部署主张并存。零几何外传是作者自报，无网络审计；公开Space与企业私有部署不是同一环境。72B将更好为作者预测，未比较。
 
 ## 前提与局限性
 
-- **前提**: 需要 AMD MI300X 级别硬件（192GB HBM3），成本较高
-- **前提**: 需要 STEP 文件作为输入，不支持 PDF 图纸或手绘草图
-- **前提**: 依赖 cadquery/OpenCASCADE 生态，安装配置门槛较高
-- **局限性**: 当前仅支持 3 个输入维度（材料、公差、螺纹），未覆盖表面处理、热处理、装配约束
-- **局限性**: 测试样本量和复杂度未公开，7B 模型对复杂 5 轴零件的推理能力未经验证
-- **局限性**: 未与人工评估做量化对比（准确率、召回率）
+- 应以实际图纸/STEP、工艺语义、材料、公差、设备能力、工具库存及专家判据建立代表性测试；区分几何提取、语义分类、库存一致性与最终制造可行性。报告不得替代专业验收。
+- 结构化数据库可直接承担确定查询，LLM可用于解析意图或解释但不能凭空补事实。规则/几何库也需验证，必要时保留拒判和人工复核。
+- 按合同及实际数据路径核权限、网络、日志、存储、第三方处理与版本；不能由本地GPU或NDA泛称所有API必然违规。实际ROI含硬件、人工、失败、返工及维护。
+- 未运行Space或仓库、检查完整实现、实测硬件或取得客户合同；仅作者demo，降low，不宣称生产就绪。
 
 ## 关联概念
 
-- [[Hardware-Sovereignty]] — MachinaCheck 是硬件主权在制造业的实例：MI300X 本地推理确保客户 IP 不出域
-- [[Agent-Orchestration]] — 五组件流水线是领域专用的 Agent 编排模式
-- [[Agentic-Engineering]] — "选择性 LLM 使用"直接体现 Agentic Engineering 的工程原则
-- [[Dual-Tier-LLM-Architecture]] — LLM Agent + 纯 Python Agent 的分层架构与双层 LLM 架构理念一致
+- [[Hardware-Sovereignty]] — 部署与数据边界。
+- [[Agent-Orchestration]]、[[Agentic-Engineering]] — 选择性模型调用。
+- [[Dual-Tier-LLM-Architecture]] — 相邻但不同模式。
+- [[Verifiable-Agent-Engineering]] — 可执行证据及专业验收。
 
 ## 来源
 
