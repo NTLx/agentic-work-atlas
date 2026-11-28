@@ -4,12 +4,14 @@ title: "Improving token efficiency in GitHub Agentic Workflows"
 source_raw:
   - "[[Improving token efficiency in GitHub Agentic Workflows]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - AI-Agent
   - workflow
   - token-efficiency
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Improving token efficiency in GitHub Agentic Workflows
@@ -18,37 +20,23 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1**: Agentic workflows 的 token 成本必须像 CI 成本一样被观测、审计和持续优化。
-  - 关键证据: GitHub 维护数百个 agentic workflows，自动触发在 PR 和 repo 维护中运行，成本会在无人注意时积累。由于 workflow 行为由 YAML 指定且反复执行，比交互式桌面 agent 更适合系统优化。
-  - GitHub 使用 API proxy 统一捕获 Claude CLI、Copilot CLI、Codex CLI 等不同框架的 token usage，每次 workflow 输出 `token-usage.jsonl`，记录 input、output、cache-read、cache-write、model、provider 和 timestamps。
-- **核心结论2**: GitHub 用 agentic workflows 反过来优化 agentic workflows，形成小型自我改进闭环。
-  - 关键证据: Daily Token Usage Auditor 聚合近期 token usage，找出突然变贵、最贵和异常的 workflows；Daily Token Optimizer 读取 workflow source 和 logs，创建 issue，指出具体低效点并提出修改建议。
-  - Auditor 和 Optimizer 自己也是 agentic workflows，其 token usage 也出现在报告中，形成可观察的成本治理循环。
-- **核心结论3**: 两类高收益优化是删除未使用 MCP tools，以及把确定性数据获取移出 LLM 推理循环。
-  - 关键证据: LLM API 无状态，agent runtime 常把 MCP tool names 和 JSON schemas 放进每次请求。GitHub MCP server 有 40 个 tools 时，每轮可能增加 10-15 KB schema；如果只用 2 个工具，其他 38 个都是纯 overhead。烟测 workflow 中移除未用 tools 后，每次调用上下文减少 8-12 KB。
-  - 对 PR diff、file contents、review comments 等确定性数据，GitHub 用 `gh` CLI 预下载或通过安全 proxy 让 agent 调用 CLI，替代 MCP reasoning step，把 GitHub 数据读取从 LLM loop 中移出。
-- **核心结论4**: 衡量效率不能只看 raw tokens，而要考虑模型价格、cache、输出成本、workload 变化和质量。
-  - 关键证据: GitHub 提出 Effective Tokens 公式：`ET = m × (1.0 × I + 0.1 × C + 4.0 × O)`，其中模型倍率区分 Haiku/Sonnet/Opus，output tokens 权重更高，cache-read tokens 权重更低。
-  - 他们还强调 live repository workload 会变化，同一 workflow 可能处理 5 行修复或 200 行 PR。需要同时看 turns-per-run、tokens-per-call、tool-call completion rate 等过程信号，避免把少做工作误认为效率提高。
-- **核心结论5**: 初步结果显示，结构性优化可以带来显著降本，但也暴露好工作量测量仍然困难。
-  - 关键证据: Auto-Triage Issues 优化后 109 次运行下降 62%；Daily Compiler Quality 提升 19%；Community Attribution 提升 37%；Security Guard 和 Smoke Claude 分别改善 43% 和 59%。但 Contribution Check 因工作负载转向更大 PR，ET 反而上升 5%。
-  - 文章最后指出，下一步应从 workflow-level 走向 episode-level 和 portfolio-level，识别重复读取、失败循环、重叠 workflows 和可缓存中间 artifacts。
+- 来源：Landon Cox、Mara Kiefer，[GitHub Blog](https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/) 官网显示2026-05-07发布、05-13修订。本轮回读本地Raw全文及官网正文；Raw日期05-08及旧版数字保留作为历史剪藏，不擅改原档。
+- **观测**：安全API proxy规范化不同CLI日志，每次运行输出token-usage.jsonl，含每调用input/output/cache-read/cache-write/model/provider/timestamp。每日Auditor聚合及标异常，Optimizer检查源码/日志并提出issue；优化器自身也消耗资源。未证明建议自动实施或自动安全。
+- **优化**：固定数据由预步骤获取，运行时按需CLI经透明代理，避免暴露凭证；不等于模型不再选择CLI、不再读取结果或CLI天然优于MCP。40工具schema约10–15KB/turn，烟测裁剪8–12KB/call，为配置特定字节数；非固定token或计费数。
+- **ET近似**：ET=m×(I+0.1C+4O)，I新输入、C缓存读、O输出，m为历史Haiku 0.25、Sonnet 1、Opus 5。未单列cache-write；依当时定价近似，不把ET变化等同当前账单变化。任务负载和价格均影响比较。
 
-### 2. 质疑
+### 2. 结果与质疑
 
-- **关于适用性的质疑**: GitHub 的优化依赖 agentic-workflows security architecture、API proxy、workflow artifacts 和 GitHub Actions 环境。小团队未必需要完整体系，但至少需要 token logging 和高频 workflow 排序。
-- **关于 CLI 替代 MCP 的质疑**: CLI 很适合确定性数据读取，但不适合需要 agent 规划、跨系统组合或权限语义复杂的操作。优化原则不是"不用 MCP"，而是"不要把确定性读取放进 LLM reasoning loop"。
-- **关于 ET 公式的质疑**: 输出 4x、cache-read 0.1x、模型倍率是工程近似，随 provider 定价和缓存机制变化而变化。公式的价值在于统一比较，不是普适经济学定律。
-- **关于质量测量的质疑**: 文章承认缺少 tokens-per-unit-of-correct-work 的 ground truth。过程信号稳定不等于输出质量稳定，长期仍需要 outcome instrumentation。
-- **关于 optimizer 自身风险的质疑**: 自动优化 workflow 可能过度剪裁工具、切换模型或减少上下文，带来隐性质量下降。Optimizer 的建议也需要 review 和回滚。
+- 12生产工作流中9接受建议，正式图表仅5个前后各至少8次运行的工作流；官网修订后Auto-Triage −62%（109 post）、Daily Compiler Quality −19%（12 post）、Community Attribution −37%（8 post）、Security Guard −43%、Smoke Claude −59%。旧Raw takeaway中的−44%、−60%、−79%为已修订数字，不混用。Auto-Triage平均6.8次/日、最多15，7.8M ET节省按历史率估算，非独立账单。
+- Contribution Check ET+5%，小PR代理组占比41%→9%、大组39%→65%，output+14%；作者以负载变化解释（大小按ET阈值，不是独立行数测量）。未做因果分解。Community Attribution移除8个未用工具未降ET；Smoke Claude同时裁剪及换模型，不能拆分贡献。
+- 一个工具不必要调用342次（单运行、58% tool calls），一处配置错误导致64轮回退，均为诊断案例；后者缺足够基线，不能量化节约。安全相关性门控须验证覆盖及误判，不能仅凭节省量扩展。
+- 轮次、输出token/call、工具完成率是过程信号；Smoke Copilot约5轮前后稳定，作者明确无法直接观测质量改善或不退化。未披露完整对照、独立正确性及成本审计；未实际安装或复跑工作流。
 
 ### 3. 对标
 
-- **与 [[Agent-Workflow-Patterns]] 对标**: 这篇补上了 agentic workflow 的成本治理模式：logging、auditing、optimization issue、tool pruning、deterministic pre-steps。
-- **与 [[Model-Context-Protocol-MCP]] 对标**: MCP tools 带来的 schema overhead 是生产使用中的真实成本，说明 MCP server 设计不仅要看功能，还要看上下文预算。
-- **与 [[Tool-Use-Architecture]] 对标**: 最重要原则是把确定性 data fetching 从 LLM loop 移走，把 LLM 留给需要推理、判断和综合的环节。
-- **与数据库查询优化对标**: 先有慢查询日志，再有索引、查询改写和缓存。Agentic workflows 也需要从 raw token 日志走向 episode 和 portfolio 级优化。
-- **与 [[Verifiability]] 对标**: 优化必须验证行为未退化。否则降低 token 只是削弱工作，而不是提高效率。
+- [[Agentic-Workflow-Token-Efficiency]]、[[Agent-Workflow-Patterns]]：按频率、负载、实际成本和独立验收排序优化机会，逐步分析episode与portfolio重叠；不把每次调用成本当业务价值。
+- [[Model-Context-Protocol-MCP]]、[[Tool-Use-Architecture]]：确定性预取、动态加载及工具设计按真实合同验证，保留安全权限及必要信息。
+- [[Verifiability]]、[[Goodharts-Law]]：过程指标不可替代正确工作量，成本降低不能绕过质量门禁。
 
 ### 关联概念
 
@@ -59,3 +47,4 @@ tags:
 - [[MCP-Registry]]
 - [[Tool-Use-Architecture]]
 - [[Verifiability]]
+- [[Agentic-Workflow-Token-Efficiency]]

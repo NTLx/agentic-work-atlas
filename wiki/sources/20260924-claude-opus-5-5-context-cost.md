@@ -7,14 +7,14 @@ original_raw_file: "20260924-claude-opus-5-5-context-cost.md"
 original_body_sha256: "c1b2657689fdc0b1cdaff1cc56ae7bc49a66429a402069ace4c737da5d9d4939"
 indexed_at: "2026-09-28T16:34:38+08:00"
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-28
 tags:
   - source-summary
   - claude-code
   - context-engineering
   - token-economics
   - prompt-cache
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 source_locator:
   - "Claude Code trends"
@@ -27,37 +27,26 @@ source_locator:
 
 # Coding sessions are longer and use more context
 
+> 本地Raw为索引；2026-11-28通过[官方资源页](https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context)核正文，Michael Segner，2026-09-24。保留历史canonical及哈希，未恢复原Raw或验证哈希一致。
+
 ## 1. 浓缩
 
-- **核心结论 1：coding-agent 成本结构正在从“生成多少”转向“反复读多少上下文”。**
-  - Anthropic 的 2026-03→09 Claude Code 聚合数据中，prompts/session 基本稳定，但每 prompt 工作时间约 3.3×、model calls/prompt 增长 >40%、中断减少 68%，context/request 增长约 2.6×，input:output 从 189:1 变为 324:1。
-  - **判断**：长程 coding agent 的主要经济变量不再只是 output token，而是**重复上下文读取 × session 长度 × turn 数**。Context Engineering 因此同时是质量工程和 FinOps。
-- **核心结论 2：Prompt Cache 已从实现优化升级为 Agent Harness 的成本架构。**
-  - Anthropic 把缓存读价、cache invalidation、TTL、effort 切换与 subagent cache inheritance 放在同一篇成本分析里，说明 cache 命中率由 harness 行为共同决定。
-  - **判断**：对长程 Agent，cache locality 是一等设计目标。改变模型、工具、instructions、compaction 时，不仅影响行为，也可能改变整个 session 的成本曲线。
-- **核心结论 3：应以“完成任务成本”而不是“单 token 价格”评估模型。**
-  - 强模型若在开放任务上少走错误路径、减少 turns/tool calls，节约可能大于单 token 价差；但文章明确说简单机械任务未必存在该优势。
-  - **判断**：模型选择应按 workload 分层：短机械任务偏单位价格，长开放任务要同时测 turns、cache reuse、成功率和 wall-clock。
+- March–September 2026 Claude Code聚合数据：prompts/session稳定、work time/prompt 3.3倍、model calls/prompt增逾40%、中断少68%、context/request增2.6倍、input:output由189:1到324:1。工具服务器或skill使用可能性约2倍，粘贴文本约少三分之一。作者未披露完整分母、样本、分布及用户组成；这些是产品历史趋势，不是单用户纵向轨迹或整个市场。
+- 价格、模型行为、Harness三组变化并存。相对Opus 5的输入/输出单价降低20%、cached read单价降低60%，典型按token计费工作负载约降40%为厂商估计；历史相对价不代表当前计划、渠道或所有任务账单。缓存读成本占多数是厂商工作负载陈述，不能仅由input:output比率推出。
+- Claude Code多个改动使input cache miss下降逾50%；未披露具体基数，不解释成命中率升50个百分点或单项因果。新模型Opus 5.5/Fable 5.1可切换effort而不重置cache，动态工具和追加指令的失效风险有所减少；API key/cloud渠道可设1h TTL、forked subagent起自父cache。历史机制按实际版本、计费条件核。
+- Zeta Labs案例报告接近半成本、最难任务完成数约两倍，未披露任务分布、基线或独立审计。简单任务可能轮次相近，只受价格差；长开放任务可能减少错误路径。输出生成速度比Opus 5快逾30%为厂商陈述，不能换算同等总任务时长。
 
 ## 2. 质疑
 
-- 数据是 Anthropic 自身产品 telemetry，不是跨 coding-agent 市场样本。
-- Opus 5.5 成本与竞品比较同时受价格政策、Claude Code harness、任务分布和模型质量影响，无法把收益单独归因于模型。
-- “输入 miss 减半”等变化来自多个 Claude Code 改动叠加，文章没有给出逐项消融。
-- Zeta Labs 案例属于客户自报；文章自己也提醒不同 codebase 应实测。
+- 未获取遥测数据、价格历史账单、图表原始数据或客户实验；未复跑或比较竞争模型。厂商相对竞品价格与性能论述不作独立排名。
+- 上下文长、复读、缓存、模型能力及工作量同时变化；原始token、cache价格、实际总账、成功任务成本和用户价值不同。缓存收益需扣除写入、TTL、失效与运维成本；不以命中率为唯一目标。
+- 文章建议开始时选定模型、离开前compact、长会话使用合适TTL；并非任何模型切换或压缩都会失效，版本行为需要重验。
 
 ## 3. 对标与约束
 
-- **与 [[Agentic-Workflow-Token-Efficiency]]**：补上“重复 context read 成为主成本项”的直接产品 telemetry，并把 cache hit rate 从局部技巧提升为 task economics。
-- **与 [[Context-Engineering]]**：既有框架强调最小高信号 token；本文补充一个经济约束——即使上下文都“有用”，反复读取也有持续成本，因此上下文生命周期和 cache stability 同样重要。
-- **与 [[Compaction]]**：compaction 能释放窗口，但会改变 prefix；因此 compaction 时机必须同时考虑 context rot 与 cache invalidation。
-- **与 [[Agent-Harness]]**：模型成本并非模型自身属性；TTL、subagent inheritance、tool loading、effort switching 等 harness 决策会重塑有效成本。
-
-## 证据边界
-
-- 第一方 Anthropic telemetry，适合作为 Claude Code 工作负载变化的一手证据。
-- 价格和性能比较是厂商陈述，不升级为跨模型通用基准。
-- Raw 为公开页面 evidence snapshot；canonical 页面可恢复。
+- [[Agentic-Workflow-Token-Efficiency]]：在可比任务合同下同时测验收率、总成本、延迟和尾部失败，避免叠加不同口径的降幅。
+- [[Context-Engineering]]、[[Compaction]]：保留必要信息并在实际条件验证前缀复用与压缩损失。
+- [[Agent-Harness]]：工具、缓存生命周期及subagent调度是成本变量，不强制统一配置。
 
 ## 关联概念
 
