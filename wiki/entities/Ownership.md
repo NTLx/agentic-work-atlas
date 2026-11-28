@@ -3,14 +3,14 @@ type: entity
 title: Ownership
 aliases:
   - Ownership
-definition: "承担后果的意愿与能力，选择一个方向并为之负责，而非将决策外包给他人或 AI"
+definition: "对任务方向、决策、实际结果及后续维护承担明确的责任与权限；执行可委派，责任归属及监督仍需明确。"
 created: 2026-04-09
-updated: 2026-08-20
+updated: 2026-11-28
 tags:
   - AI-Agent
   - Human-Potential
   - Decision-Making
-evidence_level: medium
+evidence_level: low
 claim_type: mixed
 related_entities:
   - '[[Judgment]]'
@@ -25,53 +25,23 @@ source_raw:
 # Ownership
 
 > [!definition] 定义
-> Ownership 是承担后果的意愿与能力。它意味着选择一个方向并为之负责，而非将决策外包给他人或 AI。
-
-## 核心要点
-
-### 为什么 Ownership 是人类护城河
-- AI 可以提供建议，但无法承担后果
-- Ownership 要求理解"为什么选择这个而非那个"
-- 它需要权衡真正的利弊，而非表面分析
-
-Jacob Harris 在 [[Why I Don’t Vibe Code]] 中把这个问题放回软件工程现场：数据新闻、公民技术和公共服务系统里的错误会伤害真实的人，LLM 可以生成方案，但不会为错误、误读或服务失败承担后果。
-
-### Ownership 的构成
-
-| 维度 | 说明 |
-|-----|------|
-| **决策承担** | 选择并接受结果 |
-| **责任归属** | 不将失败归咎于工具或他人 |
-| **学习闭环** | 从结果中提取经验 |
+> 对任务方向、决策、实际结果及后续维护承担明确的责任与权限。执行可委派；责任归属、授权、验收和纠错仍需明确。本页讨论工程与组织责任，不是法律知识产权所有权判定。
 
 ## 关键数据点
 
-- AI 可以提供建议，但无法承担后果
-- Ownership 要求理解"为什么选择这个而非那个"
-- 模型可以生成支付功能的文案，但当文案掩盖监管限制导致支持工单激增时，模型无法承担责任
-- 真正的产品在后果下运营：信任、监管暴露、宕机风险、团队容量、客户困惑、品牌损害
-- 在高风险软件中，错误可能导致更正、诉讼或公共服务失败；这种责任不能转交给模型
+- [[Good Taste the Only Real Moat Left]]（Sharma 2026-04-08）强调实际情境、构建、方向和承担后果，而非仅在模型候选中选择。支付文案与监管风险是示例，不是已发生事故统计。
+- [[Why I Don’t Vibe Code]]（Jacob Harris 2026-03-05）个人经验：数据新闻与公共服务中的代码错误可能引发更正、诉讼及服务失败；作者珍视理解、协作与道德责任，并承认使用LLM处理简单任务。其关于模型无法关心、供应商责任及社会影响为个人论证；本轮未独立核实事故、法律责任或意识命题。
+- 两来源不是所有权或生产质量的因果研究；责任明确不保证决策正确，不能推出责任只能由单一自然人承担或AI无法参与规划与判断。
 
 ## 前提与局限性
 
-- 真正的决策不是格式化决策，而是方向性决策——选择什么问题值得解决、什么权衡可接受
-- Ownership 需要与摩擦力共处：与 reality、合作者、预算、材料、时间线和错误后果争论
-- 如果人类价值被简化为策展，人类就成为 mostly machine-driven loop 中的 discriminator
-- 在生成对抗设置中，discriminator 存在是为了帮助 generator 改进——一旦 generator 足够好，discriminator 不是 shipping 的部分
-- Ownership 在需要快速执行、低风险的场景中可能过度
+- 区分目标及授权的owner、执行者、独立验收者、部署维护者和事故响应者；小任务可合并角色，高风险任务按实际权限与共同失败风险分离。
+- 允许低风险标准化任务按授权和自动验收委派；无需每一步人工操作，但不能因委派而让结果无人负责。
+- 对外部服务或供应商的责任，应按合同、实际控制及适用规则评估，不将用户、开发团队或厂商任何一方设为全部责任主体。
+- 以完成、纠错、回滚和维护结果检验责任机制，而非以人类在场或自称承担责任为证据。旧GAN discriminator类比不证明职业价值变化或法律权属。
 
 ## 关联概念
 
-- [[Judgment]] 需要 Ownership 来验证判断
-- [[Taste]] 需要 Ownership 来坚持独特选择
-- [[Decision-Quality]] 的前提是愿意承担决策后果
-- [[Friction-as-Design-Signal]] 是 Ownership 的实践线索：愿意停下来理解阻力，而不是把阻力外包给模型绕过去
-
-## 在 AI 时代的意义
-
-AI 使"合格建议"变得廉价，但"承担后果"无法外包。Ownership 成为人类不可替代的价值来源。
-
-## 来源
-
-- Raw Source: [[Good Taste the Only Real Moat Left]]
-- [[Why I Don’t Vibe Code]]
+- [[Judgment]]、[[Taste]]、[[Decision-Quality]] — 决策质量与责任归属分别检查。
+- [[Friction-as-Design-Signal]] — 理解阻力、记录选择及维护反馈。
+- [[Refusal]] — 拒绝或修订的依据与后果。

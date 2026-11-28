@@ -4,11 +4,13 @@ title: "Andrej Karpathy: From Vibe Coding to Agentic Engineering"
 source_raw:
   - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
 created: 2026-05-24
-updated: 2026-05-24
+updated: 2026-11-28
 tags:
   - source-summary
   - vibe-coding
   - agentic-engineering
+evidence_level: low
+claim_type: mixed
 ---
 
 # Andrej Karpathy: From Vibe Coding to Agentic Engineering
@@ -17,32 +19,24 @@ tags:
 
 ### 1. 浓缩
 
-- **核心结论1: 编程范式正在经历第三次根本性转变，2025年12月是明确拐点。**
-  - 关键证据: Software 1.0（人写代码规则）→ Software 2.0（人通过数据训练神经网络，2017年）→ Software 3.0（人通过提示词和上下文窗口编程，LLM 成为新的"计算机"——上下文窗口是内存，提示词是程序语言，模型是解释器）。Karpathy 自述 2025年12月后 agent 输出从"需要不断纠正"变为"几乎不需要纠正"，从此他完全进入 Vibe Coding 状态。
-  - 关键证据: OpenClaw 安装方式是"复制粘贴一段文本给 agent"，而非传统的 shell 脚本——因为在 Software 3.0 范式下，agent 自带智能，能感知环境、调试循环，远比精确拼写每个步骤的脚本强大。
-  - 关键证据: MenuGen 案例——Karpathy 用传统方式写了一个 OCR+图像生成的 app，但 Gemini + NanoBanana 直接在像素层面把图片渲染到菜单照片上。App 本身变得多余——"那个 app 不应该存在"。
+- **证据身份**：本地Raw记录2026-04-29 Sequoia Capital访谈，为自动语音转写（[原视频](https://youtu.be/96jN2OCOfLs)）；2026-11-28复核本地转写相关段落，未重新播放或核正全文专名。以下为受访者经验、概念框架和预测，而非受控研究。
+- **编程范式**：Software 1.0显式规则、2.0学习权重、3.0通过提示及上下文影响LLM计算，为作者解释框架；自述2025-12对Agent连贯工作的信任提高，不是行业统一能力拐点。OpenClaw提示式安装及MenuGen图像到图像案例说明作者设想的简化路径；不证明当前安装机制、所有应用消失或直接生成图像可替代全部产品约束。
+- **锯齿状能力**：洗车50m、strawberry字母、象棋能力为轶事。作者对GPT-3.5→4加入棋谱数据的说法明确保留不确定性；未获得训练数据证据。可验证奖励、数据与实验室投入是可能解释，不是识别的单一根因。Ghost/Animal为帮助理解的比喻；作者也承认其哲学性和缺少明确工程推论，不作为意识、动机或人格结论。
+- **Agentic Engineering**：作者区分扩大软件可及性的vibe coding与保持专业质量标准的工程实践，举账号关联错误、数组API细节与底层存储、过度复杂代码为需明确规格和检查的案例。10x以上是其观察，未给计量口径、样本或对照。作者明确认为品味和判断可能随模型改进，不主张永久人类壁垒。
+- **理解与LLM Wiki**：受访者引用未具名推文关于思考和理解的区别，描述从不同信息投影获得洞察的个人体验；非其原创名言或学习成效实验。不把理解的定义和不可委派性视为定理。
 
-- **核心结论2: LLM 是"锯齿状幽灵"（Jagged Ghosts），不是动物智能。理解这一点决定使用效能。**
-  - 关键证据: Opus 4.7 能重构 10 万行代码库、发现零日漏洞，但会建议你"走路去 50 米外的洗车店"——你想洗的是车，车不能走路。草莓有几个字母 R 的问题也长期失败。
-  - 关键证据: "锯齿状"（jaggedness）的根源是训练机制——RLVR（基于可验证奖励的强化学习）使模型在可验证领域（数学、代码）极强，在不在 RL 训练回路中的领域脆弱。再加上实验室的经济投入选择（哪个领域 ROI 高就加数据、建 RL 环境），能力分布就更不均匀。
-  - 关键证据: "Ghosts vs Animals" 框架——LLM 没有进化带来的内在动机（好奇心、乐趣、empowerment）、没有意识，它们是"统计数据模拟回路"（statistical simulation circuits）。你骂它们不会让它们工作得更好。
+### 2. 质疑与补充证据
 
-- **核心结论3: Vibe Coding 与 Agentic Engineering 是两个不同层次的能力，前者提升底线，后者保证上限。**
-  - 关键证据: Vibe Coding = 提升所有人的能力底线（"人人能 vibe code 任何东西"）；Agentic Engineering = 在保持专业软件质量标准（安全、可靠）的前提下，用 agents 实现远超 10x 的速度提升——是一门正经的工程学科。
-  - 关键证据: Karpathy 观察到最优秀的 agentic engineer 的生产力远超 10x，"10x 已经不是上限了"。
-
-### 2. 质疑
-
-- **关于"Software 3.0 让 app 消失"的质疑**: MenuGen 案例倾向激进——Gemini 直接渲染图片的范式忽略了隐私（本地处理）、离线需求、用户定制化等场景。不是所有 app 都能被"大模型直接输出最终结果"替代。
-- **关于"Taste/Judgment 永远是人类的"质疑**: Karpathy 自己也承认，这个判断的前提是"实验室还没有好的美学奖励函数"。这不是不可逾越的壁垒——如果有足够好的 RL 环境来定义"好代码"/"好设计"，模型可能在这方面也不再需要人类。
-- **关于可验证性框架的局限**: 可验证性是当前 RL 训练机制的自然结果，但 Karpathy 指出它依赖两个条件：(1) 领域有客观的验证方式，(2) 实验室愿意投入该领域。如果一个领域可验证但没有经济价值，模型不会自动变好。
-- **关于"outsource thinking but not understanding"的边界**: Karpathy 引用这条推文说人类仍负责"理解"，但什么是理解？如果理解意味着能做出好的设计决策，而好决策又可以被验证，那么理解本身是否可被 RL 攻克？这个边界可能是暂时的。
+- 不从单次成功演示外推可靠性、软件替代或长期生产效率。部署、授权、隐私、离线性、维护与验证成本仍需单独检验。
+- Dell'Acqua等[Organization Science 2026-03-11](https://doi.org/10.1287/orsc.2025.21838)摘要及引言（初版2023-09-18）报告预注册758位BCG工作者的随机试验，AI辅助在选定边界内18任务完成数及速度改善，另一个选定边界外任务正确率下降；见[[Jagged-Intelligence]]。这是人机任务绩效的补充证据，不直接核验访谈模型轶事或训练机制。未核底层数据、回归表或复现。
+- 能力边界随版本、任务、工具和使用方式变化，不能将可验证性直接等同模型可靠性。品味、判断、理解等需操作化并检验任务结果，不靠人类/模型身份直接判定。
 
 ### 3. 对标
 
-- **跨域关联1: LLM Wiki ↔ Memex (Vannevar Bush, 1945)**: Karpathy 描述的 LLM 知识库——"任何时间看到不同的信息投影都会获得洞察"——与 Bush 的 Memex 愿景高度一致。区别在于 Memex 是机械辅助人类关联，LLM Wiki 是 AI 主动重组信息，人是最终理解者。
-- **跨域关联2: 锯齿状智能 ↔ 学者症候群 (Savant Syndrome)**: LLM 在特定领域超常（代码、数学）但在基本常识上脆弱，与人类中的 savant 现象相似——超常的计算或记忆能力与基本的社交/生活能力形成鸿沟。
-- **跨域关联3: Ghost vs Animal ↔ Daniel Dennett 的"意向姿态" (Intentional Stance)**: Karpathy 的"幽灵"隐喻与 Dennett 的哲学框架相通——我们将 LLM 当作有意向性的存在对待（intentional stance），但它们实际上是没有内在意图的统计系统。这种认知偏差是 AI Psychosis 的来源之一。
+- [[Software-2.0]]、[[Software-3.0]]、[[Agent-Native]]：历史框架与部署接口演进，不是必然替代顺序。
+- [[Jagged-Intelligence]]、[[Verifiability]]：按真实任务测能力与收益，而非凭总体声誉。
+- [[Vibe-Coding]]、[[Agentic-Engineering]]：明确质量合同及责任，不把生产率自述当作实证。
+- [[LLM-Wiki]]、[[Memex]]：信息重组作为理解辅助的候选实践，须验证学习迁移和实际效用。历史比喻不证明工具效果。
 
 ### 关联概念
 
