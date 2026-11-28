@@ -4,53 +4,52 @@ title: "Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough"
 source_raw:
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
 created: 2026-05-24
-updated: 2026-05-24
+updated: 2026-11-29
 tags:
   - source-summary
   - agi
   - AI-Agent
+evidence_level: low
+claim_type: mixed
 ---
 
 # Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough
+
+> Y Combinator访谈，[视频入口](https://youtu.be/JNyuX1zoOgU)，本地Raw标2026-04-29。回读本地ASR（单个长正文，约4.3万字符）主要段落，未重听音频或验证逐字准确。以下区分受访者判断、主持人设问及独立可核事实。
 
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论1: AGI 当前范式的组件（预训练、RLHF、Chain-of-Thought）将是最终架构的一部分，但仍缺 1-2 个关键突破——持续学习、长期推理和一致性是明确短板。**
-  - 关键证据: Hassabis 判断"不可能几年后证明这是死胡同"——现有技术已经走了太远。但当前做法是"用胶带拼凑"（shove everything into context window）：百万 token 上下文窗口相当于工作记忆，人类只有约 7 位数字，但问题是"所有东西都塞进去，包括不重要的和错误的，这看起来很暴力且不对"。如果要处理实时视频，百万 token 只有 20 分钟。
-  - 关键证据: Hassabis 的 PhD 研究正是海马体如何将新知识优雅整合进已有知识库——大脑通过睡眠（尤其是 REM 睡眠）回放重要情景。DeepMind 2013 年的 DQN 就借用了这个"经历回放"机制。但今天的 LLM 完全是 stateless，"无法适应上下文环境"——这是 agent 不能"fire and forget"的根本原因。
-
-- **核心结论2: 小模型蒸馏没有理论极限——半年到一年后，前沿模型的能力会进入极小的 edge 模型。推理速度带来的迭代优势超过精度损失。**
-  - 关键证据: DeepMind/Google 需要为 15+ 个十亿级用户产品（搜索、Gemini App、Maps、YouTube 等）提供低延迟推理——这是蒸馏技术的 directly economic incentive。Hassabis 认为"目前没看到任何信息密度极限"。
-  - 关键证据: "90-95% 能力和 1/10 价格 + 更快的速度"——更快的迭代速度"换回的比那丢失的 10% 更多"。Edge 模型不仅是成本问题——隐私、安全、机器人本地处理是关键价值。
-
-- **核心结论3: 科学发现 AI 有一个通用模式——巨大的组合搜索空间 + 明确的客观函数 + 足够的数据/模拟器。AI 将首先在单个 root node 问题突破（AlphaFold 是原型），然后向虚拟细胞等更复杂系统推进。**
-  - 关键证据: AlphaFold 2 后，300 万+ 研究人员在全球使用它，"几乎所有新药发现都会用到 AlphaFold 的某个环节"。Hassabis 定义成功模式：(1) 组合搜索空间越大越好、(2) 清晰的目标函数（蛋白质自由能最小化/赢棋）、(3) 足够数据或模拟器生成合成数据。
-  - 关键证据: 虚拟细胞约需 10 年。突破口可能是硬件（无需杀死细胞的纳米级活体成像——将生物学变成 vision problem）或软件（更好的学习型模拟器）。先做相对自包含的子系统——细胞核。
-  - 关键证据: "创造新千年难题"（Einstein Test）比解题更难——用 1901 年的知识训练模型，能自己推出 1905 年狭义相对论吗？Hassabis 认为目前系统缺少"类比推理"——不只是在已知模式中插值。
+- Hassabis认为已有预训练、RL及推理组件可能保留，但持续学习、长期推理、记忆、一致性仍是挑战；现技术能否通过渐进创新解决，或需一两个新想法，他给约50/50主观判断。2030为个人AGI时间线，不是已测趋势或截止日期。
+- 他以海马体记忆整合、睡眠回放及早期Atari经验回放说明研究启发；未核神经科学或DQN原始论文，不能把梦境、成功轨迹回放与经验回放算法等同。长上下文还需有效检索、过滤与更新；人类工作记忆数字及百万token约20分钟视频是举例，后者依编码、帧率等配置，不是统一换算。固定权重不等同应用无会话状态、外部记忆或适应机制。
+- 主持人提出Flash约95%能力/十分之一价格，Hassabis认可快速迭代与端侧价值，但未给可比评测或实际计费。他称尚不知是否接近信息密度极限，预计半年至一年可迁移部分旗舰能力；并非蒸馏无理论极限或固定代际保证。十几个十亿用户产品为受访者规模陈述；未核产品口径。主持人500–1000倍工程产出并非实证。端侧处理与云端协作只是候选架构，非隐私证明。
+- 推理与Agent：个人棋局、原型游戏制作、观察长运行产出为例，非模型普遍性能或生产率研究；他承认工具、使用方式或创作能力都可能影响结果，不证明缺少唯一机制。推理摘要不是内部认知的完整证据。
+- 科学：提出组合搜索空间、清晰目标、数据/模拟器的研究机会筛选框架。AlphaFold是结构预测案例；[DeepMind 2024-10-09获奖公告](https://deepmind.google/blog/demis-hassabis-john-jumper-awarded-nobel-prize-in-chemistry/)确认Hassabis与Jumper因AlphaFold结构预测贡献获奖，Baker因计算蛋白质设计获奖。访谈称300万以上研究者使用，2024公告为200万以上；非同时间同分母独立统计。药企朋友所说未来几乎每种药使用AlphaFold是转述预测。
+- 虚拟细胞约十年、先研究细胞核、活细胞纳米级成像或学习型模拟器为方向，未核技术可行性或进度；Einstein Test（1901知识能否独立提出1905理论）是拟议评测，不是已执行结果。假设有可行疗法不代表一定存在无副作用药物，也不等于发现只需搜索。
+- 末尾提出通用系统调用AlphaFold等专用工具、甚至协助训练工具，而不强制全部能力塞进一个模型；语言能力可能受专业训练影响是判断，未给对照或容量定理。统一模型研发与异构运行时可以并存。推理资源长期供需、能量和芯片成本亦为预测，未核经济数据。
 
 ### 2. 质疑
 
-- **关于 AGI 2030 时间线的质疑**: Hassabis 的 2030 预测基于"deep tech 是一个 10 年旅程"的假设——如果你今天开始，AGI 出现在途中。但这个时间线依赖"只有 1-2 个 big ideas 缺失"的前提，如果实际上有更多，时间线会大幅延后。
-- **关于推理"只差一两个调整"的质疑**: Hassabis 指出象棋案例中模型"发现某步是 blunder 但找不到更好的，所以就走了那步 blunder"——这是元认知的系统性缺陷。他说可能只需要"一两个调整"，但这恰是 Karpathy 说的"锯齿状智能"——你不知道那一两个调整是下个版本就到，还是需要根本性的架构创新。
-- **关于"AA 游戏没出来=工具还不够"的质疑**: Hassabis 用"还没有三年级的 vibe coding 者做出卖千万份的游戏"论证工具尚不成熟。但这忽略了一个因素——创作需要 taste 和 craft，而这些可能是工具成熟后仍然稀缺的。也可能是有人已经做到了但不愿承认用了 AI。
-- **关于蒸馏无极限的质疑**: 虽然目前看不到理论极限，但信息密度的物理极限最终会到来——只是我们可能还很远。另外蒸馏本身可能产生"模型同质化"风险——越来越小的模型使用相似的训练信号，能力趋同。
+- 访谈为研发负责人战略观点及历史回忆，非受控实验。撤回“只有1–2个突破确定缺失”“蒸馏无极限”“LLM完全无状态”“科学发现仅为搜索”等绝对断言。应核独立论文、真实任务与实际数据，而非用职务、奖项或访谈预测补足实证。
+- 本轮未复听视频、核全部引用、验证模型配方/用户规模、神经机制、棋局、药物案例或未来时间线；原始Raw不变。以low支持观点归属与假设识别；已核官方奖项事实单独记录于人物页。
 
 ### 3. 对标
 
-- **跨域关联1: 海马体记忆整合 ↔ DQN Experience Replay**: Hassabis 的认知神经科学 PhD 研究与 DeepMind 首个突破性算法之间的直接跨域映射——大脑通过 REM 睡眠回放记忆来学习，AI 系统通过 experience replay 回放成功轨迹来优化策略。这是生物智能启发 AI 设计的教科书案例。
-- **跨域关联2: AlphaFold 模式 ↔ 药物发现通用逻辑**: "存在一种化合物能治愈这种疾病，只要能找到它"——Hassabis 将药物发现和围棋视为同一类问题（needle in a haystack in massive combinatorial space）。只要物理学允许其存在，找到它就是搜索效率问题。
-- **跨域关联3: Tool-Use 架构 ↔ 企业组织管理**: Hassabis 设想 AGI 将是一般的工具使用者 + 专用系统（"我们不希望 Gemini 在语言能力退化的情况下去折叠蛋白质"），这与企业管理中"通才管理者 + 专家团队"结构高度一致。也呼应了 Boris Cherny 的 Cross-Disciplinary Generalist 模型。
+- [[Continual-Learning]]、[[World-Model]]、[[Model-Distillation]]：训练、运行时记忆和能力迁移分别验证。
+- [[Scientific-Discovery-AI]]、[[Einstein-Test]]：结构预测与新理论发现的任务不同；科学目标、数据及实验验证不可省略。
+- [[Tool-Use-Architecture]]、[[Unified-Model-Strategy]]：通用模型与专用工具的职责、权限、成本和真实验收。
+- [[Jagged-Intelligence]]、[[Taste]]、[[Jevons-Paradox-for-Knowledge-Work]]：能力、创作及需求假设，不由轶事推出规律。
 
 ### 关联概念
 
+- [[Demis-Hassabis]]
 - [[Continual-Learning]]
 - [[World-Model]]
 - [[Scientific-Discovery-AI]]
-- Virtual Cell
 - [[Einstein-Test]]
 - [[Tool-Use-Architecture]]
+- [[Model-Distillation]]
 - [[Jagged-Intelligence]]
 - [[Jevons-Paradox-for-Knowledge-Work]]
 - [[Taste]]

@@ -63,7 +63,7 @@ source_raw:
 - [[20260902-github-ai-coding-cost-efficiency]]（已核编译回读）：RTK集成曾因丢信息增加重读；选择性压缩、移除不再有用的行号、task prompt行为回归、批量后台结果交付。离线/线上、每session/活跃小时、AI Credits是不同口径，四组实验不可默认相加。
 - [[20260828-uber-software-factory]]（已核编译回读）：以真实工作benchmark比较质量/可靠性/成本，gateway按需工具、code-mode批处理、缓存TTL与组织图谱。固定模型每千请求峰值−34%、每session峰值−52%仍非每成功任务成本；SQL和graph grounding示例非总体效果，基础设施与安全成本未披露。server和tool计数不混用。
 - [[Code-Cleanliness-Agent-Footprint]]（第78轮核原文）：特定660次试验中，过滤后input−7.1%、output−8.5%、回访−33.8%，隐藏测试比例非成功率、差异不证明等效。未测账单与长期ROI；非固定第四杠杆。
-- [[Designing the hf CLI as an agent-optimized way to work with the Hub]]（第80轮核原文）：特定Hub任务中底层API/SDK聚合token为CLI的1.3–1.8倍，多步个案最高6倍，简单读取亦有更低消耗反例；skill减少约三成命令但token相近或略升。[[20260606-the-minimill-of-ai]]（第80轮核原文）：个人系统双队列正文报告吞吐+25%，官网导语称三倍，口径未解；无独立质量/成本对照。[[20260813-pl-tokens-token-efficiency]] 语言实验仍待独立核验；[[20260530-cursor-developer-habits-report]]、[[20260528-corporate-america-ai-rationing]] 保留来源入口，不以旧9倍/7倍建立通用排序。Vercel历史67%降幅本轮未复访，原链接保留为待核入口：https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less 。
+- [[Designing the hf CLI as an agent-optimized way to work with the Hub]]（第80轮核原文）：特定Hub任务中底层API/SDK聚合token为CLI的1.3–1.8倍，多步个案最高6倍，简单读取亦有更低消耗反例；skill减少约三成命令但token相近或略升。[[20260606-the-minimill-of-ai]]（第80轮核原文）：个人系统双队列正文报告吞吐+25%，官网导语称三倍，口径未解；无独立质量/成本对照。[[20260813-pl-tokens-token-efficiency]]（第83轮核原文及MirrorCode v1 §3.2/Table5）：Zstd/Pandoc未显示静动态语言普遍优势；MirrorCode已解决任务中Opus4.7/GPT-5.5语言token倍率最大最小比1.64/1.63，条件化成功且任务/模型特定。短源码不等于低总成本，也不证明语言无关；需核真实质量、安全、维护及全部尝试成本。[[20260530-cursor-developer-habits-report]]、[[20260528-corporate-america-ai-rationing]] 保留来源入口，不以旧9倍/7倍建立通用排序。Vercel历史67%降幅本轮未复访，原链接保留为待核入口：https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less 。
 
 ## 前提与局限性
 

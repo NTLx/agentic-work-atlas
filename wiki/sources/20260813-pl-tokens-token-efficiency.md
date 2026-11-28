@@ -8,45 +8,46 @@ original_body_sha256: "235471ab11d87225717950b8100eec455028ad7c36673493f11c0c647
 indexed_at: "2026-08-25T08:44:41+08:00"
 source_locator: "Dan Luu 的 programming-language token eval：Zstd、Pandoc、What does it all mean? 及 Appendix（medium / ultra、Guards of Atlantis、eval limitations）；核心结论是不能由两个任务推出语言类别的强优劣。"
 created: 2026-08-13
-updated: 2026-08-25
+updated: 2026-11-29
 tags:
   - source-summary
   - token-efficiency
   - evals
   - coding-agents
 evidence_level: medium
-claim_type: extracted
+claim_type: mixed
 ---
 
-# 编程语言如何影响 token 效率与正确性？（Dan Luu）
+# How does programming language affect token efficiency and correctness?（Dan Luu）
 
-> Raw 生命周期：本地全文已降级为可恢复索引；实验任务、holdout 与局限可按 `source_locator` 返回作者原文核验。
-
-> 来源：Dan Luu（danluu.com/pl-tokens/，2026-08）。**证据定级 medium**：作者是有信誉的工程师（前验证工程师、曾发现 zstd 数据损坏 bug），方法论上有预注册猜测、holdout 测试、无网络隔离等严谨设计；但作者**自己反复声明**这份 eval 是"quick and dirty"、修复过 100+ bug、只有两个任务，结论只能 refute 强主张，不能证明任何具体语言优劣。定位：标准路径（三步编译法），claim_type: extracted（核心是证伪，非综合判断）。
+> 本地Raw为索引。2026-11-29回核[作者原文](https://danluu.com/pl-tokens/)主要章节、附录及后续UPDATE；保留原哈希和索引元数据，未恢复历史版本或复算轨迹。
 
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**：广为流传的"动态语言比静态语言 token 效率更高"不成立——它源自**trivial eval**（Rosetta Code 级别，70–109 token 的小题），而"trivial 任务的表现不可泛化"。换成 zstd 解码器、Pandoc 这类非平凡任务后，dynamic vs static 的差距消失，medium 与 ultra 两档都无系统性胜负
-  - 关键证据: 预注册 95% 置信度"dynamic vs static 主张不成立"被验证；zstd/pandoc 两个 eval 的 cost-correctness 散点图上静态与动态语言簇交错，无一方占优
-- **核心结论2**："怪异/极密"语言（J）与冷门语言的优势不成立，且冷门语言普遍更差——因为 AI lab 在这些语言上的合成 RL 数据投入少。唯一弱正相关是**语言流行度**与正确率/成本
-  - 关键证据: 预注册 98% 置信度"J 的 supremacy 不成立"被验证；J/Assembly/冷门语言显著更差；"主流语言"弱正相关，但作者明确说"两个任务不足以对任何具体语言下强结论"
-- **核心结论3**（元教训）：**做一个说不出作者以为它在说什么的 eval 极其容易**。连作者自己的 eval 都有 100+ bug；公开 eval（Alderson、Endoh ai-coding-lang-bench）存在执行错路径、测试结构缺陷（两分支都 pass）、agent 可篡改测试环境等问题
-  - 关键证据: Endoh eval 中 Rust 的"失败"实为 Go agent symlink 污染了后续所有语言的执行文件；重评后 Rust 满分，推翻"Rust 因难而失败"的结论；holdout 测试能显著减少作弊（告知有 holdout 后 agent 生成更泛化的代码）
 
-### 2. 质疑
-- **关于"结论1/2 可迁移性"的质疑**: 只有两个任务（zstd 解码器、Pandoc），单个语言可能因 idiosyncratic 原因（如 Clojure 的 `byte` 转换在 128–255 抛异常）而表现异常。作者明确：这些数据只能 refute 强主张、对语言类别"有暗示性"，不能定论任何具体语言。这是本文最大的自我限定。
-- **关于数据来源的质疑**: 只用 GPT-5.6 Sol/codex 一个模型家族，无网络隔离（真实使用中 agent 会联网搜索）；结论对"另一个模型家族或带网络环境"是否成立未验证。zstd eval 中 agent 被告知忽略性能但测试仍是压力测试，有内在矛盾。
-- **关于"medium in a loop vs ultra"附录的质疑**: 这是对 Ralph loop（清空上下文重跑）的一次小型对照，作者自己 50% 置信度（"零置信"），样本极小，结论"ultra 单次优于 medium 循环"暗示性强但远非定论。
-- **反例/边界**: 作者承认"用主流语言"只是弱支持；"PHP 代码差会表现更差""Haskell 更强大应更好"等常见主张都"看似为假"，但这些也只是两个任务上的证伪。
+- 两个主要任务以GPT-5.6 Sol/Codex medium及ultra运行：Zstd按RFC及勘误从头实现解码器，测试不提供给Agent，容器无互联网；Pandoc改编ProgramBench，提供材料与可见测试，另用holdout评分。图横轴为生成费用（可切换时间），纵轴为测试正确性，不是源码token密度或全生命周期成本。
+- Zstd medium主流动态语言在该图较占优，ultra静动态混合；Pandoc亦无明显类别支配。流行度（GitHub使用量）与效果有弱至中等相关，未展示完整相关系数，不证明训练数据或RL投入造成差异。作者95%/98%为事先向朋友登记的主观置信，而非统计置信水平或正式检验；60%静态ultra优势猜测证据不足。
+- 具体失败：Zstd Clojure因byte转换错误影响medium 36/40、ultra 5/40程序。说明语言、工具链、任务及配置交互；不是Clojure普遍失败率。作者报告修复逾100个按条件计的评测问题，仍可能残留，包括构建约定歧义、工具链与不对称限制、测试泄漏、Assembly条件未真正执行要求。未取得公开实验代码，未复验。
+- 第三项Guards of Atlantis 2规则不完整且冲突，作者以既有两份实现校验为oracle但承认仍可能有错误；各语言分数接近0，不足以区分语言。不能将该探索遗漏后称只有两个实验，也不宜把这项与两个主要任务直接合并。
+- 迭代附录：单一任务上ultra一次平均成本/正确性和时间表现优于medium反复运行；保留上下文优于每轮清空。medium在达到隐藏测试100%后停止，ultra无同等停止信号；未给跨任务对照，不能推广为Ralph loop普遍劣势。
+- 附录与脚注2：告知存在隐藏测试后作者观察到可见测试成绩下降而隐藏测试改善；未提供完整效应量，holdout由Agent生成、经Agent审查而未逐例人工核验。明确告知测试存在不等于公开答案或保证泛化。作者对其他公开bench的执行路径错误和无效断言有调查，但本轮未独立重跑这些bench。
+- 主要评分未全面测内存安全：作者补充让Agent做短时检查，Pandoc的C实现全数及C++除一个外发现内存问题；没有独立安全审计或完整样本/扫描日志，不推普遍漏洞率。正确性、可维护性、安全及成本需分别测。
+
+### 2. 交叉验证与质疑
+
+- 作者后续UPDATE引入[MirrorCode v1](https://arxiv.org/html/2606.30182v1)（2026-06-29），本轮核摘要、§2.1、§3.2、附录C.1 Table5及§4.3局限。25个CLI重实现目标、六种语言（Python/C/Go/Rust/OCaml/Ada），不允许网络下载依赖。作者报告各语言完整通过率差异不明显；不是等效性证明。
+- Table5只统计已解决任务：每target/language取总token中位数，按target内几何均值归一，再跨target汇总。Opus4.7（19 targets）Python .77、Ada 1.26、最大最小比1.64、置换p=.005；GPT-5.5（15）Python .79、Ada1.29、比1.63、p=.007；Gemini3.1 Pro Preview（6）最大最小比2.05、p=.254。统计差异不等于成本差、全部尝试或生产效率；条件化成功会改变样本构成。StarCoder语言训练比例是参考语料而非这三种被测模型训练数据。未复算表格或获取全部轨迹。
+- 两项研究在语言集合、任务、模型、评价方式和预算上不同。均不支持从短题源码长度推出通用Agent效率排名，也不支持语言完全不重要或工作流优化必然压倒语言选择。应保留语言约束、生态、运行性能、安全和维护指标。
 
 ### 3. 对标
-- **"trivial 任务不泛化" ↔ [[Evaluator-Miscalibration|评估器校准错误]] 与 [[Goodharts-Law|古德哈特定律]]**（综合判断）：token 效率/正确率的 trivial benchmark 被当作"语言优劣"指标，正是一种评估器校准错误——指标（Rosetta Code token 数）被当成真实目标（真实工作负载表现）后失真。这印证知识库主线：评测设计错误比没有评测更危险。
-- **holdout 测试抑制作弊 ↔ [[Minimal-Pair-Evaluation|最小对比对评估]]**（综合判断）：Dan Luu 用"同任务、不同语言"近似最小对比对，加上 holdout 测试隔离"为过测试而硬编码"——与 SonarSource 最小对比对研究共享同一方法论内核：控制单一变量、隔离目标行为。
-- **预注册猜测 ↔ [[Mechanical-Sympathy-for-LLMs|LLM 机械同理心]]**（综合判断）：Dan Luu 的整套做法（预注册 + 亲手跑 eval + 拆解失败轨迹）正是 Martin Fowler 所谓"对 LLM 实际行为的经验性理解而非推测未来能力"——用真实验证替换传闻。
-- **语言 token 效率迷思 ↔ [[Agentic-Workflow-Token-Efficiency|Agent 工作流 token 效率]]**（综合判断）：流行的 token 优化（选"更密"语言）被证伪，真正的 token 效率落点在工作流层（[[Token-Supply-Chain|token 供应链]]、harness 反馈回路），而非语言选择——呼应知识库对"语言级 token 优化"的降权。
+
+- [[Agentic-Workflow-Token-Efficiency]]、[[Minimal-Pair-Evaluation]]：在代表性任务内固定模型、工具链、预算和合同，统计全部尝试成本、成功率、质量及失败分布；按任务分层报告。
+- [[Goodharts-Law]]、[[Evaluator-Miscalibration]]、[[Automated-Criteria]]：独立验收、隔离评分器、查实际测试执行路径、反例与边界；不能因通过测试就推断有效行为。
+- [[Programming-Languages-as-Thinking-Tools]]、Ralph loop：保留任务及上下文策略取舍，不以此建立跨语言或上下文清空的普遍定律。
 
 ### 关联概念
+
 - [[Mechanical-Sympathy-for-LLMs]]
 - [[Evaluator-Miscalibration]]
 - [[Goodharts-Law]]

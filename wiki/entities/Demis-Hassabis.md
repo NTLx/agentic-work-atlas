@@ -4,11 +4,11 @@ title: Demis Hassabis
 aliases:
   - Demis Hassabis
   - 戴密斯·哈萨比斯
-definition: "Google DeepMind CEO 兼联合创始人。国际象棋神童、17 岁设计热门游戏 Theme Park、认知神经科学 PhD、2024 年诺贝尔化学奖得主。AlphaGo、AlphaFold 背后推手，AGI 时间线预测者"
-validated_source: "https://en.wikipedia.org/wiki/Demis_Hassabis"
-validated_at: "2026-05-08"
+definition: "DeepMind联合创始人、Google DeepMind CEO，2024年因蛋白质结构预测与John Jumper共同获得诺贝尔化学奖的一半；AGI及AI科学研究观点来源。"
+validated_source: "https://deepmind.google/blog/demis-hassabis-john-jumper-awarded-nobel-prize-in-chemistry/"
+validated_at: "2026-11-29"
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-11-29
 tags:
   - person
   - AI
@@ -19,33 +19,25 @@ source_raw:
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
 ---
 
-# Demis Hassabis
+# Demis Hassabis（戴密斯·哈萨比斯）
 
 > [!definition] 定义
-> **Demis Hassabis**（戴密斯·哈萨比斯）是 Google DeepMind 的 CEO 兼联合创始人。国际象棋神童出身，17 岁设计热门游戏 Theme Park，剑桥计算机科学毕业后获得 UCL 认知神经科学 PhD（研究海马体记忆与想象力）。2010 年联合创立 DeepMind，使命"解决智能"（solve intelligence）。主导了 AlphaGo（击败围棋世界冠军）、AlphaFold（破解 50 年蛋白质折叠难题，获 2024
-> 年诺贝尔化学奖）。领导 Gemini 系列模型开发。AGI 时间线预测：约 2030 年。
+> DeepMind联合创始人、Google DeepMind CEO。2024年因蛋白质结构预测与John Jumper共同获得诺贝尔化学奖的一半；另一半授予David Baker（计算蛋白质设计）。
 
-## 职业履历
+## 关键数据点
 
-| 时间 | 事件 |
-|------|------|
-| 少年时期 | 国际象棋神童，英国少年队队长 |
-| 17 岁 | 设计热门游戏 Theme Park（销量百万级） |
-| 1990 年代末 | 剑桥大学计算机科学专业 |
-| 2009 | UCL 认知神经科学 PhD（海马体、记忆、想象力） |
-| 2010 | 联合创立 DeepMind |
-| 2013 | DQN 用 Experience Replay 掌握 Atari 游戏（从神经科学借鉴） |
-| 2016 | AlphaGo 击败李世石（Move 37 标志性时刻） |
-| 2018 | AlphaFold 破解蛋白质结构预测问题 |
-| 2021 | AlphaFold 2 + 公开数据库，300 万+ 研究人员使用 |
-| 2023 | 谷歌 DeepMind 成立（合并），领导 Gemini 开发 |
-| 2024 | 因 AlphaFold 获诺贝尔化学奖 |
-| 2026 | 提出 AGI 2030 时间线，"仍缺 1-2 个 big ideas" |
+- [Google DeepMind成立公告](https://deepmind.google/blog/announcing-google-deepmind/) 2023-04-20：Brain团队与DeepMind合并，Hassabis领导新组织。2010年创立DeepMind历史、2016年AlphaGo等为其团队历程，而非个人独立发明。
+- [Google DeepMind获奖公告](https://deepmind.google/blog/demis-hassabis-john-jumper-awarded-nobel-prize-in-chemistry/) 2024-10-09：AlphaFold 2论文发表于2021年；获奖理由为从序列预测蛋白质结构，不等于解决全部蛋白质折叠动力学、功能或药物设计问题。公告当时报告200万以上研究使用者，2026年访谈称300万以上；不同时间的厂商自报，未核独立用户数。
+- [[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]] 本地2026-04-29 ASR：自述博士研究记忆整合，提出持续学习、长期推理、记忆、一致性仍是挑战；对需不需要一两个新大突破给约50/50判断，2030为个人时间线，不是确定截止期。
+- 科学研究观点：选择可解锁后续研究的根问题，寻找可定义目标、数据或模拟器的搜索问题；虚拟细胞约十年为预测；Einstein Test是拟议新颖性检验而非完成实验；通用模型调用专业系统为候选架构。不能将物理可能直接等同存在无副作用疗法或仅需搜索。
 
-## 核心思想贡献
+## 前提与局限性
 
-- **AGI 架构组成**: 当前组件（预训练+RLHF+CoT）是最终架构的一部分，仍需持续学习+长期推理+一致性
-- **Root Node 科学突破**: AI 应先攻克"能解锁整个领域"的根节点问题（AlphaFold 原型）
-- **科学 AI 模式**: 巨大组合搜索空间 + 明确目标函数 + 数据/模拟器 → 科学突破
-- **Einstein Test**: 真正创造力的测试——只用过时知识，能发明新理论吗？
-- **Tool-Use 架构**: AGI 应是一般工具使用者 + 专用系统集合，非一个巨大万能脑
+- 核官方组织及获奖公告与本地采访转写，未复听音频、核完整个人履历、博士论文、所有团队论文或预测结果。Nobel个人facts页访问受限；以已核DeepMind公告为身份与获奖依据。删除未核学历年份、销量及个人英雄式归因，不断言其错误。
+- 科研历史、产品数据、个人预测和架构假设应分开使用，不以身份或奖项给其他领域的意见自动提升证据。
+
+## 关联概念
+
+- [[Scientific-Discovery-AI]]、[[Einstein-Test]] — 科学研究与新颖性。
+- [[Tool-Use-Architecture]]、[[Continual-Learning]]、[[World-Model]] — 架构及研究方向。
+- [[Unified-Model-Strategy]]、[[Model-Distillation]] — 资源集中与能力迁移。

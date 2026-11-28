@@ -5,9 +5,9 @@ aliases:
   - Unified Model Strategy
   - 统一模型战略
   - One Model Strategy
-definition: "把分散在不同团队的 AI 研究和算力合并到一个统一模型项目的组织与技术决策"
+definition: "集中相关模型研发、算力和组织资源以构建共享通用模型的战略选择；不要求所有产品、任务或工具使用同一模型。"
 created: 2026-05-30
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -28,54 +28,23 @@ source_raw:
 # Unified Model Strategy（统一模型战略）
 
 > [!definition] 定义
-> **Unified Model Strategy** 是把分散在不同团队、不同研究方向的 AI 努力和算力集中到一个统一模型项目的决策。它不只是技术架构选择，更是组织重组决策——合并团队、统一数据管线、集中计算资源。
-
-## 为什么重要
-
-统一模型战略的核心洞察是：**在模型规模达到某个阈值后，分散探索的成本超过了探索本身的价值**。
-
-Jeff Dean 在启动 Gemini 前写了半页 memo 论证：
-- 分散的最好想法（best ideas）跨不同研究团队，而这些团队并不真正协作
-- 分散的算力（fragmenting compute）导致每个团队都做不彻底
-- 如果目标是构建一个极其强大的模型，就必须把所有力量集中起来
-
-"Gemini"（双胞胎）这个名字本身就来自"把两个团队合并"的隐喻——Google Brain 和 DeepMind 从独立运作变为共同构建一个模型。
-
-Koray Kavukcuoglu 补充了时机维度：10 年前 AI 研究更学术化，组织结构不是关键，探索速度才重要。但当模型规模变大，每个项目都需要"很多研究者一起解决很多问题"，这时候 focused operation 就变得必要。
+> 集中相关模型研发、算力和组织资源以构建共享通用模型的战略选择。须区分研究组织、训练基础设施、模型权重、部署端点及产品接口的统一，不意味着所有专业能力都纳入单个模型。
 
 ## 关键数据点
 
-- **半页 memo 驱动合并**：Jeff Dean 用半页文字说服管理层合并 Google Brain 和 DeepMind 的模型研究力量
-- **跨 8 小时时区协作**：大量人员在伦敦，大量在 Mountain View，"8 hours apart is never a recipe for easy collaboration"
-- **从 Pathways 到 Gemini**：Noam Shazeer 的 Pathways 项目已经探索"单一模型做很多事"的愿景（多模态、稀疏、超大模型），这些想法直接融入 Gemini
-- **One Box 哲学的后端实现**：Noam 指出 Google 早期"一个搜索框做所有事"的梦想，后端其实是分散的定制系统。Gemini 第一次让前端 One Box 有了真正的统一后端
-- **多模态不止于人类模态**：Jeff Dean 强调真正的多模态不只是文本、图像、音频、视频，还包括基因序列、化学结构、机器人抓取数据、LiDAR 数据等科学数据
-
-## Gemini Omni 作为世界模型
-
-Koray 把 Gemini Omni 定位为"真正的世界模型"——不是文本到视频的单向生成（如 Veo），而是联合训练理解所有物理世界模态。关键区别：
-
-| 类型 | 代表 | 能力 | 局限 |
-|------|------|------|------|
-| 文本→视频 | Veo | 从文本描述生成视频 | 不理解物理因果 |
-| 联合多模态 | Gemini Omni | 理解物理、视觉、文本，联合训练 | 仍在探索阶段 |
-| 世界模型 | 目标状态 | 能模拟未来状态并基于模拟做决策 | 尚未完全实现 |
-
-"Back in the day, rolling out a complex video scene, forward consistency — all these things you kind of had to manually think about. When you turn the thing, the object disappeared. Just by training at scale and mixing all the data more and more, we're seeing these capabilities emerge."（Koray, 2026-05）
+- [Google DeepMind成立公告](https://deepmind.google/blog/announcing-google-deepmind/)（2023-04-20）：Google Research的Brain团队与DeepMind合并为Google DeepMind，目标为集中人才和算力、简化决策与增强协作；并非Google Research整体合并。Google[2024-04-18组织调整公告](https://blog.google/company-news/inside-google/company-announcements/building-ai-future-april-2024/)回顾合并并称加速Gemini研发，属管理层因果归因，未提供量化反事实。
+- [[20260529-gemini-co-leads-origins]] 已核访谈，本轮重读Raw 00:00:45–00:12:33。Dean回忆半页memo及伦敦/美国8小时时差，Gemini命名来自两团队协作隐喻；未获得memo或决策记录，不说半页memo单独促成合并。Kavukcuoglu区分早期探索与资源密集研发，Shazeer回顾Pathways的多模态、稀疏及通用性愿景，未证明某一规模阈值。
+- One Box是受访者对通用模型支持多个产品的描述，不意味着Google全部服务共享一套权重或运行时。Dean提到科学数据等更多模态；Kavukcuoglu将Omni联合训练视为构建世界模型的方向，承认与Genie的具体关系未想清楚，不能据此判定Veo没有物理知识或Omni已具有准确因果模拟。
+- [[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]（本轮核转写）：Hassabis提出通用模型调用专业工具（例如AlphaFold），并认为训练资源集中有利于前沿模型；其通用与专用能力权衡是架构判断，非信息容量定理。二者不冲突：统一模型研发与异构运行时可以并存。
 
 ## 前提与局限性
 
-- **前提：模型规模阈值**：统一模型战略在模型规模小时不必要。分散探索在研究早期可能更有效（Google Brain 初创时只有 30 人挤在一个小办公室）
-- **前提：组织执行力**：合并需要管理层共识和跨时区协作能力。不是所有组织都能做到
-- **前提：资源充足**：统一模型需要大量算力集中投入。小公司或创业团队可能更适合分散的轻量级实验
-- **反例风险**：过早统一可能扼杀创新——Google Brain 和 DeepMind 在分散期各自产生了重要想法（如 distillation 项目来自 Google Brain，AlphaGo 来自 DeepMind）
-- **与多模型策略的权衡**：统一模型减少了架构多样性，可能错过非主流路线的突破
+- 资源集中可能减少重复训练与基础设施维护，也可能降低探索多样性、增加协调及单点依赖；按共享任务、决策权、接口稳定性与真实瓶颈评估，不以组织规模直接确定合并。
+- 比较共享训练、独立实验、共享服务平台和多模型采购等不同决策层；用实际研发周期、有效实验、资源使用、质量及失败恢复衡量结果。保留独立探索与专业能力的必要路径。
+- 证据为真实组织公告及参与者回忆，不是组织干预的受控研究；未获得内部预算、模型训练记录或合并反事实，不保证其他企业复制收益。
 
 ## 关联概念
 
-- [[Model-Distillation]] — 统一模型为蒸馏提供了强大的教师模型
-- [[World-Model]] — Gemini Omni 联合训练是构建世界模型的路径
-- [[Continual-Learning]] — 统一模型也需要持续学习来保持适应性
-- [[Agentic-Engineering]] — 统一模型为 Agent 提供了一致的能力基础
-- [[AI-Ready-Organization]] — 统一模型战略要求组织本身先准备好合并
-- [[Organizational-Shape-Moat]] — 能执行统一模型战略的组织形态本身就是竞争壁垒
+- [[Model-Distillation]]、[[World-Model]]、[[Continual-Learning]] — 训练与能力演进。
+- [[Tool-Use-Architecture]]、[[Layered-AI-Sourcing]] — 共享模型与专业系统可并存。
+- [[Agentic-Engineering]]、[[AI-Ready-Organization]]、[[Organizational-Shape-Moat]] — 组织和工程决策。
