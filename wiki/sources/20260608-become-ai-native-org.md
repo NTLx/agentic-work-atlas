@@ -4,7 +4,7 @@ title: "Become AI Native in less than 60 mins"
 source_raw:
   - "[[20260608-become-ai-native-org]]"
 created: 2026-06-23
-updated: 2026-06-23
+updated: 2026-11-28
 tags:
   - source-summary
   - AI-native-org
@@ -18,37 +18,27 @@ claim_type: mixed
 
 ## 编译摘要
 
-### 1. 浓缩
+Greg Isenberg与Theo Taba（LCA）2026-06-08访谈提出People、Agents、Company Context的组织模型，目标是更快得到客户反馈、沉淀经验并改进。属咨询方实践及演示，不是组织普适定义或已证竞争壁垒。人类策略、品味、判断与沟通仍重要；People Own the Bookends是分工比喻，非全部中间工作自动化或所有人必须当管理者。
 
-- **核心结论1**: AI Native Organization 是一个三层系统——**People（策略/品味/判断力）管理 Agents（模型+工具+循环），Agents 读写 Company Context（组织可读层），组织因此持续变聪明**。这与"使用 ChatGPT"有本质区别。
-  - 关键证据: Theo Taba (LCA) 的定义："An AI native org is one where people manage agents, agents can read and write to the company, and the company gets smarter over time." Greg Isenberg 类比："Just because you use ChatGPT does not make you an AI native company. That's like if you had a website and called yourself a tech company."
+### Skill chains与真实交付
 
-- **核心结论2**: Agent 自主性需要四个前提（clear goal + skills + tools + context），其中 **Context 层**（[[Company-Brain]]）是差异化壁垒——让 agent 拥有对组织的 20/20 视野，将速度转化为信任和成交。
-  - 关键证据: 提案 skill chain 从会议记录中提取个人化时刻（Maya 的唱片店隐喻、Greg 的纽约马拉松训练），几分钟内生成品牌化提案微站。正常流程需 3 天，AI Native 流程在客户刚说完需求时就已生成。
+本地转录L196–228（节目17:34–25:48附近）把聊天、等待审批的Agent、数天/数周自治分为三种状态，列出clear goal、skills、tools、context四要素。这是作者愿景，不是充分条件、量化成熟度或长期无人值守可靠性证据。
 
-- **核心结论3**: **Skill Chains**（多技能顺序执行）是 agent 自主性的关键放大器——将"单次对话"升级为"端到端工作流"，通过 QA skill 约束幻觉，让产出基于真实数据而非模型编造。
-  - 关键证据: LCA 提案 skill chain = 构建微站 → 文案打磨 → QA 审查。QA skill 确保每个声明来自会议记录和数据。Theo 将 AI 幻觉类比为"eager new hire who wants to impress you — it's literally fake it until you make it"。
+提案macro skill顺序调用microsite、copy、QA，后者查过度承诺与声明来源；随后部署链接及Slack通知。LCA描述邮件或会议请求触发，也可手动触发；**最终仍由作者review、send**（L228）。假想Spotify演示预计3–4分钟生成，传统流程可能最多三天（L292）；非匹配任务全成本/成交或真实客户价值对照。QA是候选检查机制，不保证每条声明正确或无越权。上下文个性化不自动证明信任与成交。
 
-### 2. 质疑
+### Context与反馈
 
-- **关于"minutes 级提案"的可推广性**: LCA 的提案 skill chain 依赖多年积累的客户 context（会议记录、对话历史、品牌资产）。从零搭建同等质量的 context 层需要大量前期投入。对没有历史数据的新团队，速度优势可能大打折扣。
-- **关于"三要素框架"的原创性**: People + Agents + Context 框架是对已有概念（人类判断 + AI 执行 + 组织记忆）的清晰包装，但缺少新的机制解释。与 [[AI-Native-Engineering-Org]] 和 [[AI-Factory]] 相比，更偏咨询叙事而非工程机制。
-- **关于 Skill Chains 与 Agent Loops 的边界**: 视频中的 skill chain 本质上是预定义的顺序管线，与 LangChain/LlamaIndex 的 chain 模式类似。"skill chain 让 agent 更自主"这个论断可能过于简化——真正的自主性来自模型决策能力，而非 skill 编排。
-- **关于"公司变聪明"的反馈闭环**: 视频强调 Experience → Capture 的信号回流，但未讨论 context 层的质量衰减问题——随着信息累积，curator 如何防止 context 腐烂？这与 [[Context-Rot]] 问题同构。
+L248及相邻转录段描述capture→curate→store→execute→experience与traces回流；组织可读信息辅助任务，不能保证完整、当前、获授权或事实正确。原型演示L284–292五技能hypothesis/build/usability test/feedback synthesis/V2，主持人参与反馈，非真实市场代表性测试或生产部署验收。速度与信号质量分别测量；客户数据、决策、持久经验的写入/访问应按权限、来源、版本及审核控制。
 
-### 3. 对标
+## 回核与局限（2026-11-28）
 
-- **跨域关联1**: People Own The Bookends（AI 吃中间执行层）与 [[Captain-Mindset]] 高度一致——Kun Chen 的"开头规划 + 结尾验证"和 Theo 的"策略/品味/判断力在两端"本质是同一模型。Andy Grove 的管理哲学是共同理论来源。
-- **跨域关联2**: Context Layer（Capture → Curate → Store → Execute → Experience）与 [[Knowledge-Compilation]] + [[Progressive-Disclosure]] 的知识管线同构。Traces/Exhaust 回流机制类似 [[Agentic-Engineering]] 中的"hoard things you know how to do"原则。
-- **跨域关联3**: Skill Chain 的 QA skill 约束幻觉与 [[Validation-Pipeline]] 的对抗性审查是同一思路——用 Agent 审查 Agent，确保产出质量。Theo 的"eager new hire"类比是 QA 必要性的最佳叙事。
-- **跨域关联4**: Speed to Signal（即时原型 + 内置可用性测试）与 Qoder 的 [[Sleep-Token]] 形成互补——前者是"快速迭代直到信号"，后者是"离线持续产出候选结果"。
+本地Raw含章节、中文摘要与英文转录；本轮直接回读L1–180及后段，定向核L196–228、L248、L284–292等原转录。原[视频](https://www.youtube.com/watch?v=LztPaNmcWGU)未回放，未核画面、实际配置或运行日志。讲者销售AI Native咨询/设计服务；案例时间、个性化和商业主张为自述，无匹配实验、完整成本、长期收益或QA错误率。上下文丰富度非充分条件，Skill组合可能增加延迟、错误传播和维护负担；不同模型/会话检查也未必独立。与[[Captain-Mindset]]及[[Validation-Pipeline]]是有限方法类比，不声称同构或共同理论源。草稿、可访问链接、审核、发送和业务结果分别核验。
 
-### 关联概念
-- [[Skill-Chains]] — 多技能顺序执行的 macro skill 模式
-- [[Company-Brain]] — 组织可读的 context 层（Capture → Curate → Store → Execute → Experience）
-- [[AI-Native-Engineering-Org]] — AI 原生工程组织，与本源的 People/Agents/Context 框架互补
-- [[Captain-Mindset]] — "Everyone is a manager now" 与船长思维同构
-- [[Progressive-Disclosure]] — Skill chains 的按需加载机制
-- [[Validation-Pipeline]] — QA skill 约束幻觉与对抗性审查同构
-- [[Agent-Orchestration]] — 多 Agent 协作的编排层
-- [[Context-Engineering]] — Context 层是 Context Engineering 在组织层面的应用
+**本库综合**：按已有能力及真实依赖组合最小工作流；环节明确输入输出、来源与版本、权限、终态、停止和失败分流；受保护的检查与实际业务验收，不把QA skill自动当oracle。经验先记录、核验后晋升，按真实效用决定复用及维护。未创建实际Skill或修改工作流。
+
+## 关联概念
+
+- [[Skill-Chains]]、[[Company-Brain]]
+- [[AI-Native-Engineering-Org]]、[[Captain-Mindset]]
+- [[Progressive-Disclosure]]、[[Validation-Pipeline]]
+- [[Agent-Orchestration]]、[[Context-Engineering]]

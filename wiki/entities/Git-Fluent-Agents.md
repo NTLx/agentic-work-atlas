@@ -3,9 +3,9 @@ type: entity
 title: Git-Fluent Agents
 aliases:
   - Git Fluent Agents
-definition: "理解 Git 概念、历史和协作语义，并能自主执行版本控制操作的编码 Agent"
+definition: "理解Git仓库状态、历史与协作语义，并在授权范围内执行、解释及核验版本控制操作的Agent；命令熟练不等于正确或可恢复。"
 created: 2026-04-09
-updated: 2026-06-16
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,72 +24,35 @@ source_raw:
 # Git-Fluent Agents
 
 > [!definition] 定义
-> Git-Fluent Agents 是深度理解 Git 术语和操作的 AI 编码 Agent，能够自主执行基础和高级 Git 命令，包括版本控制、分支管理、历史重写和冲突解决。
+> 能够理解Git仓库状态、历史、分支和协作语义并在授权范围内执行、解释及验证版本控制操作的Agent。命令熟练度与操作正确性、安全性和可恢复性不同。
 
-## 核心要点
+## 操作合同（本库综合）
 
-### Agent 能做什么
+| 任务 | 核验重点 |
+|---|---|
+| 历史调查 | log/show/diff、实际引用范围与对象可用性；代码历史非完整业务记录 |
+| 提交 | 检查工作区、暂存范围、差异、测试与提交SHA，保留无关变更 |
+| 分支/集成 | 明确当前分支、目标基线、远端和共享状态；按需要选merge/rebase/squash |
+| 冲突解决 | 还原两侧意图、语义和不变量，运行受影响回归；不是冲突标记消失就成功 |
+| 历史重写 | 优先私有未共享分支；共享历史需明确授权与协作方案；保留必要恢复引用 |
+| 远端变更 | 核验目标仓库、分支及保护条件，回读实际远端结果；不默认强推或删除 |
 
-| Git 操作 | Agent 能力 | 关键命令 |
-|---------|-----------|---------|
-| 创建仓库 | 启动新 Git 项目 | `git init` |
-| 提交更改 | 创建新提交并记录更改 | `git commit -m "message"` |
-| 分支管理 | 创建、切换、合并分支 | `git branch`, `git checkout` |
-| 远程操作 | 配置 GitHub 远程仓库 | `git remote add` |
-| 历史查看 | 查看更改历史 | `git log`, `git diff` |
-| 合并集成 | 多种合并策略 | merge, rebase, squash |
-| 冲突解决 | 处理复杂合并冲突 | 自动分析并解决 |
-| 历史重写 | 修改、撤销、合并提交 | `git reset`, `git rebase -i` |
-| 调试追踪 | Git bisect 定位 bug | `git bisect` |
-| 代码恢复 | Reflog 恢复丢失代码 | `git reflog` |
-
-### 关键优势
-- Agent 可以处理开发者难以记住的复杂命令
-- Agent 能够分析冲突代码的意图，智能解决
-- Agent 可以确保测试通过后才完成合并
-
-### 常用 Agent 提示语
-```
-Start a new Git repo here
-Commit these changes
-Review changes made today
-Integrate latest changes from main
-Sort out this git mess for me
-Find and recover my code that does...
-Use git bisect to find when this bug was introduced
-```
+Git与Agent配合可降低记忆命令的成本，但用户不需背命令不等于无需理解后果。版本控制仅覆盖实际记录的状态，不自动撤销邮件、部署、数据库或其他外部作用。
 
 ## 关键数据点
 
-- Coding agents 深度理解 Git 术语，能执行 `git init`、`git commit`、`git branch`、`git checkout`、`git remote add`、`git log`、`git diff`、merge/rebase/squash、`git reset`、`git rebase -i`、`git bisect`、`git reflog` 等命令
-- Agent 可以分析冲突代码意图，智能解决 merge conflict，并确保测试通过后才完成合并
-- Frontier models 对 commit message 有很好品味，通常比开发者自己写的更好
-- Git clone 包含完整历史，使"潜入历史"零网络开销
-
-## Stacked PRs 工作流（2026-08-13 编译新增）
-
-GitHub 的 stacked pull requests（[[20260804-stacked-prs-giant-ai-generated]]）把"分支依赖 + 级联 rebase"变成 agent 可执行的确定命令，是 Git-Fluent 的高级形态：
-
-- **工具**：`gh extension install github/gh-stack` + `gh skill install github/gh-stack`（或 `npx skills add`）
-- **命令序列**：`gh init stack`（设栈基）→ `gh stack add`（在上一层之上建新分支）→ `gh stack push` / `gh stack submit`（提交整栈，PR 顶部生成栈地图导航）
-- **反馈传播**：底层修复后 `gh stack sync` 从 origin 拉取、对底层之上每个分支**级联 rebase**、推送并同步 PR 状态——"the change ripples upward without anyone touching layers two, three, or four by hand"
-- **风险坑**：Web 端 rebase 按钮会把 committer 重置为点击者、commits **不签名**（对签名提交强制的团队是 silent-breaking）；文档推荐终端执行 `gh stack rebase && gh stack push`
-
-这组命令把 [[History-Rewriting]]（rebase/冲突解决）从"高风险手工操作"变成"可编排、可同步的确定性流程"，直接扩展 Agent 的高级版本控制能力边界。
+- [[Using Git with coding agents - Agentic Engineering Patterns]]：Willison（原文页面创建2026-03-21、修改03-23；Raw剪藏04-10）列举初始化、提交、历史调查、集成、冲突处理、reflog、bisect、私有历史编辑及模块抽取。属于作者经验和示例，不证明所有Agent熟练或测试总能通过。commit message品味为作者主观判断。
+- [git-clone](https://git-scm.com/docs/git-clone)：shallow可截断历史，single-branch限制引用范围，partial clone可能需要获取缺失对象。仅已具备所需对象的本地历史读取不需额外网络，仍有存储、搜索和上下文成本。
+- [git-reflog](https://git-scm.com/docs/git-reflog)：记录本地引用变化，默认一般条目90天、不可达条目30天到期，可配置；不能保证任意未提交内容或已回收对象可恢复。恢复前先保全现状，不把reflog当备份。
+- [git-bisect](https://git-scm.com/docs/git-bisect)：自动测试需要稳定判据和可测试版本；125表示跳过不可测试提交，邻近候选跳过可能不能唯一定位。其他退出码有明确语义，环境/构建失败不能随意当目标bug。首次失败提交还需核根因、修复及回归。
+- [[Stacked-PRs]]：第59轮已核GitHub现行stack专用rebase签名与审批条件；旧Web rebase未签名警告不作永久规则。sync非交互可能成功退出未更新，Git push原子性非PR API事务。必须核验实际分支、SHA、签名、审批及CI。
 
 ## 前提与局限性
 
-- Agent 需要人类告知"做什么"而非"怎么做"——人类需要知道 Git 的能力边界但不需记住具体命令
-- 自动化测试是 agent 安全合并的前提（"it should"）
-- Git bisect 需要将测试条件表达为 Git 可执行的格式
-- 历史重写操作应在未推送的分支上使用，避免影响协作
+2026-11-28回读Willison Raw L1–160及[canonical](https://simonwillison.net/guides/agentic-engineering-patterns/using-git-with-coding-agents/)，核对上述Git官方命令文档；stack沿用第59轮校准。未在测试仓库实跑reflog/bisect或全部命令。无充分证据支持任何Git操作均可撤销；未提交/未跟踪数据、过期对象、远端及外部副作用可能不可恢复。高风险动作前检查实际状态、权限、恢复与范围；Git历史记录可编辑但不意味着伪造作者、签名或审计证据。无需额外专用工具或宿主Agent才能采用原则。
 
 ## 关联概念
 
-- [[Agentic-Engineering]] - Git-Fluent Agents 是 Agentic Engineering 的核心工具
-- [[History-Rewriting]] - Git-Fluent Agents 可以执行高级历史重写操作
-
-## 来源
-
-- Raw Source: [[Using Git with coding agents - Agentic Engineering Patterns]]
-- Original URL: https://simonwillison.net/guides/agentic-engineering-patterns/using-git-with-coding-agents/
+- [[Agentic-Engineering]]、[[History-Rewriting]] — 版本控制与风险。
+- [[Stacked-PRs]]、[[Agent-PR-Review]] — 分层交付及审查。
+- [[Validation-Pipeline]]、[[Secure-Paved-Path]] — 真实终态及保护。

@@ -5,9 +5,9 @@ aliases:
   - Skill Chains
   - 技能链
   - Macro Skill
-definition: "将多个 skill 按顺序串联为 macro skill 的执行模式——skill 1 的输出作为 skill 2 的输入，实现端到端工作流。核心价值是通过 QA skill 约束幻觉，让 agent 产出基于真实数据而非模型编造。LCA (2026) 的提案 skill chain = 构建微站 → 文案打磨 → QA 审查。"
+definition: "按任务依赖组合多个可复用技能的执行模式；顺序调用是常见实例，质量、自治与真实交付仍需分别核验。"
 created: 2026-06-23
-updated: 2026-06-23
+updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,62 +27,42 @@ source_raw:
   - "[[20260812-github-ai-first-contributors]]"
 ---
 
+# Skill-Chains（技能链）
+
 > [!definition] 定义
-> Skill Chain 是一个 macro skill，内部按顺序触发多个子技能。每个子技能的输出成为下一个的输入，形成端到端工作流。关键区别：不是让一个 skill 做所有事，而是让每个 skill 专注一个环节，通过串联提升整体质量。
+> 将多个可复用技能按任务依赖组合成执行流程，LCA将顺序调用的组合称为macro skill。组合可以减少交接操作，但不保证自动发现、执行成功、降低幻觉或提高自治等级。
 
-## 核心模式
+## LCA案例（2026-06-08）
 
-```
-Skill 1: Build → Skill 2: Polish → Skill 3: QA → Output
-```
+[[20260608-become-ai-native-org]]本地完整转录相关段L202–228：
 
-LCA 的提案 skill chain 实例：
+| 环节 | 目的及边界 |
+|---|---|
+| Proposal microsite | 结合获授权的客户上下文形成提案初稿 |
+| Copy skill | 调整表达、品牌及语气；不能更改未经核验事实 |
+| QA skill | 检查是否过度承诺、声明能否回查原会议及数据；仍可能误判或漏报 |
+| 部署与通知 | 生成可访问链接、Slack提示；部署须有适当访问边界 |
+| 人工审核及发送 | 受访者明确最终review、send；自动生成不等于无人审批交付 |
 
-| 顺序 | Skill | 职责 | 约束 |
-|------|-------|------|------|
-| 1 | Proposal Microsite | 构建品牌化提案微站 | 基于客户 context 个性化 |
-| 2 | Copy Polish | 打磨文案，确保语气一致 | 匹配团队声音，不像 AI |
-| 3 | QA Review | 审查每个声明的来源 | 确保来自会议记录和数据 |
+原演示以假想Spotify场景，约3–4分钟生成，作者说传统提案可能最多三天；比较未控制输入、团队、交付标准及总成本，不是成交或客户信任增益实证。原型另有hypothesis→build→usability test→feedback synthesis→V2五技能示例（L284–292），演示反馈不是正式生产功能或独立市场验证。
 
 ## 关键数据点
 
-- **幻觉约束**: QA skill 确保每个声明来自会议记录和数据，降低"fake it until you make it"风险
-- **个性化注入**: 从过去会议记录中提取个人化时刻（如 Maya 的唱片店隐喻），将速度转化为信任
-- **触发方式**: 可自动触发（cron job 检测到 RFP 请求）或手动触发
-- **产出速度**: 正常提案流程 3 天，skill chain 几分钟
-- **与 Agent 自主性的关系**: Skill chains 让 agent 从 Level 2（等待批准）升级到 Level 3（完全自主运行数天）
+- 原文把clear goal、skills、tools、context称为Agent自主工作的四要素，将数天/数周自治当目标状态；不是四项齐备便可稳定自治的充分条件或经过验证的三阶段成熟度模型。
+- AutoGPT（[[20260812-github-ai-first-contributors]]）描述按description发现技能、test PR措辞触发、pr-address处理review；是历史实现实例，触发不保证加载或执行。客户端实际注册、权限与技能版本另验；不以模板checkbox替代真实测试。
+- [[Skills-as-Products]]第59轮已核通用规范与Google内部治理区别；有无Skill的任务对照、实际激活、适用版本与安全边界，链中各环节与完整链均需适用验收。
 
-## 与单次 Skill 的区别
+## 组合的执行合同（本库综合）
 
-| 维度 | 单次 Skill | Skill Chain |
-|------|-----------|-------------|
-| 复杂度 | 单一任务 | 端到端工作流 |
-| 质量控制 | 依赖单次输出 | 每个环节专注+最终 QA |
-| 幻觉风险 | 高（无约束） | 低（QA skill 验证来源） |
-| 可复用性 | 低（特定场景） | 高（可按需组合） |
-| 自主性 | 需要人监督 | 可无人值守运行 |
+每个阶段明确输入、输出、来源、权限、成功/失败和停止条件；不得把未确认的上游状态当事实，必要时阻断、回查、重新执行或升级。保护QA判据及原始证据，按风险增加独立检查；多个模型可能共享错误，不以最后一个Agent同意当质量保证。发布、发送、真实业务写入与草稿生成分开授权，重试可能重复副作用，需按实际系统验证幂等或恢复。选择单Skill、顺序组合或程序化工作流以真实效用、错误传播、延迟和维护成本决定，不假设链必然优于单技能。
 
 ## 前提与局限性
 
-- **依赖前置 Context**: Skill chain 的产出质量直接依赖 context 层（[[Company-Brain]]）的丰富度和准确性
-- **QA skill 的覆盖率**: QA 只能检查已知规则（如"声明必须来自会议记录"），无法检测所有类型的幻觉
-- **顺序执行延迟**: 多 skill 串联增加总执行时间，复杂 chain 可能需要数分钟
-- **错误传播**: 上游 skill 的错误输出会被下游 skill 当作输入，可能放大错误
-- **编排复杂度**: 管理 skill 间的依赖、输入输出格式和错误处理增加工程成本
-
-## 触发与发现机制（2026-08-13 编译新增）
-
-AutoGPT（[[20260812-github-ai-first-contributors]]）澄清了 skill 在链式触发前的**发现（discovery）机制**，是 Skill Chain 能自动启动的前提：
-
-- **description 预扫描**：skill 是"instruction file with a description that tells the agent when to load it"——agent 在启动时扫描全部 skill 的 description，任务匹配时才拉入完整指令，因此 skill 可跨目录动态加载，不受 `AGENTS.md` 目录作用域限制（目录作用域 vs skill 跨目录发现）。
-- **措辞触发实例**：AutoGPT 的 PR 模板要求"test plan"且措辞"casually mentions testing the pull request"——该短语触发名为 `test PR` 的 skill，agent 为填 checkbox 自动安装 agent browser、起 app、真跑代码（"The agent set out to fill in a checkbox and ended up running the code"）。后端 `pr-address` skill 则声明 fix→commit→push→reply→resolve 的合法序列。
-- **与 [[Skills-as-Products]] 的互补**：Google Agent Skills 把"description 引导装载"工程化为 SKILL.md 的标准化规范——发现机制是 Skill Chain 的装载侧，[[Skills-as-Products|技能即产品]] 治理是它的质量侧。
+2026-11-28回读本地LCA摘要及转录相关段（L196–228、L248、L284–292），原视频未回放；AutoGPT及规范沿用此前核验。无匹配实验、链式QA漏报/误报、完整任务成本、实际部署或成交数据。不创建新工作流或技能；已有可靠步骤优先复用。
 
 ## 关联概念
 
-- [[Skill-Internalization]] — 吸收而非安装 skill，是 skill chain 中每个子技能的质量保证
-- [[Progressive-Disclosure]] — Skill chain 中的每个 skill 按需加载，不一次性塞进 context
-- [[Validation-Pipeline]] — QA skill 约束幻觉与对抗性审查是同一思路
-- [[Agent-Loops]] — Skill chain 可嵌入 agent loop 中循环执行
-- [[Thin-Harness-Fat-Skills]] — Skill chain 是 fat skills 的具体实现形式
-- [[Company-Brain]] — Skill chain 的产出质量依赖 context 层
+- [[Skills-as-Products]]、[[Skill-Internalization]]、[[Progressive-Disclosure]] — 生命周期及发现。
+- [[Validation-Pipeline]]、[[Agent-Verification]] — 独立证据与真实终态。
+- [[Thin-Harness-Fat-Skills]]、[[Agent-Loops]] — 可选编排。
+- [[Company-Brain]]、[[Shared-Memory-Contamination]] — 上下文、来源与错误传播。
