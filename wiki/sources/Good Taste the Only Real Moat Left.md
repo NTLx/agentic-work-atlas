@@ -4,12 +4,14 @@ title: "Good Taste the Only Real Moat Left"
 source_raw:
   - "[[Good Taste the Only Real Moat Left]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-28
 tags:
   - source-summary
   - taste
   - judgment
   - human-value
+evidence_level: low
+claim_type: mixed
 ---
 
 # Good Taste the Only Real Moat Left
@@ -20,7 +22,7 @@ tags:
 
 - **核心结论1**: AI 把“合格输出”变成廉价默认值，人的稀缺价值从生产第一稿转向判断第一稿为什么不够好。
   - 关键证据: 作者列举 landing page、产品 memo、pitch deck、营销文案等都可以被模型迅速生成；真正的瓶颈不再是“能否写出来”，而是能否看出它只是通用、平滑、像别人的平均版本。
-  - 更深一层: 这篇文章把 AI 时代的竞争问题从能力问题改写为分辨率问题。多数人会被“看起来还不错”的 7 分产出满足，真正稀缺的是能把 7 分和 9 分分开的判断。
+  - 更深一层: 这篇文章把 AI 时代的竞争问题从能力问题改写为分辨率问题。作者用7/10世界作修辞，非实测分数、样本分布或普遍人群行为。
 - **核心结论2**: 品味不是审美姿态，而是一套可操作的诊断能力：注意到什么、拒绝什么、能否说清哪里坏。
   - 关键证据: 作者强调品味体现在三件事上：你注意到别人忽略的细节，你拒绝模型给出的平庸选项，你能把“感觉不对”翻译成可执行的修改理由。
   - 关键机制: 当 AI 可以一次生成 10 到 20 个方案，训练品味的方法不是选一个“最喜欢的”，而是逐个写下“它失败在哪里”，再用更具体的约束重写。
@@ -41,6 +43,10 @@ tags:
 - **对标 [[AI-Era-Taste-and-Judgment]]**: 这篇文章提供了该 topic 的现代工作语境版本：AI 让 competent output 泛滥，于是 [[Taste]] 和 [[Judgment]] 不是锦上添花，而是避免组织被平均值淹没的过滤器。
 - **对标软件工程 review**: Coding agent 生成代码后，关键问题不是“代码能不能跑”，而是抽象是否过早、边界是否隐藏、复杂度是否被转嫁、未来维护者是否还能理解。这里的 review 就是品味的工程化形态。
 - **可迁移场景**: 产品策略、界面设计、代码审查、品牌表达、销售话术、客户提案、研究 memo。凡是 AI 可以快速产出“看起来可用”的地方，人类都需要给出具体、可追溯、愿意承担后果的拒绝理由。
+
+### 证据边界（2026-11-28）
+
+全文回读本地Raj Nandan Sharma 2026-04-08 Raw，§What taste actually means、§The new bottleneck is judgment、§A practical loop for training taste、§Why taste alone is not enough、结尾。10–20版本与逐项失败诊断为建议，并非随机测量的学习策略或必须执行的工作流。精确拒绝理由仍可能错误；作者明确主张主动构建、情境、方向及责任而非仅选择器。生成速度、审查负担、发布反馈与实际净价值须分别验证。未重访原站或找到对照实验；不把唯一护城河或不可替代性视作事实。
 
 ### 关联概念
 

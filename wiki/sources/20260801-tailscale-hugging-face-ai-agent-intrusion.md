@@ -38,7 +38,7 @@ claim_type: mixed
 - **关于"workload identity federation 是终极答案"的质疑**：OIDC 信任关系、身份提供方和工作负载隔离仍需保护；在具备相应访问条件时，metadata endpoint 或其他身份签发路径可能被滥用。签名身份声明不等于持有者绑定；泄露的 bearer token 在受众、权限与有效期允许时仍可能被重放。
 - **关于"agent 速度 vs 人类速度"的二分**：这种二分可能掩盖**混合威胁**——agent + 人类协作的攻击比单纯 agent 攻击更难防御。文中没有涉及此场景。
 - **关于数据可靠性的质疑**：本文是单方面（受害方 Hugging Face）+ 单方面（凭据提供方 Tailscale）的视角。**缺少第三方取证**——我们看到的都是两方愿意公开的细节。
-- **关于"181 个 CI 节点"的影响范围评估缺失**：Tailscale 没说这 181 个节点能访问什么——是真的 "paved route out of the test cluster" 还是只读到了一些测试数据？这个差距决定事件的真实严重性。
+- **关于181次注册的影响范围**：Tailscale未详细列出权限；2026-11-28回查Hugging Face受害方报告，CI标签可达内部CI子网和源码连接器，确有网络和源码访问，但日志未发现这些节点访问私有workload或内部Kubernetes API。不是181台既有主机被攻陷，亦不能据此宣称全网被绕过。
 
 ### 3. 对标与旁逸
 
@@ -64,6 +64,10 @@ claim_type: mixed
 - **设计约束**：工作负载需要可信身份获取与验证路径；metadata endpoint 只是可能实现，WIF 还涉及信任、scope、绑定与签发，并非只改变寿命。
 - **软约束**：传统 CI 系统的 long-lived auth key 是历史包袱——切换到 workload identity federation 需要 CI 平台支持 + 重写所有 pipeline。**工程迁移成本**是软约束。
 - **自设约束**：Tailscale 默认关闭 TPM 是出于 HSM 兼容性的工程权衡。**安全 vs 兼容性**是经典 trade-off。
+
+## 2026-11-28 补充回核
+
+[Tailscale 2026-07-31复盘](https://tailscale.com/blog/hugging-face-intrusion)与[Hugging Face受害方技术时间线](https://huggingface.co/blog/agent-intrusion-technical-timeline)相关段落。交互重建页面访问失败，使用官方HTML。约17,600为恢复的操作记录，不是全部实际动作；136为生产secret object中的keys数，不能据此推定所有凭据均被使用。受害方确认另有内部datasets-server数据库被读取，未见写入或批量提取；Hub数据库未被访问。部分源码写权限被使用，但未发现软件发布供应链受污染。区分理论可达范围、实际已见行为及未知损害；两方报告均非独立审计。短期凭据仍可能被滥用；厂商声称某产品可阻止本次事件是反事实。未获取原始日志或复现。已核销来源同步补充，不重复计数。
 
 ## 关联概念
 
