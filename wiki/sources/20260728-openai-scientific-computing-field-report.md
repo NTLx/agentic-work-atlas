@@ -7,7 +7,7 @@ original_raw_file: "20260728-openai-scientific-computing-field-report.pdf"
 original_body_sha256: "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127"
 indexed_at: "2026-08-25T01:10:28+08:00"
 created: 2026-07-29
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
@@ -18,7 +18,7 @@ claim_type: mixed
 
 # Scientific computing in the age of agentic AI: an exploratory field report（完整版）
 
-> Raw 生命周期：本地 PDF 已降级为可恢复索引；canonical_url 为官网发布入口，实际报告 [PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)（55页，本轮核官网链接及报告首页）。与网页摘要共享同一研究身份，保留本页独特案例、验证和经济学证据地图，不计两份独立研究。未复核历史 PDF 哈希或所有案例数字。
+> Raw 生命周期：本地 PDF 已降级为可恢复索引；canonical_url 为官网发布入口，实际报告 [PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)（55页，2026-11-28核官网链接及报告首页）。与网页摘要共享同一研究身份，保留本页独特案例、验证和经济学证据地图，不计两份独立研究。未复核历史 PDF 哈希或所有案例数字。
 
 > 完整版 field report（55 页，Jeremy Li & Andrew Ho (OpenAI) 等 21 人，2026-07-28），含八个项目团队一手案例：MHCflurry（TF→PyTorch）、rustar-aligner（STAR C/C++→Rust 20k+ 行）、RustQC（186M reads 14分54秒 vs 15小时34分）、hifiasm、HelixForge（GPU-native）、cyvcf2、bayesm、HI.SIM。摘要版命题见 [[20260728-openai-scientific-computing-agentic-ai]]，本页承载增量：案例实证谱系、验证机制细节、stewardship 论证与经济学估算。证据等级：medium（一手案例厚实且由工具原作者参与撰写，但 retrospective 窄样本 + 定性判断 + 无对照；OpenAI/Codex 推广立场）。
 
@@ -52,20 +52,31 @@ claim_type: mixed
 ### 2. 质疑
 
 - **关于证据性质的质疑**: retrospective、无共同协议、事后收集——"narrow, selected cross-sectional view of current practice rather than a representative sample"；人力/时间/经济评估依赖贡献者定性判断而非前瞻性定量测量。八案全部成功（无失败案例），本身是选择偏差的信号
-- **关于经济学估算的质疑**: 三通道估算全部明示 illustrative/back-of-the-envelope——1.2–3.7M CPU 小时假设"所有提交的 RNA-seq runs 都做基础 QC 且全部采用 RustQC"；NumPy 估算假设所有 MAINT PR 都适合 agent 辅助。数量级可信，精确值不可引用
+- **关于经济学估算的质疑**: 三通道估算全部明示 illustrative/back-of-the-envelope——1.2–3.7M CPU 小时假设"所有提交的 RNA-seq runs 都做基础 QC 且全部采用 RustQC"；NumPy 估算假设所有 MAINT PR 都适合 agent 辅助。情景数量级也取决于运行覆盖、实际采用、硬件与人力假设，不是实测节省
 - **关于能力边界的质疑**: 报告引言自引 FrontierSWE——agent 未能完整完成五项 from-scratch 实现任务中的任何一项；工程努力的降低"depends on project scope and on whether the intended result can be clearly specified and validated"。HI.SIM 的无人介入之所以可能，恰因验收目标是字节级一致（可验证性极强的任务）——自主程度由可验证性决定，而非模型能力单方面决定（综合判断）
 - **关于激励结构的质疑**: OpenAI 定位 Codex（8 案中 Codex 全覆盖），且报告列出的"其他更系统化项目"（Fulcrum Genomics、Henriksson 组、Huang 实验室——全是 Rust 重写基因组工具）独立于 OpenAI 工具链存在——这反而说明趋势部分独立于特定厂商，但报告框架仍把这些纳入了 Codex 叙事的外围
 
 ### 3. 对标
 
-- **[[AI-Assisted-Port]] 的多案例验证**: 该实体此前只有 Bun 单案例（Zig→Rust，11 天/`$165K`）且明示"缺乏多案例验证"。本报告补上五例语言迁移/重写（MHCflurry ~10k 行、rustar-aligner 20k+ 行、RustQC、FastQC、cyvcf2），且引入 Bun 案例缺失的维度——**stewardship**（Bun 有明确商业 owner，不存在治理问题；科学工具重写的所有权是开放问题）。Bun 验证"范式可行"，本报告扩展了案例范围并提示治理约束，不验证范式普适性
+- **[[AI-Assisted-Port]] 的多案例验证**: 该实体此前只有 Bun 单案例（Zig→Rust，11 天/`$165K`）且明示"缺乏多案例验证"。本报告补上五例迁移、架构重设计与维护（MHCflurry ~10k 行、rustar-aligner 20k+ 行、RustQC、FastQC、cyvcf2），且引入 Bun 案例缺失的维度——**stewardship**（商业owner并不消除治理责任；科学工具跨项目维护权属尤其需明确）。Bun 验证"范式可行"，本报告扩展了案例范围并提示治理约束，不验证范式普适性
 - **[[Grindability-vs-Verifiability]] 的边界修正**: 该实体命题"可磨性 > 可验证性"（Grant Sanderson 数学域）。科学计算域给出边界条件：当微妙的数值正确性攸关科学结论时，**可验证性成为绑定约束**——"the current bottleneck remains verification and validation"；且可验证性直接决定可达到的自主程度（HI.SIM 字节级一致 → 几乎无人介入；bayesm 新统计功能 → 密集人类诊断）。两个域共同划定：可磨性和可验证性都可能影响速度与自主范围；还需考察风险、权限、资源和接管（综合判断）
 - **[[Agent-Verification]] 的科学域实例**: 四个细化命题（plausible≠correct / harness 自身出错 / 真实数据不可替代 / 概念正确性）是 agent 验证命题在最严格正确性要求下的压力测试；"agent 出错时照样自信"与库内过度自信命题互证
 - **跨域类比: 基础设施的公地治理**: 重写泛滥悖论 ≈ Elinor Ostrom 的公地治理问题——实现成本降低把科学软件变成"易于开辟新牧场"的公地，而验证注意力是稀缺公共资源；三路径（并入/双轨/社区接管）≈ 公地治理的制度化方案（明确边界、责任归属、集体选择）。报告未用此框架，但结构同构（综合判断）
 
+## 补充定向勘误（2026-11-29，未核销）
+
+7月28日原PDF直接获取两次超时；发现[同报告bioRxiv v2](https://www.biorxiv.org/content/10.64898/2026.07.29.741496v2.full)（2026-08-05，DOI 10.64898/2026.07.29.741496），直接正文403，但检索索引返回A/B/C、部分D/E/G/H、综合、经济学及局限段。不能将v2视为原PDF同一字节或独立研究。以下为v2明确核到的补充；上文其他历史细节尚未全部重新核对：
+
+- MHCflurry 2.2.0兼容既有权重和预测为作者报告；模型迁移涉及默认参数、框架数值语义及人类反复sanity checks。rustar-aligner单端/双端tie-adjusted parity 99.815/99.883%，报告无仅一方比对上的reads；后续索引改进的byte-identical不代表所有BAM记录完全一致。STAR原项目维护似已停止为作者判断，scverse负责维护、nf-core负责集成与测试。
+- RustQC是合并多工具的单pass架构重设计，不是单纯翻译。初始数天，输出对等再约一个月；约186M reads在AWS nf-core/rnaseq上14分54秒，旧工具顺序总时长15小时34分（TIN约9小时45分），磁盘I/O 2.5→0.1TB。非完整流水线wall clock的等资源对照。FastQC原版Java经后续贡献也达到作者报告的3x优化；cyvcf2为打包现代化而非语言移植。
+- v2明示各案例作者对数字负责，除特别说明不属独立复现；七例人类主导验收，HI.SIM为特定参考套件的例外；总中位时间下降30.97%仅为四负载之和，非所有科学任务。
+- NumPy估算的326个MAINT标题PR仅为维护活动代理，假设每个适用Agent且省2小时、审核测试发布工时不变，按75–150美元/小时折算约49–98k美元；RNA-seq估算假设全部ENA年提交均做基础QC并替换工具，实际采用不明。未复算或独立验证所有假设。
+
+保留原PDF索引/hash，仍待原PDF或完整对应版本回读，不计本轮新增核销。
+
 ### 关联概念
 
-- [[AI-Assisted-Port]] — 五例语言迁移/重写的多案例验证 + stewardship 新维度
+- [[AI-Assisted-Port]] — 多种迁移、重设计及维护案例与 stewardship 维度
 - [[Agent-Verification]] — 验证瓶颈的四个细化命题（plausible≠correct / harness 自错 / 真实数据 / 概念正确性）
 - [[Grindability-vs-Verifiability]] — 科学域边界修正：可验证性决定自主上限
 - [[Captain-Mindset]] — 研究者角色转型第三例

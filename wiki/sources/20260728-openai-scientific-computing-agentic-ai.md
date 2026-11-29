@@ -4,7 +4,7 @@ title: "Scientific computing in the age of agentic AI（摘要版）"
 source_raw:
   - "[[20260728-openai-scientific-computing-agentic-ai]]"
 created: 2026-07-29
-updated: 2026-11-28
+updated: 2026-11-29
 canonical_url: "https://openai.com/index/scientific-computing-agentic-ai/"
 tags:
   - source-summary
@@ -16,7 +16,7 @@ claim_type: mixed
 
 # Scientific computing in the age of agentic AI（摘要版）
 
-> OpenAI 官方页面（2026-07-28）：八个 agent 辅助科学计算项目（主要基因组学/生命科学）探索性 field report 的**摘要版**；官网明确链接 [55 页报告 PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)。两者是同一报告的不同发表载体，不是两份独立研究；网页保留作导航及发布说明。核心主张：coding agent 使工程劳动不再稀缺，瓶颈转移到验证；研究者角色从实现转向验证与编排；实现成本降低带来重写泛滥风险，stewardship 成为必要条件。**完整 55 页报告（8 个项目团队一手案例 + 经济学估算）已收录并编译：[[20260728-openai-scientific-computing-field-report.pdf]]，细节与证据链以完整版 source summary 为准**。证据等级：medium（OpenAI 推广 Codex——8 案中 5 个 Codex 独用、3 个 Codex+Claude Code，是本会话第七个"结论与产品目录一致"的厂商来源；报告自认 retrospective and exploratory，无对照组）。
+> OpenAI 官方页面（2026-07-28）：八个 agent 辅助科学计算项目（主要基因组学/生命科学）探索性 field report 的**摘要版**；官网明确链接 [55 页报告 PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)。两者是同一报告的不同发表载体，不是两份独立研究；网页保留作导航及发布说明。核心主张：报告认为在所选项目中，coding agent 使实现约束有所缓解，验证仍为重要瓶颈；研究者角色从实现转向验证与编排；实现成本降低带来重写泛滥风险，stewardship 成为必要条件。**完整 55 页报告（8 个项目团队一手案例 + 经济学估算）已收录并编译：[[20260728-openai-scientific-computing-field-report.pdf]]，细节与证据链以完整版 source summary 为准**。证据等级：medium（OpenAI 推广 Codex——8 案中 5 个 Codex 独用、3 个 Codex+Claude Code，为与产品利益相关的厂商来源；报告自认 retrospective and exploratory，无对照组）。
 
 ## 编译摘要
 
@@ -32,13 +32,17 @@ claim_type: mixed
 
 - **关于激励结构的质疑**: OpenAI 推广 Codex（8 案中 5 个 Codex 独用、3 个 Codex+Claude Code，无纯竞品案例）；"agent 显著加速"的叙事方向与产品利益一致。库内激励结构同构第七例（langchain ×2 / 咨询 / 部署服务商 / GitHub / OpenRouter / 本文）。但案例由工具原作者参与撰写（cyvcf2 的 Pedersen、samtools 领域的 Heng Li 等），且报告坦承局限，部分对冲立场问题
 - **关于证据性质的质疑**: 报告自认 retrospective and exploratory——项目非为本研究委托、无共同协议、事后收集；"narrow, selected cross-sectional view"；人力/时间节省评估依赖贡献者定性判断，无前瞻性定量测量；无对照组（无 agent 的对照工作流未测量）
-- **关于泛化的质疑**: 8 案集中于生命科学/基因组学（该领域软件债务最重：论文附属代码变成领域基础设施但无人维护）；向其他科学领域或一般企业软件的迁移未论证
+- **关于泛化的质疑**: 8 案集中于生命科学/基因组学（报告讨论论文附属代码演化为领域基础设施后的维护不足，并未跨行业量化债务最高）；向其他科学领域或一般企业软件的迁移未论证
 
 ### 3. 对标
 
 - **与完整版的关系**: 本 source 是摘要；案例细节、验证机制论证、stewardship 经济学估算全部在完整版 [[20260728-openai-scientific-computing-field-report.pdf]]——编译产物（entity 更新）主要锚定完整版，本页只做命题索引
 - **库内定位**: 角色转变 ↔ [[Captain-Mindset]]（第三例：数据团队/工程师之外，研究者从 sailor 到 captain）；验证瓶颈 ↔ [[Agent-Verification]]；语言迁移案例 ↔ [[AI-Assisted-Port]]（Bun 之外的多案例验证）；last-mile ↔ [[Grindability-vs-Verifiability]] 的边界条件
 - **层次区分**: 本材料是"AI 作为科学软件的工程师"（基础设施层），不同于 [[Scientific-Discovery-AI]] 的"AI 作为科学家"（发现层）——前者降低后者的工具摩擦，但不直接产生科学发现（综合判断）
+
+## 回核边界（2026-11-29）
+
+完整回读本地网页Raw及[官方发布页](https://openai.com/index/scientific-computing-agentic-ai/) L40–65、164–170。五个Codex、三个混用为7月28日网页口径；作者案例不是独立比较。另发现同报告bioRxiv v2（DOI 10.64898/2026.07.29.741496，2026-08-05），新增/更新内容应标版本。原PDF两次超时，v2直接访问403，仅取得搜索索引正文的部分章节；不能声称重获原报告或核实全部案例，详细版仍待完整回核。
 
 ### 关联概念
 
