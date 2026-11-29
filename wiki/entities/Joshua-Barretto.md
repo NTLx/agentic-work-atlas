@@ -5,11 +5,11 @@ aliases:
   - Joshua Barretto
   - jsbarretto
   - jsbarretto.com
-definition: "开源项目维护者（库被 FAANG 公司依赖），坚定的 LLM 怀疑论者；从个人实践出发论证 AI 革命在顶级生产力层面无显著证据支撑，并指出大科技推动 LLM 的隐藏目标是劳动力同质化"
-validated_source: "https://blog.jsbarretto.com/post/i-remain-a-skeptic"
-validated_at: "2026-08-19"
+definition: "软件工程师、开源维护者与个人博客作者；本库关注其对AI辅助软件开发有效性及劳动议价的质疑"
+validated_source: "https://blog.jsbarretto.com/"
+validated_at: "2026-11-29"
 created: "2026-08-19"
-updated: "2026-08-19"
+updated: "2026-11-29"
 tags:
   - author
   - ai-skepticism
@@ -25,49 +25,31 @@ source_raw:
 
 # Joshua Barretto
 
-开源项目维护者，个人博客作者。多库被 FAANG 公司依赖——具备从实际使用 LLM 的下游反馈角度观察 AI 局限的独特位置。
-
-## 核心观点（2026-08 文章摘录）
-
-- 「4 年的 LLM 革命在顶级生产力层面无显著证据支撑」——`$1.5T` 投资后独立研究稀缺；现有研究只显示边际或负面生产力收益
-- 「代码不是软件开发的输出，而是输入」——引用 Peter Naur 1985
-- 「LLM 革命的隐藏目标是劳动力同质化」——使智力劳动可互换，削弱工人议价能力
-- 「I remain a skeptic, but my job security is fine」——通过不依赖 LLM 专注更窄技能集，反而工作保障增强
-
-## 立场偏见提醒
-
-- 作者是坚定 skeptic——可能有过度悲观倾向
-- selection bias：作为顶级开源维护者，他的样本不能代表普通开发者
-- 但 7 条论证每条都有具体观察支撑（不是纯态度），信息密度高
-- 与 [[Ian-Silber]] 的乐观论断形成对照——两份材料同时保留可让主线避免单一视角
-
-## 可验证链接
-
-- 个人博客: https://blog.jsbarretto.com/
-- 原文: https://blog.jsbarretto.com/post/i-remain-a-skeptic
-- 邮件: joshua@jsbarretto.com
+软件工程师及个人博客作者（自述关注系统安全、类型系统，维护多个以Rust为主的开源项目，网络别名zesterer）。在2026-08-14《Why I remain a skeptic》中，他称部分库位于大型科技公司依赖树中；未核具体依赖关系或行业地位。
 
 ## 关键数据点
 
-- 2026-08 文章 URL: https://blog.jsbarretto.com/post/i-remain-a-skeptic
-- 核心论断：`$1.5T` LLM 投资后，独立研究稀缺；现有研究仅显示边际或负面生产力收益
-- 引用：Peter Naur 1985 "code is an input to the software development process and not an output"
-- 7 条论证每条都有具体观察支撑（非纯态度）
-- 多库被 FAANG 公司依赖——具备下游反馈独特位置
+2026-08-14文章七项质疑；Rust生态项目维护者为博客自述。1.5万亿美元为未经核实的作者估计，不计实证。
 
 ## 前提与局限性
 
-- 作者坚定 skeptic——可能有过度悲观倾向
-- selection bias——顶级开源维护者样本不能代表普通开发者
-- `$1.5T` 数字未给出确切来源——可能是粗略估算
-- 个人博客非 peer-reviewed——结论需 cross-check
-- 与 [[Ian-Silber]] 的乐观论断形成对照——保留两份可让主线避免单一视角
+单一作者维护经历，不代表开发者总体。本文没有匹配试验、可核PR分母或劳动市场因果证据。
+
+## 观点及证据边界
+
+- 作者质疑AI能否改善非平凡软件的端到端质量、速度、成本和安全；个人维护经历中部分AI PR和扫描报告质量不足，非随机抽样、无PR分母、标注一致性或匹配人类基线。
+- 其“代码是输入而非输出”是对[[Peter-Naur]] 理论构建观点的现代概括，非Naur逐字引语。
+- 作者认为劳动力可互换性会削弱议价能力，进而推测大科技公司的动机；后者没有直接证据。他本人职业信心亦不是实际收入、就业或行业因果结果。
+- 1.5万亿美元投资为原文未给来源的数字，不作为经核实总额；独立研究稀少是作者所知范围内的评价，非系统综述结论。
+
+## 回核与比较
+
+2026-11-29回读本地Raw全文，并核[作者博客索引](https://blog.jsbarretto.com/)和[文章公开搜索索引](https://blog.jsbarretto.com/post/i-remain-a-skeptic)（直接页面抓取失败）。按作者自述记录，不独立验证职业或所有项目。观点详见[[20260814-i-remain-a-skeptic]]，其中补入不同任务粒度的随机实验及后续限制；不以厂商使用量、代码行或另一位从业者的乐观轶事反证宏观生产率。
 
 ## 关联概念
 
-- [[Peter-Naur]] — jsbarretto 引用最多的理论来源
-- [[Taste]] — 与 ability-taste flip 同构
-- [[Jevons-Paradox-for-Knowledge-Work]] — 知识工作悖论的相关证据
-- [[Horn]] — 同期反方视角作者，共同引用 Peter Naur
-- [[AI-Psychosis]] — AI 时代认知偏差
-- [[Judgment]] — 判断力是 Naur "theory" 在 AI 时代的最直接表现
+- [[Peter-Naur]] — 理论构建观点；区分原文和再解释
+- [[Taste]]、[[Judgment]] — 对质量与理解的相邻讨论，不等同理论构建
+- [[Jevons-Paradox-for-Knowledge-Work]] — 需求变化与生产率是不同命题
+- [[Horn]]、[[Ian-Silber]] — 可比较的观点，不代表匹配实证
+- [[AI-Psychosis]] — 不据作者怀疑或他人乐观态度推断病理或认知偏差

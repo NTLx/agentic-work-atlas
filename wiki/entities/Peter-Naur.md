@@ -5,11 +5,11 @@ aliases:
   - Peter Naur
   - Naur
   - Peter Naur 1985
-definition: "丹麦计算机科学家（1928-2016），1985 年论文《Programming as Theory Building》提出「代码是软件开发的输入而非输出」的核心论断；这一论断在 LLM 时代被多个 skeptic 重新引用，挑战「代码行 = 生产力」的主流叙事"
-validated_source: "https://pablo.rauzy.name/dev/naur1985programming.pdf"
-validated_at: "2026-08-19"
+definition: "丹麦计算机科学家（1928–2016），2005年图灵奖得主；1985年Programming as Theory Building强调开发者建立对现实问题及程序解决方式的理论理解"
+validated_source: "https://www.nsf.gov/cise/turing-awardees"
+validated_at: "2026-11-29"
 created: "2026-08-19"
-updated: "2026-08-19"
+updated: "2026-11-29"
 tags:
   - author
   - software-philosophy
@@ -22,59 +22,39 @@ source_raw:
   - "[[20260814-i-remain-a-skeptic]]"
 ---
 
-# Peter Naur（1928-2016）
+# Peter Naur（1928–2016）
 
-丹麦计算机科学家，图灵奖获得者（2005，与 Ole-Johan Dahl 共获）。其 1985 年论文《Programming as Theory Building》是软件工程哲学的奠基性论述之一。
-
-## 核心命题：代码是输入不是输出
-
-> "code is an input to the software development process and not an output"
-
-Naur 在 1985 年提出：软件开发的产出不是代码，而是开发者对系统的**理论理解**——程序是理论的具体化（artifact），不是结果。代码本身可以被替换，但理论不能——这就是为什么软件维护的核心是维护对系统的理解，而非修改代码。
-
-## LLM 时代的回归
-
-Naur 1985 在 40 年后被多个 AI 时代 skeptic 重新引用：
-
-- [[Joshua-Barretto]]："Peter Naur remains undefeated"——即使在 LLM 让代码生成自动化，Naur 的论断更凸显
-- 与 [[Horn]] 的"agentic orchestration = program management"同源——程序的"理论"维度不能被 AI 替代
-
-## 与库中概念的对标
-
-- 与 [[Taste]] 的"ability-taste flip"同构：AI 让 code ability 普遍化，theory/taste 反而稀缺
-- 与 [[Judgment]] 同构：判断力是"理论"在 AI 时代的最直接表现
-- 与 Ian Silber 在 [[20260816-openai-head-of-design-best-time]] 中"设计是 judgment loop"的论断同构
-
-## 可验证链接
-
-- 原文: https://pablo.rauzy.name/dev/naur1985programming.pdf
-- Wikipedia: https://en.wikipedia.org/wiki/Peter_Naur
-- Turing Award: https://amturing.acm.org/award_winners/naur_1477614.cfm
+丹麦计算机科学家，2005年图灵奖独立获奖者；授奖表彰其程序语言设计、ALGOL 60定义、编译器设计和编程实践方面的贡献。旧页称与Ole-Johan Dahl共同获奖有误。
 
 ## 关键数据点
 
-- Peter Naur 生卒 1928-2016
-- 1985 年论文《Programming as Theory Building》
-- 2005 年图灵奖（与 Ole-Johan Dahl 共获）
-- 核心命题原文："code is an input to the software development process and not an output"
-- 软件维护的核心是维护对系统的理解，而非修改代码——程序是理论的具体化
-- 40 年后被多个 AI 时代 skeptic 重新引用：jsbarretto "Peter Naur remains undefeated"
-- 与 Horn "agentic orchestration = program management" 同源——理论的维度不能被 AI 替代
+1928–2016；1985年论文（15卷253–261页）；2005年图灵奖独立获奖者。
 
 ## 前提与局限性
 
-- 1985 年观点基于传统软件工程，AI 时代代码生成自动化后理论维度的体现可能改变形式
-- "理论不可被 AI 替代" 取决于对"理论"的定义——若理论包括代码生成中的隐式判断，AI 已部分承担
-- jsbarretto 等引用者以 Naur 论断作为 AI 怀疑论的核心，但 Naur 本人未必同意这种重新解读
-- Naur 的命题偏抽象，工程实践中的可测量指标（如维护成本）未充分对应
-- 经典理论在新范式下的适用边界需要 cross-check，不能简单外推
+理论构建是历史哲学及案例论证，不是现代AI对照研究；不能从中推出人类或AI能力的绝对界限。
+
+## Programming as Theory Building（1985）
+
+论文发表于 *Microprocessing and Microprogramming* 15:253–261，源自1984年Euromicro演讲。Naur借用Gilbert Ryle的theory概念，强调编程不仅产生文本，还在开发者中形成解决真实问题的理解。§4（p.256）提出三类能力：解释现实活动如何映射到程序；解释为何作出某项设计；面向新需求构思符合既有结构的修改。理论相对于代码、用户文档及规格具有首要地位，而不是否定代码作为交付物。
+
+论文用编译器交接和大型实时系统维护的案例讨论文档不足以承载全部设计认识，以及持续维护团队、指导下实践与软件生命周期的关系。§5–6讨论修改成本、预置灵活性的代价、程序生命与复苏；作者关于仅凭文档无法完整恢复原理论是其理论立场，不是对所有重建方式的普遍实证。
+
+## AI时代的再解释与工程应用
+
+“code is an input to the software development process and not an output”出自[[Joshua-Barretto]]的2026年文章（本地Raw），不是Naur原文。Naur未研究现代LLM，不能由此证明AI永远不能参与理论构建，也不能证明生成代码必然损害理解。
+
+本库综合：将设计理由、需求映射、反例、约束、变更契约及实际运行证据作为可移交资产；用新需求的独立修改、解释、故障定位与验收衡量理解，而非代码行、文档量或模型自述。文本、可执行测试、导师实践与实际结果互补，不能假设任何一种载体完备。与[[Lehrwerkstatt]]和[[Context-Advantage]]相关，但不是同义概念；理论构建也不等于[[Theory-of-Mind]]。
+
+## 来源与边界
+
+- [1985期刊原版扫描](https://ingenieria-de-software-i.github.io/assets/bibliografia/programming-as-theory-building.pdf)，pp.253、256截图及相关段落；[重排版](https://pablorauzy.fr/dev/naur1985programming.pdf) pp.1–5相关章节，首页有后加导读，不当作Naur原文。
+- [NSF图灵奖名录](https://www.nsf.gov/cise/turing-awardees)、[哥本哈根大学履历](https://di.ku.dk/english/news/previous-news/peter-naur/)、[ACM口述史](https://amturing.acm.org/pdf/HoareTuringTranscript.pdf)注释确认身份、生卒和2005独立获奖；旧ACM个人页直取失败。
+- 2026-11-29定向核原始论文§1–6核心段、截图与Barretto本地Raw；未核所有参考文献或重做历史案例，第一方原章待正式来源晋升。
 
 ## 关联概念
 
-- [[Joshua-Barretto]] — 重新引用 Naur 最多的作者
-- [[Horn]] — 同引用者，agentic orchestration = program management
-- [[Taste]] — AI 让 code ability 普遍化，theory/taste 反而稀缺
-- [[Judgment]] — 判断力是 "theory" 在 AI 时代的最直接表现
-- [[Mythical-Man-Month]] — 与 Naur 并称的软件工程哲学经典
-- [[Theory-of-Mind]] — 理解他人心智是理论构建能力
-- [[Software-Development-Autonomy-Levels]] — 不同自治级别下理论的角色不同
+- [[Joshua-Barretto]]、[[Horn]] — 后来的AI时代解读
+- [[Taste]]、[[Judgment]] — 与情境判断相关，非等同理论构建
+- [[Mythical-Man-Month]] — 软件工程的另一经典视角
+- [[Software-Development-Autonomy-Levels]] — 不同自治范围下如何验收理解和维护能力
