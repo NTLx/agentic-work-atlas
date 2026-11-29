@@ -4,40 +4,53 @@ title: "Agent-Assisted SGLang Development: An Initial Exploration"
 source_raw:
   - "[[20260702-agent-assisted-sglang-development]]"
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
   - skill-engineering
-evidence_level: high
-claim_type: extracted
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Agent-Assisted SGLang Development: An Initial Exploration
 
+> SGLang Team，2026-07-02，[原文](https://www.lmsys.org/blog/2026-07-02-agent-assisted-sglang-development)。第142轮完整回读本地Raw摘编及官网关键段。项目团队经验与性能案例，medium/mixed，不是Agent相对人工开发的受控效率实验。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: Agent 在高性能推理框架开发中的最大价值来自"程序化工程知识"——将开发经验编码为可执行的 SKILL.md、benchmark contracts、review loops，让 Agent 处理重复执行、证据收集和状态跟踪，人类负责定义目标、判断证据、审查变更。
-  - 关键证据: SGLang 仓库已积累 12+ 个 skill 覆盖 CUDA 调试、benchmark、profiling、生产事故分发、diffusion 性能调优等全链路。
-- **核心结论2**: 性能优化工作正从单次 prompt 走向 Loop Engineering——SOTA Performance Loop 将"追赶 SOTA"分解为公平 benchmark → gap 判定 → profiling → patching → revalidation 的闭环，Humanize/RLCR 提供执行+审查双角色机制，Codex Goal 提供低成本单角色替代。
-  - 关键证据: 6 个已合并 PR 展示了完整工程路径：benchmark → profile → 定位 → 代码变更 → 测试 → 重验证，吞吐提升 26%-71%，TTFT 降低 29%-49%。
-- **核心结论3**: CUDA 内核优化需要隔离任务 + 证据包——KDA-Pilot 将 baseline/candidate 隔离在 same-ABI harness 中，用固定 production rows、correctness gates、profiler attribution 构成可审查的证据链，3 个优化已合入 SGLang 上游。
-  - 关键证据: 10 个 B200 diffusion kernel tasks，wall-geomean speedup 1.13x-2.75x。
+- 将开发经验写成可执行流程：预检、固定工作负载、失败门禁、证据产物、复现命令、决策规则。原文skill表有12类代表性工作流，来自SGLang及相关项目，并非SGLang仓库内全部skill数量。开发者仍定义目标、判断证据和审查变更。
+- SOTA Performance Loop先固定硬件、模型、精度及工作负载，公平比较后判断差距，依据profile修改，再在相同条件下重验证。Humanize/RLCR用结构化计划、Claude Code执行、Codex Review复核状态及证据；Codex Goal可在较低协调开销下执行同类循环。没有独立成本/成功率对照，不证明双角色必优或单角色必省。
 
-### 2. 质疑
-- **关于"Skill 是可执行开发程序"的质疑**: 文章展示的 skill 多为性能优化场景，对于非性能类开发任务（如功能开发、架构重构）的适用性未充分论证。Skill 编码的上限可能受限于任务的可形式化程度。
-- **关于 Loop Engineering 的质疑**: SOTA Loop 和 Humanize/RLCR 增加了流程复杂度和等待时间。对于快速迭代的开源项目，流程开销可能抵消 Agent 带来的效率增益。
-- **关于 KDA-Pilot 证据的质疑**: Kernel-level speedup 不等于 end-to-end gain（文章自己也承认），1.11x 的 residual_gate_add 在 E2E 只有 1.032x。Agent 优化的 ROI 需要在 model path 层面验证。
+### 六个已合并PR的项目方报告
 
-### 3. 对标
-- **跨域关联1**: SGLang 的 Skill 编码模式类似制造业的"标准作业程序"（SOP）——将专家经验沉淀为可重复执行的步骤。这与知识工程中"编译隐性知识为显性流程"的思路一致，可迁移到任何需要将专家经验产品化的领域。
-- **跨域关联2**: Loop Engineering（benchmark → profile → patch → revalidate）类似科学方法的实验循环，但加入了"证据门"和"审查门"。这与 TDD 的 red-green-refactor 循环形成对照——都是通过结构化反馈循环控制 Agent 输出质量。
-- **跨域关联3**: "Review matters more than before"的判断与 Agentic Engineering 中"verification gap"问题呼应——Agent 产出速度提升但验证成本同步上升，人类审查者的角色从"写代码"转向"审证据"。
+| 案例 | 具体测量 |
+|---|---|
+| #28744 router | DeepSeek-V4-Flash；空闲60k/125k prompt TTFT降29%/41%，60k负载降34%–49% |
+| #22664 allreduce | H100 TP=4；5.49→9.41 req/s（+71.4%），平均TTFT 456.24→167.54ms |
+| #27401 fused MoE | 单B300；chat请求吞吐+26%、summarization+21%（相对旧默认路径） |
+| #27488 Kimi prefill | B200特定Delta Attention prefill相对Triton 1.08–1.52× |
+| #27524 diffusion | RTX A6000五模型去噪阶段1.6–2.32×，非整次生成 |
+| #27431 VAE | LTX-2解码5.41→3.84s；峰值预留显存71.81→62.12GiB |
 
-### 关联概念
-- Skill-Engineering（待建 entity）
-- Loop-Engineering（待建 entity）
-- `Humanize-RLCR`（SGLang 执行+审查双角色机制）
-- `KDA-Pilot`（SGLang CUDA 内核优化 pilot）
-- [[Agentic-Engineering]]
+这些是不同硬件、模型、阶段及基线的结果，不应合成一个通用性能提升区间，更不等于Agent自身贡献或人力节省。
+
+### KDA-Pilot：内核证据与实际模型路径
+
+以固定真实工作负载、同ABI及构建路径、交错A/B测量、数值正确性与profile归因约束候选优化。作者报告截至6月27日三个集成PR已合入：
+
+| PR | 内核或内核组加速 | 真实模型路径 |
+|---|---:|---:|
+| #27392 Qwen-Image | 1.279× | 完整请求1.125×（单B200、每侧5次交错） |
+| #29281 Cosmos3 | 2.03× | E2E 1.021×（compile开启） |
+| #29361 LTX-2.3 | 1.108–1.130× | E2E 1.032× |
+
+10个B200任务表多数使用wall-geomean（包含调度、wrapper、同步等开销），范围约1.13–2.75×；另residual_gate_add的1.11×来自上游PR重新测量的不同基线，不能当作同一口径的全表几何均值。避免事后删除不利shape、不同ABI或fast-math等评测漂移；真实模型精度、fallback、内存及延迟均须验收。
+
+## 质疑与对标
+
+[[Agentic-Engineering]]、[[Agent-Harness]]、[[Agent-Verification]]：把专业经验编译为有前置条件、稳定输入和可检查终态的流程。复用固定证据合同，不以Agent数量代替质量。性能局部指标不能替代全路径效益；生成更多试验也可能增加审查负担。未验证功能开发等不同领域的迁移结果。
+
+## 回核边界（2026-11-29）
+
+官网L52–65、90–116、131–144、245–286；本地Raw为摘编。PR状态及数值按项目文章所报历史口径，未逐一检查GitHub PR、原始benchmark ledger、源码或重跑硬件测试。high/extracted→medium/mixed。撤回机械新增Skill/Loop/KDA实体的建议，候选方法使用现有概念。

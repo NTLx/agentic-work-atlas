@@ -7,7 +7,7 @@ body_sha256: "74af78546ff51243cf4a749844fd9b95cc50b2a79c044e0eb4195b0417ff4e40"
 indexed_at: "2026-10-08T10:22:18+08:00"
 raw_state: index
 created: 2026-10-08
-updated: 2026-10-08
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
@@ -41,7 +41,7 @@ source_locator:
 - **核心结论 2：certificate 是现代化项目的 correctness contract；不同 modernization type 对应不同 oracle，不能用同一套测试模板。**
   - Uplift 以原系统/原测试为主要 parity oracle；Transform 因跨栈后旧测试往往不能直接复用，更依赖 production replay、differential testing 与 prod-parallel；Reimagine 改变行为，必须锚定 behavioral spec，因 reference 更主观而需要更多模型判断和独立 adversarial review。
   - certificate 的条件应尽量机器可检查，使 Agent 能自动迭代到通过，或在无法通过时升级给人。作者列出的证据包括原/新测试、coverage、performance bound、fresh-context adversarial review、computer use、old/new differential output、state/wire-format round trip、staging telemetry、static/security analysis、build/type checks。
-  - **判断**：certificate 的本质不是“测试清单”，而是把“什么算正确”变成可累计、可自动判定的证据合同；reference 越弱，自动化验证上限越低。
+  - **判断**：certificate 的本质不是“测试清单”，而是把“什么算正确”变成可累计、可自动判定的证据合同；reference越弱，通常越需要明确行为规范、独立领域判断与异质证据；并非定量的验证上限定理。
 
 - **核心结论 3：promotion policy 把 human review 从逐 diff 审批改成风险分层的稀缺 SME 资源配置。**
   - Anthropic 建议按 blast radius 与 Agent confidence 分级，关键路径保留完整人审；反复出现的 flag 应回到 workflow/certificate 修根因，而不是无限增加人工复核；输出格式应与 reviewer 共设计，使 SME 直接看到高风险变更和被 flag 的 Agent 决策。
@@ -51,11 +51,11 @@ source_locator:
 - **核心结论 4：大规模现代化是组织/基础设施项目，不是单纯 coding-agent 项目；最有效的修复单元应是 workflow，而非单个 change。**
   - prerequisites 覆盖 remote host、测试容量、生产 telemetry/replay、依赖图、CI compatibility gate、code freeze、跨团队 review capacity、模型访问批准、least privilege、PII/secrets 处理、PR↔Agent transcript↔certificate evidence traceability。
   - Step 5 的关键原则是：小范围 pilot 暴露问题后，应修改 workflow/certificate，使同类错误在规模化阶段系统性消失，而不是让人逐个修每个 Agent change。
-  - **判断**：这把“从经验中学习”从 Agent memory 提升为 **workflow-level error correction**：重复失败必须转化为 harness/证书/规则变化。
+  - **判断**：这把“从经验中学习”从 Agent memory 提升为 **workflow-level error correction**：重复系统性失败优先修改harness/证书/规则，并验证该修订确实降低同类失败；单次异常仍可能需要专门处理。
 
 - **核心结论 5：在受监管现代化中，verification 可能比生成代码更昂贵；成本优化应围绕证据门的排序和模型路由，而不是只压低生成 token。**
   - 作者把 certificate 复杂度、补测试/修测试、并行开发 reconciliation 列为主要成本驱动，并明确指出在 regulated environment 中 verification 往往比 writing the change 占更大份额。
-  - pilot 应实测 token usage，重验证信号放到便宜 gate 之后；机械、高吞吐且 certificate 能完全检查的任务可用较便宜模型，复杂 transformation / adversarial review 留给更强模型。
+  - pilot实测token usage只能提供成本下界估计，未见到的并行变更reconciliation等仍是未知量；昂贵验证放到便宜门禁之后，廉价模型的多次重试也可能超过一次强模型成本；机械、高吞吐且 certificate 能完全检查的任务可用较便宜模型，复杂 transformation / adversarial review 留给更强模型。
   - **判断**：Agentic modernization 的成本模型应以 **verified change** 而非 generated change 为单位。
 
 ### 2. 质疑
@@ -81,7 +81,7 @@ source_locator:
 - 来源为 Anthropic / Claude 官方 2026-09-23 的 Notes from the Field 实践文章，作者 Jonah Ezekiel、Lexie Tonelli；属于供应商第一方经验总结，且 Anthropic 同时销售 Claude Code 与相关现代化服务，因此 evidence_level 取 medium。
 - 可稳定支持：六步工程框架、三类 modernization 与 oracle 差异、certificate/promotion policy 的设计逻辑、prerequisites、安全约束、pilot-first 与 workflow-level correction。
 - 不足以独立支持：现代化普遍能从多年降到数周、特定生产率倍数、Claude 相对其他工具的优越性、该流程对所有行业/监管环境均最优。
-- canonical URL 当前公开稳定可恢复；Source Summary 已保留 section-level evidence locator，编译完成后 Raw 可按 schema 结算为 `index`。
+- 第142轮重取canonical正文L21–70、107–113、130–167、178–188；保留原index及历史hash，不称恢复历史网页字节。来源明确要求SME先审提取的规则和skills、依赖图用构建/运行证据支撑；新依赖加许可证和漏洞检查，生产凭据不进入现代化workflow。证书（certificate）是项目所定义的累积验收证据，不等于形式化证明、认证证书或监管批准；风险分层与人的责任须由实际制度确定。原文建议pilot后优先修workflow，但其收益未报告受控试验。未审插件代码、客户记录、关联案例全文、生产系统或成本账单；不将现有URL可访问性当作未来可恢复保证。
 
 ## 关联概念
 
