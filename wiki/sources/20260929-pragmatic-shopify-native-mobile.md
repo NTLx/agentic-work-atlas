@@ -6,7 +6,7 @@ source_raw:
   - "[[20260929-pragmatic-shopify-native-mobile]]"
 raw_state: full
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-11-29
 tags:
   - source-summary
   - mobile-engineering
@@ -26,15 +26,15 @@ source_locator:
 
 # Why has Shopify dropped React Native?
 
-> Gergely Orosz 对 Shopify 从 React Native 转回 Swift/Kotlin 原生开发的分析。当前 canonical 的公开页面只完整开放第 1–3 节：第 4 节标题出现后立即进入付费墙，因此本次编译严格限定在公开部分，不把目录中的 Airbnb、Notion、Kotlin Multiplatform 或后续预测段落当作已读证据。核心转向同时能被 Shopify 2026-09-10 的第一方工程复盘独立核验，但第一方文章只作为交叉核验，不用于补写 Pragmatic Engineer 的付费内容。
+> Gergely Orosz 对 Shopify 从 React Native 转回 Swift/Kotlin 原生开发的分析。当前 canonical 的公开页面只完整开放第 1–3 节：第 4 节标题出现后立即进入付费墙，因此本次编译严格限定在公开部分，不把目录中的 Airbnb、Notion、Kotlin Multiplatform 或后续预测段落当作已读证据。核心转向同时能被 Shopify 2026-09-10 的第一方工程复盘交叉核验（部分转述与原报道同一证据簇，并非独立实验），但第一方文章只作为交叉核验，不用于补写 Pragmatic Engineer 的付费内容。
 
 ## 编译摘要
 
 ### 1. Shopify 改变的不是“React Native 好不好”，而是原先架构决策的成本函数
 
-公开部分最重要的历史对照是：Shopify 在 2020 年选择 React Native 的三个主要理由——避免同一 feature 在 iOS/Android 重写两次、提高人才跨栈流动、减少 feature parity 成本——后来确实兑现。到 2025 年 Shopify 仍公开称迁移成功：六个 app 已迁到 RN，跨平台共享实现明显提高 productivity，同时性能和稳定性也达到其目标。
+公开部分最重要的历史对照是：Shopify 在 2020 年选择 React Native 的三个主要理由——避免同一 feature 在 iOS/Android 重写两次、提高人才跨栈流动、减少 feature parity 成本——Shopify 在2025年公开报告取得相应收益，未提供可独立估计的因果效应。到 2025 年 Shopify 仍公开称迁移成功：六个 app 已迁到 RN，跨平台共享实现明显提高 productivity，同时性能和稳定性也达到其目标。
 
-因此 2026 年的回摆不是“过去选错了”。Mustafa Ali 的核心解释是：coding agents 已经能承担足够多的 implementation、translation、testing 和 review，使“双平台实现”不再具有 2020 年同样高的人工成本；而 native 原本就存在的优势——更靠近平台能力、第一方 tooling、更少 framework/dependency layers——仍然存在。
+因此 2026 年的回摆不是“过去选错了”。Mustafa Ali 的核心解释是：coding agents 已经能承担足够多的 implementation、translation、testing 和 review，据其团队经验降低了双平台实现的人工成本，未提供匹配工时或成本对照；而 native 原本就存在的优势——更靠近平台能力、第一方 tooling、更少 framework/dependency layers——仍然存在。
 
 **判断**：AI 不只改变“写代码有多快”，还会改变**软件抽象是否值得存在的经济前提**。一个 abstraction 的价值通常来自：
 
@@ -72,7 +72,7 @@ fast headless verification
 
 ### 3. Agent 改写 abstraction boundary，同时把 verification 推成新的 binding constraint
 
-这篇案例非常适合补充 [[AI-Labor-Bottleneck-Shift]]：过去移动端的瓶颈之一是“同一功能写两次”；Agent 把这一 Execute cost 压低后，新的难点变成：如何保证两份实现行为一致、性能不退化、platform-specific 优势被正确利用，并让同一个工程师能安全跨专业栈工作。
+这篇案例非常适合补充 [[AI-Labor-Bottleneck-Shift]]：过去移动端的瓶颈之一是“同一功能写两次”；Agent 把这一 Execute cost 压低后，新的难点包括：如何验证两份实现的行为一致性、性能不退化、platform-specific 优势被正确利用，并让同一个工程师能安全跨专业栈工作。
 
 也就是说：
 
@@ -112,6 +112,10 @@ fast headless verification
 - **[[Role-Merging]]**：支持 individual execution surface 扩张，但没有新证据证明 specialty 消失，因此只在本 Summary 对标，不扩散修改。
 
 ## 证据与访问边界
+
+2026-11-29 完整回读本地有界 Raw L1–30，并复核公开正文 L26–197（第4节仍为付费墙）。作者认为原生一定更高效，但同文承认实现质量可反转性能结论；不能由框架层数推断实际延迟。Mustafa 报告 Shopify/POS 的 New Architecture 迁移启动改善 Android约10%、iOS约3%，复杂页面曾退化后调优，不是 Shop 的原生迁移收益。
+
+另核第一方 [Shop app迁移复盘（2026-09-10）](https://shopify.engineering/shop-app-migration) L79–161：一工程师一周iOS PoC并非生产就绪，六人核心团队加中途加入的功能团队，12周从PoC到上架；迁移包含业务简化而非纯翻译。Pi扩展绑定计划内容哈希与人工批准；Tardis比对事件和截图，允许时间戳/UUID变化但核语义关联。冷启动记录iOS 3200→2466ms、Android4433→2233ms；历史稳定性99.5%+→99.95%+（作者自报）；iOS包反增1MB，Android减109MB，Android release build约减75%、iOS近似不变。未披露完整匹配采样、总人力和计算成本；这些是外部交叉核验，不补写付费内容、不当作原生普遍优势。第一方复盘待正式来源晋升。
 
 - Pragmatic Engineer canonical 当前公开到第 3 节结束；第 4 节标题后进入 paid subscriber wall。本次 Raw 是公开内容的有界证据摘要，不含也不重构付费内容，因此保留 `raw_state: full`，不做 index settlement。
 - 公开部分中的 Shopify 核心转向、Agent 跨平台 porting、shared tests 与 12-week Shop rewrite 可被 Shopify 官方工程文章交叉核验；但厂商第一方材料同样不是独立 benchmark。
