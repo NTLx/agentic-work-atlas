@@ -7,7 +7,7 @@ original_raw_file: "20261113-anthropic-building-always-on-agents.md"
 original_body_sha256: "7333a0811230bddb01b46029f1e8b741221dafedec874486d5ad4503fe13b3ba"
 indexed_at: "2026-11-17T15:07:25+08:00"
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
@@ -37,7 +37,7 @@ source_locator:
 
 #### 核心结论一：“始终在线”并不是进程持续推理，而是可无限重复的休眠—唤醒—执行—记账周期
 
-- **原文（The cycle behind the always-on agent）**：Always-on 是用户体验形容。Agent **多数时间在睡眠**；事件抵达后进入一次 **run**，在包含消息和工具调用 transcript 的 **session** 中工作，结束时写入可持久存储的状态，再休眠。后来的 run 可以新建 session，也可以恢复同一 session。模型核心仍是通用 Agent loop；变化在 loop 外部的架构。
+- **原文（The cycle behind the always-on agent）**：Always-on 是用户体验形容。Agent **多数时间在睡眠**；事件抵达后进入一次 **run**，在包含消息和工具调用 transcript 的 **session** 中工作，运行中及时保存必须保留的状态，结束后休眠。后来的 run 可以新建 session，也可以恢复同一 session。模型核心仍是通用 Agent loop；变化在 loop 外部的架构。
 - **原文（opening）**：Anthropic 将近期实用性归因于模型判断力改善和成本下降，并举例称某个**长程编码 Benchmark** 中 Opus 5.5 对比 Opus 5 每个成功任务成本下降 **78%**，而常规负载下降 **40%**。这是**特定基准、模型比较**，不能解读为所有 Always-on Agent 的成本节省或五组件的因果效果。
 - **判断（综合）**：统一基本单位 `event → claimed run → session execution → durable state/receipt → sleep`。核心设计对象是**一次可重试的工作及其跨 run 的可审计连续性**，而不是让一个 LLM 永不停机。
 - **边界**：该文没有给出长时生产吞吐、可用性、失败重放率或并发多租户基准；不能凭“模型更便宜”就推导不需要预算、配额和守护逻辑。
@@ -55,7 +55,7 @@ source_locator:
 - **判断（综合）**：`schedule definition ≠ due occurrence ≠ claimed work item`。一个 recurring schedule 可以产生多个不同日期的 event，每次发火必须有确定 occurrence key；对 user-created follow-up，应保存取消和过期权限。原文没有要求采用 Cron 节点以外的新平台。
 - **边界**：计时表独立不自动避免跨表 crash window（定时器标记已发火但事件未写入、或者重复写入）；实现应通过事务/唯一键/outbox 式协调做故障注入验证。时区、DST、迟到触发、停机补偿等是**工程补充**，并非文章已验证的机制。
 
-#### 核心结论四：长期 Memory 不等于历史聊天；只存不能再次查询的事实、指令和进度
+#### 核心结论四：长期 Memory 不等于历史聊天；优先保存不可重新获得的事实、指令与进度，权威系统已有数据则保留指针
 
 - **原文（Memory / Inside the context window）**：Anthropic 将长期记忆类比为可持久的文件目录（实际可由 DB 或 object store 支撑），明确分四类：① **User instructions**（每 run 都加载的行为规则）；② **User notes**（偏好与纠正，可以按主题拆小文件、按需读）；③ **Past messages**（避免重复报告）；④ **Task progress**（长任务的已做/未做和可恢复进度）。**若另一系统是权威事实源，存指针不复制内容**。
 - **原文（上下文成本）**：每次运行启动时都有 system prompt + tool definitions + memory files 的固定上下文开销。建议初始上下文保持轻量，并通过 prompt caching 优化成本。续接 session 会带入旧消息与 tool calls，长了需 compact 或新建 session，均会丢细节；真正必须保留的进度要及时写入 Memory。
@@ -120,7 +120,7 @@ source_locator:
 - 本文五组件是作者在 Anthropic 生态下给出的**建议架构**，并非新发布的产品强制 API、不可变行业标准或经过第三方审计的系统性能证明。
 - 本 Source Summary 使用一手技术文章形成可追溯证据地图；跨系统应用属于综合设计判断，不能写作作者对现有 n8n 系统的诊断或已经完成的生产整改。
 - 对长期记忆、细粒度数据最小化、事件 exactly-once、跨表事务、审批超时与外部系统 ACK 的补充属于**工程扩展**，不是原文逐条实现的事实。
-- `canonical_url` 能恢复原文；暂时登记的 Raw 仅有来源摘要，不是原文全文，索引状态中的原始摘录哈希也不应冒充文章正文哈希。
+- 2026-11-29重取canonical公开正文L43–145，核五组件、每用户inbox起步、一分区一个active worker、batching、独立timer、按需notes/progress索引、可选dreaming、延期工具调用结束run并由新事件续接、简单直接send与可选outbox。原文说run结束后标事件done，延期审批时run结束却不等于业务任务终态；本库建议分别记录run、event消费、approval pending和业务完成，独立验收恢复路径。四类memory不等于授权数据库；指针也需校验权限、版本、有效性和目标不存在/不可达。78%/40%为作者引用基准及典型负载口径，本轮未核链接对应完整模型评测，不归因架构。未部署/故障注入或审现有n8n实际实现；保持index/hash，原hash仅历史摘录而非网页全文。
 
 ## 关联概念
 

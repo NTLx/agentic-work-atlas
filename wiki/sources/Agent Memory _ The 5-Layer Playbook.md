@@ -5,7 +5,7 @@ source_raw:
   - "[[Agent Memory _ The 5-Layer Playbook.pdf]]"
 raw_state: full
 created: 2026-09-16
-updated: 2026-09-16
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-memory
@@ -24,7 +24,7 @@ claim_type: mixed
 
 ### 1. 浓缩
 
-- **核心结论1：Agent 记忆应按职能分层，而不是把所有历史塞进一个上下文或向量库。**
+- **核心结论1：Agent 记忆可按职能及生命周期区分，选择最少必要的机制，而非必须部署五个存储组件。**
   - 关键证据：PDF 第 1、6、8 页把工作记忆（当前上下文）、情景记忆（发生过什么）、语义记忆（什么为真）、程序性记忆（如何做）和遗忘机制（删除/替代/冲突处理）连成一条数据流；第 2–4 页分别规定了各层的内容、检索方式和寿命。
 - **核心结论2：记忆的生产闭环是“任务前检索 → 执行 → 任务后写入 → 重复成功晋升技能 → 定期清理”。**
   - 关键证据：第 6–8 页的七日构建路径、Memory-Aware Agent Loop 和系统提示词模板；第 4 页建议只有在方法重复且至少成功三次后才晋升为程序性技能。
@@ -63,7 +63,7 @@ claim_type: mixed
 ## 外部核验与证据边界
 
 - **CoALA**：官方论文 [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) 支持“模块化记忆”的概念来源，但没有证明本 PDF 的五层组合或其性能数字。
-- **Mem0**：官方[功能文档](https://docs.mem0.ai/features/contextual-add)曾报告 90% token savings 与 91% latency reduction，但较新的[官方 benchmark 说明](https://mem0.ai/blog/context-window-is-ram-not-storage-why-most-agent-failures-happen-how-to-fix-them-in-2026)使用约 26,000 tokens 对比低于 7,000 tokens 等不同口径；PDF 中“1,800 tokens / 26,000 tokens”的精确组合应视为特定版本或实验条件下的报告，不能脱离 benchmark 外推。
+- **Mem0**：历史摘要引用Mem0功能文档及后续benchmark，当前功能文档已重定向；90%/91%应以原始研究的测量合同为准。PDF 的1,800/26,000 tokens组合未在本轮核对的原始论文相关段落中确认，不能作为通用节省率，见下方补证。
 - **Snowflake**：官方 [Agent planning](https://www.snowflake.com/en/artificial-intelligence/agents/agent-planning/) 页面报告其内部实验约 20% accuracy 提升和约 39% tool calls 减少；这支持“ontology 可能降低工具调用”的方向，但内部实验的外推边界仍需保留。
 - **Anthropic**：官方 [Claude Tag](https://www.anthropic.com/news/introducing-claude-tag) 说明记忆可按频道/工作范围隔离，支持“scope 是记忆边界”的工程方向；它不等于 PDF 所称的完整 Claude memory architecture 证据。
 
@@ -77,6 +77,22 @@ claim_type: mixed
 | 生产管线与决策框架 | 第 6–8 页 | 七日 build path、agent loop、何时不加记忆 |
 | 多 Agent、分层存储与领域配置 | 第 9–11 页 | scope、并发、hot/warm/cold 和领域差异 |
 | 测试与局限 | 第 11–13 页 | amnesia、contradiction、staleness、skill promotion、load test |
+
+## 原PDF复核与实现审查（2026-11-29）
+
+VPS原PDF通过只读pdf_extract成功获取13页文字（39746字符），未检查图像原始版面；封面及p13声明独立编译、非Anthropic背书。逐页文字回核，尤其p4–8、9–13的示例、限制、测试及参考文献。保持low/mixed和原始PDF，不把示例直接当生产代码。
+
+- p7 Listing 9命中skill且历史成功率>0.8即提前return，跳过后续episode记录、事实提取和晋升检查；快速路径若同样要学习和验收，应统一记录真实结果，不能依旧成功率绕过新权限/前置条件。count_successes(task.type)仅计同类型成功，不能证明同一方法重复成功、独立任务覆盖或对环境变化鲁棒。
+- p8从result直接extract_facts并store，没有独立证据、来源权威性或批准门禁；模型断言、已验证事实、用户偏好、历史假设分别处理。p9把任务ledger称为共享语义记忆是类比，任务权威状态仍由事务状态机管理，不能用可改写的摘要替代。p7 JSONL追加不天然保证并发记录完整/原子/持久；SQLite示例未实现全部schema/冲突或权限约束。
+- p10–12 keep_newer和按entity+relation冲突检测可能混淆生效时间、作用域、来源权威性或同时成立的多值；归档、停止召回、物理删除不是同一操作。三次成功、TTL、top-k和延迟阈值只是提案。按来源、权限、版本、有效期、证据及实际效果检验每次晋升；归档需保留必要可审计依据，同时遵守真实删除要求。p10按少量历史近邻成功率路由也可能产生选择偏差，未测冷启动或分布漂移。
+
+## 外部证据更新（2026-11-29）
+
+- [CoALA v3 §4.1、§4.5、§6](https://arxiv.org/html/2309.02427v3)：procedural memory既包括权重中的隐式知识也包括代码中的显式过程，不仅是skill文件；写入过程性记忆可能改变行为并引入bug。四类记忆的概念框架不要求所有Agent均具备全部可写长期层；忘却为PDF作者的扩展。
+- [Mem0 2025论文 v1 §4.3–4.5](https://arxiv.org/html/2504.19413v1)（LoCoMo）：full-context约26k输入、J约73%、总p95 17.117s；Mem0 J约67%、总p95 1.440s，graph variant J 68.44%、p95 2.590s。作者摘要报告91% p95降低及>90% token cost节省，§4.3表述约92%/85%为两种方案；§4.5的7k/14k是每对话记忆存储表示体量，非每次请求token数。不能混用，不能把图谱当作必然更高质量/更低成本；未复跑、核全部费用或确认1,800 token具体原始出处及首日回本。厂商实验与2026版本须区分。
+- [当前Mem0 Add文档](https://docs.mem0.ai/core-concepts/memory-operations/add) L27–63、97–133：新记忆追加而非自动覆盖删除；infer=False可保存重复内容；Platform异步PENDING须确认event结果；过期项默认从检索隐藏但按ID仍可取，非物理删除。不是2025论文更新算法的同一实现合同；未实测API。
+- [Snowflake原始内部实验文章](https://www.snowflake.com/en/blog/agent-context-layer-trustworthy-data-agents/) L121–143：所谓ontology是补充join keys、table grains、cardinality/fanout等纯文本，而非证明专用图数据库或OWL推理带来的收益。作者报告相对baseline final-answer accuracy +20%、工具调用约-39%、端到端延迟约-20%；未披露完整样本、原始分数或置信区间，不解释为20个百分点。新增原始研究/文档待正式晋升。
+- PDF所称Claude所有项目严格隔离、62.2%长程任务及记忆为唯一主要瓶颈未获足够可定位证据，撤回普适性。p13若干参考条目缺完整定位，不补造出处。未运行示例、审实际产品安全或测净ROI。
 
 ## 关联概念
 
