@@ -5,9 +5,9 @@ aliases:
   - Recursive Language Model
   - RLM
   - Recursive Language Models
-definition: "一种把上下文外置为可寻址状态、以代码作为主要控制面，并允许模型程序化调用自身或子 Agent 的 Harness 设计；目标是把全局复杂任务分解为可组合、局部分布内的模型调用。"
+definition: "将输入外置到可操作环境，由模型生成代码检查、变换、分解输入及程序化调用子模型的推理时计算范式"
 created: 2026-10-03
-updated: 2026-10-03
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,112 +24,32 @@ source_raw:
   - "[[20261002-latentspace-rlm-alex-zhang]]"
 ---
 
-# Recursive Language Model
+# Recursive Language Model（RLM）
 
 > [!definition] 定义
-> **Recursive Language Model（RLM）** 是一种 Harness 设计：把原始上下文外置到文件系统、REPL 或其他可寻址状态中，让模型通过代码读取、切分、处理这些状态，并程序化调用 subagent 或再次调用自身。它不是一种新的 Transformer 基础架构；重点是改变模型执行复杂任务时的计算结构。
+> Zhang、Kraska、Khattab提出的推理时计算范式：将输入prompt作为外部可操作状态，模型用代码检查、变换、分解输入，并可由代码调用子模型；结果也可保存在程序变量中。它不是新的Transformer网络结构，也不是普通工具调用循环的同义词。
 
 ## 核心机制
 
-RLM 可以压缩为四个相互依赖的设计选择：
-
-1. **Context offloading**：长上下文不要求始终驻留在主模型 prompt 中，而是外置保存，模型按需访问。
-2. **Code as control language**：代码不是普通工具之一，而是主要动作语言；读取、过滤、循环、聚合和 subagent 调用都可以写成程序。
-3. **Recursive subagent calling**：模型可以把局部问题交给另一个模型调用，必要时递归展开。
-4. **Shared addressable state**：主 Agent 与子 Agent 围绕同一个外部上下文工作，而不是只依赖不断增长的聊天轨迹。
-
-PrimeAgent 是这一思路的工程化实现之一：它建立在 Pi Mono 上，把 IPython 设为唯一显式工具，其余能力通过 Python module 或 Bash script 暴露；同时加入 persistent subagents 与 agent-to-agent communication（[[20261002-latentspace-rlm-alex-zhang]]，transcript 00:52:01–00:57:40，“Prime Agent and Persistent Subagents”）。
-
-## 从长上下文到组合泛化
-
-RLM 最初针对长上下文问题，但 Alex Zhang 在后续工作中把它的核心价值推进到 **compositional generalization**。
-
-传统 coding-agent harness 往往采用 **trajectory as a prompt**：工具调用、观察结果、subagent 返回都持续追加到主模型轨迹，接近上限时再 compact。RLM 则尝试让主模型学习一个高层程序，把任务拆成多个更小的局部调用。
-
-访谈中的关键观察是：表面完全不同的任务，可能共享同一套高层程序，例如：
-
-~~~text
-读取外部状态
-    ↓
-切分问题 / 生成候选
-    ↓
-调用 subagent 处理局部子问题
-    ↓
-程序化聚合与验证
-    ↓
-继续迭代或结束
-~~~
-
-Zhang 报告，在部分实验中，模型在短任务上学到的策略可以迁移到 **8–30× 更长**的任务；数学、写作、检索和聚合等不同任务之间，也可能因为共享相同 meta-strategy 而出现迁移（[[20261002-latentspace-rlm-alex-zhang]]，transcript 00:36:38–00:44:23，“Harnesses as Compositional Generalizers”）。
-
-> **判断**：RLM 的稳定价值不应概括成“让 LLM 自己调用自己”，而应理解为：**用代码和外部状态为模型提供一种可组合的计算中间表示，使重复出现的任务结构能够被学习和复用。**
->
-> **证据**：[[20261002-latentspace-rlm-alex-zhang]] 对 RLM 定义、短→长任务迁移和跨任务策略复用的第一作者说明。
->
-> **边界**：访谈没有给出完整实验表、基线、方差和失败分布；“8–30×”应视为作者报告的特定实验结果，而不是所有 RLM 任务的通用 scaling law。
-
-## Locally In-Distribution
-
-Zhang 用 **locally in-distribution** 描述 RLM 希望获得的性质：
-
-- 整个任务可以是模型从未见过的、全局 OOD 的问题；
-- Harness 先把它分解成多个局部问题；
-- 每一个局部模型调用都尽量保持在模型熟悉的分布内；
-- 全局能力来自这些局部调用的组合。
-
-这与单纯扩大 context window 不同。后者仍要求一个模型直接处理完整轨迹；RLM 更接近“把一个大程序编译成很多局部可执行步骤”。
-
-> **判断**：Harness 可以成为一种 **计算归纳偏置（inductive bias）**。好的 Harness 不只是给模型更多工具，而是约束它采用更容易训练、验证和迁移的计算结构。
->
-> **证据**：[[20261002-latentspace-rlm-alex-zhang]]，transcript 00:47:46–00:49:15，“Long Context, Composition, and Locally In-Distribution Tasks”。
->
-> **边界**：局部调用处于训练分布内，并不保证 decomposition、共享状态和最终 aggregation 正确；局部正确仍可能组合成全局错误。
-
-## RLM 与 Agent Swarm
-
-RLM 与 [[Agent-Swarm]] 都能扩展 test-time compute，但主要组织方式不同：
-
-| 维度 | RLM | Agent Swarm |
-|---|---|---|
-| 核心结构 | 程序化分解 + 递归调用 | 多主体并行搜索 / 协作 |
-| 共享状态 | 外置、可寻址上下文 | message board、共享上下文或消息网络 |
-| 主要优势 | 组合性、策略复用、上下文外置 | wall-clock 并行、搜索宽度 |
-| 主要风险 | decomposition / aggregation 错误、递归成本 | 无效分支、协调成本、收敛与验证 |
-| 共同要求 | verifier、停止条件、状态与通信设计 | verifier、停止条件、状态与通信设计 |
-
-RLM 并不排斥 swarm。一个 RLM 程序完全可以生成多个并行 subagent；区别在于，RLM 把“如何生成、调用和聚合这些 Agent”也交给程序表示。
-
-## Model / Harness 边界
-
-Zhang 进一步提出一个尚未验证但重要的研究方向：如果 RLM 中反复出现的高层程序足够稳定，是否可以直接训练模型在 forward pass 内隐式实现这些行为，而不再把每个步骤都暴露为外部 Harness？
-
-这与“能力先在 Harness 中出现，再被模型训练吸收”的更广泛趋势相呼应，但两者需要严格区分：
-
-- **可能内化**：分解策略、搜索模式、局部路由、某些 aggregation pattern。
-- **仍应外置**：权限、审计、真实工具执行、持久状态、成本控制、安全边界、确定性验证。
-
-因此，RLM 并不意味着 Harness 最终消失，而是提供了一种研究 **哪些计算应该留在系统层、哪些可以编译进模型** 的实验平台。
+- 输入外置：原始长文本不必全部进入根模型上下文，REPL提供符号化句柄和按需读取。
+- 程序化控制：模型生成代码执行筛选、循环、切分与聚合，子模型调用可由代码在循环中触发，不必逐次由根模型口述。
+- 状态及输出：中间结果和最终输出可以在程序变量中构建，避免所有细节回填根模型。原始输入外置与工具输出截断、历史压缩是不同设计。
+- 递归是接口性质；2026-01的v2实验最大递归深度为1，子调用是普通LM，而非无限层嵌套。并不要求所有子调用共享可写状态、持久Agent或消息总线。
 
 ## 关键数据点
 
-- RLM 第一作者在访谈中给出的简洁定义：**context offloading + code + programmatic subagent/self-calling**。
-- PrimeAgent 将 IPython 作为唯一显式工具，其余工具通过代码模块进入，并支持 persistent subagents。
-- 作者报告部分训练实验可从短任务泛化到 **8–30× 更长**任务。
-- 作者认为当前主流 coding harness 多属于 trajectory-as-a-prompt 家族，而 RLM 代表结构上不同的 harness class。
-- 当前 frontier models 尚未针对 RLM workflow 系统优化；多次模型调用带来的 latency / token 成本仍是主要限制。
+回核[Recursive Language Models v2](https://arxiv.org/html/2512.24601v2)（2026-01-28），§1–2、Table 1、§3.2、§6关键段。Table 1中GPT-5根模型（子调用GPT-5-mini）在BrowseComp+ 1K（输入6–11M tokens）得91.3、平均成本0.99美元，summary agent为70.5/0.57美元，RLM无子调用为88.0/0.44美元；CodeQA得62.0，普通GPT-5基线24.0（超窗口样本处理口径须留意）。Qwen3-Coder-480B-A35B的CodeQA有子调用56、无子调用66；说明子调用收益并非单调。该表是指定模型、任务与当时价格下的作者报告；各任务评分定义不同，不宜直接合并为准确率，也不等于所有工作负载性价比更高。
+
+## 组合泛化与工程应用
+
+将全局问题分解为可求解的局部任务是设计目标；能否分解、局部输入是否充分、是否能正确聚合，需要独立检验。对于简单查找、固定映射、确定性计算，直接检索或代码执行可能更经济。多模型搜索可以嵌入RLM但不构成必要条件。系统层负责外部访问授权、隔离、超时、递归/调用预算、状态一致性及结果验收；不能将外部数据或生成代码视为自动可信。未来可训练模型更善于利用这种接口，不等于已证明能把所有运行时行为内化到forward pass。
 
 ## 前提与局限性
 
-- RLM 强依赖模型已有的代码生成与程序理解能力；如果代码不是该领域自然的控制表示，收益可能下降。
-- 外置上下文解决的是“如何访问状态”，不是自动保证“访问到正确证据”；检索、切分和聚合仍需要验证。
-- 递归调用会快速增加 latency、token 与并发资源，因此需要任务级停止条件和成本控制。
-- “locally in-distribution” 是有用的设计目标，不是充分正确性条件。
-- 作者关于更好的 post-training scaling、把 RLM 编译进 forward pass 等判断仍属于研究方向。
-- 本页目前主要依赖一份第一作者访谈；后续应加入 RLM 论文、Compositional Generalizers 原文及第三方复现，才能把证据等级进一步提高。
+本轮已核上述原始论文核心段及表格；未复算全部评测、重跑代码或穷尽附录。原论文讨论更难真实任务、异步调用及更深递归作为未来工作。旧库访谈[[20261002-latentspace-rlm-alex-zhang]]的8–30倍长度迁移、PrimeAgent/IPython及locally in-distribution来自既有摘要；本轮canonical transcript入口访问失败，原Raw已索引化，未把旧摘要当作已核原文，保留待核状态，不把这些数字纳入当前已核实验。medium/mixed；新增论文待正式晋升。由于关联访谈尚未完整回核，本Entity本轮暂不计首次核销。
 
 ## 关联概念
 
-- [[Agent-Harness]] — RLM 属于结构上不同于 trajectory-as-a-prompt 的 Harness 设计。
-- [[Context-Engineering]] — 将上下文从 prompt 内存转为外部可寻址状态。
-- [[Agent-Swarm]] — 可以作为 RLM 内部的并行计算形式，但需要程序化协调与聚合。
-- [[Agent-Verification]] — 局部调用与递归搜索都需要外部 verifier 与停止条件。
+- [[Agent-Harness]]、[[Context-Engineering]] — 外置状态及可执行控制表示
+- [[Agent-Swarm]] — 并行搜索是可选组成，不等同RLM
+- [[Agent-Verification]] — 独立验收与停止条件

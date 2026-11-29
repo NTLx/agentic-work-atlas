@@ -4,7 +4,7 @@ title: "How Microsoft Ships AI Agents at Enterprise Scale"
 source_raw:
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
@@ -20,36 +20,31 @@ claim_type: mixed
 
 ### 1. 浓缩
 
-- **核心结论1**: **Harness 与模型同等重要，甚至更重要**——生产 Agent 失败的原因几乎从不是模型本身，而是模型周围的一切：数据检索、工具调用、身份控制、质量漂移。Marco Casalaina 的核心判断是 "the harness matters as much as the model"。
-  - 关键证据: Microsoft Foundry 服务 80,000+ 企业，Microsoft 365 Copilot 服务 2000 万用户。Claude Opus 4.8 发布后，GitHub Copilot CLI 团队必须重新调优 harness 并重新运行评估才能上线——模型不能像数据库版本那样直接切换。
-- **核心结论2**: **生产级 Agent Harness 由五层组成**——推理层（Inference）、Agent 运行时（Runtime）、可观测性与治理层（Observability）、身份层（Identity）、上下文层（Context）。上下文层是决定 Agent 能否正确工作的核心难题。
-  - 关键证据: Microsoft 将上下文层产品化为四个 IQ 服务（Foundry IQ 处理非结构化数据、Fabric IQ 处理结构化数据、Web IQ 实时网络检索、Work IQ 处理 Microsoft 365 生产力面），每个通过 MCP 被 Agent 调用。
-- **核心结论3**: **检索应成为子 Agent（Retrieval-as-a-Subagent），而非一次性 RAG**——经典 RAG 是 one-shot 模式，无法从坏检索中恢复。生产级上下文层将检索包装在 agentic 循环中：规划查询 → 尝试多源 → 评估结果 → 失败时重试 → 穷尽后返回结构化 "I don't know"。
-  - 关键证据: Foundry IQ 实现多源迭代检索；tool search 模式（而非全量工具列表）已被 OpenAI 和 Anthropic 的 Agent 收敛到同一方案。同一检索循环既拉取知识也拉取能力。
+ByteByteGo 2026-07-13对Microsoft Core AI产品VP Marco Casalaina的访谈报道。文章称80,000+企业在Foundry构建应用、M365 Copilot服务20M+用户、第一方Agent月活年内增长6倍；为报道规模口径，非付费活跃Agent、实际成功率或独立审计。受访者认为Harness与模型同样重要，列推理、运行时、可观测治理、身份、上下文五层；Opus 4.8接入重新调整Harness和复测为其案例，未公布对照结果。不能据此推断生产故障几乎都不是模型问题、传统软件确定性或架构普遍最优。
 
-### 2. 质疑
+上下文部分提出Foundry/Fabric/Web/Work IQ及多源迭代检索：规划、查询、评价、精化/切源、有限失败返回。工具发现也是按需上下文候选；不等于工具授权。身份和行动面分离，Entra、Work IQ和工具边界的分类器是厂商描述；不能仅凭命名身份、分类器或目录记录证明最小权限、完整审计及无注入风险。
 
-- **关于"Harness 与模型同等重要"的质疑**: 结论来自 Microsoft 平台 VP 的访谈——有推广自有平台的激励。如果模型能力持续快速提升，harness 中某些层（如上下文管理、错误恢复）可能被模型内化，使这个结论的时效性有限。
-- **关于"五层架构"的质疑**: 五层是 Microsoft 特定的产品架构还是通用的生产 Agent 架构？身份层（Identity Layer）是 Microsoft 企业生态（Entra/Active Directory）的特有需求，还是所有企业 Agent 部署的通用需求？中小团队是否需要完整五层？
-- **关于"Retrieval-as-a-Subagent"的质疑**: 迭代检索增加了延迟和 token 消耗。对于时间敏感的实时场景，多次迭代是否可接受？"何时穷尽迭代"的阈值是静态的还是自适应的？
-- **关于"Self-improving loop"（Agent Optimizer）的质疑**: 自动改写 system prompt、调整工具使用、并行生成候选修复——这个循环是否有失控风险？如果 rubric 本身有缺陷，优化器会不会收敛到错误行为？
+评估部分描述生产流量抽样、部署前门控、任务特定rubric、基于trace草拟准则和Agent Optimizer生成候选并评分。自动优化是产品主张，未给效果量或足够独立验收证据；评分器、数据与变更权限须保护，先独立留出集验收再受控发布。Chronicle、未来Agent自我改进属于受访者例示与预测。
 
-### 3. 对标
+### 2. 官方交叉核查
 
-- **对标微服务分层架构**: 推理层 ≈ 数据库层、运行时 ≈ 应用层、可观测性 ≈ APM 层、身份层 ≈ IAM 层、上下文层 ≈ 缓存/搜索层。从微服务到 Agent 的架构迁移路径清晰，企业基础设施团队可复用已有经验。
-- **Rubric-based evaluation 对标教育领域 rubric assessment**: 用具体行为标准取代泛化评分（groundedness/coherence），已在教育领域验证有效。Foundry 可以从生产 traces 自动草拟 rubric——类似课程评估标准的半自动生成。
-- **Agent Identity 对标组织行为学的 virtual employee 概念**: Agent 拥有自己的目录条目、经理汇报线、邮箱——实质是把 Agent 变成组织结构图中的虚拟员工。与 FDE（Forward Deployed Engineering）形成对照：FDE 是嵌入客户的人类工程师，Agent-as-employee 是嵌入组织的数字员工。
-- **Self-improving loop 对标 evolutionary computing**: Agent Optimizer 自动生成多个候选修复、并行评分、提升最优版本——逻辑结构与遗传算法同构。
+[Microsoft Build 2026 Foundry IQ公告](https://devblogs.microsoft.com/foundry/build-smarter-agents-faster-with-foundry-iq/) L20–29、58–102：知识库/部分来源及MCP server为GA；Work IQ、Fabric IQ等多源连接能力为preview，Web IQ作为MCP知识源有limited access，不能混为同一成熟度。公告称相对single-shot RAG召回最多改善54%、相对既有方案answer quality最多改善20%；未在此公告给完整分母及效果定义，非普适提升、独立复现或业务ROI。
+
+[Microsoft Ignite 2026公告](https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/)公开搜索摘要提到Serverless预计2026-12 GA；仅作历史版本区分提示，未全面核新版本，不将7月访谈视为当前产品能力清单。具体接口、权限、SLA、收费及成熟度应在部署时按正式文档与运行验证。
+
+### 3. 对标与局限
+
+- [[Retrieval-as-a-Subagent]]、[[Context-Engineering]]：有限检索恢复、来源授权和证据充分性；不把一次检索失败当作无事实或所有RAG固有缺陷。
+- [[Distinct-Principal-Identity]]、[[Agent-Verification]]：区分识别、访问授权、执行、审计及结果验收；分类器不代替硬控制。
+- [[Rubric-Based-Evaluation]]、[[Harness-Engineering]]：固定目标与保护评分标准，控制候选发布、隐私及回滚；不能把模型评分优化等同遗传算法或已证自我改进。
+
+## 回核
+
+2026-11-29完整回读本地Raw（L1–末尾）；官方Build公告关键段及Ignite更新搜索摘要交叉核查。保留历史访谈身份和日期；未独立核80k/20M/6x规模、所有功能、内部日志、原访谈录音及产品效果，未运行SDK或服务。medium/mixed（厂商访谈及官方功能说明），外部补充待正式晋升。
 
 ### 关联概念
 
-- [[Agent-Harness]]
-- [[Harness-Engineering]]
-- [[Context-Engineering]]
-- [[Retrieval-as-a-Subagent]]
-- [[Rubric-Based-Evaluation]]
-- [[Distinct-Principal-Identity]]
-- [[Agent-Orchestration]]
-- [[Agent-Verification]]
-- [[Forward-Deployed-AI-Enablement]]
-- [[Building-Effective-Agents]]
+- [[Agent-Harness]]、[[Harness-Engineering]]、[[Context-Engineering]]
+- [[Retrieval-as-a-Subagent]]、[[Rubric-Based-Evaluation]]
+- [[Distinct-Principal-Identity]]、[[Agent-Orchestration]]、[[Agent-Verification]]
+- [[Forward-Deployed-AI-Enablement]]、[[Building-Effective-Agents]]
