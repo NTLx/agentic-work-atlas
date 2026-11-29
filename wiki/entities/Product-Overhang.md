@@ -36,7 +36,7 @@ source_raw:
 
 - [[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]] 第95轮完整回读05-04访谈：Cherny称2024年底Sonnet3.5具备补全以外潜力，团队面向下一代模型构建Agent；约半年不够好、个人约10%代码使用，2025-05 Opus4后观察到增长，此后模型发布再拐点。是创始者回顾，无完整增长/留存/付费及反事实；问答中估计较早模型与产品各约50%贡献，强调用户喜爱及体验细节，非独立归因。不能据此称PMF完全由能力触发或所有产品都应提前半年构建。
 - [[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]] 回读既核编译：Research Preview、Evergreen Launch Room、内部dogfood和发布反馈降低部分试验摩擦，为团队经验，非安全门或正式服务承诺可省。模型自述是诊断线索而非真实因果。
-- [[20261011-lenny-google-labs-frontier-team]] 回读现有编译及原定位：almost possible watchlist关注latency/language/modality等缺口；82个未来假设、rolling六个月及50–100天milestone为受访者经验记录，原访谈本轮未重核，仍待核销。不以预测数量或phase shift证明产品效果。
+- [[20261011-lenny-google-labs-frontier-team]] 第96轮核公开逐字稿镜像主要章节：almost possible watchlist关注latency/language/modality等缺口；82个未来假设、rolling六个月及50–100天milestone为受访者经验，非普适阈值或已证产品效果。明确graduation至既有产品与创建新产品线是不同使命，独立探索与接手合同并重。官方transcript未恢复，未核全部原话或经营数据。
 
 ## 前提与局限性
 
