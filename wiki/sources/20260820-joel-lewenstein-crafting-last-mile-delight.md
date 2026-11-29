@@ -10,12 +10,12 @@ source_locator:
   - "about 30 design/research/content staff; code-first/prototype-first"
   - "time compression + intentional craft + agent-review attention bottleneck"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-30
 tags:
   - source-summary
   - design
   - ai-era
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
@@ -69,6 +69,14 @@ build 很快以后，组织问题变成：
 
 - 对 [[AI-Era-Designer-Role]]：直接补齐模型行为、工作流、feedback、quality judgment 与组织注意力边界。
 - 与 Jenny Wen 访谈共同支持：execution compression 与 accountability/judgment 是不同命题。
+
+## 原文回核（2026-11-30）
+
+本地Raw为locator摘编；重取[IDEO访谈](https://www.ideo.com/journal/crafting-the-last-mile-of-delight) L25–44、50–65、70–82。Lewenstein当时管理约30名product design/research/content人员；content team用GitHub agent检查生产字符串与规范并开PR，受访者称该类工作从占50%降至5%，未定义分母、工时记录、独立质量或净节省；非全体设计岗位90%自动化。17个实例并行是注意力过载的例子，不是团队统一配置。管理千级实例的数字chief of staff仍为愿景。
+
+原文将flow/basic components描述为已被Claude吸收，并称优秀设计师目前胜于模型；皆是个人实践观点，非跨团队能力对照。Intentional craft包括在可接受风险内发布粗糙beta换反馈；不表示可绕过可访问性、安全、隐私、法规或用户承诺。Claude Design被描述为从观察Claude Code生成UI、编写设计Skill、研究人员确认及独立应用演化而来，research preview非完成产品验证。导航研究45秒内获得使用量答案为会议轶事，未核数据查询正确性；个体产出提升并未等同团队协作收益。
+
+本库建议：按风险设置质量门槛，保护深度思考时间；观察审查积压、等待时间、返工和实际用户效果，而非仅并发Agent数量。先用现有模型解决用户问题，再判断是否需要产品结构是候选发现策略，非所有用户都应通过prompt解决。未核内部日志、真实代码、质量或人员成本；high→medium/mixed，Raw保留。
 
 ## 关联概念
 

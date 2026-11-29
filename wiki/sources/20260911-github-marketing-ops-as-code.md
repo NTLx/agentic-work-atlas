@@ -11,7 +11,7 @@ source_locator:
   - "Built-in guardrails...：测试、代码审查、secret scanning、数据政策，以及晨间筛选 workflow 静默失败五天的案例"
 raw_state: full
 created: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-11-30"
 tags:
   - source-summary
   - agentic-engineering
@@ -66,6 +66,14 @@ claim_type: mixed
 - 文章是 GitHub 内部 APAC marketing workflow 的单案例自述，不能代表所有营销组织或企业自动化的平均效果。
 - 文中没有公开代码、完整权限模型、测试覆盖率、监控 SLO、数据保留策略或失败样本分布；精确实现仍需回到 canonical URL 核验。
 - 案例把流程限制在可由 API/CLI 驱动且风险可审查的范围内；高判断密度、强合规或不可逆操作不能仅凭该模式自动放行。
+
+## 原文与平台合同回核（2026-11-30）
+
+完整回读本地Raw及[原文](https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/) L449–508。作者原为工程师，非零技术经验对照；从数日活动准备到单Issue自动设置、其中setup由大半天至数分钟为自报不同范围，不是整个活动运营净工时。会后/lead-upload生成CRM上传请求并关闭跟踪Issue，而非已证明CRM入账；邮件由其他团队发送，生成文档或请求并非发出。固定API/CLI与本地市场可变Skill结合是候选架构，CLI浏览器登录非无凭据。DRY_RUN为作者实现的repo变量，非平台自动保证无外部写入。
+
+补核[Actions故障排查](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows)：schedule依default branch，峰值时可延迟甚至丢弃排队job；失败通知之外需独立检测预期运行缺失、数据新鲜度和实际结果，不能只依赖workflow自身告警。label重复/并发、部分提交、补偿及外部回执需单独验收。原文五日静默故障未披露根因，不能归因于平台掉job。
+
+[Push protection](https://docs.github.com/en/code-security/concepts/secret-security/push-protection)及[命令行保护](https://docs.github.com/en/code-security/concepts/secret-security/command-line-push-protection)仅拦支持的秘密类型且可有bypass，非全部凭据或全部日志保护。[Copilot Trust Center FAQ](https://copilot.github.trust.page/faq)与[产品FAQ](https://github.com/features/copilot/)按渠道及用途说明留存、例外、反馈和使用数据；不能把不用于训练与任何接口/日志均不留存等同。实际企业合同及设置须另核。CODEOWNERS提供审查路由，是否强制批准取决于仓库规则。未查看实际workflow、账户权限、CRM或数据、故障注入及净ROI；保持medium/mixed，Raw不改，官方文档待晋升。
 
 ## 关联概念
 
