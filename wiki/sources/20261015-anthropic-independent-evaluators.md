@@ -7,7 +7,7 @@ original_raw_file: "20261015-anthropic-independent-evaluators.md"
 original_body_sha256: "2063306dcfb753d8c271ab73e4791c2796064967f8c16a2598b04b0bdd37c0d0"
 indexed_at: "2026-11-06T08:59:07.828Z"
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-safety
@@ -63,6 +63,15 @@ source_locator:
 - **判断（综合）**：有意义的独立评估至少需要专业能力、信息可达性、评估机构利益独立与公开分歧能力四个不相互替代的条件。
 - **证据**：本篇 “Why we work with independent evaluators”“What we mean by employee-like access”“Our other evaluator partnerships”“Footnotes”。
 - **边界**：这些条件为政策倡议和合作安排的判据，不构成已确认的监管效力或已核验的风险低水平证明。
+
+## 回核及评估方交叉证据（2026-11-29）
+
+重新读取[Anthropic公告](https://www.anthropic.com/news/an-update-on-independent-evaluators) L43–78，确认六人团队、三档访问及发表安排；架构信息如高度相关仍可经内部批准提供，非绝对禁止。保密团队隔离明确适用于METR其他合作研究者。以下两项评估方披露是不同的历史协议，不是Tier 3实施验收：
+
+- [METR 2026-10-20高风险场景失配报告审查](https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/) L25–38：此前启动、仅依据内部风险报告，Anthropic有否决及删改权；METR称未被删改、结论未变。不能从一次未行使权利推出制度无约束。
+- [METR 2026-11-05研发加速评估](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) L154–182、189–199、524–549、556–607及更新记录：8月12日至10月29日项目明确不是10月15日所述employee-like access。按请求提供信息、未申请或获得未发布模型采样权限；未收取费用但使用公司设备及免费Token。METR披露多数最有信息量的证据被删改，最高层风险判断仍可表达；其AEF-1自评1.1、3.3、4.1、4.2、4.6等未满足，11月6日将1.1由Yes改No。不能将自评当作认证或把该项目的限制直接归于新Tier 3协议。
+
+综合：检查协议版本、实际数据范围、申请/拒绝记录、利益冲突及回避、方法自主、结论发表、证据公开与删改争议。独立分析权与公众复核权可以分离；机密保护需求也不自动证明删改范围合理。未核完整合同、内部报告、实际权限或新驻场团队后续成果；本轮只核METR两文与访问/发表相关段落，不评价其技术结论。medium/mixed；原索引hash保留，补充来源待晋升。
 
 ## 关联概念
 

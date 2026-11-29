@@ -7,7 +7,7 @@ original_raw_file: "20261020-tessl-verifying-intent-not-code.md"
 original_body_sha256: "13a71c2e50933aafa7e20b8bf4e0f281742d7dffe427d0e94d5c7674f2e1ba5c"
 indexed_at: "2026-11-08T00:00:00+08:00"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-29
 tags:
   - source-summary
   - code-review
@@ -76,6 +76,12 @@ source_locator:
 - **判断（综合）**：AI coding 提高变更产量时，review 的上游瓶颈可以通过明确的意图协议和受保护的可执行验收转化为稽核，但对高风险变更仍需要人工结构/安全审查。
 - **证据**：本文的「Review the intent, not the diff」「Mine your PR comments」「Code review didn't disappear」；结合 [[Agent-Verification]] 已有 Oracle 保护原则。
 - **边界**：单团队自报实践，不构成“完全不读代码仍保持质量”的独立因果证据。
+
+## 原文回核（2026-11-29）
+
+回读[Ankit Jain原文](https://tessl.io/blog/we-stopped-reviewing-code-and-started-verifying-intent) L22–112全部正文：四倍是同比合并PR数量自报，不是质量调整后的交付速度、人员生产率或review改革的独立因果效应。400/500行diff与五条criterion为作者说明；原文仍有未填X占位，1000评论/20规则及三个月过渡是建议。作者承诺会议展示前后指标，本轮未核演讲、图片、实际verifier实现或生产数据。不能从作者团队不再逐行审阅推出所有变更都可免代码审查。
+
+应用时区分需求正确性、可执行约束、验证证据与规则所有权。重复评论也可能过时、互相冲突或只是风格偏好；先核适用范围、异常与误拒/漏检，再版本化为规则。行为证据须与实际变更版本、环境及输入绑定；截图/trace仅证明可观测部分。确定性执行的规则可以检查错误的目标，LLM评分仍需校准。medium/mixed保留；未恢复历史Raw原字节。与[[20260917-tessl-ai-agent-evaluation-evidence]]互为机制参考，不是独立有效性对照。
 
 ## 关联概念
 
