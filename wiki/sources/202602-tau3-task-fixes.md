@@ -10,7 +10,7 @@ source_locator:
   - "expected-action / ambiguity / constraint / fallback / loophole repairs"
   - "airline pass^1 +14–20pp; selected pass^4 +22pp example"
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-11-29
 tags:
   - source-summary
   - verification
@@ -31,9 +31,9 @@ This is direct benchmark-maintenance evidence that a false negative can originat
 
 ### 2. Task validity and reference validity interact
 
-Other fixes changed ambiguity, impossible constraints, fallback behavior and policy loopholes.
+Other fixes changed ambiguity, impossible constraints, fallback behavior and policy loopholes. The maintainers report repairs to 27/50 airline tasks and 26/114 retail tasks, drawing substantially on external audit feedback and community contributions.
 
-Therefore the before/after score shift cannot be attributed only to a corrected answer key.
+Three models were rerun with four trials per task: airline pass^1 increased by 14–20 percentage points; retail changed by −0.4 to +5.5 points; GPT-5.2 high airline pass^4 increased from 50% to 72%. These are maintainer-reported version comparisons; because the tasks, simulation and evaluator can all change, the shifts are not fixed-trace reference-only effects or proof of model improvement. Official text rechecked at https://taubench.com/blog/tau3-task-fixes.html (L11–72), local Raw L1–34; dynamic detailed task table and trajectories not independently inspected.
 
 ### 3. Versioning matters
 

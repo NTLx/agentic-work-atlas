@@ -10,7 +10,7 @@ source_locator:
   - "at least six engineers per task + re-verification"
   - "59.4% material-issue rate inside the audited subset; contamination evidence"
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-11-29
 tags:
   - source-summary
   - verification
@@ -35,7 +35,7 @@ selected hard-task subset
   → benchmark-quality judgment
 ~~~
 
-not the full 500-task benchmark.
+not the full 500-task benchmark. In the selected subset, 35.5% had tests enforcing particular implementation details, 18.8% tested additional functionality not stated in the prompt, and 5.1% had miscellaneous issues. These are audit-subset proportions, not whole-benchmark error rates.
 
 ### 2. Independent human review improves benchmark construction, not run-level truth
 
@@ -45,7 +45,7 @@ This is strong evidence that benchmark reference/test quality itself requires an
 
 ### 3. Contamination and reference validity are different failure modes
 
-The same post reports models reproducing gold-patch/problem details for some tasks.
+The same post reports tested frontier models reproducing human gold-patch/problem details for some tasks. This is behavioral evidence consistent with training exposure, not inspection of training corpora or a measured contamination prevalence. OpenAI stopped reporting Verified for frontier launches and recommended the public split of SWE-bench Pro; it also reports residual contamination there. This is a dated publisher recommendation, not evidence that all uses of Verified are invalid or that Pro is contamination-free.
 
 Therefore:
 
@@ -55,7 +55,7 @@ bad tests / bad specification
 training contamination
 ~~~
 
-Both can corrupt a score, but by different causal paths.
+Both can corrupt a score, but by different causal paths. A model exposed to a solution may also pass an underspecified test by reproducing hidden expectations; the mechanisms can interact. Rechecked local Raw L1–32 (locator) against official audit Background, Too narrow and too wide tests, Contamination summary/examples and Discussion; no access to underlying training data or independent replication.
 
 ### 4. 对标
 

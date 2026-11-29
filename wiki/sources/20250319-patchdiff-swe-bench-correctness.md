@@ -8,9 +8,9 @@ raw_state: full
 source_locator:
   - "ICSE 2026 / SWE-bench Verified plausible patches"
   - "PatchDiff differential behavioral testing"
-  - "7.8% test-validation miss; 29.6% behavioral divergence; 28.6% confirmed wrong among divergent; +6.2pp inflation"
+  - "7.8% test-validation miss; 29.6% behavioral divergence; 22/77 sampled suspicious patches confirmed wrong; v2 estimated +6.4pp inflation"
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-11-29
 tags:
   - source-summary
   - verification
@@ -25,7 +25,7 @@ claim_type: mixed
 
 ### 1. Executable tests are necessary but not exhaustive
 
-The study finds patches that pass SWE-bench's validation yet fail broader developer-written tests.
+In the three studied tools, executing all available developer test files identifies an average 7.8% of benchmark-passing patches as incorrect, reducing reported resolution rates by 4.5 percentage points on average (v2 §4.1). This concerns plausible patches, not all generated patches; extra tests can also enforce non-functional conventions.
 
 Therefore:
 
@@ -37,7 +37,7 @@ behavioral correctness
 
 ### 2. Developer patch is useful as a differential reference, but not unique truth
 
-PatchDiff finds 29.6% of plausible patches behave differently from the developer patch. Yet only a subset of divergent behavior is manually confirmed wrong.
+PatchDiff reports behavioral discrepancies for 29.6% of plausible patches. In the manually inspected sample of 77 suspicious patches, 22 (28.6%) were judged incorrect, 4 (5.2%) correct and 51 (66.2%) uncertain (Table 8). Divergence alone is not a verdict.
 
 So:
 
@@ -60,7 +60,9 @@ test-pass candidate
   → semantic/manual adjudication
 ~~~
 
-This adds a behavioral-equivalence layer between test execution and final reference truth.
+This adds a discrepancy-audit layer between test execution and final reference truth, not an exhaustive behavioral-equivalence proof. Assuming the sampled incorrectness rate generalizes to suspicious patches and accounting for additional errors from full tests, v2 estimates 11.0% incorrect plausible patches and 6.4 percentage points average resolution-rate inflation. The older local Raw locator recorded 6.2pp; retain the original Raw, but use the checked v2 figure in current synthesis. No independent replication; results apply to CodeStory, LearnByInteract and OpenHands in the studied setup.
+
+Evidence: https://arxiv.org/html/2503.15223v2 (RQ1–RQ4, Table 8, §5); local Raw L1–39 is a locator, not full paper.
 
 ### 4. 对标
 

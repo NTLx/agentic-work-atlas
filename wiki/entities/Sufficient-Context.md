@@ -7,7 +7,7 @@ aliases:
   - Sufficient Context Agent
 definition: "在生成答案前判断当前证据是否足以完整回答原问题，并在不足时明确缺口、继续检索或拒答的运行时验证机制"
 created: 2026-06-06
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -34,7 +34,7 @@ source_raw:
 
 - Google 的 agentic RAG 在 planner、query rewriter 和 search fanout 之后，引入专门的 sufficient context agent 审查 retrieved snippets、intermediate draft 和 missing pieces analysis。
 - 该机制要求系统输出明确的 `Reason` 与 `Feedback`，把“为什么不够”结构化为下一轮检索输入。
-- 在 FramesQA 上，文中报告相对 standard RAG 的 factuality 最高提升 34%；在 4 个语料库的 cross-corpus 设置中准确率 90.1%，延迟与 single-corpus 版本接近。
+- Google 报告 factuality 数据集准确率相比 standard RAG 最高提升34%（该句未明确相对/绝对单位）；另在 FramesQA 824问题、2,676 PDF 加三个干扰库的条件中由 LLM-as-a-judge 对照参考答案计90.1%问题答对，平均延迟与同系统 single-corpus 版本相差3%以内。不可混成单次实验或单独充分性检查的因果收益。
 
 ## 为什么重要
 
@@ -66,7 +66,7 @@ source_raw:
 ## 前提与局限性
 
 - 需要系统能枚举“完整回答”所需的关键槽位或子问题；否则“充分”很容易退化成主观判断。
-- 充分性审查本身也可能幻觉化，因此最好与 schema、字段检查、来源约束或人工门控结合。
+- 充分性审查本身也可能误判；相关、充分、权威、时效、权限及生成结论正确性是不同维度。应结合 schema、字段检查、来源约束或人工门控；明确最大轮次/预算和拒答或部分回答规则。Google 方案使用中间草稿辅助检查，非证明每个回答都有完整证据或可审计。
 - 对开放式创作任务，“充分上下文”往往没有清晰边界，这个概念更适合事实性、检索性、流程性任务。
 
 ## 关联概念

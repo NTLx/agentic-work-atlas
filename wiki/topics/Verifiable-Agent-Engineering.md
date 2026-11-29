@@ -589,7 +589,7 @@ test pass
   → final verdict
 ~~~
 
-PatchDiff 报告 29.6% 的 plausible patches 与 developer patch 有行为差异，而其中人工检查确认 28.6% 的 divergent patches 确实错误。这个差距本身就是重要证据：**behavioral difference 是审计信号，不是天然 verdict。**
+PatchDiff v2 报告 29.6% 的 plausible patches 与 developer patch 有行为差异；对其中抽样的77个 suspicious patches，人工复核确认22个（28.6%）错误、4个正确、51个不确定（Table 8）。这个差距本身就是重要证据：**behavioral difference 是审计信号，不是天然 verdict。**
 
 ### 8. Reference/evaluator correction 可以在 agent 不变时改写 measured capability
 
@@ -599,15 +599,15 @@ PatchDiff 报告 29.6% 的 plausible patches 与 developer patch 有行为差异
 
 ~~~text
 原 evaluator / GT
-transformation success = 22.66%
+SRDT = 46/203 target data models = 22.66%
 
 修正 evaluator semantics
 + 移除无法可靠确定的 GT columns
         ↓
-transformation success = 32.51%
+SRDT = 66/203 target data models = 32.51%
 ~~~
 
-这里变化来自 measurement instrument，而不是 agent/model 升级。
+论文报告同一 agent/model 配置下重新评估所得差异；测量装置改变，不是模型升级。不能仅由配置固定推断全部执行轨迹固定。
 
 更关键的是，30 个疑似 ground-truth calculation error columns 经三位独立 data engineers 重算后，平均 pairwise exact-match agreement 只有 57.8%。因此维护者没有以多数票制造“新真值”，而是删除这些无法可靠修正的 columns。
 
@@ -619,7 +619,7 @@ transformation success = 32.51%
 因此：
 
 ~~~text
-agent output fixed
+agent/model configuration fixed
   + evaluator/reference version changed
         →
 measured capability changed
