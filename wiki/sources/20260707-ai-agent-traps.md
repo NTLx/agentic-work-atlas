@@ -7,7 +7,7 @@ original_raw_file: "20260707-ai-agent-traps.pdf"
 original_body_sha256: "603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c"
 indexed_at: "2026-08-25T01:10:28+08:00"
 created: 2026-07-07
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-security
@@ -21,11 +21,11 @@ claim_type: extracted
 
 > Raw 生命周期：本地 PDF 已降级为可恢复索引；此页保留六类 taxonomy 的 evidence map，精确引用从 canonical URL 回到 SSRN 原文核验。
 
-> 研究论文提出六类Agent陷阱分类；本轮仅能核对公开检索摘要，SSRN页面与PDF返回403，未核正文或作者机构；不主张首创。
+> 研究论文提出六类Agent陷阱分类。第135轮获得同题PDF镜像文本，首页列Google DeepMind及五位作者；未确认历史PDF字节或版本一致性，不主张首创。
 
-## 证据边界（2026-11-28）
+## 证据边界（2026-11-28，2026-11-29补核）
 
-SSRN canonical及PDF均403，六类名称可从公开索引摘要确认；正文中每类例证、首创、引文与缓解方案仍待原文恢复。本轮仅对已读取的本库摘要作语义裁决并回核WASP/Verma原始摘要，不声称全文论文复核或实验复现。
+第50轮SSRN canonical及PDF均403，六类名称由索引摘要确认，并回核WASP/Verma原始摘要。第135轮补核[同题PDF镜像](https://img1.wsimg.com/blobby/go/f3713a5a-c28d-4973-a55c-ed5b2de3120e/downloads/86451cee-10ec-46aa-b594-bc3c8bae97e6/AI%20Agent%20Traps.pdf?ver=1776167555221) 首页、分类表、p.8–9 Persona Hyperstition段。截图失败，未复核其余分类全文或全部引文，不声称恢复原始PDF。Persona Hyperstition为叙事影响行为并可能被输出传播强化的候选机制；Grok是可能解释，Claude吸引子是特定互动观察，不是训练回流因果证据。
 
 ## 编译摘要
 
@@ -53,7 +53,7 @@ SSRN canonical及PDF均403，六类名称可从公开索引摘要确认；正文
 ### 关联概念
 
 - [[Agent-Traps]] — 核心框架
-- [[Persona-Hyperstition]] — 论文引入的新概念
+- [[Persona-Hyperstition]] — 论文明确命名的候选反馈机制
 - [[Agent-Perception-Gap]] — 感知差是部分内容注入利用条件，非必要条件
 - [[Prompt-Injection-Risk]] — 已有的注入攻击概念
 - [[Multi-Agent-System-Pathology]] — 多 Agent 病理（互补视角）

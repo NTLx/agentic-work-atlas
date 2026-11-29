@@ -46,7 +46,11 @@ source_raw:
 
 ## 前提与局限性
 
-本轮已核上述原始论文核心段及表格；未复算全部评测、重跑代码或穷尽附录。原论文讨论更难真实任务、异步调用及更深递归作为未来工作。旧库访谈[[20261002-latentspace-rlm-alex-zhang]]的8–30倍长度迁移、PrimeAgent/IPython及locally in-distribution来自既有摘要；本轮canonical transcript入口访问失败，原Raw已索引化，未把旧摘要当作已核原文，保留待核状态，不把这些数字纳入当前已核实验。medium/mixed；新增论文待正式晋升。由于关联访谈尚未完整回核，本Entity本轮暂不计首次核销。
+此前已核上述原始论文核心段及表格；未复算全部评测、重跑代码或穷尽附录。原论文讨论更难真实任务、异步调用及更深递归作为未来工作。第135轮已回核[[20261002-latentspace-rlm-alex-zhang]]的公开转录关键段，Prime Agent仍保留常规trajectory及compaction，不是所有轨迹均不进入根模型；IPython是其实现选择，不是RLM定义要求。persistent subagents及通信是可选扩展。访谈8–30倍为主持人概述；[2026-07-20作者博客](https://alexzhang13.github.io/blog/2026/harness/) Fig.1/6/7 报告8–32倍长度设置及结构相似域迁移，Qwen3-30B-A3B-Instruct-2507实验中训练耗时约为基线1.5–3倍，分解提示在部分任务有帮助。不能证明每个局部调用真实落在训练分布、训练总成本一定更低或泛化到任意任务。
+
+## 新研究补证（2026-11-29）
+
+[Zhang、Chakraborty、Khattab预印本](https://arxiv.org/abs/2611.28298)（2026-11-20，摘要与引言）扩展至2–64倍长度测试，并报告surrogate harness training训练的RLM-27B在同一RLM harness下相对Qwen3.8-27B在所选八项长上下文任务平均改善26.9%、推理token约减半。此为作者报告的平均改善口径，不作百分点解读；比较主要涉及训练后的模型差异，非隔离harness设计效应。未核完整实验及复现，不外推总成本、延迟或真实任务质量。新论文及博客待正式晋升；原Raw保持index，未恢复历史字节。整体medium/mixed。
 
 ## 关联概念
 
