@@ -7,7 +7,7 @@ original_raw_file: "20260902-google-harness-engineering.md"
 original_body_sha256: "ca4794f0599a8d40e10fa9161cd018d961d8b85089f21f9e50694eb8a9fbb096"
 indexed_at: "2026-09-05T01:57:30+08:00"
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-11-29
 tags:
   - source-summary
   - harness
@@ -56,6 +56,10 @@ claim_type: mixed
 - **硬约束**：Agent 能访问的文件和工具必须有明确边界；执行结果必须可反馈，循环必须有终止条件。
 - **软约束**：测试覆盖、日志格式、状态目录和 repair 次数应按风险与任务类型配置。
 - **自设约束**：采用 ADK graph、Antigravity 或五次上限是示例实现，不是 harness 的必要条件。
+
+## 原文回核（2026-11-29）
+
+重新读取[Shir Meir Lador原文](https://dev.to/googleai/what-is-harness-engineering-and-why-should-i-care-8n0) L23–164，2026-09-02。原文所述OpenAI内部beta、三工程师及零手写代码为引用案例，未重新核其全部数据。重点回读代码L56–81、94–142、154–159：配置示意指定workspaces/save_dir和allow_all，但未给出OS级沙箱、安全边界、外部凭证和网络实测；trajectory目录并不证明学习闭环。示例execution_test_node仅从ctx.state读取test_passed/feedback，未实际执行测试或展示谁写入、是否每轮刷新；作者末段也建议替换成真正的pytest/npm test subprocess。test_passed和iteration_count>5都路由END，首次测试节点递增后失败第6次才停止；未设置不同成功/耗尽终态或验证实际取消。不应把示例直接当可运行自愈系统。应用时保护测试oracle，实际运行测试并绑定代码版本及环境，区分失败/耗尽/成功，限制资源与外部副作用。日志为不可信数据，回传不是指令授权。未安装SDK、执行代码或核全部API兼容性；low/mixed，保留历史索引hash，未恢复Raw原字节。
 
 ### 关联概念
 

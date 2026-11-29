@@ -7,7 +7,7 @@ original_raw_file: "20260902-google-ai-agents-challenge-patterns.md"
 original_body_sha256: "bb592bdd2fe206e668beb4abc3ec61885033e4eb56406731fc7bc21c0ef6a624"
 indexed_at: "2026-09-05T01:57:30+08:00"
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
@@ -46,7 +46,7 @@ claim_type: mixed
 
 - **与 [[Agent-Workflow-Patterns|Agent 工作流模式]] 的关系**：事件驱动并行化是 Parallelization 的异步实现；tiered routing 是 Routing；同一 validation function 是 Evaluator-Optimizer 的统一出口。
 - **与 [[Agent-Harness|Agent Harness]] 的关系**：四种模式都不改变模型权重，而是改变工具边界、调度、路由和验证，因此属于 harness 级优化。
-- **与 [[Model-Context-Protocol-MCP|MCP]] 的关系**：双向 MCP 将 MCP 从连接 Agent 与工具的单向协议扩为“Agent 既是 client 也是可被调用的 server”；收益来自可组合性，风险来自对外暴露后的权限边界。
+- **与 [[Model-Context-Protocol-MCP|MCP]] 的关系**：双向 MCP 在应用拓扑中组合client和server角色（并非修改协议或推出协议新增能力）；收益来自可组合性，风险来自对外暴露后的权限边界。
 - **与 [[Specialized-Small-Models|专门化小模型]] 和 [[Deterministic-Retrieval|确定性检索]] 的关系**：廉价模型、regex 和受限工具承担可判定的前置工作，让昂贵模型保留给真正需要推理的分支。
 - **跨域类比：网络服务的分层与熔断**。tiered routing 像边缘过滤，fallback 像故障转移，统一 validation 像所有出口共享的策略门；局部优化必须服从同一质量契约。
 
@@ -59,6 +59,12 @@ claim_type: mixed
 - **硬约束**：对外暴露的 Agent/tool surface 必须鉴权；fallback、primary 和并发分支不能绕过同一质量门。
 - **软约束**：事件总线的并发度、队列模型、重试/幂等策略和路由层级需按延迟与流量配置。
 - **自设约束**：regex、十 token 分类调用、40% 前置处理等是案例参数，不是通用目标。
+
+## 原文回核（2026-11-29）
+
+重新读取[Sergio Villani原文](https://developers.googleblog.com/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions/) L15–68。实际事件总线案例是4个asyncio.Queue及各自worker，而非已证明持久消息系统；独立分支可并行，依赖仍在关键路径，进程内队列本身不提供跨进程恢复、去重、持久确认或全局顺序。受限telemetry查询减少上下文，不自动保证对内部/外部调用者的资源授权；需在工具端验证访问范围、参数和输出。MCP client/server角色组合不改变MCP协议。
+
+临床fallback例子以503后切换模型及共同引用检查为说明；检查命名真实指南不证明临床内容、适用性、版本及建议安全。统一质量门是结构性控制，不保证两模型质量相等；验证器错误也可能共享。regex处理超过40%为单队伍自报，零模型token非零计算/运维成本，廉价模型十token是示例而非全成本。须核真实流量、误路由、拒答/升级及终态，不能仅追模型调用减少。作者择取获奖匿名案例并推广ADK/Agents CLI，未取得代码、完整评测或对照。未验证医学阈值或任何实际临床使用。low/mixed；未恢复历史Raw原字节或运行参赛系统，保留索引hash。
 
 ### 关联概念
 
