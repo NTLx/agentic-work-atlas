@@ -13,7 +13,7 @@ tags:
   - AI-Agent
   - documentation
   - Software-Engineering
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 related_entities:
   - "[[Claude-Code-CLI]]"
@@ -39,7 +39,7 @@ source_raw:
 # CLAUDE.md
 
 > [!definition] 定义
-> **CLAUDE.md** 是项目级 Agent 上下文合约：它把架构原则、业务规则、范围边界、禁止项、验证方式和会话惯例写成可被 Claude Code 自动读取的文件，让每次 coding-agent 会话不必从零重新猜测系统应该如何演化。
+> **CLAUDE.md** 是可跨会话复用的 Agent 上下文文件（也有组织、用户及本地作用域）：它把架构原则、业务规则、范围边界、禁止项、验证方式和会话惯例写成可被 Claude Code 自动读取的文件，让每次 coding-agent 会话不必从零重新猜测系统应该如何演化。
 
 ## 为什么重要
 
@@ -51,10 +51,10 @@ CLAUDE.md 的价值不在于给模型更多提示词，而在于把人类已经�
 
 - 《The Founder's Playbook》把 CLAUDE.md 视为 AI-native MVP 的第一批构建产物：先定义架构原则、依赖取舍和阶段性约束，再让 Claude Code 在这些边界内执行。
 - 同一来源指出，缺少 specs、architectural decisions 和 context files 时，创始人会在每次会话中反复解释代码库，AI 生成的变更也会偏离原始愿景。
-- Karpathy 的 Claude Coding Notes 提醒，简单把偏好写进 CLAUDE.md 并不能消除模型的概念性错误；它是必要的上下文层，不是验证层的替代品。
-- 《The Anatomy of an Agent Harness》把 CLAUDE.md 归入长期记忆：短期记忆是会话历史，长期记忆则跨会话保存项目事实、规则和指令。
+- Karpathy 的 Claude Coding Notes 提醒，简单把偏好写进 CLAUDE.md 并不能消除模型的概念性错误；该案例说明少量指令未消除错误；不能证明指令文件在所有任务中必要，也不是验证层替代品。
+- 《The Anatomy of an Agent Harness》以持久文件作为长期上下文例子；文件化用户指令与模型自动记忆仍是不同机制。
 - LLM Wiki 方法把 CLAUDE.md / AGENTS.md 视为 schema：它规定知识库结构、工作流和维护约束，使 LLM 从通用聊天者变成受约束的知识维护者。
-- 蚂蚁 OpenDigger 扫描 Top 100 Agentic AI 项目文件树发现，AGENTS.md、CLAUDE.md、.cursor/rules 等文件像"给 AI 的小抄"——过去开源项目为人类贡献者写 CONTRIBUTING.md，现在项目开始为 Agent 贡献者写入职文档（2026）。
+- [[20260528-agentic-ai-2026-landscape]] 报告 OpenRank Top100 项目中92个存在相关标记，Claude Code痕迹81%；文件树包含配置或忽略规则，非实际运行率、遵守率或CONTRIBUTING被替代的证据。[[20260728-fowler-orchestrator-tax]] 是 Rahul Garg 在 martinfowler.com 发表的单案例，建议长期指令尽量陈述必要事实，2–4并行Agent等阈值仅适用于作者当时设置。
 
 ## 应该写什么
 
@@ -64,15 +64,15 @@ CLAUDE.md 的价值不在于给模型更多提示词，而在于把人类已经�
 | 业务规则 | 领域词汇、边缘案例、权限规则、不可违反的不变量 | 把领域专知转成可执行约束 |
 | 范围边界 | 当前阶段做什么、不做什么、何时允许扩展 | 抑制零摩擦范围蔓延 |
 | 工作流约束 | 分支、测试、lint、review、提交惯例 | 让 Agent 的产出可验证、可接收 |
-| 会话日志 | 本轮引入的决策、假设、后续风险 | 让上下文随代码库共同演化 |
+| 稳定决策 | 已生效且跨会话复用的约束及理由 | 临时日志和未确认假设应另存并按需检索 |
 
 ## 反模式
 
 - **把 CLAUDE.md 当万能 prompt**：它能改善上下文，但不能替代测试、类型检查、代码审查和安全扫描。
 - **只写做法，不写原因**：如果只记录“用 X 框架”，Agent 仍不知道何时不能换框架；真正有价值的是 trade-off 和放弃路径。
 - **无限堆积规则**：上下文文件过长会变成噪声源。稳定约束应进入 CLAUDE.md，临时任务细节应进入 issue、计划文件或会话记录。
-- **单文件覆盖一切**：大型项目需要目录级 CLAUDE.md 或局部规范，否则全局规则会过粗，局部代码仍会漂移。
-- **写后不维护**：过期的上下文比没有上下文更危险，因为 Agent 会把旧规则当成当前事实。
+- **单文件覆盖一切**：大型项目可按实际复杂度采用目录级 CLAUDE.md 或局部规范，以便在确有必要时补充局部约束；是否改善漂移仍需验证。
+- **写后不维护**：过期上下文可能引入错误决策；需以来源、版本及实际状态校准。
 
 ## 与相邻概念的边界
 
@@ -94,9 +94,9 @@ Auto memory通常按仓库在本机保存，同仓库worktree共享但不自动�
 
 ## 前提与局限性
 
-- CLAUDE.md 的有效性依赖团队持续维护；它不是一次性初始化文件。指令文件加载不等于模型遵循；权限、敏感操作、业务不变量由真实工具控制、hook及独立测试强制实施。文档的high只适用于已核产品机制，不证明旧页防止漂移的效果。历史六项source_raw未在本轮逐一重读核查，旧案例归因仍待复核，本Entity本轮暂不计首次核销。
+- CLAUDE.md 的有效性依赖团队持续维护；它不是一次性初始化文件。指令文件加载不等于模型遵循；权限、敏感操作、业务不变量由真实工具控制、hook及独立测试强制实施。此前核对官方机制；第133–134轮复读六项关联来源的已审查摘要及其证据边界，校正案例归因。官方产品说明与效果主张分开，整体medium/mixed；未在实际Claude Code会话重测加载、遵守或减少漂移的效果。
 - 它适合记录稳定约束、重要权衡和可复用惯例，不适合承载所有临时任务上下文。
-- 它只能减少 Agent 猜测，不能保证模型理解正确；关键行为仍需要测试、lint、review 和运行时验证闭环。
+- 它可能减少 Agent 猜测，不能保证模型理解正确；关键行为仍需要测试、lint、review 和运行时验证闭环。
 - 在多人或多 Agent 项目中，CLAUDE.md 还需要权限、变更审查和版本控制，否则会成为新的治理盲区。
 
 ## 关联概念
