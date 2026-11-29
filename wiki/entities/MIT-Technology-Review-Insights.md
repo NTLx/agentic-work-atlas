@@ -4,9 +4,9 @@ title: MIT Technology Review Insights
 aliases:
   - MIT Technology Review Insights
   - MIT TR Insights
-definition: "MIT Technology Review 的企业技术研究与分析部门，聚焦 AI Agent、数字化转型和流程重设计的深度报告"
+definition: "MIT Technology Review的定制内容部门（Insights），与编辑部独立报道区分；本库关联Deloitte主题的Agent流程重设计文章"
 created: 2026-04-10
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -14,8 +14,6 @@ tags:
   - research
   - enterprise
 related_entities:
-  - "[[Dan-Shipper]]"
-  - "[[Ethan-Mollick]]"
   - "[[Agent-First-Process-Redesign]]"
 source_raw:
   - "[[Enabling agent-first process redesign]]"
@@ -25,32 +23,19 @@ source_raw:
 # MIT Technology Review Insights
 
 > [!definition] 定义
-> **MIT Technology Review Insights** 是 MIT Technology Review 的企业技术研究与分析部门，发布 AI Agent、数字化转型、流程重设计等领域的深度报告。它是连接学术研究和产业实践的桥梁型知识生产者。
+> MIT Technology Review的定制内容部门。2026-04-07文章末尾明确标注由Insights制作而非编辑部撰写；按具体报告的方法、作者、赞助关系和原始证据判断，而非借MIT名称提高证据等级。
 
 ## 关键数据点
 
-- **所属机构**：MIT Technology Review（MIT 官方技术媒体，成立于 1899 年）。
-- **定位**：企业技术转型研究与分析部门，面向 CTO/CIO/技术决策者。
-- **核心主题**：AI Agent 企业应用、agent-first 流程重设计、AI 就绪组织、数字化转型。
-- **本库引用**：被 2 篇 raw source 引用，分别讨论 agent-first 流程重设计和 AI 就绪组织。
-
-## 关联概念
-MIT Technology Review Insights 的报告被本库用来支撑两个核心主题：
-
-1. **[[Agent-First-Process-Redesign]]**：其关于 agent-first 流程重设计的讨论（与 [[Dan-Shipper]]、[[Ethan-Mollick]] 等参与者）为"如何围绕 Agent 而非人类工作流重新设计业务流程"提供了产业视角。
-2. **[[AI-Ready-Organization]]**：其关于"大多数公司还没准备好用 AI"的分析为"为什么 AI 部署失败通常不是技术问题，而是组织自我认知问题"提供了实证支撑。
+- [[Enabling agent-first process redesign]]（2026-04-07，[canonical](https://www.technologyreview.com/2026/04/07/1134966/enabling-agent-first-process-redesign/)）：本轮完整回读本地Raw（40行）。文章以Deloitte的Scott Rodgers为主要观点来源，讨论机器可读流程、显式约束、结构化数据和人类治理。页面下载链接及图为Deloitte相关材料，页尾说明为定制内容；没有给出证明非线性收益的受控实施数据。
+- [[20260502-most-companies-arent-ready-for-ai]]实际作者为Daniel Miessler，已核[作者原文](https://danielmiessler.com/blog/most-companies-arent-ready-for-ai)。不是Insights报告；修正旧页错误的第二条来源归属，不将其作为Insights贡献。
+- Dan Shipper与Ethan Mollick可作为本库相邻观点来源，但上述Raw未列其为本文参与者；撤回该归因。
 
 ## 前提与局限性
 
-- MIT 学术背景与技术洞察能力赋予其报告较高可信度。
-- 研究报告代表特定观点，非行业标准；应作为参考框架而非操作手册。
-- 依赖赞助商支持可能影响独立性——需要交叉验证其结论。
-- 研究周期可能滞后于技术演进速度，AI Agent 领域的快速变化可能使报告结论迅速过时。
-- 作为 Actor entity，其价值在于作为可追溯的引用源，而非独立的知识节点。
+2026-11-29本地Raw完整回读，网站被robots限制，未重取现时页面或下载完整报告PDF；不声称独立核其当前组织结构或赞助合同。按历史内容性质保留actor作为来源导航；观点仅支持候选流程设计，不证明企业采用率、失败因果或确定收益。
 
 ## 关联概念
 
-- [[Dan-Shipper]] — Agent-first 流程重设计讨论的参与者。
-- [[Ethan-Mollick]] — AI Agent 企业应用研究者。
-- [[Agent-First-Process-Redesign]] — MIT TR Insights 报告支撑的核心 topic。
-- [[AI-Ready-Organization]] — MIT TR Insights 报告讨论的核心概念。
+- [[Agent-First-Process-Redesign]]、[[Human-Governor-Agent-Operator]]
+- [[Machine-Readable-Processes]]、[[AI-Ready-Organization]]

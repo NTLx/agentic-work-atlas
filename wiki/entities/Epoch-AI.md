@@ -4,9 +4,9 @@ title: Epoch AI
 aliases:
   - Epoch AI
   - Epoch
-definition: "AI 研究机构，设有经济学分支研究 AGI 增长理论与公共财政；Phil Trammell 担任经济学负责人"
+definition: "研究AI发展驱动因素、能力及社会经济影响的非营利研究机构，提供数据、评测及条件预测"
 created: 2026-06-06
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,47 +21,27 @@ related_entities:
   - "[[AGI-Economics]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
-validated_source: "https://epochai.org/"
-validated_at: "2026-06-06"
+validated_source: "https://epoch.ai/about"
+validated_at: "2026-11-29"
 ---
 
 # Epoch AI
 
 > [!definition] 定义
-> **Epoch AI** 是 AI 趋势与经济学研究机构，研究 AI 能力发展轨迹与 AGI 经济学。设有经济学分支，由 [[Phil-Trammell]]（同时为 Stanford 研究学者）担任经济学负责人。2026-06 在 [[Dwarkesh-Patel]] 播客与 Google DeepMind 共同发声。
-
-## 在 AGI 经济学中的角色
-
-- 2025-2026 设立经济学分支
-- 负责人：[[Phil-Trammell]]
-- 议题：AGI 后增长理论、公共财政、永生/AI 财富集中、消费税设计
-- 2026-06 在 Dwarkesh 播客与 [[Google-DeepMind]] 共同讨论 AGI 经济学
+> [Epoch AI机构简介](https://epoch.ai/about)自述为以数据为基础的非营利研究机构，研究AI发展的驱动因素、能力进展及影响，并提供数据、评测、分析和预测工具。
 
 ## 关键数据点
-| 指标 | 状态 |
-|------|------|
-| 主要研究方向 | AI 趋势 + AGI 经济学 |
-| 经济学分支负责人 | Phil Trammell |
-| 关键合作 | 与 Google DeepMind、Stanford 共同研究 |
 
-## 关联概念
-| 本库主题 | Epoch AI 的贡献 |
-|---------|---------------|
-| [[AGI-Economics]] | 经济学分支研究 |
-| [[Intrinsic-Wealth-Accumulation]] | Trammell 的研究主题 |
-| [[Messy-Middle]] | 共同议题 |
-| [[Relational-Sector]] | 共同议题 |
-
-- [[Phil-Trammell]] — 经济学负责人
-- [[Google-DeepMind]] — 共同研究 AGI 经济学
-- [[Alex-Imas]] — DeepMind 主任
-- [[Dwarkesh-Patel]] — 主持播客
+- [[20260604-dwarkesh-agi-scarcity]]：2026-06-04节目开场介绍[[Phil-Trammell]]为Head of Economics，现[官方人物页](https://epoch.ai/about/team/phil-trammell)（2026-11-29核）称senior researcher，并列Stanford Digital Economy Lab research scholar。旧页经济学分支设立日期及当前负责人未核，撤回。
+- Trammell在六月访谈讨论替代与互补、增长、税收及资本持有等条件情景；见已核Source，不把这些观点当作Epoch机构正式立场或宏观经济结果。
+- [Trammell与Anson Ho的后续文章](https://epoch.ai/gradient-updates/controlling-the-capital-after-agi)讨论AGI后资本分配与治理选择，不能据此断言UBI必然失败或资本转移一定更优。
+- 与Imas同场访谈、Stanford个人任职及合著关系分别记录；未获Epoch与Google DeepMind、Stanford三方正式联合项目证据。
 
 ## 前提与局限性
 
-（边界条件、反例与适用场景）
+2026-11-29核官网About、Phil Trammell人物页及访谈身份说明。机构自述的研究宗旨与具体研究质量不同；预测、实测、理论和公开数据集须逐项核口径、覆盖、误差及独立性。未核全部研究、资助或现时组织架构。
 
+## 关联概念
 
-## 外部链接
-
-- [Epoch AI 官网](https://epochai.org/)
+- [[Phil-Trammell]]、[[Alex-Imas]]、[[Google-DeepMind]]、[[Dwarkesh-Patel]]
+- [[AGI-Economics]]、[[Messy-Middle]]、[[Intrinsic-Wealth-Accumulation]]

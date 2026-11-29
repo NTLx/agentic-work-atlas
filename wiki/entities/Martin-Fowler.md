@@ -3,11 +3,11 @@ type: entity
 title: Martin Fowler
 aliases:
   - Martin Fowler
-definition: "软件架构大师、ThoughtWorks 首席科学家，敏捷软件开发先驱，Refactoring 和 Continuous Integration 等概念的推广者"
-validated_source: "https://martinfowler.com/"
-validated_at: "2026-04-21"
+definition: "软件工程作者、演讲者及martinfowler.com编辑；本人公开简介列Thoughtworks Chief Scientist，著有Refactoring与Patterns of Enterprise Application Architecture"
+validated_source: "https://martinfowler.com/aboutMe.html"
+validated_at: "2026-11-29"
 created: 2026-04-21
-updated: 2026-07-14
+updated: 2026-11-29
 tags:
   - person
   - software-architecture
@@ -26,54 +26,20 @@ source_raw:
 # Martin Fowler
 
 > [!definition] 定义
-> 软件架构大师、ThoughtWorks 首席科学家，敏捷软件开发先驱。
+> 软件工程作者、演讲者及网站编辑。[本人公开简介](https://martinfowler.com/aboutMe.html)（2026-11-29核）列Thoughtworks Chief Scientist，著有Refactoring及Patterns of Enterprise Application Architecture。其文章与所编辑的其他作者文章应区分归因；不以头衔证明理论正确。
 
-## 简介
+## 关键数据点
 
-Martin Fowler 是软件架构领域最具影响力的专家之一。2026 年，他为 Unmesh-Joshi 的重要文章《What Is Code?》提供了深度反馈。
-- ThoughtWorks 首席科学家
-- 敏捷软件开发先驱
-- Refactoring、Continuous Integration 等概念的推广者
-- martinfowler.com 博客作者
+- [[20260414-martin-fowler-fragments]]：Cantrill提出时间约束与简洁性的观点，Fowler以个人playlist例子说明YAGNI（未实际让Agent完成该修改）；Jessica Kerr的文档检查例子引出先验证再增强指令；Mark Little讨论克制。不是Fowler独创这些原则或已证明AI必然过度设计。
+- [[20260713-martin-fowler-fragments-july-2026]]：FOSE讨论涉及harness、上下文、传感器和自托管；特定retreat观察不是行业共识或固定200行规范。Kief Morris归纳Agent工作单元，Sam Ruby用目标管理类比委派；规约与一致性测试互补，不认定传感器普遍优于规约。
+- [[What Is Code?]] 作者为Unmesh Joshi；Fowler的网站收录该文，旧页所称深度反馈不作为作者身份或独立实证。领域概念词汇、共享理解和可执行约束是候选工程方法。
+- 书籍归因：Refactoring、Patterns of Enterprise Application Architecture为其著作；不把Eric Evans的Domain-Driven Design列为Fowler著作，不主张其首创CI、YAGNI等。
 
-## 核心贡献
+## 前提与局限性
 
-| 概念 | 描述 | 提出时间 |
-|------|------|---------|
-| **Refactoring** | 重构：改善代码结构而不改变行为 | 1999 (书籍) |
-| **Continuous Integration** | 持续集成：频繁合并代码并自动测试 | 2000s |
-| **YAGNI** | You Aren't Gonna Need It：不要实现未需要的功能 | 推广者 |
+回核个人简介与三项已核Source，未核完整著作版本、历史任职或全部事件原记录。实践观察、转述、原则和经验案例不是生产率对照实验。具体工程实践应按任务、风险、维护负担及验收结果选择。
 
-## 职业履历
+## 关联概念
 
-| 角色 | 机构 | 时间 |
-|------|------|------|
-| **Chief Scientist** | ThoughtWorks | 现任 |
-| **Author** | 多本软件工程书籍 | 1999- |
-
-## 主要著作
-
-- *Refactoring: Improving the Design of Existing Code* (1999)
-- *Patterns of Enterprise Application Architecture* (2002)
-- *Domain-Driven Design* (推广者)
-
-## AI 相关观点 (2026)
-
-在 Pragmatic Summit 与 Kent Beck 对谈中讨论：
-- AI 对程序员"懒惰美德"的影响
-- AI 编程需要 YAGNI 约束
-- TDD 应用到 Agent 编程
-- AI 需要学会"克制"（Dark Star 隐喻）
-
-在 FOSE Retreat (2026-07) 中进一步讨论：
-- Harness Engineering 从概念到行业共识的 5 个月演化速度
-- Self-hosted models 的驱动力（成本、主权、信息安全）与 private cloud 历史类比
-- Agent "Unit of Work" 是跨团队反复出现的同一组选择
-- "Manage by Objective" 作为非工程师驾驭 Agent 的正确框架（Drucker, 1959）
-- Conformance tests (sensors) 比 specifications (guides) 更有价值
-- Contributory vs Interactional expertise 在 LLM 语境下的应用
-
-## 外部链接
-
-- [个人网站](https://martinfowler.com/)
-- [Twitter](https://twitter.com/martinfowler)
+- [[Conceptual-Model]]、[[Harness-Engineering]]、[[Self-Hosted-Models]]
+- [[Agent-Unit-of-Work]]、[[YAGNI]]、[[Verifiability]]、[[AI-Restraint]]

@@ -4,9 +4,9 @@ title: Rachel Laycock
 aliases:
   - Rachel Laycock
   - Rachel Laycock Thoughtworks
-definition: "Thoughtworks CTO，2026-08 在 martinfowler.com 'Rachel's Ramblings' 发表 'Citizens Build, Agents Execute, Experts Govern'——核心论点：AI 时代稀缺资源从 coding 翻转到 engineering judgment，experts 杠杆放大因为 decisions 的下游影响"
+definition: "Thoughtworks CTO（官方人物页2026-11-29核），软件工程与治理作者，提出Citizens Build, Agents Execute, Experts Govern的价值流动视角"
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-11-29
 tags:
   - person
   - thoughtworks
@@ -21,47 +21,27 @@ related_entities:
   - "[[Martin-Fowler]]"
 source_raw:
   - "[[20260820-rachel-laycock-citizens-agents-experts.md]]"
-validated_source: "https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html"
-validated_at: "2026-08-20"
+validated_source: "https://www.thoughtworks.com/en-au/profiles/leaders/rachel-laycock"
+validated_at: "2026-11-29"
 ---
 
-# Rachel Laycock（Thoughtworks CTO）
+# Rachel Laycock
 
 > [!definition] 定义
-> **Rachel Laycock** 是 Thoughtworks CTO，2026-08 在 martinfowler.com 的 "Rachel's Ramblings" 发表 "Citizens Build, Agents Execute, Experts Govern"——核心论点：**AI 时代稀缺资源从 coding 翻转到 engineering judgment**，experts 杠杆放大因为 decisions 的下游影响（千 features 共用 platforms/guardrails）；experts 不是被取代而是被 leverage。
-
-## 关键贡献（本文）
-
-- **Citizens/Agents/Experts 三分法**: 不是 role 分类而是 value-flow 框架——citizens 任何能 build 的人 + agents 执行 + experts 治理
-- **核心论断**: "Organisations don't run on code. They run on trust."
-- **稀缺相变**: engineering judgment 是真正稀缺，过去被 coding scarcity 掩盖
-- **experts 杠杆**: from "build every feature" to "design guardrails / platforms / practices / feedback loops"
-- **production vs demo**: production 阶段问题（security/resilience/audit/scaling/monitoring）不出现 unless experienced engineer 在场
+> [Thoughtworks官方人物页](https://www.thoughtworks.com/en-au/profiles/leaders/rachel-laycock)（2026-11-29核）列Chief Technology Officer；2026-08-19在martinfowler.com发表[Citizens Build, Agents Execute, Experts Govern](https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html)。
 
 ## 关键数据点
 
-- 职务: Thoughtworks CTO
-- 引用事件: FOSE（Future of Software Development）
-- 文章日期: 2026-08-19
-- 文章平台: martinfowler.com / Rachel's Ramblings
-- LinkedIn: https://www.linkedin.com/in/rachellaycock/
+- [[20260820-rachel-laycock-citizens-agents-experts]]：作者将工程判断描述为可能更加显著的稀缺资源，同时质疑编码是否曾是真正稀缺。不是测得的岗位需求相变。
+- Citizens/Agents/Experts是价值流动视角而非互斥角色或固定部门。人可兼任多种职能，Agent执行受目标、权限及验收约束。
+- FOSE与团队案例说明设计、架构、安全、运行与维护的价值；专家设计共享平台和guardrails是可能的杠杆机制，不证明专家岗位必增、非专家无法发现生产风险或任何治理模式必然更安全。
+- Demo能运行与生产就绪不同。检查数据保护、依赖故障、维护、审计及容量；技术控制与明确责任共同支持信任，不以专家身份替代实际验收。
 
-## 立场偏见提醒
+## 前提与局限性
 
-- Thoughtworks 是 enterprise consulting 公司——Rachel 视角偏 enterprise / regulated industry
-- startup / scale-up 可能 lean agents + minimal experts 模式——框架适用边界
-- "experts 杠杆放大" 主张在 scaling 组织中成立；在 small team 可能直接 expert coding 更高效
-- 自我反思："I'm not convinced that was ever the real scarcity"——主张本身有 nuance
+2026-11-29核官方职位及原文关键段，沿用此前已核Source。本文为作者观点及咨询/工程案例，不是跨企业对照研究，未核具体生产结果及全部履历；不将其当作Thoughtworks客户实际部署普遍效果。
 
 ## 关联概念
 
-- [[Citizens-Agents-Experts-Framework]] — 框架本体
-- [[AI-Era-Career-Skills]] — skill 转型展开
-- [[Captain-Mindset]] — experts 角色对应 captain
-- [[Martin-Fowler]] — martinfowler.com 平台（forward reference，未建 entity）
-
-## 可验证链接
-
-- martinfowler.com: https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html
-- LinkedIn: https://www.linkedin.com/in/rachellaycock/
-- Thoughtworks: https://www.thoughtworks.com/
+- [[Citizens-Agents-Experts-Framework]]、[[AI-Era-Career-Skills]]
+- [[Captain-Mindset]]、[[Martin-Fowler]]、[[Operational-Responsibility]]

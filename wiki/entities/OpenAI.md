@@ -4,9 +4,9 @@ title: OpenAI
 aliases:
   - OpenAI
   - OpenAI Inc
-definition: "由 Sam Altman、Greg Brockman、Ilya Sutskever 等人于 2015 年创立的前沿 AI 实验室，ChatGPT 与 GPT 系列模型开发方，2026-06 发布 Dreaming V3 记忆系统"
+definition: "2015年成立的AI研究与产品组织，开发GPT、ChatGPT和Codex等；2025年10月公布Foundation控制Group PBC的结构"
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-11-29
 tags:
   - organization
   - AI-frontier-lab
@@ -17,67 +17,31 @@ related_entities:
   - "[[Memory-Synthesis]]"
   - "[[Memory-Summary-Page]]"
   - "[[Staleness-Problem]]"
-  - "[[ChatGPT]]"
-  - "[[GPT-5]]"
 source_raw:
   - "[[20260604-openai-dreaming-memory]]"
   - "[[20260717-openai-scorecard-ai-age]]"
-validated_source: "https://openai.com/about"
-validated_at: "2026-06-06"
+validated_source: "https://openai.com/our-structure/"
+validated_at: "2026-11-29"
 ---
 
 # OpenAI
 
 > [!definition] 定义
-> **OpenAI** 是由 Sam Altman、Greg Brockman、Ilya Sutskever 等人于 2015 年创立的前沿 AI 实验室，ChatGPT 与 GPT 系列模型开发方。2026-06-04 发布 Dreaming V3 记忆系统，把 ChatGPT 的"会话"概念改写为"持续委托"——单次对话不再有清晰开始/结束，而是接续在被持续维护的"用户认知状态"上。
+> [官方组织结构说明](https://openai.com/our-structure/)：2015年以非营利机构成立，2019年设立营利子公司；2025-10-28公布调整为OpenAI Foundation控制OpenAI Group PBC。开发GPT系列模型及ChatGPT、Codex等产品。本页以可追溯的组织和产品发布事实为主，不追踪全部当前型号、定价或账户资格。
 
 ## 关键数据点
-| 指标 | 状态 |
-|------|------|
-| 创立 | 2015 |
-| 主要产品 | ChatGPT、GPT 系列、DALL-E、Sora、Codex |
-| 2026-06 记忆系统 | Dreaming V3 上线（独立可扩展） |
-| 用户规模 | 2026 年亿级 |
-| 商业模式 | 订阅（Plus/Pro/Enterprise）+ API |
 
-## Dreaming 演化时间表
-
-| 时间 | 阶段 | 特征 |
-|------|------|------|
-| 2024-04 | Saved memories | 用户显式"记住 X" |
-| 2025-04 | Dreaming V0 | 后台从聊天历史整理 |
-| 2025-06 | Memory improvements | 短期连续性 rollout 到 free users |
-| 2026-06 | Dreaming V3 | 独立可扩展系统 |
-
-## 标志性动作：把"会话"概念改写
-
-OpenAI 2026-06 的 Dreaming V3 真正宣告的不是"ChatGPT 有了更好的记忆"，而是"个人 AI 助手的产品架构基本定型"——后台持续综合 + 用户可审可改 + 按需注入 prompt。这三件事一旦稳态，所有 LLM 应用都会被拉向"持续助理"形态。
-
-## 关联概念
-| 本库主题 | OpenAI 的贡献 |
-|---------|---------------|
-| [[Dreaming]] | 代表实现 |
-| [[Memory-Architecture]] | 系统化设计 |
-| [[Context-Engineering]] | 持续记忆是 context engineering 核心场景 |
-| [[Personal-AI-Assistant]] | 持续助理的标志能力 |
-| [[Memex]] | 个人数据主权的实现路径之一 |
-| [[Staleness-Problem]] | 系统化提出 |
-| [[Memory-Synthesis]] | 系统化提出 |
-
-## 关联产品
-
-- ChatGPT — 消费产品
-- GPT-5 / GPT-5.5 — 模型系列
-- Codex — 编程 Agent
-- Sora — 视频生成
-- DALL-E — 图像生成
+- [[20260604-openai-dreaming-memory]]：官方2026-06-04发布记忆研究，回顾2024年saved memories、2025年4月第一版Dreaming及2026年改进的系统。V3是该文比较的历史代际；不能据此认定所有账号现行实现相同或完全披露内部架构。
+- [Memory帮助文档](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)（2026-11-29核）区分个性化来源、修改记忆、不再提及与完整删除；可用控制随产品和工作区而变。摘要并非全部原始来源，删除需按实际存储位置处理。跨会话记忆不取消会话、任务和授权边界。
+- [[20260717-openai-scorecard-ai-age]]：CFO Sarah Friar提出以实际合格任务及全成本评价AI收益，系厂商框架与指定benchmark报告，而非实际企业ROI证明。
+- [[20261004-lenny-openai-head-chatgpt-new-era]]讨论持续型Agent愿景。见[[Personal-AI-Assistant]]：身份、记忆、执行、主动性、可用性和用户控制分别验证；不认定所有LLM应用必然变成持续助理。
 
 ## 前提与局限性
 
-（边界条件、反例与适用场景）
+2026-11-29核官方组织结构、Dreaming发布及现行帮助文档，复用已核访谈和Scorecard。组织结构与实际治理效果、厂商报告与独立复现、产品宣告与账户实际可用性分别判断。未审公司财务、所有历史创始人履历或现行所有型号；不保留无法定位口径的用户规模。新增结构说明待正式晋升。
 
+## 关联概念
 
-## 外部链接
-
-- [OpenAI 官网](https://openai.com)
-- [Dreaming 原文](https://openai.com/index/chatgpt-memory-dreaming/)
+- ChatGPT、GPT系列、[[Dreaming]]、[[Memory-Architecture]]、[[Memory-Synthesis]]
+- [[Memory-Summary-Page]]、[[Staleness-Problem]]、[[Context-Engineering]]
+- [[Personal-AI-Assistant]]、[[Input-Output-Outcome]]
