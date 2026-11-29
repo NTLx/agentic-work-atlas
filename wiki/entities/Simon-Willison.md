@@ -3,9 +3,9 @@ type: entity
 title: Simon Willison
 aliases:
   - Simon Willison
-definition: "AI/LLM 领域知名博主和技术专家，Django Web 框架联合创始人，专注于 AI 辅助编程、大语言模型应用和开源软件"
+definition: "独立开源开发者和技术博主，Django共同创建者、Datasette及LLM项目创建者，关注AI辅助编程与安全"
 created: 2026-04-10
-updated: 2026-08-20
+updated: 2026-11-29
 tags:
   - person
   - open-source
@@ -25,59 +25,35 @@ source_raw:
   - '[[20260410-better-code]]'
   - '[[20260410-anti-patterns]]'
   - '[[20260820-talking-postgres-simon-willison-ai]]'
-validated_source: "https://simonwillison.net/"
-validated_at: "2026-04-14"
+validated_source: "https://simonwillison.net/about/"
+validated_at: "2026-11-29"
 ---
 
 # Simon Willison
 
-## 简介
+独立开源开发者、技术博主，Django共同创建者，Datasette及LLM（CLI与Python库）创建者。博客自2002年写作，关注LLM、coding agents与AI安全。身份见[作者About页](https://simonwillison.net/about/)及[PyCon US 2025讲者页](https://us.pycon.org/2025/speaker/profile/26/)；不以影响力评价代替证据。
 
-Simon Willison 是一位英国软件工程师和技术博主，以以下贡献闻名：
+## 核心观点与项目
 
-- **Django 联合创始人**：2005 年参与创建 Python Web 框架 Django
-- **技术博客**：运行 [simonwillison.net](https://simonwillison.net/)，专注于 AI、LLM 和 Web 技术
-- **开源项目**：维护大量开源工具，包括 Datasette、LLM 等
-- **AI 领域洞察**：在 AI 辅助编程和 agentic engineering 领域有深度思考
+- [[Agentic-Engineering]]：使用coding agents开发软件；实际执行、反馈、规格和验收是其指南重点，而不是所有AI生成代码自动达到生产标准。
+- [[20260410-code-is-cheap]]：降低生成代码的边际成本，不等于消除好代码的验证、集成和维护成本。
+- [[20260410-hoard-things-you-know]]：积累可工作的先例，供未来任务组合使用；作者的2024年浏览器PDF OCR案例是个人实践。
+- [[20260410-better-code]]：尝试低成本验证、重构及改进指令，明确Compound Engineering归因于Every团队，非Willison首创。
+- [[20260410-anti-patterns]]：提交者先审查代码及PR描述，并提供实际验证证据，不能将初审成本无条件转嫁他人。
+- [[20260820-talking-postgres-simon-willison-ai]]：以能解释实现作为其个人发布信心判据，兼顾TDD及真实结果；Slop Proxy是其引用/回忆的说法，不认定其首创。
 
-## 主要项目
+## 关键数据点
 
-| 项目 | 描述 |
-|-----|------|
-| **Django** | Python Web 框架 |
-| **Datasette** | 数据发布和分析工具 |
-| **LLM** | LLM 命令行工具 |
-| **sqlite-utils** | SQLite 数据库工具 |
-| **tools.simonwillison.net** | HTML 工具集合 |
+- 2002年以来写作个人博客（第一方自述、PyCon履历交叉确认）；Django共同创建者、Datasette与LLM项目见上述身份来源。
+- Agentic Engineering Patterns为持续修订指南，相关章节本地记录首发2026-02-23、02-26、03-04、03-10、03-15，不把4月剪藏日期当首发。
+- 2024年3月Claude 3 Opus根据两个已有示例生成OCR原型，作者报告数分钟并经数次迭代；非所有项目的平均用时。
 
-## 核心观点
+## 前提与局限性
 
-### Agentic Engineering
+2026-11-29核About页L5–10及披露L50–58（作者公开赞助及Prime Radiant工作关系）、PyCon履历；完整回读五篇本地指南Raw及已校准Talking Postgres Source（本轮未重听访谈，历史回核范围见其页）。指南是个人经验与建议，不是独立生产率或安全实验；未核全部项目、国籍、Django精确创建日期或所有术语首创。身份信息与观点分离，避免将观点采纳直接等同效果。没有运行其工具或复现实验。
 
-Simon Willison 提出 "Agentic Engineering" 概念，定义为使用 coding agents 辅助开发软件的实践。核心洞察：
+## 关联概念
 
-1. **Code execution is the defining capability** - 代码执行是决定性能力
-2. **Writing code is cheap now** - 写代码成本已大幅下降，但好代码依然有成本
-3. **Hoard things you know how to do** - 囤积你知道如何做的事情
-4. **AI should help produce better code** - AI 应帮助我们产出更好的代码
-
-### 最佳实践
-
-- 不要将未经审查的代码提交给协作者
-- 建立可运行代码示例的收集
-- 使用异步编码助手处理重构任务
-- 持续改进指令和质量（Compound Engineering）
-
-## 在本知识库中的文章
-
-- [[What is agentic engineering? - Agentic Engineering Patterns|What is agentic engineering?]]
-- [[20260410-code-is-cheap|Writing code is cheap now]]
-- [[20260410-hoard-things-you-know|Hoard things you know how to do]]
-- [[20260410-better-code|AI should help us produce better code]]
-- [[20260410-anti-patterns|Anti-patterns: things to avoid]]
-
-## 外部链接
-
-- [个人博客](https://simonwillison.net/)
-- [GitHub](https://github.com/simonw)
-- [Agentic Engineering Patterns 指南](https://simonwillison.net/guides/agentic-engineering-patterns/)
+- [[Agentic-Engineering]]、[[Coding-Agents]]、[[Claude-Code-CLI]]
+- [[Explain-Test-Gold-Standard]]、[[TDD-for-Agents]]、[[Features-Are-Cheap-Paradox]]、[[Slop-Proxy]]
+- [[Memex]] — 可复用经验与关联知识的相邻实践

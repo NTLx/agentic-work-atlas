@@ -1,10 +1,12 @@
 ---
 type: source-summary
-title: "20260410-hoard-things-you-know"
+title: "Hoard things you know how to do"
 source_raw:
   - "[[20260410-hoard-things-you-know]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-29
+evidence_level: low
+claim_type: mixed
 tags:
   - source-summary
   - AI-Agent
@@ -13,38 +15,29 @@ tags:
   - knowledge-management
 ---
 
-# 20260410-hoard-things-you-know
+# Hoard things you know how to do
 
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: “囤积你知道如何做的事情”不是资料收藏癖，而是为 Agent 准备可执行先例库。
-  - 关键证据: Willison 强调，软件能力的一部分是知道什么可能、什么不可能，以及大致如何实现。最可靠的证明不是听说可以，而是有一段跑得通的代码。
-- **核心结论2**: 对 coding agents 来说，可运行示例比抽象说明更有杠杆。
-  - 关键证据: 作者长期维护博客、TIL、上千个 GitHub repo、单 HTML 工具集合和研究仓库；这些资产可以直接作为 Agent 的上下文输入。
-- **核心结论3**: Agent 把“个人经验库”升级成“可重组能力库”。
-  - 关键证据: OCR 工具案例中，作者把 Tesseract.js 的浏览器 OCR 示例和 PDF.js 的 PDF 渲染示例交给模型组合，生成新的 PDF OCR 工具。
-- **核心结论4**: 只要一次把技巧以工作代码保存下来，未来同形问题就可以由 Agent 检索、模仿、改造和组合。
-  - 关键证据: 作者给 Agent 的典型指令不是“从头实现”，而是“读取这些旧项目/网页源码/研究仓库，参考其中的模式来做当前任务”。
 
-### 2. 质疑
-- **关于囤积质量的质疑**: 示例库只有在可查、可运行、可解释时才是资产。没有索引、环境说明、依赖版本和验证命令的“代码堆”会变成 Agent 的噪声源。
-- **关于运行证明的质疑**: 能跑只是第一层证明，不代表安全、性能、可维护或适合生产。示例应标注用途边界：demo、PoC、生产模式、反例或废弃方案。
-- **关于组合风险的质疑**: Agent 擅长拼接先例，也容易拼出能工作但概念边界混乱的系统。重组后需要人类检查命名、抽象、数据流和长期维护成本。
-- **关于公共代码输入的质疑**: 让 Agent 克隆公开仓库或抓网页源码会引入许可、供应链和过时代码风险。企业环境需要白名单、许可证检查和依赖审计。
+Simon Willison主张积累实际验证过的技术能力及其证据，而不是仅收藏资料。他以博客/TIL、千余GitHub仓库（发文自述）、HTML工具和research仓库为先例库，供自己及coding agents查找与组合。
 
-### 3. 对标
-- **对标 Memex**: 这篇文章是 [[Memex]] 在 Agentic Engineering 里的工程化版本：不是保存文本记忆，而是保存可被机器重放和组合的工作示例。
-- **对标 LLM Wiki**: [[LLM-Wiki]] 把文章编译成 entity/topic/comparison；Willison 的示例库把技巧编译成可运行代码。两者都是把一次性经验变成未来可调用的中间层。
-- **对标 Context Engineering**: 好的示例库是上下文工程的一部分。它把“怎么做”从 prompt 叙述转化为 Agent 可以直接读取、模仿和测试的上下文资产。
-- **迁移场景**: 数据分析 notebook、内部工具脚手架、UI 原型、自动化脚本、测试夹具、文档模板都可以用同样方式积累为 Agent 可重组资产。
-- **对组织的启发**: 企业内部如果想让 Agent 复用专家经验，最小起点不是写长手册，而是收集“一个任务如何被成功做完”的可运行样例、测试数据和验收命令。
+2024年3月，他将PDF.js页面渲染及Tesseract.js浏览器OCR两个已有片段交给Claude 3 Opus，生成可用PoC；作者报告之后又迭代数次，数分钟得到个人长期使用的工具。该例早于Claude Code发布，不是coding agent自主搜索/验证的实测结果。现原文保留完整示例prompt，后续例示跨项目测试、Rust/Wasm等复用方式。
+
+### 2. 质疑与边界
+
+工作示例只能证明特定条件下的可行性；须核版本、环境、许可证、数据权限、安全及失效条件。PoC与生产方案分开。重组需要重新验证新需求、接口、错误路径、性能和依赖，不能把旧示例运行过当作新系统已通过。原文“技巧只需发现一次”是作者的工作原则，不保证未来任何类似任务无需重新学习。
+
+### 3. 对标与可执行应用（综合）
+
+[[Memex]]、[[Knowledge-Compilation]]、[[Context-Engineering]]与[[Compound-Engineering]]：用问题、适用条件、已验证示例、复现命令、来源/版本、失败边界组成可检索的经验记录；记录反例及失效条件，不按仓库数量衡量价值。用实际复用任务独立验收并比较全成本，区分文本知识、运行证据和新任务迁移。
+
+## 回核
+
+2026-11-29回读本地中文Raw全文（首发2026-02-26、修改03-16为历史元数据）及[作者正文](https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/) L7–54（含完整prompt与迭代说明）。未实际运行OCR、核全部仓库或独立测量收益；个人实践与建议low/mixed，不将其当通用效果实验。保持原Raw。
 
 ### 关联概念
-- [[Multi-Layer-Memory]]
-- [[Context-Engineering]]
-- [[Compound-Engineering]]
-- [[Knowledge-Compilation]]
-- [[Agentic-Engineering]]
-- [[Coding-Agents]]
-- [[Memex]]
+
+- [[Multi-Layer-Memory]]、[[Context-Engineering]]、[[Compound-Engineering]]
+- [[Knowledge-Compilation]]、[[Agentic-Engineering]]、[[Coding-Agents]]、[[Memex]]

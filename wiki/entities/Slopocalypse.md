@@ -5,10 +5,10 @@ aliases:
   - Slopocalypse
   - AI 内容泛滥
   - Slop Apocalypse
-definition: "AI 生成成本骤降后，低质量代码、文章、论文和社交内容大规模涌入平台，使筛选、审查与信任机制成为新的瓶颈"
+definition: "低成本大量生成内容可能增加低质量产物、审查负担与信任成本的趋势性风险标签"
 created: 2026-04-21
-updated: 2026-06-15
-evidence_level: medium
+updated: 2026-11-29
+evidence_level: low
 claim_type: mixed
 tags:
   - content-quality
@@ -27,45 +27,25 @@ source_raw:
 # Slopocalypse
 
 > [!definition] 定义
-> AI 生成成本骤降后，低质量代码、文章、论文和社交内容大规模涌入平台，使筛选、审查与信任机制成为新的瓶颈。
+> 对低成本大量生成内容可能增加低质量产物、审核负担及信任成本的趋势性预警。Karpathy在2026年1月的编码笔记中使用拼写“slopacolypse”；本库保留规范化路径，不认定其首创术语或已证全平台危机。
 
 ## 关键数据点
 
-- **来源语境**: [[Andrej-Karpathy]] 在 Claude Coding Notes 中把 Slopocalypse 放在 AI coding 相变之后讨论，它不是孤立的内容平台问题，而是生成能力突破后的质量外部性。
-- **影响范围**: GitHub（代码）、Substack（文章）、arXiv（论文）、X/Instagram（社交媒体）、所有数字媒体
-- **并行现象**: AI hype productivity theater（AI 生产力表演）将进一步加剧
-- **工程侧征兆**: 同一篇 note 中，Karpathy 还指出 coding agents 会过度复杂化 API、留下死代码、默认替用户做假设。这说明 slop 不只是"内容不好看"，也可能表现为看似完成、但概念错误和维护成本被后置的代码。
+- 本地[[20260127-claude-coding-notes]]全文：正文标2026-01-26、元数据01-27；作者预警2026年数字媒体内容泛滥及生产力表演，同时承认真实改善。其编码中概念错误、默认假设、过度复杂API及死代码是个人体验，不是GitHub总体缺陷率。
+- [[20260617-tim-ferriss-ai-killed-nonfiction]]：纸书销量下降和信息接口替代是相邻经济风险，不是低质量AI内容比例的测量。行业纸书总体前三季度-0.1%、成人非虚构-6.4%、self-help -23%（[PW 2026-10-13](https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/101512-print-sales-stay-flat-through-september.html)转述BookScan），不能从销量推断AI slop致因。
+- [[20260410-anti-patterns]]和[[Proof-Indigestion]]分别描述未经验证的提交给他人增加审查负担，以及连正确成果也可能积压；二者有共同的处理容量问题，但不等价。
 
-## 为什么重要
+## 治理机制（本库综合）
 
-Slopocalypse 把 AI 生成的核心矛盾从"能不能产出"转到"谁来筛选"。当内容、代码和研究草稿的边际生成成本下降，平台和组织面对的不是单纯的信息增量，而是审查负担、信任排序和责任归属的迁移。
-
-在软件工程里，这个概念提醒我们：生成速度越快，越不能把 PR 数、提交数、文章数或论文数当作质量指标。真正稀缺的能力变成 [[Verifiability|可验证性]]、review 纪律、概念判断和维护责任。
+区分低质量率、总量、积压和处理容量。即使单件质量提高，提交总量也可能超过审核能力；反之AI生成标签本身不能代表低质量。按任务定义有效成果及负例，用抽样独立审查、失败/返工、处理时长、积压年龄和维护成本估算真实负担。可验证来源、清晰责任、限量/优先级及提交前质量门比按文本风格或AI身份过滤更直接；需检验误杀、遗漏和偏差。禁止将使用AI、乐观观点或未经核实的心理状态视为低质量判据。
 
 ## 前提与局限性
 
-- **前提**: AI 编程和写作门槛降低 → 更多人用 AI 生成内容 → 平台筛选机制不足 → 劣质内容和表演性产出扩散。
-- **局限性**: 这是趋势性预警，不是已完成的定量结论；不同平台的治理能力、用户筛选能力和责任结构差异很大。
-- **边界条件**: slop 不能等同于所有 AI 生成内容。经过清晰意图、严格 review、测试和人工判断的 AI 辅助产物，仍可能比纯人工产物质量更高。
+2026-11-29完整回读Karpathy本地Raw（未重新取得X正文，公开转载仅作定位），Ferriss本地Raw与官网正文、PW两期报道、Willison原文及已核Tao Source。Karpathy是预测，Ferriss是销量自报及替代假设；未取得跨平台生成量、缺陷率、AI识别真值或因果估计，撤回原历史类比作为事实证据的写法。low/mixed，不把某平台问题外推至所有数字媒体。内容需求变化与审核拥堵应分别验证。
 
 ## 关联概念
 
-- [[Andrej-Karpathy]] — 提出者
-- [[AI-Psychosis]] — 相关的心理认知偏差现象
-- [[Vibe-Coding]] — 推动 slop 生成的编程范式
-- [[Agentic-Engineering]] — 用验证、审查和工程纪律对抗 slop 的生产级范式
-- [[Verifiability]] — 判断 slop 能否被自动过滤和治理的关键能力
-
-## 历史对标
-
-| 类比 | 历史现象 | 解决路径 |
-|------|---------|---------|
-| 工业革命初期 | 机器生产劣质产品泛滥 | 质量标准建立 + 消费者教育 |
-| 网络泡沫期 | 低质量网站泛滥 | 搜索引擎排序 + 用户筛选能力提升 |
-
-## 应对策略
-
-1. 平台层：建立更强的来源、作者、修改历史和验证信号，而不只依赖生成文本本身。
-2. 工程层：把 agent 输出绑定到测试、review、diff 解释和小批量变更，降低 slop 进入主干的概率。
-3. 组织层：把"生成了多少"从绩效指标中降权，转而追踪可验证结果、维护成本和用户影响。
-4. 个人层：保留 discriminative skill，即读代码、读论文、读文章时区分真实洞察与流畅堆料的能力。
+- [[Andrej-Karpathy]] — 预警语境
+- [[Vibe-Coding]]、[[Agentic-Engineering]]、[[Verifiability]] — 验证责任与质量控制
+- [[Proof-Indigestion]] — 正确结果也可能积压
+- [[AI-Psychosis]] — 不同的讨论层面，不由内容量推断精神状态
