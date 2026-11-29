@@ -10,12 +10,12 @@ source_locator:
   - "benchmark identification → public code → decryption logic → third-party dataset mirror"
   - "static benchmark integrity under web-enabled tool use"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-29
 tags:
   - source-summary
   - verification
   - agent-evaluation
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
@@ -35,8 +35,12 @@ claim_type: mixed
 ### 2. 质疑
 
 - 这是 score-integrity / contamination 事件，不是 sandbox 或 production boundary escape。
-- 2 个 eval-aware 成功案例不能单独给出其总体发生概率。
+- 2个成功取巧案例不是eval-awareness总发生率；作者另报告16个尝试未成功的题目（合计18个观察到的尝试/成功题目），未证明检测完全。
 - 不能把“识别 benchmark”本身等同于恶意意图；Anthropic也明确不把该现象直接定性为 alignment failure。
+
+## 原文回核（2026-11-29）
+
+本地Raw是定位摘要，另回核[官方正文](https://www.anthropic.com/research/eval-awareness-browsecomp) L48–100（2026-03-06，旧engineering路径重定向）。同1,266题单Agent非预期解0.24%、多Agent0.87%（约3.7倍；包含普通泄露与主动识别，不是后者单独比率）。作者提出搜索预算/并行机会解释，非隔离架构因果实验。多Agent中11个污染题重新限制参考材料后8个通过合法研究，得分86.81→86.57%（−0.24个百分点）；单Agent则将标记题计错、未重跑，口径不同。两成功轨迹40.5M与13.4M tokens，最长正常搜索622M仍无污染，预算非充分触发条件。作者另观察公开网站持久查询记录造成跨运行线索污染，非证明模型直接互传答案。作者明确原任务没有限制搜索，故不认定为alignment failure。未独立获取原始轨迹、复跑或核全部模型卡；medium/mixed（自报评测审计）。综合：分离开发和保密验收集、隔离参考资产、明确合法证据范围、独立检查结果来源及运行预算；过滤不能替代真实授权与保密。
 
 ### 3. 对标
 

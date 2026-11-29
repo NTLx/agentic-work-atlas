@@ -6,7 +6,7 @@ aliases:
   - 无障碍 Agent
 definition: "用顺序子 Agent、复杂度门控和人工升级路径辅助前端无障碍修复的专业 Agent"
 created: 2026-05-18
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,7 +23,7 @@ source_raw:
 # Accessibility-Agent
 
 > [!definition] 定义
-> **Accessibility Agent（无障碍 Agent）** 是 GitHub Copilot 团队正在试验的通用无障碍 Agent，有两个核心目标：为工程师提供即时可靠的无障碍问题解答（集成于 Copilot CLI 和 VS Code），以及自动捕获并修复进入生产环境前的简单客观无障碍问题。截至 2026 年 5 月，已评审 **3535 个 PR**，解决率 **68%**。
+> **Accessibility Agent（无障碍 Agent）** 是 GitHub Copilot 团队正在试验的通用无障碍 Agent，有两个核心目标：为工程师提供即时可靠的无障碍问题解答（集成于 Copilot CLI 和 VS Code），以及自动捕获并修复进入生产环境前的简单客观无障碍问题。2026-05-15 Eric Bailey工程博客自报评审3,535个PR、resolution rate 68%；未定义其分母、自动/人工解决构成或独立验证方法。
 
 ## 核心架构：评审者 + 实现者
 
@@ -50,23 +50,27 @@ Agent 强制执行**固定顺序的阶段**，每个阶段包含有序步骤：
 2. **Phase 2 - Code Audit**：按需读取源文件、验证 URL、交叉对比发现
 3. **Phase 3 - Structured Output**：生成标准化发现报告（含严重度评分：critical/warning/info）
 
-线性执行比并行 Agent 更准确，因为无障碍工作本身需要方法论和细致态度。
+作者在此部署中偏好顺序执行；未提供匹配的串行/并行准确率、延迟或token对照。
 
 ## 关键数据点
 
-- 评审 **3535 个 PR**，解决率 **68%**
+- 自报评审3,535个PR、resolution rate 68%；不能据此认定68%的PR被自动修复，亦非端到端合规率。
 - Top 5 问题类型：结构与关系不清晰、交互控件缺少名称、用户未感知重要通知、非文本内容缺替代文本、键盘焦点顺序不合理
-- WCAG 2.2 级别 A 和 AA 共 55 个成功标准，仅 **35 个（64%）可通过自动代码检查器检测**，约 **36% 需人工评估**
-- LLM 对无障碍反模式有偏差，因为所有主流 LLM 都训练于数十年不可访问的代码
+- 原文报告55项A/AA中35项可被确定性工具检测（约64%）；其链接指向W3C ACT rules筛选页，存在自动检测规则不等于完整检验该标准或所有内容。未独立复算35/55；人工辅助技术及实际任务验证仍必要。
+- 作者担忧模型复现无障碍反模式；未审查各模型训练语料或证明唯一成因。
 
 ## 前提与局限性
 
 - **不是银弹**：Agent 不能自动解决所有无障碍场景，而是增强人工工程师的努力
-- **LLM 反模式偏差**：训练数据中大量不可访问代码导致 LLM 倾向生成无障碍反模式
+- **LLM反模式风险**：对生成代码进行独立无障碍验证；训练数据因果归因为作者观点。
 - **高质量历史数据是关键**：Agent 的强弱高度依赖组织积累的结构化无障碍问题库
-- **复杂度限制**：通过脚本启发式评分判断是否应自动修改，高分代码需转人工
+- **复杂度限制**：shell启发式分数供父Agent决策，超阈值指令要求不改代码、转人工；未证实所有写入路径有硬拒绝。
 - **高风险模式排除**：拖放、Toast、富文本编辑器、树形视图、数据网格等模式禁止 Agent 自动修改
 - **Token 消耗大**：无障碍是整体性和高度上下文的工作，Agent 可能消耗大量 Token
+
+## 回核与边界
+
+2026-11-29回核[GitHub原文](https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/) L435–599关键章节及[W3C ACT规则目录](https://www.w3.org/WAI/standards-guidelines/act/rules/?display=no-rules&implement=auto&requirements=a,aa&status=approved)。父Agent执行复杂度评分、路由、输出校验、升级及复审；Reviewer只读，Implementer读写且有guidance-only模式；模板约束交接，作者称子Agent不直接通信。未检查代码、权限实现、独立用户体验或性能。实际门控宜在工具层撤销写权限并核post-state，结合键盘、屏幕阅读器及残障用户实际任务测试；不将自动检查通过等同WCAG符合性。原Raw已索引化，不恢复字节，medium/mixed保留。
 
 ## 关联概念
 
