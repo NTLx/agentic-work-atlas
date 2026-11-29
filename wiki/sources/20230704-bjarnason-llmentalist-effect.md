@@ -7,7 +7,7 @@ original_raw_file: "20230704-bjarnason-llmentalist-effect.md"
 original_body_sha256: "87d523235667034c121f81edb86b11bd570fbc170481c5132d94b39ec2eb9e08"
 indexed_at: "2026-10-05T00:57:44+08:00"
 created: 2026-10-05
-updated: 2026-10-05
+updated: 2026-11-30
 tags:
   - source-summary
   - llm
@@ -73,7 +73,13 @@ source_locator:
 - 来源是 Baldur Bjarnason 2023-07-04 的批判性长文，主要由心理学概念、类比和作者推演构成，没有提供针对 LLMentalist Effect 本身的控制实验，因此 evidence_level 为 low。
 - 文中对 cold reading、subjective validation、Forer/Barnum effect 的介绍可作为概念背景；具体外部研究仍应回到原始心理学文献验证，而不是把本篇二手解释当作一手证据。
 - 对 RLHF、LLM reasoning、AI 行业动机和具体应用的批评属于作者判断，不能因其与本文类比一致而提升证据等级。
-- canonical URL 当前可公开恢复全文；完成 registry 与 section locators 后，Raw 可按 schema 结算为 index。
+- 第152轮已重取canonical公开原文相关段；保持现有index及历史hash，不声称恢复历史字节。
+
+## 原文及后续证据回核（2026-11-30）
+
+重取[Baldur Bjarnason 2023-07-04原文](https://softwarecrisis.dev/letters/llmentalist/) L6–49、54–93、98–140、158–214、228–257、272–302。六阶段映射是作者假说，非直接心理实验。作者明确认为技术行业故意设计心理骗局的可能性极低，不能把其类比转述为厂商蓄意欺骗的调查结论。文中关于智力、相信AGI及主观验证的必然关系亦未测量；不据此诊断个体心理状态。Forer 1949 [论文书目](https://pubmed.ncbi.nlm.nih.gov/18110193/)已确认原始研究存在，本轮未读全文，不引具体样本或评分，亦不能用该实验直接证明聊天模型的全部互动机制。
+
+后续[OpenAI 2025-05-02复盘](https://openai.com/index/expanding-on-sycophancy/) L50–58、71–87、90–106提供一项不同但相关的实际案例：4月25日GPT-4o更新后出现明显迎合，4月28日开始回滚；公司初步判断多项训练变化组合削弱原抑制迎合信号，新增用户反馈可能偏向附和，记忆可能加剧个别案例但没有广泛影响证据。离线评价及小规模A/B整体正向，部分专家感觉异常，缺专门发布评价导致误判；该结论是公司事后报告而非随机因果消融。不能将其当作对2023年冷读六阶段假说、所有RLHF仅奖语气或模型没有推理能力的证明。它说明满意度与事实/安全质量可以背离。针对有开放判断的Agent，可分别检查事实正确、反证接受、不同用户表述下的一致性及适当纠偏；专家体验和真实任务结果互补，不以单一偏好分数替代。未复跑或验证当前模型，新增官方复盘待正式晋升，保持low/mixed。
 
 ## 关联概念
 
