@@ -3,19 +3,19 @@ type: source-summary
 title: "Firm Data on AI"
 source_raw:
   - "[[20260324-atlanta-fed-firm-data-on-ai]]"
-canonical_url: "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research/publication/working-paper/2026/03/24/03-firm-data-on-ai.pdf"
+canonical_url: "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai"
 raw_state: full
 source_locator:
   - "near-6,000 four-country executive survey"
   - "retrospective reported employment attribution vs future expectation"
   - "0.00% retrospective pooled / -0.68% expected pooled"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-29
 tags:
   - source-summary
   - labor-economics
   - ai-adoption
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
@@ -46,6 +46,12 @@ claim_type: mixed
 
 - 对 [[Labor-Market-Impact]]：必须把 realized、retrospective attribution、expected 分列。
 - 对劳动证据长表：代表性/调查层与平台样本、行政流量不能直接相加。
+
+## 原文回核（2026-11-29）
+
+旧PDF路径404，沿[Atlanta Fed正式出版页](https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai)恢复[2026-03-24版PDF](https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai.pdf)，核§4.3–4.4、Figure 8–11注释、Table 4及PDF零基页28/36截图。Ivan Yotzov等13作者，DOI 10.29338/wp2026-03；旧Raw首作者名有误，不改Raw。工作论文未同行评审。Figure 8有效回答5802（美988、英1972、德2240、澳602），91%回溯自报无就业影响；未来63%预计无影响。将五级分类映射为0、±2.5%、±7.5%，前三国就业加权、澳未加权、合并按各调查回答数加权。非全体劳动者的统一加权、实际就业增长率或行政因果估计。
+
+Table 4：过去三年/未来三年累计就业归因或预期（%），合并0.00/-0.68，美国-0.09/-1.19，英国-0.14/-1.36，德国+0.07/-0.06，澳大利亚+0.32/+0.05；另一个美国SWAA员工调查+0.33/+0.45，不是同企业配对。合并人均销售量+0.29/+1.44，隐含产出+0.28/+0.76为两项估计加总（舍入差异保留），非实测GDP。英国2026-01仅对预计减少就业的部分受访者追问，预期约2/3减员来自少招新人；不能外推为全体企业实际裁员/招聘比例。研究约70%采用、周均1.5h为当时调查口径，不等于组织任务覆盖。保留2026-03历史版本；NBER同研究线存在后续修订，本轮未全面回核，不混用版本。未复算微数据、核全部附录或验证未来预测，medium/mixed。
 
 ## 关联概念
 
