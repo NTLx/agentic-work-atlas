@@ -5,11 +5,11 @@ aliases:
   - self-hosted models
   - 自托管模型
   - local models
-definition: "组织自行托管开源/开放权重模型而非依赖前沿模型 API 的实践。驱动力包括：token 成本上升、模型主权需求、信息安全约束、以及开源模型追赶前沿模型的速度加快。"
+definition: "组织在自己控制的计算和服务边界内运行模型权重及推理服务；控制程度、部署位置、许可证、数据处理、模型训练和运营责任是独立变量。"
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-29
 evidence_level: medium
-claim_type: extracted
+claim_type: mixed
 tags:
   - infrastructure
 related_entities:
@@ -20,61 +20,35 @@ source_raw:
   - "[[20260713-martin-fowler-fragments-july-2026]]"
 ---
 
-# Self-Hosted Models
+# Self-Hosted Models（自托管模型）
 
 > [!definition] 定义
-> **Self-Hosted Models** 是组织自行托管开源/开放权重模型而非依赖前沿模型 API 的实践。驱动力不仅是成本，还包括模型主权、信息安全和独立性。
-
-## 驱动力
-
-1. **Token 成本上升**：增加的成本使自托管开放权重模型更有吸引力
-2. **追赶速度加快**：开源模型追赶前沿模型的时间在缩短（RedMonk, 2026）
-3. **模型主权**：美国政府曾干预以拒绝模型访问，增加了独立性需求
-4. **信息安全**：某些场景无法向外部模型提供必要数据
-5. **学习归属**："if someone else hosts the model then their model learns rather than your model"
-
-## 当前最佳实践
-
-Thoughtworks FOSE retreat 参与者报告：
-- **Qwen 3.6** 是当前本地 agentic programming 的最佳平衡点（Birgitta Böckler, Sebastian Raschka）
-- 部分公司已自托管长达两年
-
-## 与 Private Cloud 的历史类比
-
-Martin Fowler 提出的关键问题：Self-hosted models 是否会重蹈 **half-arsed private clouds** 的覆辙？
-
-答案取决于：模型托管是否比云托管更简单（可能因为更简单的交互协议）。
-
-硬约束：
-- GPU 人才稀缺——管理推理数据中心不是广泛可用的技能
-- 资本成本（GPU）和持续成本（电力）
-- 数据中心的物理设计影响最优使用
-
-可能的演化：
-- **Fine-tuning** 与自托管结合——领域特定模型需要更少推理、消耗更少 token、运营成本更低
-- **Model broker**——模型自身充当经纪人，决定哪个模型最适合特定任务
-- 专业服务公司帮助企业管理自托管模型
-
-## 策略建议
-
-"the big win isn't finding the right answer, but coming up with a strategy that will cope with the inevitable and unpredictable changes."（Martin Fowler）
-
-## 前提与局限性
-
-- GPU 人才稀缺是硬约束，短期内难以缓解
-- 云服务商可能很快提供托管推理服务降低门槛
-- Self-hosting 的兴趣可能部分是过渡期现象
-- 开放权重模型追赶速度是经验观察，可能放缓
-
-## 关联概念
-
-- [[Agent-Harness]] — 自托管模型需要对应的 harness 调优
-- [[Enterprise-AI-Model-Sourcing]] — 自托管是模型采购策略的一种
-- [[Closed-Frontier-Models-vs-Open-Model-Economy]] — 自托管位于开放模型经济的一端
-- [[Harness-Engineering]] — 自托管模型的 harness 可能需要更厚的控制层
+> 组织在自己控制的计算和服务边界内运行模型权重及推理服务。可能使用本地设备、私有数据中心或租用计算资源；自托管与开放许可证、物理隔离、数据所有权及参数更新并非同义。
 
 ## 关键数据点
 
-- Thoughtworks FOSE retreat (2026-07): Qwen 3.6 被认为是当前本地 agentic programming 的最佳平衡点（Birgitta Böckler, Sebastian Raschka）
-- RedMonk (2026): 开源模型追赶前沿模型的时间在缩短
-- 部分公司已自托管长达两年
+- [[20260713-martin-fowler-fragments-july-2026]] 第71轮已核，本轮重读Self-Hosted Models及Local Models for Coding段。作者记录Thoughtworks retreat部分参与者接触自托管达两年、成本/独立性/信息安全驱动、GPU技能及电力约束，均为观察或建议，无代表性行业样本或TCO。追赶加快、政府限制及外部模型学习归属是作者判断，未核相关RedMonk统计或具体政策，不作普遍事实。
+- 补核Birgitta Böckeler [Viability of local models for coding](https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-factors.html)及[Experiences](https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-experiences.html)：M3 Max 48GB/M5 Pro 64GB、Qwen3.6-35B-A3B Q4_KM GGUF、LM Studio、OpenCode/Pi。作者在其尝试中偏好Qwen3.6 35B MoE，48GB已需关闭其他高内存应用；复杂游戏逻辑退化，小而明确、较强模型预规划任务更适合，64GB与48GB同设置质量差异原因未明。不能推出额外内存启用更多专家，常规全GPU/全内存驻留的MoE仍需容纳总权重（不同offload实现另论）；激活参数不是总存储。32K/64K及关闭thinking是其历史选择，不是普遍最低配置。另一同事更广泛使用并强调review，非代表性对照或当前最优排名；未复跑。
+- [[20260606-the-minimill-of-ai]] 第80轮个人本地/云路由自报：7日本地78%任务，正文吞吐+25%与导语三倍有冲突；非token比例、账单节省或因果结论。
+- [[20260803-latent-space-inference-engineering-baseten]] 第88轮核：共享按token与专属按时计费取舍取决于利用率、流量形状、服务定制与SLO；专属托管也不等于组织自己运营或物理本地。[[Specialized-Small-Models]]、[[Dual-Tier-LLM-Architecture]] 的特定任务适配结果不证明所有自托管小模型质量/成本更优。
+
+## 前提与局限性
+
+| 决策变量 | 应核验的合同 |
+|---|---|
+| 数据与权限 | 权重/数据许可、实际处理路径、日志、第三方访问、遥测、缓存隔离与删除 |
+| 资源与运营 | 总权重及KV、并发、互联、热/冷启动、显存、升级、备份、值守及故障恢复 |
+| 能力与质量 | 代表性任务、工具语义、长上下文、失败回退及独立验收 |
+| 经济性 | 全部硬件折旧/租赁、电力、空闲、运维、网络、培训、失败和fallback；按验收任务与API同口径比较 |
+| 演进 | 模型版本可替换、必要适配与回归、数据授权和训练产物归属 |
+
+- 外部API是否训练、保留或共享数据取决于真实合同及配置；自托管模型也不会因为收到请求自动更新权重。外部知识、日志、adapter及参数更新须明确谁可读写、是否训练以及如何验证。
+- 低利用率、突发需求或高能力任务可能更适合共享服务；稳定且权限严格的任务可以评估自托管，必要时混合路由，不将模型选型等同永久供应商承诺。
+- Fowler私有云类比为设计问题而非必然失败；不固定GPU人才短缺期限、开源追赶规律或fine-tune必然少token。未核现行报价、实际客户部署或执行性能测试，维持medium/mixed。
+
+## 关联概念
+
+- [[Inference-Engineering]]、[[Token-Supply-Chain]]、[[Hardware-Sovereignty]]
+- [[Enterprise-AI-Model-Sourcing]]、[[Closed-Frontier-Models-vs-Open-Model-Economy]]
+- [[Agent-Harness]]、[[Harness-Engineering]]、[[AI-Deployment-Invisible-Costs]]
+- [[Continual-Learning]]、[[Dual-Tier-LLM-Architecture]]
