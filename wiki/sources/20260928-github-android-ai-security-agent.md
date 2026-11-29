@@ -7,14 +7,14 @@ body_sha256: "8a928036a410016320449d0dbb953bee13de16f12bcaa1b664643c51c03f8417"
 indexed_at: "2026-10-12T15:17:05+08:00"
 raw_state: index
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-security
   - agent-harness
   - vulnerability-research
   - verification
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 source_locator:
   - "Creating targeted audit taskflows for Android apps"
@@ -34,7 +34,7 @@ source_locator:
 
 通用审计 taskflow 已能分析代码，但 Android 有 exported activity、intent、deeplink、WebView、跨组件调用等特定 attack surface。作者因此没有只靠更长 prompt，而是把流程拆成至少两类显式阶段：先识别/分类 mobile entry points，再针对每个 entry point 与 component 引入移动端常见 vulnerability classes。
 
-**判断**：在高专业度安全任务中，Harness 的核心增益之一是把专家的 **attack-surface decomposition + vulnerability taxonomy + search order** 从研究者脑内经验变成可执行 taskflow。模型能力决定搜索上限，taskflow 决定它是否系统性覆盖关键面。
+**判断**：在高专业度安全任务中，Harness 的核心增益之一是把专家的 **attack-surface decomposition + vulnerability taxonomy + search order** 从研究者脑内经验变成可执行 taskflow。模型、任务拆解、工具与运行预算共同影响覆盖；taskflow有助于组织审查，但未测漏报率。
 
 这可以抽象成：
 
@@ -48,7 +48,7 @@ repository
   → expert adjudication
 ```
 
-这与此前 GitHub Security Lab fuzzing 来源的 coverage-feedback loop 互补：fuzzing source 证明 Harness 能围绕客观 coverage 信号持续迭代；本来源证明静态/逻辑审计还需要把**领域 threat model**编码进搜索过程。
+这与此前 GitHub Security Lab fuzzing 来源的 coverage-feedback loop 互补：fuzzing source 证明 Harness 能围绕客观 coverage 信号持续迭代；本来源提供将领域知识外置于审查流程的实例，不证明该结构对所有静态审计必需。
 
 ### 2. Strict prompt + broad prompt + repeated runs 是对非确定性的结构化利用
 
@@ -119,5 +119,6 @@ severity
 
 - GitHub Security Lab 第一方案例，Taskflow Agent 开源，正文公开完整。
 - “24 vulnerabilities”是作者报告的累计发现数，不是受控实验结果；文章没有给出总扫描仓库数、人工基线、false-negative denominator、平均 token 成本或每个漏洞的人类投入。
-- 两个公开案例证明 capability existence，不代表随机 Android repo 上的总体 detection rate。
+- 两个已披露案例提供能力存在的证据，不代表随机Android repo总体检测率或所有24项均已修复。
 - 作者关于未来模型 context/reasoning 改善会降低 false positive 的判断属于预测，不是本文验证结果。
+- 第145轮重取[原文](https://github.blog/security/how-we-found-24-android-vulnerabilities-using-our-open-source-ai-security-agent/) L455–461、546–562，作者报告24项累计发现并报告，未披露逐项状态、扫描基数、精度/召回、分支消融或人力成本；例示运行时间非SLA。候选发现、实际影响、专业裁决、修复及回归分别记录，仅在授权测试环境使用验证工具。未执行扫描、复现公开案例或审计代码；high→medium/mixed，保持index/hash。

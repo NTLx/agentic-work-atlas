@@ -7,7 +7,7 @@ original_raw_file: "20260918-trailofbits-auditing-good-enough-ai.md"
 original_body_sha256: "d404a8d7010ae5ab760b7e5de56763632771aec557a2352d5aeccfce5c455781"
 indexed_at: "2026-09-22"
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
@@ -32,7 +32,7 @@ source_locator:
 - **核心结论 1：Agent 对安全审计的最大增量不只是“自动看代码”，而是把原本不值得投入的专用工具和形式模型变成可负担的前置基础设施。**
   - 关键证据：Trail of Bits 在 Miden zkVM 审计前约六个月，用 Agent 从零构建 MASM LSP、decompiler、静态分析引擎和 Lean VM executor；这些工具后来直接进入人工与 Agent 审计流程。
 - **核心结论 2：可信收益来自 Agent 生成与确定性/形式化验证的组合，而不是依赖 Agent 自己判断正确。**
-  - 关键证据：decompiler 只覆盖可正确反编译的子集，并用随机 procedure 回归；抽象解释器承担确定性数据流检查；Lean kernel 验证 Agent 生成证明，人工重点审 theorem statement 是否证明了正确性质。
+  - 关键证据：decompiler 只覆盖可正确反编译的子集，并对随机选取procedure的反编译结果与原MASM比较并添加回归用例（并非全域等价证明）；抽象解释器承担确定性数据流检查；Lean kernel 验证 Agent 生成证明，人工审 theorem statement及其假设是否覆盖目标性质，并需独立验证形式模型、翻译及实际运行语义的一致性。
 - **核心结论 3：Agent 降低的是探索失败成本，因此扩大了“值得尝试”的工程空间。**
   - 关键证据：作者明确说这类副项目一两年前难以向客户出售，因为 payoff 不确定；现在失败副项目主要消耗 tokens。最终工具发现 400+ 个 type-validation 位置、1 个高严重度问题，Lean 产生 95 个 correctness proofs，并额外发现两个单测遗漏的 bug。
 
@@ -56,6 +56,12 @@ source_locator:
 - 这是 Trail of Bits 自身项目复盘，核心数字与效果主要由项目方报告，证据强度定为 medium。
 - 400+ validation locations 不等于 400+ security vulnerabilities；文章明确区分其中绝大多数为 validation 改进点，另有一个高严重度问题。
 - “failed side project only costs tokens”是作者对经济性的概括，不应解释为人工监督、维护和机会成本为零。
+
+## 回核补证（2026-11-29）
+
+重取Fredrik Dahlgren [2026-09-18原文](https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/) L16–28、39–76，保留历史index/hash。团队称六个月准备期，初版LSP数天，反编译器跨数月100+ AI生成commits；不等于全程无人监督或量化工时节省。主要收益反而是可重用IR/分析框架。抽象解释的保证以sound transfer functions、正确抽象域、完整控制流及正确实现为前提；静态分析未报告问题不等于系统无漏洞。
+
+95个machine-checked proofs覆盖核心库binary arithmetic组件，并非整个zkVM、密码协议或生产安全证明。Figure6展示人工复核发现某正确性证明需额外输入假设才成立；说明形式化验证也可能证明了过窄的命题。Lean kernel确认相对于模型、公理与命题的证明，而非自动确认真实程序语义、规格完整性或所有输入覆盖。400+可改进验证位置与1项高严重度发现分列，两个测试遗漏bug为项目方报告。未读取完整源码/证明库、核公理依赖、复跑Lean或独立重现审计；经济性观点无成本对照。medium/mixed。
 
 ## 关联概念
 
