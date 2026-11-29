@@ -7,7 +7,7 @@ original_raw_file: "20261008-block-claude-fable-orchestration.md"
 body_sha256: "3db9f23897afa722d29d692cb530350487b1eff85e2a7281a9dee169c67fc889"
 indexed_at: "2026-10-25T20:44:51+08:00"
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-orchestration
@@ -42,6 +42,14 @@ claim_type: mixed
 - 原始下载 SHA256（含下载副本原始字节）：`3db9f23897afa722d29d692cb530350487b1eff85e2a7281a9dee169c67fc889`
 - 关键定位：Markdown Content 中 “As frontier intelligence evolves…”（迁移编排与规模）、“What’s the hardest problem…”（迁移和 tech-debt sweep）、“When do you use Claude Fable models…”（模型路由）、“Do you advise specific optimization strategies…”（effort 组合评测）、“How are you thinking about incorporating safeguards…”（人工 merge/deploy 与安全控制）。
 - 来源形态：Anthropic 发布的 Block 客户访谈；流程细节及规模/效率/质量主张属于 Block 受访者自述，Anthropic 的产品定位和平台叙事单独视为厂商语境，未当作独立验证。
+
+## 回核补证（2026-11-29）
+
+重取[原访谈](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) L44–56、61–85。受访者Bradley Axen描述多千PR迁移及最多数十个worker，约千个merge为某次迁移可能规模，并非每次或全公司累计已核提交数；45 agents是说明交互界面的例子，不是固定编排配置。技术岗位广泛获得前沿模型，auto-selector在建设中，推荐模型与effort；不写为已全面自动路由或已独立证实节省。每个被benchmark的用例逐模型/effort评测，不是所有实际业务任务全覆盖。
+
+合并main、生产部署及相关feature flag变化留给人，改动经安全检查，部署需两人批准；不是每一个PR都双人审批。接口层尽量采用廉价非模型检查、网络allowlist及部分小分类器，模型可以开PR、review及查日志/分析数据库；模型自带安全措施为补充而非授权根。受访者报告针对绕过审批的请求模型拒绝，未披露测试规模/漏报；不得把该结果当作无法绕过的安全保证。知识从个人skills扩散到系统级共享是目标，不是所有经验已完成晋升。
+
+本库建议多仓迁移明确基线、依赖、冲突/重复变更、预算、实际CI/审批与目标终态；按有效交付及返工总成本比较单模型与分工模式，不能仅以PR数量或worker并行度衡量收益。未核Buzz源码、内部评测、PR记录、权限或实际部署。保持medium/mixed及历史index/hash。
 
 ### 关联概念
 - [[Organization-as-Agent-Harness]]

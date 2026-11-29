@@ -7,7 +7,7 @@ original_raw_file: "20261019-langchain-numan-eval-first-health-coach.md"
 original_body_sha256: "ed2341f4c234cb0a3b892fe5eb518da367fbc9dae15b7b3181d5414ee51cc8d0"
 indexed_at: "2026-11-07T09:48:40+08:00"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-evaluation
@@ -40,7 +40,7 @@ source_locator:
   - **证据（The eval framework we run today）**：团队保留单轮可判定项——supervisor 路由、药物问题安全回复、guard 生效、摘要——按 coaching/safety/medication/routing/summarization 等主题分别汇总并按每个 rubric 能在单轮观察到的内容判定；真正依赖多轮交互的行为不能用单轮指标冒充。
 
 - **核心结论 2：评测运行的对象必须是同一个真实生产图，并把法律/临床边界变成变更时的阻断性回归测试。**
-  - **证据（The thing we ship is the thing we test / Behavioural tests to keep the regulatory boundary）**：Nu 基于 LangGraph；supervisor 向各领域专家 subagent 交接。团队不复制 prompt 到独立测试 harness，而是在与患者实际交互的同一图上运行评测，避免评测和生产漂移；在跨两家前沿模型供应商选型时复用同一套主题测试，文章称一次供应商迁移测试缩短到一天（自报、无对照）。
+  - **证据（The thing we ship is the thing we test / Behavioural tests to keep the regulatory boundary）**：Nu 基于 LangGraph；supervisor 向各领域专家 subagent 交接。团队不复制 prompt 到独立测试 harness，而是在与患者实际交互的同一图上运行评测，避免评测和生产漂移；在跨两家前沿模型供应商选型时复用同一套主题测试，团队报告一次前沿供应商迁移仅用一天（其通常人工测试需数周；自报、无对照）。
   - **安全机制**：MHRA 相关医疗用途与一般 wellness/教育之间是产品声明的边界。出站安全 guard 对每条消息按临床安全规则核查，失败返回 supervisor 重新生成；仍失败则用安全 fallback。安全主题用回归门禁阻断发布；人工 health coaches 每天抽样审阅真实对话，以人的专业判断校准边界。
   - **重要区分**：声称按 wellness 范围设计、内部 guard 检查通过，不等于独立证明其没有医疗器械监管义务；医学/法规分类需依据司法辖区和实际用途单独核实。
 
@@ -76,6 +76,16 @@ source_locator:
 - **判断（综合）**：一个受监管风险约束的会话 Agent，其最稀缺、最需要责任人的资产可能不是 prompt，而是能够识别不合格行为、允许纠错并拒绝发布的准确评测标准。
   - **证据**：本篇「Where standard eval approaches fell short」「Simulating conversations instead of scripting them」「Building an AI coach near a regulatory line」。
   - **边界**：该主张来自作者团队案例；未签临床批准的原型评测仅供研究，不可形成对患者安全的独立保证。
+
+## 回核补证（2026-11-29）
+
+重取[原文](https://www.langchain.com/blog/how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langsmith) L34–71、78–97，保持历史index/hash。当前supervisor与specialists分别使用两家前沿供应商；同图评测消除了复制prompt的特定漂移路径，但图相同不保证生产与测试工具数据、权限、环境、负载及模型版本相同。安全门禁按主题检测回归，运行时guard检查每条回复、必要时重生成或fallback；原文未给guard独立召回、延迟、回退覆盖或实际安全事件率。不能以同图测试/每日人工样本证明临床安全。
+
+动态患者模拟为prototype，工程师rubric存在漏服场景冲突；当前仅作探索及prompt hardening，临床签字前不能作发布门禁或安全声明。每次prompt变更仍由工程师提出；生产在线评价与自动改进尚在计划或早期实验。作者称边界越界下降但无绝对数、抽样框或独立专家验证。既有离线门禁与原型状态分开。
+
+补核[MHRA intended purpose指南](https://www.gov.uk/government/publications/crafting-an-intended-purpose-in-the-context-of-software-as-a-medical-device-samd/crafting-an-intended-purpose-in-the-context-of-software-as-a-medical-device-samd)§3–5（L85–112、170–175）及[英国软件医疗器械指导入口](https://www.gov.uk/government/publications/medical-devices-software-applications-apps)。产品用途和制造商声明需要明确；分类不由一个wellness标签、免责声明、LLM judge或临床人员签字单独决定。原文产品自述不诊断、处方、监测疾病、不作或提供临床决策依据；本轮不裁定个案监管状态、其他辖区适用性或临床有效性。指南待正式晋升。
+
+未运行Nu、检查患者数据、独立临床审计或重现迁移；medium/mixed。
 
 ## 关联概念
 

@@ -7,7 +7,7 @@ original_raw_file: "20261005-claude-cresta-agent-builder.md"
 original_body_sha256: "56f0eeef882abc414a549fda914f161ceac20f6036b0e08b4df70d4f0f38bf61"
 indexed_at: "2026-10-21T12:36:09+08:00"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
@@ -46,6 +46,14 @@ claim_type: mixed
 - 任务集、四项评估维度、模型/框架回归： “How Cresta evaluates Conductor”。
 - SDK 与 Conductor 分层、隐私/租户/密钥/控制/可观测性考量： “Building Conductor on the Claude Agent SDK”。
 - 部署时间约减半：上述架构段落之前的 Cresta 早期用例陈述；来源未提供方法细节。
+
+## 回核补证（2026-11-29）
+
+重取[官方原文](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk) L40–74、77–113；保持历史index/hash，不声称恢复原字节。Conductor是构建及改进其他Agent的meta-agent，不是终端客服Agent本身；固定四类build tasks衡量builder，客户客服Agent的上线效果需另一套领域指标。内部FDE先试用再开放给客户及伙伴，初始部署约减半为早期用例自报（基线、样本、净成本未知）；文末20%初建/80%持续迭代为经验建议而非工时统计。
+
+原文明确将构建经验记录为可复用memory artifact并由团队分享为Skill，生产交互/工作流结果/反馈成为后续信号；不等于自动修改权重、无审查更新生产策略或已验证自进化。先对业务规则、边缘案例和评测进行版本化及专家验收，再晋升可复用技能。SDK评估涉及隐私、租户、组织密钥、控制及可观测性，并非安全认证；确定性规则是否实现及不可绕过仍须实测。
+
+未取得样本任务、评分数据、源代码、租户隔离测试、客户上线前后或真实ROI；low/mixed。此页可作为FDE知识产品化与builder/产物双层验证的机制实例，不支持通用提效比例。
 
 ### 关联概念
 - [[Agent-Harness]]
