@@ -3,9 +3,9 @@ type: entity
 title: Connection
 aliases:
   - Connection
-definition: "深层关系性存在——通过脆弱性、中立性、同理心、好奇（VIEW）建立真正的连接"
+definition: "Hudson智慧工作框架中的人际理解、表达、信任和安全感；VIEW为候选教练方法"
 created: 2026-04-09
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,79 +19,33 @@ source_raw:
   - '[[Knowledge Work Is Dying—Here’s What Comes Next]]'
 ---
 
-# Connection
+# Connection（关系连接）
 
 > [!definition] 定义
-> Connection（连接）是深层关系性存在——调适他人、看见与被看见、在高压下创造安全感的能力。通过 VIEW 框架实现：Vulnerability、Impartiality、Empathy、Wonder。
+> Joe Hudson智慧工作框架中的关系性能力：与他人互动、理解、表达、建立信任和安全感。VIEW是其教练方法；不是已经验证的普适团队绩效模型。
 
-## 核心要点
+## VIEW框架
 
-### 连接的本质误区
+| 元素 | 作者主张及应用边界 |
+|---|---|
+| Vulnerability | 自愿表达不确定性与需要，不强制披露隐私 |
+| Impartiality | 减少先入判断，不放弃事实、责任或安全标准 |
+| Empathy | 尝试理解他人，不等于认可全部观点 |
+| Wonder | 对未知保持好奇，主动核实假设 |
 
-大多数人被教导：连接通过成就赢得。相信一旦变得成功、聪明或足够慷慨，就值得被连接。
-
-**真实洞察**: 人们不想要你完美，他们想要与你连接。
-
-### VIEW 框架
-
-| 元素 | 含义 |
-|------|------|
-| **Vulnerability** | 脆弱性——敞开而非表演 |
-| **Impartiality** | 中立性——不带评判地观察 |
-| **Empathy** | 同理心——感受他人 |
-| **Wonder** | 奇迹/好奇——对未知保持开放 |
-
-**核心原则**: 通过 VIEW，我们不是努力尝试来获得连接，而是移除阻碍本就在此的连接的东西。
-
-### 为什么 AI 无法替代连接
-
-AI 连接的局限：
-- 人们确实会对聊天机器人产生依恋
-- 但这些连接本质上是准社会性和交易性的
-- 关怀流动是单向的——AI 没有切身利益
-
-**深层连接要求**:
-- 互惠的、具身的关系性存在
-- 神经系统通过微表情、语气变化、甚至呼吸细微变化共调节
-- AI 可以模拟支持性语言，但无法在你走进房间时感到惊喜，听到坏消息时心跳加速
-
-### 关键数据
-
-| 研究 | 发现 |
-|------|------|
-| **Google Project Aristotle** | 心理安全是高绩效团队的第一预测因素 |
-| **哈佛成人发展研究** | 50 岁时的连接质量预测 80 岁健康，比胆固醇水平更准确（自 1938 年追踪） |
-
-**核心洞察**: 无论 AI 多强大，若想感到充实、改变世界、成为高绩效团队一部分，仍需与人类深层连接。
-
-## 应用场景
-
-VIEW 框架已在：
-- Fortune 500 董事室讨论
-- 离婚边缘的婚姻
-- 创造最可靠的转型——不通过力量，通过存在
+原文将VIEW用于董事室及婚姻咨询的陈述为作者自报经验；没有样本、独立效果或对照。人际互惠、责任及具身体验与AI生成支持性语言不同；用户可能产生真实依恋，不据此断言全部人机关系必为交易性、AI永远不能帮助人际关系或判定模型主观体验。
 
 ## 关键数据点
 
-- Google Project Aristotle：心理安全是高绩效团队的第一预测因素
-- 哈佛成人发展研究：50 岁时的连接质量预测 80 岁健康，比胆固醇水平更准确（自 1938 年追踪，世界最长纵向研究）
-- 人们确实会对聊天机器人产生依恋，但这些连接是准社会性和交易性的
-- VIEW 框架已应用于 Fortune 500 董事室讨论和离婚边缘的婚姻
+- Edmondson [1999原论文](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Edmondson%20Psychological%20safety.pdf) ASQ44(2):350–383：单一制造企业51团队，多方法现场研究，心理安全定义为团队对承担人际风险安全的共同信念，与学习行为有关；作者中介分析支持学习行为联系心理安全及绩效。非随机干预、非VIEW试验，不等于无条件接纳或取消问责。
+- [Google官方团队研究介绍](https://business.google.com/en-all/think/future-of-marketing/five-dynamics-effective-team/) L189–214：在该企业内部观察中，心理安全为五类动态中最重要，另有可靠交付、结构清晰、意义、影响；销售团队高评分组超目标17%、低评分组最多低19%为公司自报关联，非干预因果。未获内部数据及模型，不能外推全部公司。
+- [Harvard公共卫生学院2023研究负责人讲座报道](https://hsph.harvard.edu/health-happiness/news/the-good-life-a-discussion-with-dr-robert-waldinger/) L100–108：1938起纵向队列及后续扩展，报道关系质量和健康、寿命相关。早期队列以波士顿白人男性为主，非随机实验；本轮未核原始纵向分析及年龄50/80胆固醇比较，不将其作为已核定量结论。
 
 ## 前提与局限性
 
-- **前提**: 深层连接需要互惠的、具身的关系性存在，AI 目前无法提供神经系统共调节
-- **边界条件**: 该论述假设 AI 无法模拟微表情、语气变化、呼吸变化等生理信号（技术上可能未来可模拟）
-- **局限性**: VIEW 框架的有效性主要来自高管咨询和婚姻咨询，在大规模团队中的适用性待验证
-- **局限性**: 哈佛研究的相关性结论不一定意味着因果关系
-- **局限性**: "人们更想要人类连接"的假设在未来 AI 高度逼真场景下可能需要重新验证
+2026-11-29回读[[Knowledge Work Is Dying—Here’s What Comes Next]]完整本地Raw及既核Source；核Edmondson摘要、结果关键段与PDF零基页1截图、Google官网、Harvard讲座报道。medium/mixed限相关研究，VIEW效力及AI替代预测低证据。未核全部原论文、队列分析、企业样本或复现实验。团队应通过真实反馈、异议处理、错误报告、学习和结果评估机制，兼顾保密、心理安全与独立验收；不强制个人披露，也不将亲密关系研究直接外推组织产出。新文献待正式来源晋升。
 
 ## 关联概念
 
-- [[Wisdom-Work]] - 连接是智慧工作的三大核心技能之一
-- [[Emotional-Clarity]] - 情感清晰度是深层连接的基础
-- [[Discernment]] - 判断力帮助识别真正值得连接的对象
-
-## 来源
-
-- Raw Source: [[Knowledge Work Is Dying—Here’s What Comes Next]]
+- [[Wisdom-Work]]、[[Emotional-Clarity]]、[[Discernment]]
+- [[Lehrwerkstatt]]、[[Public-only-Constraint]]、[[Relational-Sector]]
