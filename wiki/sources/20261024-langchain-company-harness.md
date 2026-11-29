@@ -11,7 +11,7 @@ original_raw_file: "20261024-langchain-company-harness.md"
 original_body_sha256: "8cb83f6987a5415608ae8e34e5ce0178bcdbb5c9ecdd8bfb6239839b2850f444"
 indexed_at: "2026-11-11T14:18:00.656+08:00"
 created: 2026-10-28
-updated: 2026-11-11
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
@@ -99,6 +99,17 @@ LangChain 将三类内部 Agent 的共同基础归纳为五项：工作发生处
 - **判断**：公司级 Agent harness 可以被拆成组织抽象层与 runtime primitive 层：组织层定义目标/流程/权限/学习，runtime 层提供 interaction surface、identity、memory、sandboxed execution 与 background scheduling。把两层混成“一个更好的 prompt”会同时丢失治理和执行边界。
   - **证据**：[[20261024-langchain-company-harness]]；现有 [[Organization-as-Agent-Harness]] 的跨案例综合。
   - **边界**：LangChain 的五项是内部经验归纳，不是普适必要条件；不同组织仍需按 action surface、监管、数据与运营模式裁剪。
+
+## 原文回核及现行产品合同（2026-11-29）
+
+回读[Harrison Chase、Caspar Broekhuizen原文](https://www.langchain.com/blog/components-building-company-harness) L29–106，2026-10-24；五项归纳来自同一企业三Agent，后台运行占比较大但无具体分母，原文同时推广Managed Deep Agents。原索引及哈希保留，未恢复历史原字节。以下为当前官方文档补充，不倒写为十月实现已经具备或验收通过：
+
+- [Identity](https://docs.langchain.com/langsmith/python/managed-deep-agents-identity) L25–59、109–133、177–186：Managed Deep Agents仍标beta。默认workspace API key是服务身份，不提供终端用户私有线程。人身份可用JWT或可信后端；workspace API访问仍可读/搜索部署全部线程，不能修改终端用户线程。新增身份配置不会自动给旧线程补owner；需迁移测试。可信后端密钥持有者可代表任意用户，须控制签发与使用。身份认证、资源授权、工具可见性与审计归属不可互相代替。
+- [Memory](https://docs.langchain.com/langsmith/python/managed-deep-agents-memory) L25–53、168–217：持久记忆默认未启用；双层要求managed-deepagents>=0.8.0，agent层对该部署调用者共享，user层要求认证的人且按部署及主体隔离。模型将个人信息写入共享层的禁止指令并非强制，文档建议对记忆写入使用审批。自动加载的热AGENTS.md不经过文件读取工具权限拦截；选择挂载层与审核写入是不同控制。关闭记忆不删除底层仓库内容；无跨部署用户记忆自动共享。应检查读写权限、实际注入、来源、过期、删除与导出。
+- [Sandbox auth proxy](https://docs.langchain.com/langsmith/sandbox-auth-proxy) L103–123、177–199：出站目的地策略与认证规则分离；组织受限出站策略覆盖调用者设置并禁用绕过，政策变化不自动更新既有sandbox。规则可有凭证代理、请求匹配和环境变量；不能由secret proxy名称推断任何凭证均不会进入运行环境，也不能把网络可达当作业务授权。
+- [Schedules](https://docs.langchain.com/langsmith/python/managed-deep-agents-schedules) L159–260：user owner以认证人身份运行，agent owner以服务身份运行；周期默认新线程、一次性默认续当前线程。可暂停、更新或删除计划，频道及线程选择创建时固定。运行时计划默认每owner每agent最多20项，版本>=0.9.3，暂停计入、过期一次性及代码定义计划不计入；非通用限制。暂停/删除计划不等于取消在途执行、撤销外部凭证或补偿已提交动作。
+
+本库综合：保留最小的共享控制面和明确的身份/数据边界；迁移须核旧状态、逐资源授权、共享记忆写入及实际注入、已存在沙箱策略更新、定时任务owner和终态回执。未搭建或测试Managed Deep Agents，未独立审计权限、出站、成本及实际客户效果；medium/mixed。新增文档待正式来源晋升。
 
 ### 关联概念
 - [[Organization-as-Agent-Harness]]
