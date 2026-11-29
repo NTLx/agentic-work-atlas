@@ -4,46 +4,36 @@ title: "Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next"
 source_raw:
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
 created: 2026-05-24
-updated: 2026-05-24
+updated: 2026-11-29
 tags:
   - source-summary
   - claude-code
   - ai-coding
+evidence_level: low
+claim_type: mixed
 ---
 
 # Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next
+
+> Sequoia Capital 2026-05-04访谈，[原视频](https://youtu.be/SlGRN8jh2RI)。第95轮完整回读本地ASR文字（27202字符含元数据），未复听或核内部经营数据。受访者个人观察与预测，非受控实验。
 
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论1: "编程已被解决"——模型写 100% 代码，工程师角色转变为"目标定义者"和 Agent 管理者。**
-  - 关键证据: Boris 2026 年没写过一行代码，模型生成 Claude Code 仓库 100% 的代码。日常 10-30 个 PR/天，记录是 150 PR/天。主要工作设备是 iPhone——Claude App 代码 tab 中常驻 5-10 个 session、几百个 Agent，夜间有几千个 Agent 做深度工作。
-  - 关键证据: Claude Code 的起源来自 **Product Overhang**（产品能力溢出）——模型已经具备的能力超出了现有产品的释放边界。2024 年底主流还是 typeahead（一行一行补全），Boris 团队判断"不需要补全了，直接让 Agent 写全部代码"。但这前六个月没有 PMF——他自己只用它写 10% 代码。真正的指数增长从 2025 年 5 月 Opus 4 开始，之后每一代模型都让曲线再次 inflection。
-  - 关键证据: Anthropic 的策略是"为下一代模型构建产品"。Claude Code 早期是 deliberate 地"pre-PMF"产品——团队明确知道要等 6 个月模型才能配上。
+- Product Overhang指模型能力尚未被现有产品捕获。Cherny称2024年底Labs观察Sonnet3.5补全之外的潜力，构建面向下一代模型的Agent；前约半年不够好，个人仅约10%代码使用，Opus4于2025-05发布后观察到增长、随后模型发布再拐点。事后回顾，无增长曲线、留存、付费或反事实；不能证明仅模型造成PMF或所有产品需提前半年下注。问答中他估计较早模型与产品各约50%贡献，强调用户喜爱及体验细节，非归因实验。
+- Coding solved限定为个人及团队场景：TypeScript/React代码库刻意选择模型熟悉分布，称2025-10/11开始100%代码由模型写；仍承认复杂大仓库及小众语言难题。个人通常数十PR/日、某日150，未说明合并、审查、成功、质量或净生产率；5–10会话、数百Agent、夜间数千自述无同时活跃或资源分母。多数工作在手机进行不是全体员工行为。
+- 定时Loop用于PR/CI、flaky test及每30分钟反馈聚类；Routines为服务端持续触发的当时产品描述。团队通过Slack相互询问，声称公司无手写代码/SQL，是受访者未审计的广泛叙述；不同任务、实际状态、权限和结果仍需核。Opus4.7自行建议周期报告、并行等为使用案例，非通用调度保证。
+- 跨专业通才：团队多职能成员写代码，仍各有专长；工程内广度与跨产品/设计/数据等不同。会计师可能更适合构建会计软件是判断而非质量对照。印刷术、识字率及书价数字为历史类比（未核原历史统计），未来软件如读写/发消息普及及快于50年为预测，不称已证明。
+- Seven Powers：受访者预计切换成本、流程优势弱化，网络效应、规模及独占资源仍重要；十年初创数量10×为推测。并非迁移成本归零或商业壁垒固定。
+- 内部称以公开Opus4.7 dogfood为主，也试用少量Mythos；不能声称完全相同模型访问。组织流程领先为其解释；Harness及安全机制一年后重要性下降是预测，非安全证据。MCP/CLI/API与慢速GUI为工具访问候选，统一token表示不等于调用语义/身份/权限相同；本地或云由模型决定、设计/loops/batch/computer use变好均为未来判断。
 
-- **核心结论2: Loops（循环调度）是 Agent 工作流的未来——简单到极致却最具爆发力的机制。**
-  - 关键证据: Loop = 让 Claude 通过 cron 起定时循环，可以是每分钟、每五分钟、每天。Boris 有几十个 Loop 在运行：babysit PRs（自动修 CI、rebase）、维持 CI 健康（自动修 flaky test）、每 30 分钟抓 Twitter 反馈并聚类。
-  - 关键证据: Anthropic 已推出 Routines（Loop 的服务器版）——关掉笔记本后 agent 继续运行。Boris 称 Loop"就是未来"，4.7 模型甚至开始自己建议启动 Loop。
-  - 关键证据: Anthropic 内部没有手写代码——所有 SQL、代码、甚至 Claude 之间通过 Slack 互相通信，跨 Agent 的问询自动路由。
+### 2. 质疑与对标
 
-- **核心结论3: 软件构建将像识字一样普及——历史上的印刷术是最精确的类比。**
-  - 关键证据: 15 世纪前欧洲识字率约 10%，识字的 scribes 为不识字国王服务。印刷术发明后 50 年，欧洲出版的文献超过了过去 1000 年总和。500 年后全球识字率 70%。Boris 认为软件开发将更快经历此过程。
-  - 关键证据: "最好的会计软件编写者不是工程师，而是好会计师——领域知识是难的部分，编程是简单的部分"。模型抹平了编程能力差异，让领域专家直接成为 builder。
-  - 关键证据: 未来团队将由 Cross-Disciplinary Generalists（跨学科通才）组成——既擅长产品工程，又精通设计、数据科学、产品管理。Claude Code 团队每个人（工程经理、PM、设计师、数据科学家、财务、用户研究员）都写代码。
-
-### 2. 质疑
-
-- **关于"编程已被解决"的质疑**: Boris 在访谈中也自我限定——"对我来说是的"，但承认"非常庞大复杂的代码库、小众语言"仍未解决。他的标准是"我可以全部用模型"，不等于"所有 GitHub 上的问题都被解决了"。
-- **关于 Harness 重要性的质疑**: Boris 说 Harness 重要性在下降——"模型变得更好，就不需要那么多 safety mechanisms"。但这假设模型幻觉和安全性会持续线性改善——历史上模型进步是 jagged 的，某些安全问题可能长期存在。
-- **关于 Loops 的质疑**: Loop 的极致特征是"最笨但最有效"，但大量 agent 无监督运行的累积风险——flaky test 的自动修复如果修复错了呢？大规模 agent-to-agent 通信的语义漂移如何管理？
-- **关于护城河框架的质疑**: Boris 引用 Hamilton Helmer 的 7 Powers 框架认为 switching costs 和 process power 被 AI 削弱，但换个角度——如果每个人都有相同的 AI 工具，network effects 和 scale economies 也可能被 AI-powered startups 更快地挑战。
-
-### 3. 对标
-
-- **跨域关联1: 印刷术类比 ↔ 软件民主化**: Boris 的类比精确契合——scribes（抄写员）= 传统工程师，印刷术 = AI coding agents，识字率普及 = 编程能力普及。差异在于：软件民主化会比印刷术快得多（不需要等 500 年教育体系和农业社会转型）。
-- **跨域关联2: Product Overhang ↔ 技术成熟度曲线 (Hype Cycle)**: Product Overhang 描述的是"模型能力 > 产品释放"的 gap——这是 AI 时代特有的不对称性（传统技术通常在产品成熟后才能力溢出）。Boris 的 pre-PMF 策略实质是"在 trough of disillusionment 入场，在 slope of enlightenment 收获"。
-- **跨域关联3: Agent-to-Agent 通信 ↔ 企业服务总线 (ESB) / 微服务架构**: Boris 描述的"Claude 通过 Slack 互相 ping 对方"实质是 AI-native 的微服务编排——将 ESB 的模式从 API 端点转移到了自然语言对话层面。
+- [[Product-Overhang]]：当前能力未利用与未来能力假设分别登记；评测、成本、安全、用户需求、留存及真实价值共同验证。
+- [[Software-Democratization]]、[[Cross-Disciplinary-Generalist]]、[[Role-Merging]]：原型、可持续交付、实际职责及独立专业能力区分；第94轮两份消息研究不是此团队质量复现。
+- [[Coding-Agents]]、[[Agent-Loops]]、[[Harness-Engineering]]：个人生成比例与业务终态、实际验收、在途副作用、重复调度及运营成本分别测；不能因未来对齐预测撤安全门。
+- [[Moats-in-AI-Era]]：迁移与实施成本、数据权限、互补资产及客户价值是待测变量。未审计案例、历史数字、模型训练或现版产品，low/mixed。
 
 ### 关联概念
 
