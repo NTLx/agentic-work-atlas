@@ -4,40 +4,30 @@ title: "Introducing computer use in Gemini 3.5 Flash"
 source_raw:
   - "[[20260624-gemini-3-5-flash-computer-use]]"
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-11-29
 tags:
   - source-summary
   - AI-Agent
   - enterprise-ai
   - automation
-evidence_level: high
-claim_type: extracted
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Introducing computer use in Gemini 3.5 Flash
 
+> Mateo Quiros，2026-06-24，[Google原始发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/)。原DeepMind URL重定向带跟踪参数失败，直接访问无参数canonical成功。第149轮全文回读本地Raw摘编及官网L214–261；medium/mixed。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: Computer Use 从独立模型演变为 Gemini 3.5 Flash 的内置工具——这标志着 agentic UI 交互正从"小众附加功能"变成"标准模型能力"
-  - 关键证据: 此前 Computer Use 仅作为独立 Gemini 2.5 模型提供，现在原生集成到主力 Flash 模型中
-- **核心结论2**: 安全措施预演了新兴的 Agent Control Plane 产品类别——定向对抗训练 + 两个可选企业防护系统（敏感操作确认 + 间接 prompt injection 检测）+ defense-in-depth 策略
-  - 关键证据: 安全措施的三层设计：模型层（对抗训练）→ 企业防护层（确认/检测）→ 基础设施层（沙箱/人机回环/访问控制）
-- **核心结论3**: Computer Use 支持浏览器、移动端和桌面三端环境，目标场景从消费者 demo 扩展到企业级长周期自动化任务（持续软件测试、跨专业应用的知识工作）
+Google将此前独立的Gemini 2.5 Computer Use能力纳入3.5 Flash模型，面向浏览器、移动及桌面环境，通过Gemini API和Enterprise Agent Platform供开发者构建UI自动化。模型根据屏幕观察提出动作，应用仍需实现执行环境并反馈结果；内置工具不意味着不需要UI适配、权限边界或运行时。软件测试与专业应用工作是目标场景，客户引述和展示非大规模可靠性研究。原发布benchmark主要为插图，本轮未提取数值或复现实验。
 
-### 2. 质疑
-- **关于"标准模型能力"的质疑**: Computer Use 作为内置工具目前只在 Gemini 3.5 Flash 上可用，其他厂商的路径不同（Anthropic 通过 API 提供 Computer Use，OpenAI 通过 Operator）——是否成为"标准"取决于行业收敛
-- **关于安全措施的质疑**: Prompt injection 检测是可选功能，不是默认开启——这在实际部署中可能被跳过
-- **关于企业采用的质疑**: 行业采用只有三家合作伙伴背书（Browserbase/Browser Use/UiPath），样本量小
+6月安全设计包含针对性对抗训练、可选的敏感动作确认和间接注入检测，并建议沙箱、人工复核及访问控制。检测不是对全部注入或错误动作的保证，且不等于业务授权。
 
-### 3. 对标
-- **跨域关联1**: Computer Use 作为内置工具与 [[ACI-Agent-Computer-Interface]] 理念一致——Agent 直接操作计算机界面而非通过 API
-- **跨域关联2**: 安全措施的三层设计与 [[Constraint-Infrastructure]] 的"约束嵌入运行时"形成对应
-- **跨域关联3**: 与 [[Agent-Ergonomics]] 的 "以 Agent 为第一公民" 呼应——模型原生支持 UI 操作意味着 Agent 不再需要额外的计算机界面适配层
+## 当前开发文档补证（2026-11-29）
 
-### 关联概念
-- [[ACI-Agent-Computer-Interface]]
-- [[Constraint-Infrastructure]]
-- [[Agent-Ergonomics]]
-- [[Agent-Containment]]
-- [[Prompt-Injection-Risk]]
+[Computer use](https://aistudio.google.com/docs/computer-use) L6–18、1498–1519、1638–1645、2121–2149：当前文档涵盖Gemini 4及3.x，旧摘要仅3.5 Flash可用已过时。截图输入、模型生成动作及客户端实际执行是不同阶段。内置分类包括财务、敏感数据修改、通信、账号、数据修改、用户同意及法律协议；即使配置了安全偏好，客户端仍须处理返回的确认要求。截图注入检测为opt-in、默认false，阻断被识别的内容不等于没有漏报。独立授权策略与隔离边界、动作目标、可信回执及人工接管需由应用实现；审计日志也需要按敏感性管理。没有运行UI agent或验证各模型/地区资格，当前接口合同不反向投射至6月发布。
+
+## 质疑与对标
+
+[[ACI-Agent-Computer-Interface]]、[[Constraint-Infrastructure]]、[[Agent-Ergonomics]]、[[Agent-Containment]]、[[Prompt-Injection-Risk]]：UI行动的灵活性不能替代接口级权限、确定性检查及真实业务终态。能直接通过稳定API完成的任务可先比较API与GUI的正确性、恢复及成本；不把模型原生工具称为自动消除适配层或证明全行业标准收敛。high/extracted→medium/mixed，原Raw不动，文档待正式晋升；未实测性能、安全或客户采用规模。

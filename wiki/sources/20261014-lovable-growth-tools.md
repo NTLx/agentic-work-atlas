@@ -7,7 +7,7 @@ original_raw_file: "20261014-lovable-growth-tools.md"
 original_body_sha256: "4a82d1da8003b5fd672a129d10ce636b62b740a080e2d9591839e27e28574df0"
 indexed_at: "2026-10-22T16:52:33+08:00"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-loops
@@ -74,7 +74,7 @@ Google Ads、Meta Ads、Google Tag、Meta Pixel、Search Console、Semrush、Ana
 
 ### 2. 证据边界
 
-- 57% 小企业增长挑战来自 Lovable 引用的外部调查；本页没有展开研究设计。
+- 57%来自Federal Reserve Banks 2025 Small Business Credit Survey，2026报告对应题目为过去12个月获客/增长销售挑战，多选；详见原报告补证。
 - “400+ builders”调查是 Lovable 自有调查，缺少抽样与问卷细节。
 - 页面没有披露 campaign performance、CAC、conversion uplift 或 retention 数据，因此不能推出 Growth Tools 已提高商业结果。
 - Google/Meta 的广告投放仍受各自平台 review、billing、policy 与账户状态约束；Lovable 不是完整闭环的唯一执行者。
@@ -85,6 +85,12 @@ Google Ads、Meta Ads、Google Tag、Meta Pixel、Search Console、Semrush、Ana
 - 与 [[Organization-as-Agent-Harness]]：权限和支付动作仍由外部账户、连接器和 approval gate 决定；模型能力不是运行边界。
 - 与 [[Context-Engineering]]：应用本身的 product context 被复用于营销内容、SEO、广告创意和分析，是跨生命周期 context reuse 的实例。
 - 与 [[Input-Output-Outcome]]：从“app 已生成”继续向 signup / booking / sales 等 outcome surface 移动，但来源没有证明 outcome 已改善。
+
+## 原文及调查回核（2026-11-29）
+
+重取[Lovable原文](https://lovable.dev/blog/introducing-growth-tools) L16–62，保持历史index/hash。Google/Meta广告账单由各广告账户处理，Lovable不加广告费服务费，但计划迭代和创意生成耗Lovable credits；daily budget非全部商业支出上限。广告平台审核、用户上线批准、实际开始投放、转化及回款分开；文章称不会自行变更campaign，按用户要求执行更改。Google Tag/Meta Pixel记录事件不证明广告带来因果增量，需独立归因、去重、同意及效果测量。Free/Pro/Business发布时可用，Enterprise由管理员开启连接器；未核当前套餐、实际投放、隐私或成本。
+
+回核[2026 Report on Employer Firms](https://www.fedsmallbusiness.org/reports/survey/2026/2026-report-on-employer-firms) 2026-03-03，及[完整报告PDF](https://www.fedsmallbusiness.org/-/media/project/clevelandfedtenant/fsbsite/reports/2026/2026-report-on-employer-firms/2026-report-on-employer-firms.pdf) 第9页（印刷页3，截图核验）和方法部分L1980–2038。2025-09-03至11-14全美便利样本6,525家1–499员工企业，运营挑战题N=6,425，多选，获客/增长销售57%、招聘/留人46%；按规模、年龄、行业、地理及所有者特征raking加权，非随机样本，非所有无雇员创业者或Lovable客户，不能作为实际增长工具需求/转化率或TAM。400+ builders自有调查仍缺详细抽样。报告待正式晋升，未独立复算权重或全部数据。
 
 ## 编译决策
 
