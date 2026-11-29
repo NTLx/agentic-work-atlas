@@ -7,7 +7,7 @@ original_raw_file: "raw/20261005-openai-eu-text-provenance.md"
 original_body_sha256: "0435ba9ea4ca5a80d6979e0d3dd3908f634f070857eba04e9f797d8e75a48ee2"
 indexed_at: 2026-10-21T12:43:24+08:00
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-11-29
 tags:
   - source-summary
   - content-provenance
@@ -46,17 +46,19 @@ source_locator:
 - **关于输出质量**：Astra 多项 benchmark 表格中，OpenAI 自评称有/无水印未见“meaningful”性能差异。该结论是 OpenAI 基于其选定 benchmark 的自我评估；表格数值有升有降，未提供足以把“未见有意义差异”推广到长尾任务、主观质量或所有模型的独立验证。
 - **关于检测结果解释**：命中只能支持“文本含有该 provider 水印信号”这一有限判断，不量化 AI 与人的贡献比例，也不构成作者身份、责任、权利或真实性证明；未命中可能源于篇幅短、编辑、翻译、模型覆盖范围等，不能反推人工写作。
 - **关于部署策略**：EU 产品逐步启用、API 全球 opt-in、detector 限定专家访问，是 OpenAI 在技术不确定性下的政策选择。与 Anthropic 来源所述的全球启用策略不同；不能把 Anthropic 的 rollout 理由或范围套用于 OpenAI。
-- **数据与来源可靠性**：OpenAI 官方页面是其自身机制、计划和实验数字的一手来源，适合提取“OpenAI 如何实现/自评/部署”的事实；其性能与质量主张仍有厂商自评边界。技术报告当时标注为后续补充，本文未把未披露的算法细节补写为事实。
+- **数据与来源可靠性**：OpenAI 官方页面是其自身机制、计划和实验数字的一手来源，适合提取“OpenAI 如何实现/自评/部署”的事实；其性能与质量主张仍有厂商自评边界。官方页面链接技术报告并称将补充细节，本轮未读取报告，不把未披露或未核验的实现细节补写为事实。
 
 ### 3. 对标
 
 - **与 [[Claude-Text-Watermark]] / [[SynthID-Text]] 对照**：两者都属于生成阶段嵌入、事后由 provider detector 验证的文本水印技术族；Anthropic 页面将 Claude 实现描述为 SynthID-Text 变体，而 OpenAI 把 textGrain 作为独立实现，并把 SynthID for text 列为比较对象。共同技术类别不意味着算法同一。
 - **与启发式 AI detector 对照**：文本水印在生成时携带特定实现的统计信号，由相应 detector 检查；heuristic AI detectors 则从文本表面模式估计生成来源，不应混作同一种机制。二者的错误类型和证据含义不同。
-- **部署与跨域判断（综合）**：Anthropic 的来源记录全球启用 Claude 水印；OpenAI 采取 EU 合格产品逐步启用、API 全球 opt-in、detector 受限访问。它们显示同一合规/内容 provenance 问题可以导向不同的部署边界，而非单一行业默认策略。
+- **部署与跨域判断（综合）**：Anthropic 的来源宣布上线时全球部署 Claude 水印；OpenAI 采取 EU 合格产品逐步启用、API 全球 opt-in、detector 受限访问。它们显示同一合规/内容 provenance 问题可以导向不同的部署边界，而非单一行业默认策略。
 - **分层 provenance（OpenAI 的框架）**：OpenAI 将开放标准/Content Credentials、不可见水印、verification 工具与政策、滥用检测、举报、调查及 enforcement 组合使用。C2PA/Content Credentials 记录文件来源与历史，水印可在 metadata 被移除后留下信号；这是互补层，不表示 C2PA 就是文本水印。
 - **共同边界（跨来源综合）**：短文本或低选词自由度的文本更难检出，编辑/改写会削弱信号；检测到的是生成路径相关信号，不能据此确定身份、责任、所有权或真实性，未检出也不能证明人工创作。各实现的量化表现和 rollout 仍须分开归属各自来源。
 
 ## 证据定位
+
+2026-11-29 回读 canonical 官方正文（机制、实验与表格、限制、部署及分层 provenance，L43–101）；原固定文件仍为 index，未重获同一字节，保留原哈希。API 当时为默认关闭、部分模型可选；不把发布时的计划写成当前全量覆盖。检测率与目标 FPR 不能直接解释为个体文本归属概率。
 
 - textGrain 的命名、机制及与 SynthID 的比较：原文 `How our watermarking works and performs`。
 - 1% target FPR、200/400-token 心理学结果、数学类较低结果及 synonym 编辑实验：同节正文和 ELI5 图表说明。

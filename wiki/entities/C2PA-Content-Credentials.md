@@ -8,7 +8,7 @@ aliases:
   - Coalition for Content Provenance and Authenticity
 definition: "C2PA 开放标准定义的数字资产来源凭证技术，通过签名、资产绑定与声明记录可验证的 provenance；验证凭证完整性和签名信任不等于验证内容真实、历史完整或用户身份。"
 created: 2026-08-16
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - content-provenance
   - ai-safety
@@ -32,7 +32,11 @@ source_raw:
 
 ### 机制与边界
 
-依据 [C2PA Explainer v2.4](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html) §2、§4、§6、§7（本轮定义勘误依据，待正式来源晋升）：
+依据 [C2PA Explainer v2.4](https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html) §2、§4、§6、§7（定义勘误依据，待正式来源晋升）：
+
+- Manifest 包含有关资产的声明；签名和绑定用于检验声明完整性及与当前资产的关联。
+- 信任列表用于评估签名者是否为已知可信实施方；不代表声明中所述事件已由独立机构核验。
+- 可内嵌 Manifest，也可通过 soft binding 查找外部凭证；不能承诺在任意转换或平台上持续可恢复。
 
 ## 前提与局限性
 
