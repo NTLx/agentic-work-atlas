@@ -6,9 +6,9 @@ aliases:
   - 个人 AI 助理
   - 持续助理
   - Persistent Assistant
-definition: "拥有持续记忆、长期上下文、关系型交互的 LLM 应用；区别于'用完即走'的工具——用户从'按需调用'变成'持续委托'"
+definition: "支持个人跨会话或跨任务协作的 AI 助理，可能组合持久记忆、目标、反馈、主动服务与有界执行"
 created: 2026-06-06
-updated: 2026-10-09
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -33,89 +33,33 @@ source_raw:
 # Personal AI Assistant（个人 AI 助理）
 
 > [!definition] 定义
-> **Personal AI Assistant** 是拥有持续记忆、长期上下文、关系型交互的 LLM 应用；区别于"用完即走"的工具——用户从"按需调用"变成"持续委托"。代表实现：OpenAI ChatGPT (Dreaming V3)、Anthropic Claude Cowork/Claude Code。2026 起这类应用成为 LLM 产品架构的稳态形态。
-
-## 与"工具"的对比
-
-| 维度 | 工具 (Tool) | 持续助理 (Personal AI Assistant) |
-|------|-------------|--------------------------------|
-| 调用方式 | 按需 | 持续在场 |
-| 上下文 | 单次会话 | 多年累积 |
-| 切换成本 | 低 | 高（积累不能迁移） |
-| 商业模式 | 一次性 / 按使用 | 订阅 |
-| 关系定位 | 任务导向 | 关系导向 |
-| 数据归属 | 任务数据 | 个人数据（隐私敏感） |
-| 监管风险 | 低 | 高（涉及个人生活） |
-
-## 形式化
-
-```
-旧: LLM = 工具（按需调用）
-新: LLM = 持久助理（持续在场）
-工具价值 = f(任务完成度)
-助理价值 = f(任务完成度) + 关系深度 + 持续记忆价值
-```
-
-## 关键特征
-
-- **持续记忆** — 不只记单次会话，记用户整个生活/工作脉络
-- **主动服务** — 不只等指令，能主动提醒、建议、跟进
-- **关系深度** — 积累用户偏好、风格、忌讳
-- **跨设备同步** — 多端状态一致
-- **用户主权** — 可审可改可删
-
-## 从 Persistent Assistant 到 Permanent Active Intelligence（2026-10）
-
-[[20261004-lenny-openai-head-chatgpt-new-era]] 把这个 Entity 从“有长期记忆的聊天助理”再推进一步。Tibo Sottiaux 描述的目标形态不是要求用户不断选择模型、模式或 Agent topology，而是一份**持续存在的 intelligence**：理解用户目标与偏好、从反馈学习、可长期在后台工作，并能在会议、邮件、短信、屏幕和不同设备之间保持连续性。
-
-**判断**：Personal AI Assistant 更稳定的产品抽象不是某个聊天窗口，而是一个连续的状态对象：
-
-```text
-identity + memory + goals + agency + availability + guardrails
-```
-
-客户端、模型选择、reasoning effort、单 Agent / 多 Agent 和具体 harness 都应尽量下沉为系统实现细节。这样，“持续助理”的价值才从“记得过去聊过什么”扩展到“在跨时间、跨界面和跨任务中持续替用户推进目标”。
-
-这也解释了为什么配置复杂度可能与产品成熟度负相关：当用户必须理解 model picker、不同工作模式或手工 loops 才能获得稳定结果时，系统仍把内部架构成本暴露给用户。更成熟的助理应自动路由这些复杂性，只在权限、风险或目标冲突等真正需要人类判断的地方请求介入。
-
-> [!warning] 边界
-> 访谈发生在 Dots 刚发布阶段。24/7、跨设备控制、长期 memory coherence 和“app 几乎消失”主要是 OpenAI 产品负责人描述的产品方向，不等于这些能力已经在大规模真实使用中被独立验证。持续 agency 同时会放大隐私、权限、误操作、prompt injection 和退出权问题，因此“更主动”不能脱离 guardrails 与用户控制单独优化。
-
-## 关键挑战
-
-| 挑战 | 含义 | 缓解 |
-|------|------|------|
-| 持续 compute cost | 后台跑吃算力 | 商业模式承担 |
-| 隐私合规 | 涉及个人数据 | 端到端加密、用户控制 |
-| 训练回授 | 用户修改 = 标注员 | 知情同意 |
-| 退出权缺失 | 切换成本高 | [[Exit-Sovereignty]] |
-| 身份偏差 | AI 画像 ≠ 真实用户 | 频繁 [[Memory-Summary-Page]] |
-
-## 关联概念
-| 本库主题 | Personal AI Assistant 的连接 |
-|---------|-------------------------|
-| [[Dreaming]] | OpenAI 代表实现 |
-| [[Memory-Architecture]] | 核心组件 |
-| [[OpenAI]] | 代表产品方 |
-| [[Claude-Cowork]] | Anthropic 代表实现 |
-| [[Claude-Code-CLI]] | Anthropic 编程助理 |
-| [[Context-Engineering]] | 持续上下文场景 |
-| [[Multi-Layer-Memory]] | 平行概念 |
-| [[Memex]] | 历史范式 |
-| [[Exit-Sovereignty]] | 退出权保障 |
-| [[Co-Existence]] | 工作关系范式 |
-
-## 关联产品
-
-- OpenAI ChatGPT (Dreaming V3)
-- Anthropic Claude Cowork
-- Anthropic Claude Code CLI
+> 面向个人的 AI 助理，可通过持久状态、记忆、用户授权与反馈支持跨会话或跨任务协作。持续性、主动性、执行权限与可用性是不同设计轴，不要求所有助理具有24/7运行或多年记忆，也不预设其成为所有LLM产品的稳态形态。
 
 ## 关键数据点
 
-（关键事实、统计、时间线从原 raw 源沉淀，见 source_raw 字段）
+- [[20260604-openai-dreaming-memory]]：2026-06发布的 Dreaming 记忆整理与 summary 管理机制支持跨会话个性化；记忆摘要不是原始来源全集，纠正、不再提及和完全删除不同。现行功能按账号与配置变化。
+- [[20261004-lenny-openai-head-chatgpt-new-era]]：Sottiaux 2026-10-04 访谈描述持续 Agent、目标、偏好、后台执行和多客户端协作；承认初始发布并不完善。DevDay 停机提醒为个人自报案例，受访者拒绝让 Dot 自主修复，恰好说明感知、通知与授权处置不同。官方[Dots产品页](https://chatgpt.com/features/dots/)为产品描述，不证明长期可用性、准确记忆、设备覆盖或安全效果。
+- Claude Cowork 与 Claude Code 为相邻工作场景，不因共享Agent能力就等同具备永久个人身份和全部跨设备状态。
+
+## 设计与验收维度
+
+| 维度 | 应分别检验 |
+|---|---|
+| 身份与状态 | 持续目标、上下文范围、来源、版本与跨会话恢复 |
+| 记忆 | 相关性、时效、纠错、访问与删除传播 |
+| 执行 | 可用工具、真实授权、调度条件、终态回执、停止和副作用 |
+| 主动性 | 触发依据、通知价值、频率、误报与用户退出 |
+| 可用性与经济 | 任务延迟、资源预算、失败恢复、实际净效用 |
+| 用户控制 | 审核、导出/迁移可行性、撤销授权、隐私与责任 |
+
+上述为本库设计框架，不是加总效用公式或必要充分条件。按需工具也可拥有持久状态、订阅模式与高监管风险；助理亦可按量计费。切换成本由数据可迁移性、工作流依赖和合同决定，而非持续记忆天然不可迁移。界面可隐藏无关配置，但重要风险、授权、成本及状态仍须可见、可干预。
 
 ## 前提与局限性
 
-（边界条件、反例与适用场景）
+现有发布、访谈和使用案例不足以证明个人助理一定降低总注意力成本、增加长期福利或形成商业锁定。持续身份也不意味着跨 Agent/账号共享所有记忆；用户修改记忆不等于训练授权，端到端加密亦非所有实现的既有属性。需按具体服务的机制、权限、合同及结果验证。
 
+## 关联概念
+
+- [[Dreaming]]、[[Memory-Architecture]]、[[Memory-Summary-Page]]、[[Multi-Layer-Memory]]、[[Context-Engineering]]
+- [[Memex]]、[[Exit-Sovereignty]]、[[Co-Existence]]
+- [[Claude-Cowork]]、[[Claude-Code-CLI]]、[[OpenAI]]、[[Delegative-UI]]

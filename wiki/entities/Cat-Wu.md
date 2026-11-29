@@ -4,11 +4,11 @@ title: Cat Wu
 aliases:
   - Cat Wu
   - Catherine Wu
-definition: "负责 Claude Code 产品、强调 AI 原生发布和 PM 角色转型的 Anthropic 产品负责人"
-validated_source: "https://www.linkedin.com/in/cat-wu"
-validated_at: "2026-05-08"
+definition: "2026年5月 Anthropic 官方会议记录列为 Claude Code 产品负责人"
+validated_source: "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build"
+validated_at: "2026-11-29"
 created: 2026-05-08
-updated: 2026-05-26
+updated: 2026-11-29
 tags:
   - person
   - AI
@@ -21,26 +21,19 @@ source_raw:
 # Cat Wu
 
 > [!definition] 定义
-> **Cat Wu**（Catherine Wu）是 Anthropic Claude Code 和 Cowork 的产品负责人。
-> 她毕业于普林斯顿大学计算机科学专业，曾任 Scale AI 产品工程师、Dagster 工程经理、Index Ventures 风投投资人。
-> 2024 年 8 月加入 Anthropic 后，她与 Boris Cherny 搭档推进 Claude Code 产品线，并持续观察 AI 时代 PM 能力结构的变化。
+> Anthropic [2026-05-26会议记录](https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build) 将 Cat Wu 列为 Head of Product, Claude Code。本页记录该历史角色与产品工作方法，未核完整职业履历或当前任职变化。
 
-## 职业履历
+## 关键数据点
 
-| 时间 | 事件 |
-|------|------|
-| 大学 | 普林斯顿大学计算机科学专业 |
-| 早期 | Scale AI 产品工程师 |
-| 2020-2024 | Index Ventures 风投投资人（服务 Figma、Datadog、Discord 等） |
-| 2024 年 8 月 | 加入 Anthropic |
-| 2025 年 7 月 | 被 Cursor（Anysphere）挖角，两周后回归 Anthropic |
-| 2025-2026 | 与 Boris Cherny 搭档领导 Claude Code 产品，推动发布周期从 6 个月降至 1 天 |
+- [[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]]：受访者描述部分功能发布周期由约6个月缩至1个月，有时1周甚至1天；不是整个产品线由半年缩至一天的对照统计。模型、流程、授权、团队组成及任务差异均可能影响速度。
+- Research Preview、Evergreen Launch Room、团队原则与指标回顾是其描述的组织实践；PRD仍用于不明确或基础设施投入大的项目。不据此取消必要的安全门、风险审批或独立验收。
+- PM 与工程/设计边界变化、让模型反思错误、使命对齐及随模型改善删除功能属于实践或判断。不能由模型自述获得真实因果解释，也不能由一个厂商案例证明通才替代专业人员或删除功能必优于新增。
 
-## 核心思想贡献
+## 前提与局限性
 
-- **AI-Native Shipping**: 产品发布周期从月到天——不是靠更好模型，而是靠流程和文化
-- **Research Preview 策略**: 降低发布门槛的核心方法论
-- **PM 角色转型**: PM 从 roadmap 对齐者变为"高速公路设计师"
-- **Model Introspection**: 最 underrated 的 AI 技能——让模型自省错误
-- **Mission Alignment 为组织效率**: Anthropic 极速迭代的底层驱动
-- **Delete Features > Add Features**: 新模型让删除功能比新增功能更有价值
+旧页学历、其他雇主、加入月份及跳槽经历未获本轮充分核实，撤出稳定传记。访谈不是组织对照实验；不将局部周期、使命及文化直接归因为组织整体生产率。保留历史身份及来源关联。
+
+## 关联概念
+
+- [[Boris-Cherny]]、[[Claude-Code-CLI]]、[[AI-Native-Shipping]]
+- [[Research-Preview]]、[[PM-in-AI-Era]]、[[Model-Introspection]]

@@ -8,8 +8,8 @@ aliases:
   - 慢速对话
 definition: "用户将目标或部分决策与执行委托给 Agent，通过进度观察、异常升级、干预及结果验收维持控制的交互设计。可与逐轮对话、直接操作和主动通知组合，反馈周期不是定义条件。"
 created: 2026-07-17
-updated: 2026-11-28
-evidence_level: medium
+updated: 2026-11-29
+evidence_level: low
 claim_type: synthesized
 tags:
   - interaction-design
@@ -35,7 +35,7 @@ source_raw:
 
 ## 关键数据点
 
-- [[20260717-openai-scorecard-ai-age]] 提供 ready-to-use / needs-correction / needs-escalation 的结果分类，以及行动前权限与 review 阈值的设计建议；属于厂商框架，不是 UI 对照试验。
+- [[20260717-openai-scorecard-ai-age]] 原文第三问建议记录 ready-to-use / needs-correction / needs-escalation，并在行动前明确权限与审批边界；不是已实测的 ChatGPT Work 内置三态合同，三类也需另定义未完成、取消、阻塞及安全拒绝等结局。[[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]] 提供组织协调与授权的案例，不是 UI 对照试验。
 - 本页 2026-07-17 原版来自模型模拟圆桌与 think 综合。所谓 Norman 矩阵、Simon 级联、Victor-Karpathy 度量约定定理、Seely Brown 四权利均未定位到这些学者发表相应命题的原始证据，不应归为其真实发言或定理。
 - 暂无本页所需的不同交互方式长期能力保持、错误传播系数或通知频率效应的直接实测。以下是待验证的设计假设。
 
@@ -69,7 +69,7 @@ source_raw:
 - 委派并不意味着全程无人监督，须按影响范围、可逆性和授权安排检查点。
 - 过程观察、结构化摘要和高频对话都可能提供有用反馈；不能先验规定谁拥有“全带宽”。
 - 元操作能否支持独立判断力的形成和保持，需要明确测量目标并做经验检验；测量约定与技术可行性均重要。
-- 不从模型圆桌推导学者背书、因果效应或普遍制度缺失。
+- 不从模型圆桌推导学者背书、因果效应或普遍制度缺失；本页为低证据综合设计假说，不以厂商流程建议视为独立验证。
 
 ## 关联概念
 
