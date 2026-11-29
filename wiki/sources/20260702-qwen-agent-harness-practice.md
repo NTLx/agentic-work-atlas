@@ -4,40 +4,30 @@ title: "千问 C 端 Agent Harness 思考与实践"
 source_raw:
   - "[[20260702-qwen-agent-harness-practice]]"
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
-evidence_level: high
-claim_type: extracted
+evidence_level: medium
+claim_type: mixed
 ---
 
 # 千问 C 端 Agent Harness 思考与实践
 
+> 本地Raw为朱达2026-06-07 CCF YOCSEF杭州论坛演讲整理，2026-07-03剪藏；[公众号](https://mp.weixin.qq.com/s/l70iUM0bIpG9EdV9Px7QPQ)本轮无法打开。CCF 2026-06-12[官方活动报道](https://www.ccf.org.cn/YOCSEF/xwdt/lt/2026-06-12/902890.shtml)检索摘要支持报告题目与多快好省；正文请求405，未取得独立完整讲稿或音频。medium/mixed。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: C 端通用 Agent 的产品化方法论是"多快好省"——多（通用任务类型）、快（执行时间对得上交付质量）、好（定义"好"比做到"好"更难）、省（Token 消耗降至海外产品 1/10）。千问月活 3 亿，2026 年 1 月上线通用复杂任务 Agent，历时半年打磨。
-  - 关键证据: Token 消耗降至海外产品 1/10；执行时间降至初始 1/3；通过"链路固化"将反复执行的路径编码为代码。
-- **核心结论2**: 主动服务（从被动响应到精准预判）需要四大组件——User Memory + Environment + Task System + Assistant，三大核心挑战是环境建模、低成本感知、"情商"。"情商"问题可能需要在基模层面解决。
-  - 关键证据: 朱达明确指出"很少训练模型怎么主动发起话题"，认为这需要基模层面的能力。
-- **核心结论3**: 从 Harness Engineering 到 AIWare Engineering 的演进框架——借用计算机史类比（1968 年软件危机），提出"AI 的下一步不只是技术问题，是人+AI 的组织方法论"。核心判断：Harness 短期收益高于优化模型，但随基模进步很多脚手架会被淘汰。
-  - 关键证据: 引用 Karpathy 的 Harness 七模块框架（O-E-T-C-L-V-G），但延伸到 AIWare Engineering 层面。
+- “多快好省”是演讲者的产品框架：覆盖任务类型、匹配质量与耗时、定义评价标准、降低推理成本。通用规划与垂直能力组合、并行执行、选择模型、缓存和链路固化是候选工程手段。
+- 本地整理报告称2026年1月上线任务助理、执行时间约为初始1/3、Token约为未指名海外产品1/10；没有任务集、时间窗口、同质量基准、模型及缓存口径，非可复算比较，也非净成本减至1/10。旧Summary的3亿MAU及半年打磨未见本地Raw明确指标，撤回。钱币覆盖例子说明完整性要求，不把数量估计当作已核历史事实。
+- 链路固化：重复路径在探索后可以复用或改写为确定性代码。适用于稳定接口、明确不变量和可验收结果；分布变化、异常处理及回退仍需测试。原文未给自动晋升规则或对照，不能声称已实现自动编译全部经验。
+- 主动服务提出User Memory、Environment、Task System、Assistant四组件，事件触发减少持续高成本推理。隐私利用、打扰时机、通知与行动权限是不同合同；“情商可能需基模解决”为演讲者假设，不排斥规则、交互设计、用户设置或后训练。
+- O/E/T/C/L/V/G七维框架及AIWare Engineering为本地演讲整理所述分类和组织愿景；未核Karpathy原始归因。软件危机、人类进化类比非历史/生物学证据。模型升级可能降低部分脚手架需求，但权限、终态验收与责任仍需检验；不证明harness收益永远大于模型优化。
 
-### 2. 质疑
-- **关于"多快好省"的质疑**: 方法论框架化程度高但细节不足。"链路固化"的具体实现机制（何时触发、如何判断可固化、固化的粒度）未展开。Token 消耗 1/10 的对比基准不明确（对比哪个海外产品？Claude Artifacts? ChatGPT?）。
-- **关于"情商需要基模解决"的质疑**: 将主动服务的"情商"归因于基模能力，可能低估了工程手段（如 fine-tuning、RLHF、prompt engineering）在可控场景下的效果。这是务实派工程师常见的"基模决定论"倾向。
-- **关于 AIWare Engineering 的质疑**: 1968 年软件危机的类比有启发性，但"软件工程"作为学科花了数十年才成熟。AIWare Engineering 目前更像一个愿景，缺少可操作的方法论框架。
+## 质疑与对标
 
-### 3. 对标
-- **跨域关联1**: "链路固化"（Agent 首次执行需反思规划，积累后固化为代码）类似软件工程中的"重构"——从探索性代码到稳定抽象的演化。也类似制造业从手工到自动化的路径。
-- **跨域关联2**: Harness Engineering 七模块框架（O-E-T-C-L-V-G）与 Agentic Engineering 的系统分类高度重合，但朱达的延伸点在于：Harness 的下一步不是更精细的工程，而是"人+AI 协作"的组织设计。
-- **跨域关联3**: "低功耗，够用就行"的进化论类比与 FinOps 中的"成本-效果帕累托前沿"呼应——不是追求最高智能，而是在成本约束下找到最优均衡点。
+[[Agent-Harness]]、[[Harness-Engineering]]、[[Context-Engineering]]：按任务级质量、延迟、全成本和失败恢复评价模型/工程组合；主动服务按用户同意、事件证据、触达与退出控制验收。保留链路固化作为可测试方法，不机械新增AIWare等实体。
 
-### 关联概念
-- [[Agent-Harness]]
-- [[Harness-Engineering]]
-- AIWare-Engineering（待建 entity）
-- [[Context-Engineering]]
-- Active-Service（待建 entity）
-- 链路固化（待建 entity）
+## 回核边界（2026-11-29）
+
+全文回读本地Raw（包含演讲整理全文），核CCF官方索引摘要而非全文；未重新获取公众号、核原始演讲、测量数据或当前产品状态。定量指标仅作历史自述，重要无法溯源的MAU删除。high/extracted→medium/mixed。

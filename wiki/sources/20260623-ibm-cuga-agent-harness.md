@@ -4,42 +4,31 @@ title: "Build real agentic apps using CUGA: IBM's lightweight agent harness"
 source_raw:
   - "[[20260623-ibm-cuga-agent-harness]]"
 created: 2026-07-05
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-harness
   - agentic-engineering
   - enterprise-ai
 evidence_level: medium
-claim_type: extracted
+claim_type: mixed
 ---
 
 # Build real agentic apps using CUGA: IBM's lightweight agent harness
 
+> IBM Research团队，[Hugging Face社区文章](https://huggingface.co/blog/ibm-research/cuga-apps)，2026-06-23。厂商开发经验和示例，medium/mixed。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: CUGA 代表了 "governed by construction" 的 harness 设计——六种策略类型（Intent Guard/Tool Approval/Output Formatter/Tool Guide/Rate Limiter/CustomPolicy）在运行时内置，治理路径是默认路径而非附加层
-  - 关键证据: IBM Research 开源项目，pip install cuga，策略系统使用 sqlite-vec 进行语义匹配，策略文件版本化在 .cuga 文件夹中
-- **核心结论2**: CUGA 的轻量 API 设计（`CugaAgent` = 工具列表 + prompt → `await agent.invoke(...)`）体现了 "Harness carries the load" 理念——planning、reflection、variable-tracking 由 harness 承担，使较小的开源模型也能在 AppWorld 和 WebArena 等 benchmark 上领先
-  - 关键证据: 三个推理模式（Fast/Balanced/Accurate）、三种沙箱（local/Docker/E2B cloud）、模型无关的一键切换
-- **核心结论3**: CUGA Supervisor 的多 Agent 架构（Ouroboros 七 Agent 线索生成系统）和 Agent Skills（SKILL.md + ALTK-Evolve 自进化）展示了从单 Agent 到多 Agent 的平滑扩展路径
-  - 关键证据: 两个打单文件应用示例 + Sovereign Core 生产部署（gpt-oss-120b 完全离线运行，OpenTelemetry 追踪）
+- CUGA（Configurable Generalist Agent）封装规划、CodeAct执行、状态跟踪、反思与重新规划；通过模型提供方、Fast/Balanced/Accurate模式和local/Docker/Podman/E2B执行环境配置权衡。约24个单文件FastAPI示例说明API使用方式，不等于全部示例生产就绪；原文区分showcase与additional apps。
+- 策略运行时的六类，按官网L161–168：Intent Guard、Tool Approval、Tool Guide、Playbook、Output Formatter、CustomPolicy。旧Raw/摘要将Playbook误写成Rate Limiter，本轮纠正；不据此断言其他版本没有限流能力。意图检查在选工具前，工具审批在生成代码后检查工具使用，输出格式约束在最终消息时。sqlite-vec语义匹配、状态/工具触发及.cuga文件为所述机制，不是安全保证。
+- CugaSupervisor可委派独立上下文的专长Agent，也可接入A2A外部Agent。Ouroboros展示一个supervisor加七个specialists及三类policy；上下文隔离不等于凭据、网络、外部状态或故障全面隔离。Agent Skills按需加载；ALTK-Evolve从运行中更新skill为设计主张，更新质量仍需独立测试及回退。
+- Sovereign Core的Boundary Isolation案例声称模型、数据及控制/执行均在租户边界内，临时容器、默认gpt-oss-120b离线、私网工具审批和租户内OpenTelemetry/Grafana Tempo。该合同依具体部署、网络和配置成立，不是任意CUGA默认配置，也非已经通过独立安全审计。
 
-### 2. 质疑
-- **关于"governed by construction"的质疑**: 六种策略类型覆盖了常见场景，但策略本身仍需人工定义——"governed by construction"指的是治理机制内置，而非治理规则自动生成
-- **关于 benchmark 领先的质疑**: AppWorld 和 WebArena 的领先可能部分归因于 harness 设计，也可能部分归因于模型选择——需要更严格的 ablation 研究
-- **关于 ALTK-Evolve 的质疑**: Agent 从自身运行中改进 Skill 存在自我强化偏差的风险——如果初始 Skill 有缺陷，自我进化可能放大而非修正
+## 质疑与对标
 
-### 3. 对标
-- **跨域关联1**: CUGA 的 "governed by construction" 与 [[Constraint-Infrastructure]] 理念完全一致——将约束嵌入运行时而非事后附加
-- **跨域关联2**: CUGA 的轻量 API + 策略系统与 [[HaaS-Harness-as-a-Service]] 的 "从构建 API 到构建 Harness 运行时" 对应——CUGA 的开源 runtime 可由用户部署或包装为服务；不因框架/API 存在就自动成为厂商托管 HaaS
-- **跨域关联3**: Agent Skills 的按需加载模式与 [[Context-Engineering]] 中的 "Just in Time" 检索和 [[Skill-Chains]] 形成呼应
+AppWorld/WebArena领先为作者自述，未查排行榜的具体版本、任务、模型、预算或消融，不把收益归因harness本身。模型无关接口不保证任意模型行为/工具能力相同。语义触发可能漏检或误判，工具执行仍需确定性权限和隔离；版本化策略、审批及trace存在不证明安全或合规。[[Constraint-Infrastructure]]、[[Agent-Harness]]、[[Context-Engineering]]、[[Skill-Chains]]、[[Agent-Orchestration]]：治理与执行结合的候选设计；[[HaaS-Harness-as-a-Service]]：开源runtime可自部署，非天然托管服务。
 
-### 关联概念
-- [[Agent-Harness]]
-- [[HaaS-Harness-as-a-Service]]
-- [[Constraint-Infrastructure]]
-- [[Context-Engineering]]
-- [[Skill-Chains]]
-- [[Agent-Orchestration]]
+## 回核边界（2026-11-29）
+
+完整回读本地Raw摘编及官网L85–95、147–188。未安装、阅读完整代码、审许可证、复现benchmarks或实测Sovereign Core。原始Raw保留，按发布文修正六类策略和部署口径。

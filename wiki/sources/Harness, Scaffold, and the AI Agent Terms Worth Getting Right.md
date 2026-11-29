@@ -4,41 +4,38 @@ title: "Harness, Scaffold, and the AI Agent Terms Worth Getting Right"
 source_raw:
   - "[[Harness, Scaffold, and the AI Agent Terms Worth Getting Right]]"
 created: 2026-05-27
-updated: 2026-05-27
+updated: 2026-11-29
 tags:
   - source-summary
   - AI-Agent
   - architecture
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Harness, Scaffold, and the AI Agent Terms Worth Getting Right
 
+> Sergio Paniego、Aritra Roy Gosthipaty，[Hugging Face 2026-05-25术语文章](https://huggingface.co/blog/agent-glossary)。引发讨论的帖子为共同作者Aritra（@ariG23498），非旧摘要所称Arnav Gupta。作者明确不规定统一定义；medium/mixed。
+
 ## 编译摘要
 
-### 1. 浓缩
+| 术语 | 本文采用的细粒度定义 |
+|---|---|
+| Model | 单次模型计算；模型输出工具调用意图，不负责外部执行 |
+| Scaffold | 定义行为的指令、工具描述、解析及上下文管理等 |
+| Harness | 调用模型、执行工具、控制循环及停止的运行层 |
+| Orchestrator | 以多个Agent为工作单元协调的较高层控制器 |
+| Agent | 模型与可执行观察—行动循环的系统 |
+| Policy | 在状态/观察条件下的行动分布，受模型及周边结构共同影响 |
 
-- **核心结论1**: Agent 术语体系尚未收敛——Harness 和 Scaffold 在不同语境下含义不同，需要区分"广义"和"细粒度"两种用法
-  - 关键证据: ICLR 2026 后 Arnav Gupta 发帖称"听了太多 harness/scaffold 解释但无法收敛到单一定义"；HuggingFace 撰写本文作为术语锚定
-- **核心结论2**: Scaffold 是行为定义层，Harness 是执行层——区分在训练管线中尤为重要
-  - 关键证据: Scaffold = 系统提示 + 工具描述 + 解析 + 上下文管理；Harness = 调用模型 + 处理工具调用 + 决定何时停止。Claude Code 官方文档自称"harness"（广义用法）
-- **核心结论3**: 同一底层模型 + 不同 Harness = 完全不同的产品体验——Model、Harness、Product 是三件不同的事
-  - 关键证据: Cursor 博客"Continually improving our agent harness"展示了 harness 作为产品迭代的独立性
+广义Harness常指模型之外的全部系统，包含Scaffold；不能把两种口径混用或据此认定存在互斥的代码模块。Context Engineering是运行中选择及管理模型所见信息；memory可跨会话外置持久化。Tool提供可执行能力，Skill包装可复用任务知识，sub-agent拥有独立推理上下文并可调用工具；不要求sub-agent使用不同权重，也不保证skill可无修改迁移至任意实现。具体模型/框架/产品支持随版本变化，未核全部产品。
 
-### 2. 质疑
+## 训练与推理
 
-- **关于术语收敛的假设**: 文章目标是"锚定术语"，但领域演化速度可能快于术语标准化——Agent 定义已从 RL 函数扩展到 LLM 全系统
-- **关于训练与推理对称性**: 文章声称 Scaffold/Harness 区分在训练管线中尤为重要，但大部分内容聚焦推理侧，训练侧的具体差异未充分展开
-- **关于 Policy 概念的引入**: Policy 作为 RL 术语被引入 Agent 讨论，但 LLM Agent 的 Policy 部分由权重学习、部分由 harness 定义——这种混合性质是否使术语更清晰而非更混乱？
+相同运行循环可用于推理、采集rollout及eval。RL环境依据动作更新状态并返回观察；trainer使用轨迹及reward更新模型参数；eval harness执行场景和记录指标，不自动更新权重。Reward是优化信号而非真实价值证明，rubric亦可能遗漏目标；生产系统策略（允许/拒绝操作）与RL policy同名但不同含义。训练与推理的上下文改变成本不同，推理提示修改也需回归和安全验收，不能认为只换文本即可安全发布。
 
-### 3. 对标
+## 质疑与对标
 
-- **跨域关联1**: 类似编程语言的语法/语义/运行时三层分离——Scaffold 类似语法（定义表达形式），Harness 类似运行时（执行并管理生命周期）
-- **跨域关联2**: 与 Anthropic 的 [[Agent-Harness]] 定义形成互补——Anthropic 聚焦组件和功能，HuggingFace 聚焦术语标准化和训练/推理对称性
-- **跨域关联3**: Skills vs Tools vs Sub-agents 的区分类似微服务架构中 API（工具）、SDK（技能）、独立服务（子 Agent）的区别
+[[Agent-Harness]]、[[Harness-Engineering]]、[[Context-Engineering]]、[[Agent-Orchestration]]：区分模型、定义、执行实例及产品，按具体合同比较而非争夺唯一术语。同模型不同harness可能导致不同效果；文中引用Cursor/OpenAI等经验报告，非隔离各组件的受控试验。原文末尾的CLI/definition/instance区分为社区评论，并非作者新增规范。
 
-### 关联概念
-
-- [[Agent-Harness]]
-- [[Harness-Engineering]]
-- [[Context-Engineering]]
-- [[Agent-Orchestration]]
+第140轮完整回读本地Raw L1–201（含评论），核官网作者、正文L51–76、98–161及评论L219–227。当前网页与历史Raw有细节编辑，不主张字节一致。未核所有外链、训练实现或产品现状；术语用作本库交流约定而非行业标准。

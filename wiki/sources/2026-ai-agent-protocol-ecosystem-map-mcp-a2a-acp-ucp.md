@@ -4,39 +4,43 @@ title: "AI Agent Protocol Ecosystem Map 2026"
 source_raw:
   - "[[2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp]]"
 created: 2026-07-05
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - multi-agent
   - infrastructure
   - AI-Agent
-evidence_level: medium
-claim_type: extracted
+evidence_level: low
+claim_type: mixed
 ---
 
 # AI Agent Protocol Ecosystem Map 2026
 
-## 编译摘要
+> [Digital Applied 2026-03-18文章](https://www.digitalapplied.com/blog/ai-agent-protocol-ecosystem-map-2026-mcp-a2a-acp-ucp)，本地Raw日期2026-01-01与原页冲突，以页面发布日期记录。二手生态概览有实质性协议归因错误，low/mixed；以下区分历史观点与官方补证。
 
-### 1. 浓缩
-- **核心结论1**: 四大 Agent 协议是互补而非竞争关系——MCP（Agent↔工具）、A2A（Agent↔Agent 协调）、ACP/UCP（Agent 商业交易），完整企业 Agent 栈将使用全部四个
-  - 关键证据: MCP 97M 下载量（Anthropic 主导），A2A 50+ 合作伙伴（Google 主导），ACP/UCP 仍在早期
-- **核心结论2**: 多 Agent 系统的上限不仅是协调技术（A2A），还需要经济协议层（ACP/UCP）处理支付、信誉和合约
-  - 关键证据: 协议分层架构：工具层→协调层→商业层
-- **核心结论3**: 协议生态的成熟度差异显著——MCP 最成熟（广泛采用），A2A 快速增长，ACP/UCP 仍在早期探索阶段
+## 编译摘要与勘误
 
-### 2. 质疑
-- **关于"互补而非竞争"的质疑**: 这是协议设计者的叙事——实践中可能出现协议重叠和竞争。MCP 和 A2A 的边界（Agent 调用另一个 Agent 时，是用 A2A 还是 MCP？）并不总是清晰
-- **关于 ACP/UCP 的质疑**: ACP 和 UCP 都定位为 Agent 商业协议，二者之间的竞争关系比文章暗示的更直接
-- **关于"完整企业栈使用全部四个"的质疑**: 这是理想状态，实际企业采用速度和复杂度可能不支持同时部署四个协议
+原文将工具访问、Agent协作、商业交易分层。这是可供设计参考的能力划分，不是所有企业都需要四个协议的技术结论。尤其不能沿用原文将IBM Research的ACP描述为商业交易协议、将MCP和A2A视为厂商直接控制的说法。
 
-### 3. 对标
-- **跨域关联1**: 协议分层（工具→协调→商业）与 [[Agent-Harness]] 的三层工程（Prompt→Context→Harness）形成不同维度的分层——协议层是"Agent 之间的基础设施"，Harness 层是"单个 Agent 内部的基础设施"
-- **跨域关联2**: 商业协议可能涉及支付/订单状态等外部效果；[[Settlement-Mechanism]] 是特定游戏中交易后覆盖价格的设计例，只可用于比较受控状态提交点，不能等同协议结算能力或证明 ACP/UCP 的具体合同。
+| 协议 | 经官方材料确认的定位 |
+|---|---|
+| MCP | Host/client与server之间的能力接口；tools、resources、prompts及扩展，不限于单次工具调用 |
+| A2A | Agent间发现、消息、任务与生命周期交互 |
+| IBM Agent Communication Protocol (ACP) | 原BeeAI通信协议；2025-08宣布并入A2A，独立开发逐步停止 |
+| Agentic Commerce Protocol (ACP) | Stripe与OpenAI于2025-09-29联合公布的商业交互标准，连接买方、Agent、商家及支付流程 |
+| Universal Commerce Protocol (UCP) | 跨行业商业交互标准；支持发现、结账等流程及多种绑定，与ACP商业语义有重叠 |
+| Agent Client Protocol (ACP) | 编辑器/IDE与coding agent交互协议，另一个独立同名缩写 |
 
-### 关联概念
-- [[Model-Context-Protocol-MCP]]
-- [[Agent-Harness]]
-- [[Settlement-Mechanism]]
-- [[Multi-Agent-System-Pathology]]
-- [[Agent-Orchestration]]
+官方依据：[IBM/Google合并公告](https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/)、[Stripe发布文](https://stripe.com/blog/developing-an-open-standard-for-agentic-commerce)、[ACP规范入口](https://www.agenticcommerce.dev/)、[UCP](https://ucp.dev/)、[Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)。不能把原文RFQ、信誉、谈判及结算示例当作上述任一协议的规范保证。
+
+## 版本与治理补证（2026-11-29）
+
+- [MCP加入AAIF公告](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/)：2025-12-09披露97M+为每月SDK下载而非累计下载或活跃用户；项目进入Linux Foundation下AAIF，技术方向仍由项目维护者治理。
+- [A2A合并公告](https://lfaidata.foundation/communityblog/2025/08/29/acp-joins-forces-with-a2a-under-the-linux-foundations-lf-ai-data/)和[Linux Foundation 2026年一周年公告](https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year)报告支持组织由50+增至150+，不是生产部署数。不能直接与SDK下载量比较成熟度。
+- [2026-07-28 MCP发布](https://blog.modelcontextprotocol.io/posts/2026-07-28/)：核心改为无状态请求/响应、MRTR、HTTP头路由、缓存提示及正式扩展框架；Tasks是扩展，不是所有客户端必备。原文三月快照不可用于现在的版本决策。
+
+## 质疑与对标
+
+按真实接口合同选择最少协议。商业语义、通信、授权、资金确认及业务终态是不同层次；标准存在不保证互操作、合规、正确交易或经济性。A2A与MCP可以组合，也可在部分场景有功能重叠。[[Model-Context-Protocol-MCP]]、[[Agent-Harness]]、[[Agent-Orchestration]]；[[Settlement-Mechanism]]仅作状态提交类比，不视为商业协议能力；[[Multi-Agent-System-Pathology]]提示协调成本。
+
+第140轮全文回读本地Raw摘编，核原站L6–36、163–187及上述官方材料的相关段。未审所有规范条款、版本兼容性、SDK实现或实际交易/部署；新增官方材料待正式来源晋升。

@@ -4,36 +4,29 @@ title: "Observability for developers building connectors"
 source_raw:
   - "[[20260608-connector-observability-directory]]"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-11-29
 tags:
   - source-summary
   - mcp
   - observability
+evidence_level: high
+claim_type: extracted
 ---
 
 # Observability for developers building connectors
 
+> [Anthropic 2026-06-08产品更新](https://claude.com/resources/articles/observability-for-developers-building-connectors)，原blog链接重定向至该页；high/extracted限发布方对发布时功能与访问条件的描述，不含实际质量效应。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: MCP 连接器现在拥有可观测性仪表板，提供采用指标、健康信号和使用分解
-  - 关键证据: 采用指标包括活跃用户、总工具调用次数和目录排名；健康信号包括错误率和延迟，按工具细分；使用分解显示在 Claude、Claude Code 和 Cowork 中的参与度
-- **核心结论2**: 开发者可以直接在 Claude 界面中将 MCP 服务器提交到目录
-  - 关键证据: 目录中有超过 300 个第三方连接器；开发者可以在组织设置下直接提交 MCP 服务器
-- **核心结论3**: 可观测性是连接器生态系统成熟的关键标志
-  - 关键证据: 从简单的工具调用到有监控、调试和改进能力的完整生命周期管理
+- 已发布至Claude目录的connector owners可在公开beta仪表板查看活跃用户、总工具调用、目录排名、health score、错误率及延迟、按工具错误分解和按产品（Claude、Claude Code、Cowork等）调用分解。原文截图为示意数据。
+- 当时要求Team或Enterprise计划的Admin/Owner权限；Enterprise Owner可通过具备Directory management或Libraries权限的自定义角色委派访问。入口为Claude Organization settings下Directory；不是所有私有MCP服务器自动具备相同监控。
+- 官方称当时目录300+第三方连接器并新增在Claude内提交MCP服务器入口。目录数量不等于活跃安装数或生产可靠性；提交不等于通过审核、自动发布或安全认证。
 
-### 2. 质疑
-- **关于"300+连接器"的质疑**: 这些连接器的质量和活跃度如何？有多少是生产就绪的？
-- **关于"可观测性"的质疑**: 这些指标是否足够诊断复杂问题？是否需要更深入的追踪？
-- **关于"目录提交"的质疑**: 提交流程的质量控制如何？如何防止低质量或恶意连接器？
+## 质疑与对标
 
-### 3. 对标
-- **跨域关联1**: 此现象类似云服务的"API 网关"监控，MCP 连接器正在成为 AI 时代的 API 网关
-- **跨域关联2**: 目录提交流程类似 npm 或 PyPI 包注册，但增加了 AI 特定的安全和质量考量
+[[Model-Context-Protocol-MCP]]、[[MCP-Registry]]、[[Tool-Use-Architecture]]、[[Agent-Infra]]：产品目录监测不同于MCP规范、服务端日志和API gateway。采用、请求健康、端到端任务完成及用户业务效果分别评价；按工具错误不一定可定位下游依赖、鉴权或结果语义错误。应配合服务端关联ID、链路追踪、授权审计与真实终态核对；未披露指标精确定义、保留期、告警/API或原始数据，不能凭发布公告推断。
 
-### 关联概念
-- [[Model-Context-Protocol-MCP]]
-- [[MCP-Registry]]
-- [[Tool-Use-Architecture]]
-- [[Agent-Infra]]
+## 回核边界（2026-11-29）
+
+全文回读本地Raw摘编，核官网L21–49，补齐公开beta、权限、已发布目录连接器及示意图限制。未登录或实测仪表板、目录审核、账户现时访问资格或连接器规模；保持历史发布口径。
