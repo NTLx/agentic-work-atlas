@@ -4,7 +4,9 @@ title: "The crash that vanished: control and emergence in a five-model economy"
 source_raw:
   - "[[20260608-thousand-token-wood-v3]]"
 created: 2026-06-12
-updated: 2026-11-28
+updated: 2026-11-30
+evidence_level: low
+claim_type: mixed
 tags:
   - source-summary
   - multi-agent
@@ -54,6 +56,12 @@ tags:
 - **Cheap simulator 的欺骗性**: 类似软件工程中的 "works on my machine"——测试环境和生产环境的差异导致虚假信心。也类似 "streetlight effect"——在灯下找钥匙，因为那里看得见。
 
 - **Heterogeneous agent 的不可控性**: 类似组织行为学中的 "emergent strategy"——可提出有关环境设计、规则及协调的研究问题，非组织行为的普遍结论。
+
+## 原文复核（2026-11-30）
+
+完整回读本地Raw与[原文](https://huggingface.co/blog/build-small-hackathon/thousand-token-wood-sim-v3) L58–103。文章标题及“五个实验室”措辞与正文列出的四类模型（自微调模型驱动两个角色）并不一致，不能当五种独立模型架构的实证。三次失败运行分别报告-15/-26/-27 pebbles，表中把库存冲击及增大short的损失合并列示；未取得逐轮控制条件、样本统计或所有原始trace。+40的结算方案为人为指定参考价变化，不是自主策略成功，不证明任何现实市场干预合法、有效或可复现。原作者“stand-in is lying”的措辞应理解为模型适用范围失配，而非测试策略故意欺骗。
+
+本库工程判断：用确定性代码维护真实业务不变量，应在授权及提交前检查、提交后核真实结果；不应为通过评测而直接改写业务结果或伪造回执。便宜模拟器可用于测试确定性流程，真实模型测试用于检查行为差异，两者均需明确覆盖范围和预期。未运行Space、重算数据集或复现实验；low/mixed，原Raw不动。
 
 ### 关联概念
 

@@ -7,7 +7,7 @@ body_sha256: "5c56e1c73ce4e63249361048423b727c40cded780282f76f19f685acbe2bb628"
 indexed_at: "2026-10-24T23:52:29+08:00"
 raw_state: index
 created: 2026-10-24
-updated: 2026-10-24
+updated: 2026-11-30
 tags:
   - source-summary
   - agentic-engineering
@@ -41,6 +41,14 @@ claim_type: mixed
 - “Principles for agent-scale source control”：Scion 的在线、非对称、水平扩展、增量提交和稀疏工作副本原则。
 - “Scaling Scion”：缓存命中率、资源规模与 checkout/CI 效果。
 - “What we learned building Scion”：团队规模、迁移时间、人工判断、测试与报告指标。
+
+## 原文回核与可迁移设计（2026-11-30）
+
+重取[10月13日原文（10月15日补充先行项目）](https://www.anthropic.com/research/redesigning-source-control) L28–68、72–99、100–129；保持历史index/hash。作者明确认可Piper和Sapling先行经验，不将Scion全部机制视作首创。600PB/日是按checkout规模与工作副本体量朴素传输的反事实估算，非实际旧网络流量。主干合并数是变更次数而非净生产价值；5月约2500/日至9月>30000/日，与五个月建设期增长10倍为不同窗口/近似口径。
+
+Scion changeset为WAL条目，保存相对第一父节点的变更路径及内容寻址blob指针；提交创建与ref移动分离，后者可在Spanner单行CAS。由changeset递归计算blame/path history/graph等派生结构，按需或提前计算；缓存数据不可变、多层共享、严格限制层级访问以隔离故障域，作者报告各层>99%命中率。200倍CPU/内存footprint缩减针对旧Git mirroring基础设施，非全公司资源；秒级vs分钟级checkout及CI 25% CPU容量收益亦为内部报告，不是成本/所有负载SLA。可分离权威事实、可重建索引、读缓存及版本指针；本库可比较文档权威源+派生检索索引，非据此迁移Git或引入Spanner。
+
+七人五个月包括Antique和其他相关系统，团队仍审每次变更，人工阻止线性扫历史及过度防御等不合理设计。目录权限及语义审批为系统能力描述，非独立安全审计；传统告警与专门Agent监控并用。以post-merge/pre-deploy测试替代全局merge queue锁是极高并发下的选择，作者承认并发冲突，不能推广为取消合并前门禁。未获取内部代码、性能原始数据、权限或迁移验收；保留medium/mixed。作者明确Scion不适合一般Git替代。
 
 ### 关联概念
 - [[Agentic-Engineering-Patterns]]
