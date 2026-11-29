@@ -3,9 +3,9 @@ type: entity
 title: Phil Trammell
 aliases:
   - Phil Trammell
-definition: "Epoch 经济学负责人、Stanford 研究学者；研究 AGI 经济学、增长理论与公共财政；2026-06 与 Imas 在 Dwarkesh 播客对谈"
+definition: "Epoch AI经济学研究者、Stanford Digital Economy Lab research scholar，2026年6月参与AGI经济学对谈"
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-11-29
 tags:
   - person
   - AGI-economics
@@ -21,42 +21,32 @@ related_entities:
   - "[[Intrinsic-Wealth-Accumulation]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
-validated_source: "https://epochai.org/team/phil-trammell"
-validated_at: "2026-06-06"
+validated_source: "https://epoch.ai/about/team/phil-trammell"
+validated_at: "2026-11-29"
 ---
 
 # Phil Trammell
 
-> [!definition] 定义
-> **Phil Trammell** 是 Epoch 经济学负责人、Stanford 研究学者。研究 AGI 经济学、增长理论与公共财政。2026-06-04 与 [[Alex-Imas]] 在 [[Dwarkesh-Patel]] 播客对谈。
+Epoch AI经济学研究者，Stanford Digital Economy Lab research scholar，关注AI与经济增长。6月4日Dwarkesh对谈介绍为Epoch Head of Economics；2026-11-29核[Epoch官网](https://epoch.ai/about/team/phil-trammell) L138–140，当前列为senior researcher，与Erik Brynjolfsson和Chad Jones合作。旧页任职起始年无可靠来源，撤回。
 
 ## 关键观点
 
-- **Messy Middle 是窄概率** — 大冲击式自动化通常带来快速经济增长
-- **消费税 + 指数化分散投资** — 把"收钱"与"分钱"分离
-- **需求崩溃几乎不可能** — 硬上限 + 投资归零两个条件互不蕴含
-- **人类难以整合进机器经济** — 质量瓶颈 + 协调税
-- **永生/AI 财富集中** — 经典 Piketty 框架失效
-- **发展中国家 index 到 AI 经济** — 路径建议
+- [[Messy-Middle]]：在替代广泛且成本只略低于人工、未产生明显额外财富时可能出现困难转型；其窄窗口判断未量化。
+- [[Demand-Collapse]]：与Imas讨论特定消费/投资约束下的负增长情景，不否认转型失业。
+- [[Intrinsic-Wealth-Accumulation]]：持续高储蓄、长寿及减少耗散可能导致财富集中；资本品相对消费品降价也可能使数量增长与价值增长分离。
+- 6月对谈建议区分税源与分配工具，全球资产参与可作为发展中经济体策略之一；明确不主张完全放弃再培训。
+- 与Anson Ho在[Controlling the capital after AGI](https://epoch.ai/gradient-updates/controlling-the-capital-after-agi)（2026-06-09）讨论UBI、主权财富基金、UBC及资本控制的多维权衡；没有断言所有UBI必定不稳定。
 
-## 学术履历
+## 关键数据点
 
-| 时间 | 事件 |
-|------|------|
-| 2010s-2020s | Stanford 研究学者，研究增长理论 |
-| 2025-2026 | 担任 Epoch AI 经济学负责人 |
-| 2026-06 | 在 Dwarkesh 播客系统讨论 AGI 经济学 |
+- 2026-06-04与Imas公开对谈（见[[20260604-dwarkesh-agi-scarcity]]）。
+- 2026-06-09与Ho合著上述文章；Epoch官网另列2026-07-29并行化研究、08-24 GDP统计研究。本轮仅核书目与上述后续讨论核心段，不声称已评审全部研究。
 
-## 关联概念
-| 本库主题 | Trammell 的贡献 |
-|---------|---------------|
-| [[AGI-Economics]] | 概念系统化 |
-| [[Relational-Sector]] | 共同主张 |
-| [[Messy-Middle]] | 大冲击低概率主张 |
-| [[Intrinsic-Wealth-Accumulation]] | 永生/AI 财富集中分析 |
-| [[Allocation-Economy]] | 收钱与分钱的机制分离设计 |
+## 前提与局限性
+
+2026-11-29核[Epoch人物页](https://epoch.ai/about/team/phil-trammell) L138–140、192–224及[对谈](https://www.dwarkesh.com/p/alex-imas-phil-trammell)相关段、Ho合著文L150–200。身份采用第一方现时履历，访谈观点标注历史时间。未核完整学历及任职时间线、模型证明、全部论文或政策效果。medium/mixed（身份与条件观点分开），新增来源待晋升。
 
 ## 关联概念
-- [[Epoch-AI]] — 任职机构
-- [[Alex-Imas]] — 共同对谈嘉宾
-- [[Dwarkesh-Patel]] — 主持播客
+
+- [[Epoch-AI]]、[[Alex-Imas]]、[[Dwarkesh-Patel]]
+- [[AGI-Economics]]、[[Relational-Sector]]、[[Messy-Middle]]、[[Intrinsic-Wealth-Accumulation]]

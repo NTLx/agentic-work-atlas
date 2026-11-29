@@ -5,14 +5,14 @@ aliases:
   - AGI Economics
   - AGI 经济
   - Post-AGI Economy
-definition: "研究 AGI 之后稀缺性、分配、劳动市场和资本结构变化的经济学子领域；Imas (Google DeepMind) 和 Trammell (Epoch/Stanford) 是 2026 年代表研究者"
+definition: "研究高度自动化或假设AGI条件下的稀缺性、生产、要素收入、分配及制度变化的主题标签"
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2026-11-29
 tags:
   - AGI
   - labor
   - capital-share
-evidence_level: medium
+evidence_level: low
 claim_type: mixed
 related_entities:
   - "[[Relational-Sector]]"
@@ -34,58 +34,34 @@ source_raw:
 # AGI Economics（AGI 经济学）
 
 > [!definition] 定义
-> **AGI Economics** 是研究 AGI 之后稀缺性、分配、劳动市场和资本结构变化的经济学子领域。代表问题：资本占比会上升吗？UBI 是否是解药？人类剩余比较优势在哪？2026 年代表研究者：Alex Imas (Google DeepMind) 和 Phil Trammell (Epoch/Stanford)。
+> 本库对高度自动化或假设AGI条件下的稀缺性、生产、劳动收入、资本回报、分配及制度变化研究的主题标签，不是统一学派或已经确定的未来经济体制。
 
 ## 核心议题
 
-| 议题 | 立场 |
-|------|------|
-| 资本占比会上升吗？ | 模糊：diminishing marginal utility 限制集中 |
-| Messy Middle 概率 | Trammell: 窄概率（大冲击通常带来快速增长） |
-| 渐进式 drip | Imas: 比大冲击更政治危险 |
-| UBI 风险 | 两位：警惕——把收入变政治权 |
-| 资本配置税 | 替代方案：消费税 + 指数化分散投资 |
-| 需求崩溃 | 两位：几乎不可能（两个硬条件互不蕴含） |
-| O-ring 效应 | 自动化 = 抬高瓶颈环节价格 = 总价值上升 |
-| 人类整合进机器经济 | 难（质量瓶颈 + 协调税） |
-| 内在财富积累 | 永生人类/AI 实体可能无自然刹车 |
-| 发展中国家 | index 到全球 AI 经济 |
-
-## 关键研究机构
-
-- [[Google-DeepMind]] — 设有 AGI Economics 主任（Imas）
-- [[Epoch-AI]] — 经济学研究分支（Trammell 领衔）
-
-## 关键概念工具箱
-
-- [[Relational-Sector]] — 关系型部门作为稀缺性答案
-- [[Messy-Middle]] — 转型中间期
-- [[Drip-Scenario]] — 渐进式失业
-- [[O-Ring-Effect]] — 自动化抬高瓶颈价值
-- [[Intrinsic-Wealth-Accumulation]] — 内在财富积累的财富集中风险
-
-## 关联概念
-| 本库主题 | AGI Economics 的连接 |
-|---------|------------------|
-| [[Allocation-Economy]] | "分配重于生产"在 AGI 后变得绝对 |
-| [[AI-Labor-Bottleneck-Shift]] | 劳动瓶颈迁移到关系/判断/治理 |
-| [[Always-On-Economy]] | AGI 后 7×24 关系型经济 |
-| [[AI-Era-Career-Skills]] | 关系能力 = AI 时代核心职业资产 |
-| [[AI-Era-Economy-Shift]] | 知识经济 → 分配经济的总框架 |
-
-- [[Alex-Imas]] — Google DeepMind AGI Economics 主任
-- [[Phil-Trammell]] — Epoch 经济学负责人
-- [[Dwarkesh-Patel]] — 主持播客
-- [[Google-DeepMind]]
-- [[Epoch-AI]]
+| 议题 | 候选机制与边界 |
+|---|---|
+| 要素收入份额 | 资本替代、供应链要素构成、相对价格、需求饱和与新品类共同决定，方向未定 |
+| [[Relational-Sector]] | 人类参与本身可能有支付意愿；规模及偏好稳定性待测，与监管要求不同 |
+| [[Messy-Middle]]、[[Drip-Scenario]] | 转型损失与可分配新增财富、响应时滞及制度覆盖不一致 |
+| [[Demand-Collapse]] | 特定负增长情景中的消费及投资反应，非排除衰退定理 |
+| [[O-Ring-Effect]] | 任务互补、质量门与需求弹性，可限制人或AI融入生产流程 |
+| [[Intrinsic-Wealth-Accumulation]] | 持续净积累差及产权制度可能提高集中度，非必然结果 |
+| 再分配 | 收入保障、资本持有与治理权分别设计；融资、投资目标、控制权及分配时点需权衡 |
+| 发展中经济体 | 全球资产参与、技术扩散、教育及本地约束，非统一投资政策 |
 
 ## 关键数据点
 
-（关键事实、统计、时间线从原 raw 源沉淀，见 source_raw 字段）
+- 2026-06-04 Dwarkesh与Imas、Trammell对谈为本页主要来源，7个主题段；嘉宾明确强调需求弹性和人类参与溢价缺乏足够数据，未给各情景概率。
+- 对谈的职业数据、历史类比、H100租金、市场份额等为当时陈述，未逐项核原始统计，不用作当前事实。
+- [Trammell/Ho 2026-06-09讨论](https://epoch.ai/gradient-updates/controlling-the-capital-after-agi)另区分UBI、主权财富基金与UBC的收入、所有权及控制权。治理安排并非单轴，政策效果仍依赖制度。原讨论不排除稳定转移支付均衡。
+- 芝加哥Booth官方履历确认Imas为行为科学、经济学及应用AI教授；6月访谈介绍其为DeepMind AGI Economics主任（非本轮独立核该职务现状）。Epoch官网现列Trammell为senior researcher及Stanford Digital Economy Lab research scholar，6月主持人介绍为Head of Economics，区分时点。
 
 ## 前提与局限性
 
-- 当前页面主要来自单场高密度访谈，代表两位研究者对 AGI 后经济结构的判断；它适合作为问题框架和概念入口，不应被当作已验证预测。
-- AGI 时间线、能力形态、监管响应和资本制度都会显著改变这些结论的适用性。
-- UBI、资本配置税、关系型部门和发展中国家接入方式等判断都需要更多经济模型、历史案例和政策来源补强。
-- 页面中的资本占比、需求崩溃、O-ring 效应等讨论属于综合推理，不能单独支撑具体政策建议。
+2026-11-29回读本地Raw及[访谈](https://www.dwarkesh.com/p/alex-imas-phil-trammell) L71–689各主题关键段、Epoch后续讨论L150–200和官方履历。low/mixed；模型参数、政策成本、需求、历史案例和未来能力未独立验证。区分实际GDP、劳动份额、就业、购买力、福利分布、产权和政治控制；增长可与局部损失并存。不能从技术能力单独推出具体税率、UBI成败、关系溢价或普遍充分就业。补充来源待正式晋升。
+
+## 关联概念
+
+- [[Alex-Imas]]、[[Phil-Trammell]]、[[Dwarkesh-Patel]]、[[Epoch-AI]]、[[Google-DeepMind]]
+- [[Allocation-Economy]]、[[AI-Labor-Bottleneck-Shift]]、[[Always-On-Economy]] — 相邻问题，非必然继承
+- [[Relational-Sector]]、[[Demand-Collapse]]、[[O-Ring-Effect]]、[[Intrinsic-Wealth-Accumulation]]

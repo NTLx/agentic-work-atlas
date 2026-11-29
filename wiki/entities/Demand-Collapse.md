@@ -5,10 +5,10 @@ aliases:
   - Demand Collapse
   - 需求崩溃
   - 需求坍缩
-definition: "AGI 后消费者总需求永久性下跌的极端经济场景——Imas/Trammell 认为几乎不可能发生，因为需要同时满足'需求硬上限'和'投资彻底归零'两个互不蕴含的硬条件"
+definition: "AI提升潜在供给时，收入分配与消费、投资反应可能导致有效需求不足和实际产出收缩的条件情景"
 created: 2026-06-06
-updated: 2026-06-16
-evidence_level: medium
+updated: 2026-11-29
+evidence_level: low
 claim_type: mixed
 tags:
   - AGI-economics
@@ -25,26 +25,23 @@ source_raw:
 # Demand Collapse（需求崩溃）
 
 > [!definition] 定义
-> **Demand Collapse** 是 AGI 后消费者总需求永久性下跌的极端经济场景。[[Alex-Imas]] 与 [[Phil-Trammell]] 在 Dwarkesh 对谈中认为几乎不可能发生，因为需要同时满足"需求硬上限"和"投资彻底归零"两个互不蕴含的硬条件。
+> 本库用于讨论AI大幅提高潜在供给、劳动收入向资本所有者转移时，有效需求不足及经济收缩的风险情景。消费下降、总支出不足、实际产出收缩、就业和福利损失是不同结果。
+
+## 机制与条件
+
+Imas在2026-06-04对谈30:02段讨论Citrini情景中特定的负增长机制：资本所得增加后消费达到硬上限，且未消费资金不进入投资。Trammell与主持人质疑这两个条件在快速技术进步下同时出现的合理性。Imas明确承认快速自动化可能导致失业与再就业困难。该论证针对特定情景，不是所有衰退的必要条件或排除短期需求不足的定理。
 
 ## 关键数据点
 
-- 两个硬条件：
-  1. **需求硬上限** — 人类欲望弹性耗尽
-  2. **投资彻底归零** — AGI 反而提高投资回报率
-- 两个条件互不蕴含 → AND 概率 = 各自概率乘积 → 极低
-- 历史里 Luddite 预测从未实现过
-- 现实对照：当下劳动力市场（除初级开发）= 略低于趋势
+- 对谈无需求弹性、投资反应或联合概率的估计。撤回旧页概率乘积推论：两个条件互不蕴含不代表统计独立；P(A∩B)=P(A)P(B|A)，只有独立时才等于P(A)P(B)。
+- 本库已核[[20260428-census-youre-not-hired-ai-early-career]]、[[20260901-dallasfed-ai-automation-job-postings]]及[[20260305-anthropic-labor-market-impacts-ai]]提供特定青年就业/职位需求证据；这些观测不测总需求或AGI增长。六月嘉宾的就业评论不是十一月事实。
 
 ## 前提与局限性
 
-- **前提**：需求和投资是市场行为
-- **局限**：当 AGI 产出集中在极少数人手里，且这极少数人消费倾向极低，需求方可能确实被压制
-- 这是 Solow 增长模型的另一面：生产率与总需求可能脱钩
+2026-11-29回读本地Raw及[对谈原文](https://www.dwarkesh.com/p/alex-imas-phil-trammell) L290–358。low/mixed：条件分析而非概率估计，未复核Citrini原情景、Imas形式模型或宏观参数。储蓄未必转化为新增实际投资，融资约束、预期、价格、收入分配及政策可影响结果。即使总产出增长也可能伴随特定劳动者收入和福利下降。撤回永久消费下跌定义、历史从未失业及Solow模型直接推论。应分别监测消费、投资、实际产出、收入分位、劳动流量及政策时滞，不以单一指标判定危机。
 
 ## 关联概念
 
-- [[AGI-Economics]] — 核心议题之一
-- [[Alex-Imas]] — 讨论参与者
-- [[Phil-Trammell]] — 讨论参与者
-- [[Allocation-Economy]] — 分配机制可缓解需求压制
+- [[AGI-Economics]] — 情景条件
+- [[Alex-Imas]]、[[Phil-Trammell]] — 对谈参与者
+- [[Allocation-Economy]]、[[Messy-Middle]]、[[Drip-Scenario]]
