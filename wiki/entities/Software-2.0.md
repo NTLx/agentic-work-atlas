@@ -3,9 +3,9 @@ type: entity
 title: Software 2.0
 aliases:
   - Software 2.0
-definition: "Andrej Karpathy 提出的软件开发范式转变，从程序员编写代码转向程序员编写目标、神经网络通过数据编程"
+definition: "Karpathy于2017年提出的学习型软件范式：用数据、目标和网络架构限定搜索空间，通过训练获得模型权重表示的程序"
 created: 2026-04-13
-updated: 2026-08-20
+updated: 2026-11-29
 tags:
   - AI-Agent
   - neural-networks
@@ -25,153 +25,37 @@ source_raw:
   - '[[20260413-llm-wiki]]'
   - '[[20260409-ai-capability-gap-ai-psychosis]]'
   - '[[What Is Code?]]'
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
 # Software 2.0
 
-> **核心洞察**：程序员不再写代码，而是写目标；代码从指令演进为概念模型。
+> [!definition] 定义
+> Andrej Karpathy在2017年提出的学习型软件范式：用目标行为、数据及神经网络架构限定程序搜索空间，通过训练优化获得权重表示的程序。不是用LLM直接生成传统源代码，也不是提示词编程的同义词。
 
-## 定义
+## 三种范式的区别
 
-**Software 2.0** 是 Andrej Karpathy 提出的软件开发范式转变概念：指明从程序员编写代码（Software 1.0）转向程序员编写目标、神经网络通过数据编程（Software 2.0）的转变。
+| 范式 | 行为表达方式 | 主要工程工作 |
+|---|---|---|
+| Software 1.0 | 显式源代码与规则 | 设计、实现、测试、运行与维护 |
+| Software 2.0 | 通过优化得到的模型权重 | 数据、目标、架构、训练、评测与部署 |
+| [[Software-3.0]] | 通过提示与上下文配置既有LLM的行为 | 任务规格、上下文、工具、运行约束及验收 |
 
-在 LLM 时代，Unmesh-Joshi 进一步指出，即使在 Software 2.0 范式下，代码作为 [[Conceptual-Model]] 的价值依然存在且在放大。
-
-| 范式 | 程序员的工作 | 程序的来源 |
-|-----|-------------|-----------|
-| **Software 1.0** | 编写明确的代码逻辑 | 人类编写的源代码 |
-| **Software 2.0** | 编写目标和约束 | 神经网络通过数据学习生成 |
-
-## 核心差异
-
-### Software 1.0（传统编程）
-
-```
-程序员 → 写代码 → 编译/运行 → 输出结果
-```
-
-特征：
-- 明确的逻辑流程
-- 可读的源代码
-- 可调试的步骤
-- 确定性输出
-
-### Software 2.0（神经网络编程）
-
-```
-程序员 → 定义目标 + 提供数据 → 神经网络训练 → 输出结果
-```
-
-特征：
-- 目标驱动而非逻辑驱动
-- 数据是"源代码"
-- 神经网络权重是"程序"
-- 概率性输出
-
-## 技术栈对比
-
-| Software 1.0 | Software 2.0 |
-|--------------|--------------|
-| C++, Python, Java | PyTorch, TensorFlow |
-| 编译器 | 优化器 (SGD, Adam) |
-| 源代码文件 | 数据集 |
-| 调试器 | 可视化工具 |
-| Git 版本控制 | 模型 checkpoint |
-| 代码审查 | 数据清洗 |
-| 单元测试 | 验证集评估 |
-
-## 为什么是"编程"？
-
-Karpathy 认为神经网络训练本质上是编程：
-
-1. **数据 = 源代码** — 数据定义了程序的行为
-2. **权重 = 程序** — 训练后的神经网络是可执行的"程序"
-3. **目标函数 = 规格说明** — Loss function 定义了期望行为
-4. **优化 = 编译** — 训练过程将"源代码"编译为"程序"
-
-## 适用领域
-
-### Software 2.0 更适合
-
-- 视觉识别（图像分类、目标检测）
-- 语音处理（语音识别、语音合成）
-- 自然语言处理（翻译、对话）
-- 推荐系统
-- 游戏策略（AlphaGo）
-- 自动驾驶
-
-### Software 1.0 仍有优势
-
-- 确定性计算（银行系统）
-- 明确逻辑需求（编译器）
-- 安全敏感场景（加密算法）
-- 资源受限环境（嵌入式）
-
-## 混合架构
-
-实践中常见混合模式：
-
-```
-Software 1.0（框架层）
-    ↓
-Software 2.0（核心能力层）
-    ↓
-Software 1.0（接口层）
-```
-
-示例：
-- **自动驾驶**：感知层用 Software 2.0，控制层用 Software 1.0
-- **搜索引擎**：排序用 Software 2.0，索引用 Software 1.0
-- **推荐系统**：模型用 Software 2.0，展示用 Software 1.0
-
-## 与相关概念的关系
-
-| 概念 | 关系 |
-|-----|------|
-| **[[Software-3.0]]** | Software 2.0 之后的范式：LLM 成为可提示的计算机 |
-| **[[Vibe-Coding]]** | Software 3.0 的普及化实践，继承神经网络生成程序的方向 |
-| **[[Agentic-Engineering]]** | Software 3.0 时代的生产级工程纪律 |
-| **[[Coding-Agents]]** | Software 3.0 中直接生成和执行代码的工具形态 |
-
-## 历史意义
-
-Software 2.0 标志着：
-
-1. **编程范式转变** — 从逻辑驱动转向目标驱动
-2. **程序员角色转变** — 从写逻辑转向写目标和数据
-3. **代码概念扩展** — "源代码"不再只是文本文件
-
-> [!quote] Karpathy 原文
-> "The 'program' is the weights of the neural network... the 'compiler' is the optimizer... the 'source code' is the dataset."
-
----
+Karpathy将训练类比编译；原文明确数据集**和神经网络架构**共同构成类比中的源码，最终网络对应编译产物。优化目标与真正期望行为可能有差距，训练不保证满足全部规格。模型的推理、输出文本以及由输出生成的传统软件是不同对象。固定权重的推理可以确定，普通代码也可以随机、并发或依赖外部状态；不能按概率性/确定性简单二分。
 
 ## 关键数据点
 
-- Karpathy 认为：数据 = 源代码，权重 = 程序，目标函数 = 规格说明，优化 = 编译
-- Software 2.0 更适合的领域：视觉识别、语音处理、NLP、推荐系统、游戏策略、自动驾驶
-- Software 1.0 仍有优势的领域：确定性计算（银行系统）、明确逻辑需求（编译器）、安全敏感场景（加密算法）、资源受限环境（嵌入式）
-- 实践中常见混合架构：1.0（框架层）→ 2.0（核心能力层）→ 1.0（接口层）
+- [Software 2.0原文](https://karpathy.medium.com/software-2-0-a64152b37c35)（2017-11，L53–65、74–117）：训练目标、网络架构、反向传播及SGD搜索；视觉、语音、游戏、数据库索引等是作者举例。其讨论固定形状网络前向计算的时间及内存、易于硬件实现等优势，同时明确动态计算图例外、不透明、静默失败、数据偏差及对抗样本问题。90%与99%准确率取舍为说明性例子；不适用于所有模型、可变长度自回归推理、Agent工具循环或动态资源调度。未核例举的各研究。
+- [YC AI Startup School演讲](https://www.youtube.com/watch?v=LCEmiRjPEtQ)（2025-06-17演讲、06-19发布）[第三方转录](https://ulisten.ai/channels/y-combinator/andrej-karpathy-software-is-changing-again_LCEmiRjPEtQ/transcript) L43–59、136–155：三种编程方式并存，按具体功能选择；Tesla部分跨摄像头及跨时间融合迁入网络、删除C++为个人经验，非整个控制栈迁移的证明。作者提倡渐进自主与人工验证，而非一律完全自动。
+- [[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]及[作者发布的整理稿](https://karpathy.bearblog.dev/sequoia-ascent-2026/)（2026-04-30，作者明确为LLM辅助整理并阅读）：Software 3.0使用提示、上下文、工具等，Agentic Engineering仍需专业质量纪律。MenuGen从传统应用到直接模型输出是设计情景，非业务功能全部替代。[[What Is Code?]]关于代码是共享领域概念模型的观点归Unmesh Joshi，不是2017年定义的延伸定理。
 
 ## 前提与局限性
 
-- **前提**: 神经网络训练可以类比为"编程"，这个类比取决于对"程序"的广义定义
-- **边界条件**: 在安全敏感和确定性要求极高的场景，Software 1.0 不可替代
-- **局限性**: Karpathy 的原始论述（2017）主要针对深度学习，LLM Agent 时代的"Software 2.0"含义已扩展
-- **局限性**: "数据 = 源代码"的类比忽略了数据清洗、标注等人工劳动的成本
-- **局限性**: 该概念提出时（2017）尚未有 LLM Agent 编程范式，当前需要重新审视其适用范围
+2026-11-29核2017原文、YC活动视频索引及转录、Sequoia作者整理稿，复读既核四项Source Summary。原始定义可由作者文献确认，工程收益与未来外推仍属条件性，medium/mixed。未重新听演讲音频、复核所有历史Raw或复现训练、评价和部署；不把固定资源/速度、模型全面替代代码或程序员不再需要编程作为普遍事实。任务选择取决于规格可表达性、数据、风险、模型性能、资源与维护成本。新增原始文献待正式晋升。
 
 ## 关联概念
 
-- [[Andrej-Karpathy]] - Software 2.0 的提出者
-- [[Software-3.0]] - Software 2.0 之后的 LLM 编程范式
-- [[Vibe-Coding]] - Software 3.0 的普及化实践，继承神经网络生成程序的方向
-- [[Agentic-Engineering]] - Software 3.0 时代的生产级工程纪律
-- [[Coding-Agents]] - Software 3.0 中直接生成和执行代码的工具形态
-
-## 外部链接
-
-- [Software 2.0 博客原文](https://karpathy.medium.com/software-2-0-a6c4ba5203d4) (Medium)
-- [Andrej Karpathy](https://karpathy.ai/)
+- [[Andrej-Karpathy]]、[[Software-3.0]]、[[Vibe-Coding]]
+- [[Agentic-Engineering]]、[[Coding-Agents]]、[[Conceptual-Model]]
+- [[Latent-Space-vs-Deterministic]]、[[Verifiability]]
