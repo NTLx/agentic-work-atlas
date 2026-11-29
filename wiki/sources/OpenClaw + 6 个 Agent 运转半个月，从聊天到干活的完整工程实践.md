@@ -4,45 +4,48 @@ title: "OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工�
 source_raw:
   - "[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]"
 created: 2026-05-24
-updated: 2026-05-25
+updated: 2026-11-29
 tags:
   - source-summary
+evidence_level: low
+claim_type: mixed
 ---
 
 # OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践
 
+> 盛兰雅（岚遥），本地微信公众号Raw全文文字回读；正文标2026-03-11，frontmatter 03-12。个人运营实践，不是OpenClaw官方产品规范或独立生产评估；未重读截图、核外部发布或运行系统。
+
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: 多 Agent 系统能持续运转，关键不在“多放几个 Agent”，而在 context、memory、protocol、harness 和 operations 五层工程。
-  - 关键证据: 文章展示 1 个 orchestrator、5 个专业 Agent、6 类 ACP 编码专家、52 个 cron、118 个 Skills、29 个 LLM 模型、2086 行运维脚本和半个月 23 次自动恢复；大量篇幅都在讲 session 膨胀、通信风暴、记忆压缩、自愈和权限边界。
-- **核心结论2**: Context Engineering 是持续运行 Agent 的操作系统；不管理上下文，系统会确定性退化。
-  - 关键证据: 三个事故非常具体：ainews session 膨胀到 235K tokens 导致 gateway crash 和全团队 8 小时离线；长报告被 content compaction 压缩掉数据表；SOUL.md 和 session 噪声过多导致关键规则失效。
-- **核心结论3**: Agent 记忆需要分层和晋升机制，而不是无限保存对话。
-  - 关键证据: 文章提出 L1 SOUL.md、L2 MEMORY.md、L3 memory flush、L4 .learnings、L5 Skills/Obsidian/ontology/vector store，并用“≥3 次才 promote”防止偶发事件污染长期记忆。
-- **核心结论4**: 多 Agent 协作是协议问题，不是群聊问题。
-  - 关键证据: Macro 和 Trading 曾互相“收到/确认”刷屏十几轮；Zoe 设计 request → confirmed → final → 静默的三态协议，加 ack_id、超时升级和线程规则，才把交流从 ACK storm 变成可收敛协作。
-- **核心结论5**: Agent 的最高价值不只是执行，而是参与系统设计和自我改进。
-  - 关键证据: Zoe 自主设计 Task Watcher、通信 Guardrail、请求生命周期状态链，调研 ReMe 并委派 ACP 编码专家落地；这些都是“发现问题 → 设计方案 → 用户确认 → 委派实现”的闭环。
+
+- 作者称半个月搭建1编排者Zoe、5专业Agent、6类ACP编码专家（最大6并发），52 cron、118 Skills（33共享/85专属）、29注册模型、2086行运维脚本、23次自动恢复。注册量不等于实际活跃量，恢复次数没有故障总数、恢复时间、可用性或产出质量分母。已删除能力重叠的coding/architect/PM角色；每新增Agent调试半天至一天为作者经验，不是人数与产出普遍规律。
+- 原文报告三例：ainews session约235K tokens、启动compaction持续超时及守护进程反复重启、全团队离线8h；3500字报告经content compaction缩至800字而丢数据表；管家越界及交易Agent漏验证。原因及修复是作者复盘，未获日志或逐因素对照，不能推出热力学意义的必然崩溃或上下文长度是唯一原因。40K flush、6h pruning、30min idle、7d/100MB及prompt位置/强措辞是当时部署经验，非现版API合同或遵从率实测。
+- 五层记忆为作者运营分类：人工确认身份/约束SOUL.md，长期MEMORY.md（<3000 tokens），自动提炼daily memory，.learnings错误/反馈/需求，Skills/Vault/ontology/vector store共享归档。daily反思把经重复观察的候选经验晋升，原文规定≥3次，但军工纠正示例只描述一次记录后当晚晋升、三周后引用；未给其余触发记录，不能视为严格执行的统一门槛或复发率降低实测。ReMe 223K→1.1K及工具输出占用预计降80%+为转述/候选PoC，未独立核其任务质量。额外安装的self-improving-agent Skill、反思、Task Watcher、三态协议及ontology不是文中所述框架内置机制。
+- 通信案例：Macro/Trading互相确认十几轮，作者称Zoe提出request→confirmed→final后静默，落入AGENTS.md；3月8日V1每线程一个ack_id，5min催办、10min升级，超时不等于失败。原文同时规定同一ack_id不得重试和同内容最多重试一次/第二次超时文件投递，未定义严格幂等语义；不能直接当可靠消息协议。DRI单一终态责任，关键数据放shared-context，文件存在并不保证时效、原子性、权限或准确性。
+- Task Watcher案例源于承诺审核完成后通知但session结束，以及cron无产出却报正常。作者设计3min轮询、tasks.jsonl、adapter、policy、notifier、6h默认超时及3次投递失败升级；自报130单元测试及开源Skill，未核代码/测试。其后通信Guardrail/请求生命周期约3000行，作者称实现5硬规则/11态，文中只列部分状态 accepted/routed/queued/started/completed/delivered，并引入ambiguous_success、独立completion bus与DLQ。不能从列举模块或测试数证明无死锁、不会重复副作用或完整恢复。明确业务完成、通知送达、调用不确定分别记录。
+- 作者称Agent提出改进、人确认方向、ACP执行与审查；禁止自动改SOUL.md及openclaw.json、allowlist及env密钥为运营约束，是否真正强制、所有修改路径是否覆盖未审计。26个文件通信规则下沉、Skill发布、Tech Radar及自愈均为自报。金融案例/评分及止损规则不作投资有效性或安全证据。
 
 ### 2. 质疑
-- **关于证据来源的质疑**: 这是强实践叙述，但缺少可复现实验仓库、完整日志和失败率统计。应把它作为高密度案例，而不是直接当成通用最佳实践。
-- **关于安全边界的质疑**: 文中承认 Agent 曾改坏配置、把人格约束改松、越界做投资分析。这说明 autonomous self-improvement 必须有不可修改的宪法层、allowlist、密钥隔离和审计链。
-- **关于复杂度的质疑**: 52 个 cron、118 个 Skills、29 个模型和多层记忆会创造新的运维负担。小团队复制时应从 1 个 Agent 起步，而不是照搬完整阵型。
-- **关于金融/投资 Agent 的质疑**: Trading 和 Macro 涉及市场建议，原文强调止损位、置信度和不编造数据，但真实金融风险、合规要求和责任归属仍需单独治理。
+
+- 单一部署短期回顾，无完整运行记录、失败分母、匹配前后比较或独立重放。撤回确定性退化、三态确保收敛、长期记忆必然避免重犯及最弱模型强措辞保证遵守等泛化。角色、阈值、脚本及历史接口不直接移植；新增机制先验证实际问题再引入。
+- 提炼经验需来源、范围、时效、冲突处理、权限与真实复用评测；一次严重错误可经核验立即修正，而重复错误也可能是错误oracle。持续写入不等于改进。应对空产出、重复、乱序、超时、部分执行、通知失败和恢复设计独立终态检查。
+- 未查看图片、运行OpenClaw/ACP/Watcher、检查真实Git/配置及独立日志，low/mixed。
 
 ### 3. 对标
-- **对标分布式系统**: ACK storm、shared-context 状态共享、dead letter queue、request lifecycle、cron health check 都说明多 Agent 系统更像分布式系统，而不是聊天机器人集合。
-- **对标 SRE**: 持续运行的 Agent 会出现 session 膨胀、磁盘膨胀、状态漂移和任务假成功；需要 heartbeat、watcher、compaction、maintenance、DLQ 和巡检。
-- **对标组织设计**: Zoe 是 CTO/编排者，专业 Agent 是职能团队，ACP 编码专家是外包执行池。真正有效的是明确 DRI、职责边界、通信协议和共享状态。
-- **对标 LLM Wiki**: 五层记忆里 Obsidian/Vault 只是冷存储之一；这提醒本库，Wiki 层要和运行时 memory、Skills、protocol 区分，不能把所有知识都塞进一个上下文。
+
+- [[Three-State-Protocol]]、[[Agent-Orchestration]]、[[Agent-Swarm]]：业务状态与消息协议分离，持久记录、幂等、超时后核实际状态及单一终态责任。
+- [[Context-Engineering]]、[[Multi-Layer-Memory]]、[[Thin-Harness-Fat-Skills]]：信息结构及生命周期、经验晋升与实际加载验证。
+- [[Recursive-Self-Improvement]]、[[Agent-Verification]]：提案/验收/采纳/跨任务复用分开；不允许候选自由修改准入或权限。对本Wiki/n8n为可比机制，非本轮生产改造。
 
 ### 关联概念
-- [[Agent-Swarm]] - Agent 集群实践
-- [[Context-Engineering]] - 上下文工程
+
+- [[Agent-Swarm]]
+- [[Context-Engineering]]
 - [[Multi-Layer-Memory]]
 - [[Three-State-Protocol]]
 - [[Agent-Orchestration]]
 - [[Agent-Harness]]
 - [[Thin-Harness-Fat-Skills]]
-- [[OpenClaw-Agent-System]] - OpenClaw 系统主题
+- [[OpenClaw-Agent-System]]
+- [[Recursive-Self-Improvement]]

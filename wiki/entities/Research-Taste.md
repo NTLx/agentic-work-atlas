@@ -33,7 +33,7 @@ source_raw:
 - [[20260604-anthropic-recursive-self-improvement]] 本轮核[官方正文](https://www.anthropic.com/institute/recursive-self-improvement)及脚注8：从2026-01至03真实研究会话特意挑选129个人类下一步可改善的节点，另一Claude裁判看最终结果。Opus4.5（2025-11）51%、Mythos Preview（2026-04）64%获判更好；另127个人类原决策较强的节点，模型约20%胜。13个百分点是选定题集上的模型变化，非代表性人机胜率、六个月普遍研究能力增量或原创选题能力。未获会话、裁判一致性及独立审计。
 - [[20261009-epoch-ai-automate-ai-rd]] 本轮核InnovationEval长报告：已给目标与资源仍需提出、实现、验证新方法，Sol相近训练耗时下in-scope仅达到SDPO参考增益15%，Fable5未有效改善；已知论文仍未完全复现。此为一个post-training任务，不孤立测taste或一般研发能力。
 - [[20260911-dwarkesh-recursive-self-improvement-debate]] 本轮核本地原文主要段：Schulman强调研究目标、长程判断与自检；O’Neill区分固定目标优化与新范式选题，Millidge强调现实迁移。讨论提供问题分类而非验证人类恒优。
-- [[20261125-oneill-weekend-machine-mathematics]] 本轮仅回读旧编译：作者自述新数学前提不能消除全部障碍、在局部优化和全局路线之间切换。原文章及六项成果本轮尚未重核，不将自述提升为实测。待核来源保留。
+- [[20261125-oneill-weekend-machine-mathematics]] 第87轮回核11-25原文章及现可访问的12篇成果发布目录：作者自述高估RH解除其他障碍的作用，在局部优化和全局路线间切换；六项周末成果为其报告的边界改善。CMI RH页面11-29仍标Active；不以作者新证明主张消去条件。未审全部证明、证书或执行Lean，也无干预频率对照；不能证明少干预的因果效果或原创性。
 
 ## 前提与局限性
 

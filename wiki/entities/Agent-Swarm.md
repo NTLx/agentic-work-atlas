@@ -5,7 +5,7 @@ aliases:
   - Agent Swarm
 definition: "多个Agent通过并行或交互协作执行任务的架构族；是否扩展有效计算、降低时延或提升质量需按工作负载验证。"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - AI-Agent
   - OpenClaw
@@ -35,7 +35,7 @@ source_raw:
 
 - [[OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup]]：Elvis Sun 2026-02-23个人自报，过去四周峰值94 commits/天、平均约50、7 PRs/30分钟，订阅约190美元/月；未提供独立质量、收入归因、成本全量或匹配单Agent基线。16GB Mac mini约4–5 Agent开始swap，128GB设备是当时购买计划，非已证解决方案。10分钟cron、最多3次重启、三模型review及5–10分钟人审为个人配置；作者称部分PR不读代码，不视为生产推荐。
 - 原文使用Git worktree/tmux及任务登记、CI、通知；worktree隔离修改路径而非权限或进程边界。原案例运行时关闭审批/沙箱，且编排者持有管理API和只读生产数据库，存在实际授权、凭据和客户信息传递风险。不复制其危险启动参数或固定硬件与模型路由。
-- [[20260917-dwarkesh-noam-brown-agent-swarms-rsi]] 编译记录参与者对10,000 Agent、约130B token、88小时系统及动态消息原语的陈述；本轮未恢复完整访谈，非独立复现或固定架构优劣实验。
+- [[20260917-dwarkesh-noam-brown-agent-swarms-rsi]] 第87轮核访谈重点段及OpenAI公告：Navier–Stokes约1万并发组、130B输出token/2.7M消息、88h至解出+17h形式化；全部尝试300B输出token/4.9M消息，人工转移资源、更新模型与交叉提示。Brown明确无单Agent/千Agent匹配消融、未测1万协调效率；某些5.6基准4 Agent约半时长/2倍资源为转述未重核图。动态消息与预设通信先验并存，非独立复现或拓扑普遍优劣证明。
 - [[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]] 为个人/公司访谈观点；本轮仅回读编译，不能用作当前模型选型排名。[[Multi-Agent-System-Pathology]] 相关研究需按具体任务/提示/模型解释。
 
 ## 前提与局限性

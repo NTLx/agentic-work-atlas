@@ -69,7 +69,7 @@ source_raw:
 - [[20260805-how-we-use-ai-cloudflare-os]] 已核编译：Engineering Codex领域owner、审查及magic email提炼技能。四个月近25万potential problems、16,000 blocked merges及近600 designs为作者报告，非唯一真实缺陷或实际避免事故数；不证明上下文恒优于模型。
 - [[20260530-cursor-developer-habits-report]] 已核编译：非缓存input/output中input量90%+，价格等效input/output成本份额约50%→70%，缓存读主导token活动但不等于主导账单。[[20260924-claude-opus-5-5-context-cost]] 第79轮：历史context/request 2.6×、input cache miss少逾50%（不是命中率多50个百分点），价格、模型行为和Harness同时改变。稳定前缀、动态工具、压缩和缓存TTL按真实任务、版本与计费验证。
 - [[What Is Code?]] 已核编译：稳定术语与清晰概念模型可帮助定位、理解和修改，但不是单独因果或必然token节省。[[Building an MCP Ecosystem at Pinterest]] 已核编译：领域工具组织与权限治理，不证明按需加载单因素准确率。
-- [[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]] 本轮仅回读编译，原作者叙述235K session/8小时离线、报告被压缩、关键规则遗漏等事故；待核原文/实际日志，作为诊断线索，不采用历史40K/6h/7d/100MB阈值、SOUL/AGENTS固定顺序或强措辞遵从矩阵为通用事实。其他历史来源仍保留于frontmatter，未重核的配置及个人案例不作为已证实效果。
+- [[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]] 第87轮回读本地全文文字，235K session/8小时离线、3500→800字报告丢表格、规则遗漏为作者事故复盘，未获日志及独立归因；40K/6h/7d/100MB等历史阈值及强措辞矩阵未实测。其记忆规则≥3次与单次纠正后当晚晋升的示例描述不完全对应；无完整触发/复用日志，不能以晋升次数替代实际改善。Task Watcher将承诺异步通知与外部实际状态分开，业务完成、送达及调用不确定独立记录。其他历史来源保留于frontmatter，未重核的配置及案例不作已证实效果。
 
 ## 前提与局限性
 

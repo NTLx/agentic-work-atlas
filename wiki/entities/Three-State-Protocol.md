@@ -3,10 +3,10 @@ type: entity
 title: Three-State Protocol
 aliases:
   - Three State Protocol
-definition: "Agent 之间的通信协议设计，通过 request、confirmed、final 三种状态防止 ACK storm 并确保协作收敛"
+definition: "OpenClaw运营案例中的request、confirmed、final通信约定，用于限制确认消息循环及明确终态责任；不等于完整可靠交付或业务状态机。"
 created: 2026-04-09
-updated: 2026-06-16
-evidence_level: medium
+updated: 2026-11-29
+evidence_level: low
 claim_type: mixed
 tags:
   - AI-Agent
@@ -19,126 +19,33 @@ source_raw:
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
 ---
 
-# Three-State Protocol
+# Three-State Protocol（三态通信协议）
 
 > [!definition] 定义
-> 三态通信协议是 Agent 之间协作的通信协议设计，通过固定三态（request → confirmed → final）防止 ACK storm（消息刷屏），并确保多 Agent 协作能够收敛到最终结果。
-
-## 核心问题：把 Agent 放进群聊 ≠ 协作
-
-大多数人对 Multi-Agent 的直觉是"给几个 Agent 一个聊天群，它们就能协作"。实际上，这和把几个工程师拉到没有流程规范的群聊里没有区别。
-
-### ACK Storm 案例
-
-Macro 和 Trading 在"伊朗局势对 A 股影响"上互相"收到/确认/感谢"刷了十几轮。分析早就做完了，但分析之后两个 Agent 客套的 token 比分析本身还多。
-
-根因是**缺乏终态协议**。当两个 Agent 互相 @，A → B → A → B......这就是经典的 ACK storm。
-
-## 协议设计
-
-```
-固定三态协议（强制）
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-[request]    @对方 + ack_id + 期望动作 + 截止时间
-             模板: @agent [state=request] [ack_id=topic-v1-202603081430]
-
-[confirmed]  @发起方 + 相同 ack_id + 版本号/生效时间/关键结论
-             模板: @requester [state=confirmed] [ack_id=...] 版本=v2
-
-[final]      @相关方 + 相同 ack_id + 终态收敛（全线程仅 1 条）
-             发出后全员进入静默，"收到/感谢/OK" → NO_REPLY
-```
-
-## V1 线程协议
-
-```
-V1 线程协议（2026-03-08 起）
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-• 同一线程只允许一个 ack_id，新一轮必须新开
-• final 后禁止续话；必须补充时优先 edit 既有消息
-• sessions_send 超时 ≠ 失败 → 同一 ack_id 不得重试
-• 同一内容最多重试 1 次；第二次超时 → shared-context/ 文件投递
-
-⏰ 5 分钟无 confirmed → 催办 1 次 · 10 分钟仍无 → 升级 Zoe 仲裁
-```
-
-## 协议执行案例
-
-### 下周 A 股策略圆桌讨论
-
-**Step 1**：Zoe 发起议题 + Macro/Trading 按 protocol confirmed
-
-**Step 2**：Trading 基于 Macro 研判给出详细策略（confirmed 输出）
-
-**Step 3**：Trading 输出 final（DRI 结论 + 完整推理过程）
-
-**Step 4**：协议收敛（final 后全员静默）
-
-从十几轮废话 → 一份可执行策略文档。模型没变，变的是规则。
-
-## DRI 原则
-
-一个问题只有一个 Directly Responsible Individual 出最终结论。非 DRI 只能补充，不能覆盖。
-
-Zoe 组织和归档，不替代专业 Agent 出专业意见。
-
-## 三种通信机制
-
-| 机制 | 用途 | 特点 |
-|-----|------|------|
-| `sessions_send` | 实时触发 | 不可靠（超时、重复） |
-| `shared-context/` 文件 | 关键数据 | 可追溯、结构化 |
-| Discord Thread | 子线程协作 | 主频道只同步三次状态 |
-
-## shared-context/ 结构
-
-```
-shared-context/
-├── agent-sessions/       # ACP 编码专家的 session 状态
-├── monitor-tasks/        # Task Watcher 持久化存储
-├── intel/                # 情报共享（finance_news_latest.json 等）
-├── roundtable/           # 圆桌讨论记录
-├── decisions/            # 重大决策存档
-├── status/               # 各 Agent 当前状态 JSON
-├── tech-radar.json       # 技术雷达
-└ PROJECT_STATUS.md       # 项目全局状态（Zoe 维护）
-```
-
-**核心价值**：从消息驱动升级到状态驱动。
-
-Trading 不需要每次问 Macro"今天宏观怎么样"，直接读 `intel/finance_news_latest.json`。
-
-## 协议演进
-
-协议不是一次性设计出来的：
-
-- 初版：禁止客套（无效）
-- V1：线程级收敛 + ack_id + 超时升级（有效）
-
-每一步协议优化都来自 Agent 的 `.learnings/` 经验沉淀——这正是五层记忆系统的价值。
+> OpenClaw运营案例中的request、confirmed、final通信约定，用于限制确认消息循环、关联线程及明确终态责任。它是消息层约定，不等于完整可靠交付、业务状态机或任务已经验收。
 
 ## 关键数据点
 
-- ACK Storm 案例：Macro 和 Trading 在"伊朗局势对 A 股影响"上互相"收到/确认/感谢"刷了十几轮，客套的 token 比分析本身还多
-- 三态协议：request → confirmed → final，final 后全员进入静默，"收到/感谢/OK" → NO_REPLY
-- V1 线程协议（2026-03-08 起）：同一线程只允许一个 ack_id，5 分钟无 confirmed → 催办 1 次，10 分钟 → 升级 Zoe 仲裁
-- 三种通信机制：sessions_send（实时但不可靠）、shared-context/ 文件（可追溯结构化）、Discord Thread（子线程协作）
-- 超时 ≠ 失败：同一 ack_id 不得重试，同一内容最多重试 1 次，第二次超时 → shared-context/ 文件投递
+- [[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]] 本轮回读本地Raw全文文字：作者称Macro/Trading互相@确认十几轮，Zoe设计三态协议并落入AGENTS.md，初版禁止客套无效，V1线程规则2026-03-08起。圆桌策略输出及终态静默为作者案例，无完整轨迹、token、失败率或匹配对照，不能证明普遍收敛。
+- request含ack_id、动作、截止时间；confirmed关联同id、版本/生效时间/结论；final由单一DRI发送，之后无意义确认静默。同线程一个id、新轮新线程；5min催办、10min升级是历史运营参数，非一般超时标准。
+- 文中同时规定同一ack_id不得重试、同内容最多重试1次/第二次超时文件投递，重试与去重语义不完整。sessions_send超时不证明失败；后续通信Guardrail及请求生命周期引入ambiguous_success，并分completed与delivered、独立completion bus及DLQ。作者自报约3000行及11态，仅列部分，不视为完整可靠协议实现。
+- shared-context提供数据共享及审计入口，但文件需要版本、权限、原子更新、时效及冲突控制。Discord requireMention是历史触发配置，不是身份或安全隔离。Task Watcher监测实际完成及通知；130单测自报未复跑。
 
 ## 前提与局限性
 
-- 协议设计前提：Discord 配置 `requireMention=true`，Agent 只在被 @ 时才回复，否则会出现 A→B→A→B 循环
-- "禁止客套"的初版规则无效，必须设计有状态机的通信协议
-- DRI 原则：一个问题只有一个 Directly Responsible Individual 出最终结论，非 DRI 只能补充不能覆盖
-- 协议不是一次性设计出来的，每一步优化都来自 Agent 的 `.learnings/` 经验沉淀
-- sessions_send 超时不代表失败（任务可能已在执行），需要引入 ambiguous_success 语义
+| 职责 | 实施与验收建议（综合） |
+|---|---|
+| 业务 | 以真实产物及业务约束判断完成/失败/阻塞 |
+| 消息 | 明确请求与结果关联、必要确认、终态静默 |
+| 交付 | 独立记录送达结果，重试、去重、错误与恢复 |
+| 不确定性 | 超时先查询持久状态；未确认结果不得盲重放有副作用操作 |
+| 控制 | 单一终态责任、授权、有效期、持久记录及必要独立检查 |
+
+- 消息协议可由确定性控制执行；不要仅通过Prompt保证幂等、权限或终止。测试重复、乱序、丢失、超时、重启及部分成功；幂等键必须与实际副作用边界对应。未确认状态不等同业务失败，通知失败不抹除成功产物。
+- 以上为从案例提炼的候选机制，而非要求每个Agent都按该三态聊天。固定工作流可直接持久化任务状态；开放探索可允许动态消息，但保持预算、权限、审计和终态合同。未审实际代码、配置或原始日志，medium降low，撤回确保收敛及全部Agent必须使用该协议。
 
 ## 关联概念
 
-- [[Agent-Orchestration]] — 三态协议由编排层 Zoe 设计并执行
-- [[Agent-Swarm]] — Swarm 成员间通过三态协议通信
-- [[Agent-Workflow-Patterns]] — 三态协议是 Agent 工作流模式的具体实现
-- [[Machine-Readable-Processes]] — 协议级通信是机器可读流程的基础
-
-## 来源
+- [[Agent-Orchestration]]、[[Agent-Swarm]] — 协作拓扑及协调。
+- [[Agent-Workflow-Patterns]]、[[Machine-Readable-Processes]] — 可执行流程及状态。
+- [[Agent-Verification]]、[[Agent-Observability]] — 真实结果及审计。
