@@ -4,42 +4,47 @@ title: "Building Reliable Agentic AI Systems (PRINCE)"
 source_raw:
   - "[[20260617-bayer-prince-agentic-rag]]"
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
   - RAG
   - multi-agent
   - context-engineering
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
 # Building Reliable Agentic AI Systems (PRINCE)
 
+> Sarang Sanjay Kulkarni（Thoughtworks），[2026-06-16原文](https://martinfowler.com/articles/reliable-llm-bayer.html)，发表于martinfowler.com，Martin Fowler非署名作者。第139轮全文回读本地Raw（摘编）与官网关键段；medium/mixed，项目经验报告而非独立效果研究。
+
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: PRINCE 从 Search→Ask→Do 三阶段演化，将制药临床前数据检索从关键词搜索升级为多 Agent 研究助手
-  - 关键证据: Bayer AG 与 Thoughtworks 合作；整合数十年安全研究报告；LangGraph 编排 + FastAPI 服务
-- **核心结论2**: 上下文纪律（context discipline）是可靠 agentic 系统的关键设计原则——不同阶段接收不同上下文，而非一个大 prompt 装所有信息
-  - 关键证据: Think & Plan 接收规划上下文、Researcher 接收检索上下文、Reflection 接收证据上下文、Writer 接收综合上下文；早期迭代中过多上下文导致系统更难引导和评估
-- **核心结论3**: 三类反思循环（过程反思、数据反思、草稿反思）共同保障系统可靠性
-  - 关键证据: Think & Plan 做过程反思（轨迹是否正确）、Reflection Agent 做数据反思（证据是否充分）、Writer 做草稿反思（输出是否完整）
+Bayer与Thoughtworks合作的临床前信息平台PRINCE，由统一检索、问答逐步扩展至复杂任务助手；作者称2024年初向用户开放，同年加入agentic功能。LangGraph负责控制流程，FastAPI提供服务；结构化研究元数据与文档证据分别由Text-to-SQL、混合检索读取。Search→Ask→Do是该项目历史，不是通用成熟度阶梯。
 
-### 2. 质疑
-- **关于"三阶段演化"的质疑**: Search→Ask→Do 的演化路径是否适用于其他领域？制药数据的高度结构化和监管要求可能使此路径不具普遍性
-- **关于"上下文纪律"的量化依据**: 文章定性描述了上下文选择的重要性，但未提供不同上下文策略的量化对比数据
-- **关于生产可靠性的质疑**: 文章描述了错误处理和回退机制（状态持久化、内置重试、LLM 回退），但未提供生产环境的 uptime 或错误率数据
+### 上下文与三类反思
 
-### 3. 对标
-- **Context-Engineering**: 本文的"上下文纪律"原则是 [[Context-Engineering]] 在多 Agent 系统中的具体实践——不同 agent 接收不同上下文而非共享一个大 prompt
-- **Corrective-RAG**: PRINCE 的 Reflection Agent 做数据充分性检查与 [[Corrective-RAG]] 的纠正机制一致，但更侧重验证而非纠正
-- **Agent-Orchestration**: LangGraph 编排多阶段工作流的模式与 [[Agent-Orchestration]] 中 Agent 编排概念一致
-- **Agent-Harness**: 三类反思循环（过程/数据/草稿）是 [[Agent-Harness]] 中 harness 验证层的具体实现
+| 阶段 | 输入及检查对象 |
+|---|---|
+| Think & Plan | 规划上下文；步骤、工具选择及进度 |
+| Researcher | 领域检索工具及相关schema |
+| Reflection | 原始问题与已收集证据；充分性/相关性，不足则返回规划 |
+| Writer | 筛选后的证据及引用要求；复杂输出可扩展草稿复核 |
 
-### 关联概念
-- [[Context-Engineering]]
-- [[Corrective-RAG]]
-- [[Agent-Orchestration]]
-- [[Agent-Harness]]
+原文将草稿反思描述为可扩展设计，不是所有请求都运行独立Writer reviewer。三个检查合同互补，均不保证事实正确；法规草稿供专家审核，最终提交由合格人员编写和批准。
+
+### 数据、检索与验收
+
+- PDF抽取、元数据关联与混合检索将文档定位到研究、章节及页；以5个扩展查询并行混合检索（语义/关键词权重0.7/0.3），汇总约20个候选后cross-encoder重排取7个。这些是该语料的实现参数，不作通用最优值。Text-to-SQL只允许SELECT、结果每次最多50条，最多尝试3次（不是初次加3次重试）；还需数据库独立权限、结果截断告知、预算及数据完整性验证。成功执行不保证回答正确。作者称曾引入的LLM SQL复核因误判有效查询、未带来相称准确性增益而移除；说明额外judge需验证净收益，不应替代确定性操作限制。
+- 引用包含研究ID、页码、证据定位，支持专家复核；引用存在不等于证据蕴含、覆盖充分或临床结论正确。
+- 数据集评测在重要变化后使用专家参考答案及正确性/忠实性等指标；日常流量评测无参考答案，仅可测部分指标，不能当ground truth准确率。Langfuse监测、Postgres工作流状态/DynamoDB应用状态、重试与模型回退是工程机制，非已证可靠性SLO。
+- 元数据历史缺失与错误促使团队构建NER工具；自动纠正入库与置信度驱动的隔离/人工复核在原文为正在集成/开发的能力，不称全面生产落地。
+
+## 质疑与对标
+
+[[Context-Engineering]]、[[Corrective-RAG]]、[[Agent-Orchestration]]、[[Agent-Harness]]：先定义阶段输入、证据充分性及外部验收，再决定单Agent、确定性流程或多Agent；增加组件本身不证明更可靠。模型判分、来源定位、专家复核、真正科研结果是不同层次。作者明确不声称监管决策或产品性能；未披露完整评测样本、错误率、uptime、成本对照或实际科学成果。
+
+## 回核边界（2026-11-29）
+
+官方L83–94、209–248、249–266、273–292、297–333；核署名、三反思的适用范围、查询重试、NER进度及专家审批。未访问Bayer系统、源数据、代码或重跑评测。保留现有Raw与来源定位；Raw作者元数据把Fowler列入作者，本轮仅在编译层勘误，不修改历史Raw。
