@@ -6,7 +6,7 @@ source_raw:
 canonical_url: "https://latent.space/p/supabase/"
 raw_state: full
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 tags:
   - source-summary
   - postgres
@@ -89,6 +89,16 @@ Supabase 采用产品事件驱动销售：触发信号来自容量、错误、�
 - **判断**：对于 Agent 应用平台，数以亿计的轻量实例和极大型 OLTP 实例需要不同的伸缩与可靠性机制，应分别测量成本与失败模式。
   - **证据**：[[20261028-latent-space-supabase-agents]]（00:07:34–00:17:47；00:50:18–00:53:05）。
   - **边界**：部分路线图尚未发布，大规模假设与零停机迁移未获验证，不能代替生产选型评测。
+
+## 第157轮补证（2026-11-30）
+
+回读本地WEBVTT关键段L258–312、330–384、1540–1594，核实1000次顺序failover、每月500万数据库/未来十亿级设想、声明式schema等是受访者表述；重取[节目页](https://latent.space/p/supabase/) L47–83。未重读全部77分钟，未复现测试或核内部增长/支出。发布前录制与10月28日刊发区分；以下为官方后续公开合同，不反向改写访谈。
+
+- [Declarative Schemas 2.0（10月13日）](https://supabase.com/blog/declarative-schemas-2-0-pg-delta) L28–82、367–398：CLI 2.119起，pg-delta以两套临时Postgres实例分别加载目标SQL及回放migration，再依据系统catalog和依赖图生成SQL；并非直接解析文件即可确定真实语义。支持更多RLS/grants/extension对象，未覆盖对象产生warning，strict-coverage可令CI失败；新项目默认启用、旧项目需配置，独立pg-delta仍alpha，Postgres 14–18。一般不处理业务行数据，部分扩展配置例外；storage bucket本身不纳入，而对象RLS纳入。无零停机rollout编排。应核生成migration、数据迁移、生产锁、权限、备份及实际目标状态，不能由声明式文件存在推断运行态一致。
+- [Multigres private alpha（10月29日）](https://supabase.com/blog/multigres-private-alpha) L28–50、59–70：公开托管alpha为同一区域三个节点、同步复制与自动failover，非通用分片已交付。官方明确非生产用途、无uptime SLA；新建项目选择，现有项目不能直接启用且无托管回退路径；当时无Realtime/PITR、仅East US、规格固定、不与OrioleDB同时使用。1000次顺序failover未丢数据为访谈自报，不能扩大到任意故障域或证明所有已提交业务效果；标准Postgres连接串不保证迁移无成本。
+- [Select 2026 Recap（10月2日）](https://supabase.com/blog/supabase-select-2026-recap)及pg-delta文章页产品入口仍将Compute列Private Alpha；不认定所有套餐均可用。Compute、队列、任务状态、业务幂等及外部回执分别验收。未实测账户、数据库、故障切换、迁移或许可证全文；不改现有Postgres基础设施。
+
+保持medium/mixed及本地Raw。新增官方公告待正式晋升；本轮限定语义核销，不代表全产品技术验收。
 
 ### 关联概念
 

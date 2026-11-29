@@ -8,7 +8,7 @@ original_body_sha256: "a2a233bf63328bf372a34dad471186fd9927beae158d9dc18f1638ae2
 transcript_text_sha256_normalized: "be78f90023a2194ab4afff8e16760be9f89ae91da8683204ce4a194742e5dbcf"
 indexed_at: "2026-11-11T08:28:19+08:00"
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-30
 tags:
   - source-summary
   - developer-platforms
@@ -61,7 +61,7 @@ source_locator:
 - **原文（06:54–12:46）**：向 Gmail 等平台发送十万封邮件不能将 API 接收视为全部即时收件。供应商必须安排批次队列、节流、IP 和域名信誉、退信/投诉反馈，按历史和新客户行为对发信速率进行治理。嘉宾称其检测新近注册的域名、仿冒域名、异常突发发量等信号；其口述曾遇到约两万个域名的大规模滥用企图，未见独立案件材料。
 - **原文（12:46–14:23）**：Resend 自动从 HTML 派生 plain-text 邮件；Zeno 自述显著改善投递质量，但未展示对照组或准确提升幅度。开信统计依赖 1x1 像素，而邮件隐私保护、预加载与安全扫描可让打开事件不对应真人阅读。
 - **原文（14:23–17:05）**：共享 click-tracking 跳转域有典型 **noisy neighbor** 问题：某一租户群发钓鱼可污染共享域的信誉，让合法租户也被安全系统封锁。受访者主张自定义跟踪域、早期异常识别和区分“误用”与“恶意滥用”。
-- **综合判断**：**API accepted ≠ queued ≠ provider accepted ≠ inbox delivered ≠ human read**。Agent 只收到 send API 的成功响应，不能据此宣称邮件被收件者阅读。业务交付应有真正的状态回执、重试/死信、撤销/补偿及租户信誉隔离。
+- **综合判断**：**API accepted ≠ 发送尝试 ≠ 收件服务器接受 ≠ 进入收件箱 ≠ 真人阅读**。Agent 只收到 send API 的成功响应，不能据此宣称邮件被收件者阅读。业务交付应有真正的状态回执、重试/死信、适用时的取消或补偿（已发送邮件不能假定可撤回）及租户信誉隔离。
 - **边界**：邮箱最终交付由外部收件平台控制，不存在供应商对所有邮件送达收件箱的无条件保证。
 
 #### 4. 免费层与高信任需要“产品内化的治理”共同存在
@@ -85,7 +85,7 @@ source_locator:
 - **原文（50:29–52:04）**：多人可视化邮件编辑器与 Git 中受版本控制的邮件模板都很重要。非工程团队可共同编辑并通过模板 ID/变量发送，开发团队则可把模板纳入版本管理。
 - **原文（52:41–54:23）**：Zeno 谈到面向 Agent 的可编程收件箱，拟支持创建大量 inbox、read/unread、star、label 等 API，称产品正在准备推出。**这不是已确认全部 GA 的现成功能**。
 - **综合判断**：同一业务契约应可通过人类 GUI、自动化 CLI、MCP 和 SDK 访问；各入口权限、字段和可验证结果应一致。Agent Inbox 若涉及邮件正文和附件，还须明确 mailbox ownership、retention、最小访问、身份、审计、配额。
-- **边界**：给招聘系统提供 CLI 是差异化演示，不等于所有业务都值得维护 CLI；Agent Inbox 仍属路线图讨论。
+- **边界**：给招聘系统提供 CLI 是差异化演示，不等于所有业务都值得维护 CLI；访谈当时Agent Inbox属路线图讨论；当前部分接口已见文档，见第157轮补证。
 
 #### 7. AEO 的更可靠收益是“模型终于能准确读懂业务事实”
 
@@ -134,6 +134,16 @@ source_locator:
 ## 前提与局限性
 
 这是完整访谈的一手来源，适于支持 Resend 的产品设计逻辑和被报道的失败案例，**不等于独立性能、增长或安全审计**。来源追溯以官方全文 URL 和时间戳为准。本 Source Summary 为证据地图而非独立 Evidence；已按公开稳定 URL + 细粒度时间戳的现行 schema 结算为 compiled/index。Registry 中的 original_body_sha256 (a2a233bf63328bf372a34dad471186fd9927beae158d9dc18f1638ae25c38bcb) 仅是已删除的临时来源登记文件哈希，**不是完整网页 Transcript 哈希**；规范化全文的 SHA-256 为 be78f90023a2194ab4afff8e16760be9f89ae91da8683204ce4a194742e5dbcf（95,430 字节）。
+
+## 第157轮补证（2026-11-30）
+
+重取[官方节目及转写](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/designing_for_agents_zeno_rocha_resend) L63–67、89–96、161–178、219–225，核实出站投递与指标、权限模型重建、Contacts返回过大、80余tools以及价格表前后问答案例。官方口述从约20到80余工具是当时规模，不据此断言所有管理动作已开放；对100% Dashboard覆盖的billing、删除等动作仍明确提出是否公开的难题。后端共享逻辑与API覆盖程度分别衡量；价格Markdown纠错为单次前后观察，未核模型版本/收录状态或实际计费，不证明AEO因果改善。
+
+补核当前官方合同：
+- [Event Types](https://resend.com/docs/webhooks/event-types) L23–65：email.sent代表API成功及后续尝试投递；email.delivered仅代表成功交给收件邮件服务器，非进入主收件箱、真人阅读或后续业务完成；延迟、退信、失败、抑制另有事件。opened/clicked等追踪信号也不是人类阅读或购买证明。
+- [Idempotency Keys](https://resend.com/docs/dashboard/emails/idempotency-keys) L23–36：可选幂等支持Send Email/Batch及列出的Inbox发送/回复/转发，键保留24小时、最长256字符。在窗口内同一请求重试由供应商去重，非永久业务exactly-once。跨窗口、跨供应商及本地记录丢失时需持久业务ID和结果对账；未知结果不可盲目重新发送。当前Inbox发送接口已有文档，不将访谈愿景一概描述为仍不存在，亦未核全部功能GA或账户权限。
+
+本库迁移：知识查询的可读结构与UI可共源生成，按真实任务、证据回执、授权及总上下文消耗验收不同接口。未发送邮件、调用MCP或测试权限/投递，不复算历史全文哈希或审501个原始片段；按主要论点限定回核，保留medium/mixed/index/hash，官方文档待正式晋升。
 
 ## 关联概念
 
