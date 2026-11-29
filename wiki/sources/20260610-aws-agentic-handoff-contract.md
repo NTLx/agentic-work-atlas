@@ -10,7 +10,7 @@ source_locator:
   - "task/completed-work/memory-artifacts/handoff-reason package schema"
   - "receiver capability/availability plus handoff latency/completeness/success telemetry"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-11-29
 tags:
   - source-summary
   - governance
@@ -21,33 +21,28 @@ claim_type: extracted
 
 # AGENTOPS01-BP02: Design multi-agent handoff procedures with human-in-the-loop escalation
 
+> 本地Raw为定位摘编；2026-11-29回核[AWS Agentic AI Lens正文及实施建议](https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentops01-bp02.html)。规范性架构指南，而非生产效果研究。
+
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论 1：handoff 应该被当成版本化 data contract。**
-  - 关键证据：AWS 要求 context package 包含 task description、completed work、memory artifacts 与 handoff reason，并建议 version schema。
-- **核心结论 2：receiver 是运行时变量，不是固定的人名。**
-  - 关键证据：路由需要 capability、availability、acceptance criteria；receiver 不可用时必须有重新分配/通知路径。
-- **核心结论 3：agent-to-agent routing 与 agent-to-human judgment escalation 必须分开。**
-  - 关键证据：前者由 capability mismatch 触发，后者由低置信、高风险或 retry budget exhaustion 触发。
-- **核心结论 4：handoff quality 必须可观测。**
-  - 关键证据：AWS 明确要求监控 success rate、handoff latency、context-transfer completeness。
+- AWS将交接先定义为数据合同：任务描述、已完成工作、记忆artifact及交接原因，schema版本化使接收方可拒绝不合规包。建议runbook明确验收标准与预期结果。MCP/A2A为示例协议，不证明任意实现兼容或自动支持全部交接语义。
+- 发现接收方能力、可用性及验收要求；AWS Registry/Gateway/CloudWatch为该供应商的建议组件，不是通用必需依赖。固定流程也可用已知责任方，关键是接收能力及责任明确、不可用时有处理路径。
+- Agent间升级是能力路由；向人升级涉及风险、低置信及重试预算。按任务定义各自触发、权限和真实接收检查。置信阈值需验证，不由模型自报直接决定安全授权。
+- 超时提示可能存在死锁而非已证死锁/失败；建议自动重分配或通知，实际有副作用的任务重分配前需确认在途状态、去重及旧执行者的写权限。
+- 监测交接成功率、延迟、上下文完整性；这是观测建议而非已证预测最终正确率或节省token的实证。送出、接收、接受责任、继续执行及最终验收应分别记录（综合）。
 
-### 2. 质疑
+### 2. 质疑与对标
 
-- 这是规范性 best practice，不是效果实证。
-- 指标“可记录”不等于这些指标已经被证明能预测最终人类正确率。
-- AWS 没有在固定 receiver / queue 下做 packet schema 的随机消融。
-
-### 3. 对标
-
-- 对 EX-003：把 **receiver / packet / acceptance / telemetry** 明确成可操作字段层。
-- 对 [[Escalation-Based-Human-Oversight]]：例外升级不能只定义 trigger，还要定义交接契约与接收失败语义。
-- 对 [[Alert-Closed-Loop]]：handoff success 必须继续追踪到 receiver 接收和处置，而不是在 sender 发出后结束。
+- 指南未公开真实接手实验、随机packet消融、固定receiver/queue对照或延迟SLO证据。high/extracted仅支持AWS文档明确建议，不表示有效性高证据。本轮未部署产品、验证互操作、成本或真实接收。
+- EX-003：明确receiver、packet、acceptance、telemetry；拒收、超时及责任转移测试，并记录重复调查、实际完成、质量及资源成本。
+- [[Escalation-Based-Human-Oversight]]、[[Alert-Closed-Loop]]：升级不能止于sender发出；接手者需要信息、能力、权限及实际行动。
+- [[Agent-Security]]、[[Three-State-Protocol]]：交接、业务终态、送达与权限独立，重试须避免重复副作用。
 
 ## 关联概念
 
 - [[Escalation-Based-Human-Oversight]]
 - [[Alert-Closed-Loop]]
 - [[Agent-Security]]
+- [[Three-State-Protocol]]
