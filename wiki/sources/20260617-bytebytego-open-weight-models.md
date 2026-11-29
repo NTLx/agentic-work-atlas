@@ -1,44 +1,42 @@
 ---
 type: source-summary
-title: "开源权重模型如何改变 AI 版图"
+title: "开放权重模型如何改变 AI 版图"
 source_raw:
   - "[[20260617-bytebytego-open-weight-models]]"
 created: 2026-06-22
-updated: 2026-06-22
+updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: medium
-claim_type: extracted
+claim_type: mixed
 ---
 
-# 开源权重模型如何改变 AI 版图
+# 开放权重模型如何改变 AI 版图
+
+> ByteByteGo，[2026-06-16原文](https://blog.bytebytego.com/p/how-open-weight-models-changed-the)。第146轮完整回读本地Raw及官网相关段，回核四份模型技术报告。medium/mixed：二手技术综述与本库综合判断，不是模型间独立性能研究。
 
 ## 编译摘要
 
-### 1. 浓缩
+- Borrow-and-Build是作者对开放技术传播的观察。Kimi K2报告明确采用类似DeepSeek-V3的MoE/MLA架构，GLM-5报告采用DeepSeek Sparse Attention；这支持公开设计与方法的复用，不证明K2或GLM-5直接继承前代团队发布的模型权重。公开技术报告、训练代码、权重与数据是不同传播载体。
+- MoE是所选大型开放权重旗舰的常见设计，而非所有开放模型的共同架构。Qwen3报告明确同时包含dense和MoE。原文把attention、专家稀疏度及训练策略作为差异化维度；不能推出架构创新空间已耗尽或训练数据是唯一差异。
+- 稀疏专家选择发生在token级别而非按用户问题固定分派；专家不保证对应可解释学科。GQA减少KV头数量，MLA通过低秩潜在表示减少缓存，DSA稀疏选取相关token进行注意力计算；这些机制可组合，并非三个必然互斥的类别。
 
-- **核心结论1**: 开源模型通过"Borrow-and-Build"模式快速追赶——每个团队学习前人创新并贡献新创新
-  - 关键证据: DeepSeek V3 → Moonshot Kimi K2 → Zhipu GLM-5 演进链；每家公司基于前一家的公开权重和技术报告进行创新
-- **核心结论2**: 架构正在收敛（MoE），差异在训练方法——注意力策略、专家数量、后训练方法
-  - 关键证据: 所有主要开源 LLM（DeepSeek、Kimi、Qwen、Llama、GLM）都使用 MoE 架构；差异在 GQA/MLA/Sparse Attention、16-384 专家数量、RL/蒸馏/合成数据
-- **核心结论3**: "活跃参数"比"总参数"更重要——决定推理成本的是每词激活的参数量
-  - 关键证据: DeepSeek V3（671B 总/37B 活跃）、Kimi K2（1T 总/32B 活跃）、Qwen3（235B 总/22B 活跃）——活跃参数相近时成本相近
+## 原始报告校准
 
-### 2. 质疑
+| 模型（历史版本） | 总参数 / 激活参数 | 依据 |
+|---|---|---|
+| DeepSeek-V3 | 671B / 37B | [技术报告v2](https://arxiv.org/html/2412.19437v2) |
+| Kimi K2 | 1.04T / 32.6B（正文约32B） | [技术报告v1](https://arxiv.org/html/2507.20534v1) §2.3 Table 2 |
+| Qwen3-235B-A22B | 235B / 22B | [技术报告v1](https://arxiv.org/html/2505.09388v1) §2 |
 
-- **关于"Borrow-and-Build 模式"的质疑**: 开源团队学习前人创新，但闭源团队的创新是私有的。这意味着开源模型只能追赶已公开的创新，而闭源模型可能已经在下一轮创新上领先
-- **关于"架构收敛"的质疑**: 架构收敛可能意味着创新空间缩小——当所有人都用 MoE 时，差异化只能来自训练方法和数据质量。这可能导致"数据战争"而不是"架构战争"
-- **关于"活跃参数"的质疑**: 活跃参数决定推理成本，但总参数决定知识容量。对于需要大量知识的任务（如法律、医疗），总参数可能更重要
+DeepSeek-V3正式训练2.788M H800 GPU小时，按2美元/GPU小时估算5.576M美元（其中预训练2.664M GPU小时、5.328M美元），不含此前研究及消融等，不是完整研发成本或审计支出。K2报告MuonClip含QK-Clip，15.5T tokens预训练无loss spike为作者报告；K2共384 routed experts、每token 8 routed及1 shared，V3为256/8/1；Qwen3 MoE为128/8/0，且有六种dense规格。GLM-5[技术报告v1](https://arxiv.org/html/2602.15763v1) §2.1.1、§3.6明确在自身mid-training base上适配DSA，继续使用既有slime基础设施，非首次发明slime；Table 3同时有改善及下降的长上下文分数，不保证所有任务精度提升。
 
-### 3. 对标
+## 质疑与对标
 
-- **跨域关联1**: 与 [[Closed-Frontier-Models-vs-Open-Model-Economy]] 的关联——开源模型的追赶速度可能改变对比结论
-- **跨域关联2**: 与 [[Agentic-Engineering]] 的关联——开源模型的企业部署需要考虑工具生态、安全框架和运维能力
-- **跨域关联3**: 与 [[AI-Ready-Organization]] 的关联——企业选择开源模型需要组织具备相应的技术能力和运维能力
+激活参数是每token前馈计算量的重要代理，不直接决定真实吞吐或请求成本。总权重驻留/分片与量化、KV缓存、注意力计算、专家通信、内存带宽、batch、上下文长度、生成长度、利用率、硬件与服务SLO共同决定实际经济性。总参数也不是事实知识容量或法律/医疗能力的线性指标。不能由激活数相似推出K2与较小模型成本相同，或以参数规模替代任务评测。
 
-### 关联概念
+[[Closed-Frontier-Models-vs-Open-Model-Economy]]、[[Enterprise-AI-Model-Sourcing]]、[[Agentic-Engineering]]、[[AI-Ready-Organization]]：开放权重不自动等于完整开源、许可无限制或可复现训练；逐版本核许可及依赖、用实际硬件和任务质量/成本/SLO进行验收，明确部署维护及迁移成本。
 
-- [[Closed-Frontier-Models-vs-Open-Model-Economy]]
-- [[Agentic-Engineering]]
-- [[AI-Ready-Organization]]
-- [[Enterprise-AI-Model-Sourcing]]
+## 回核边界（2026-11-29）
+
+本地Raw为完整文章文字摘录（未保留所有插图），核官网L29起及训练段L105–116；V3 §1 Table1 L190–196，K2摘要及§2.3 L124–148、270–284，Qwen3 §2 L58、90–102，GLM-5 §2.1.1 L199–210及§3.6 L388–406。未核Llama全部变体、每一项训练策略、许可证全文、当前模型版本或硬件实测，不作市场份额或全局架构趋势的量化判断。技术报告补证待正式晋升。
