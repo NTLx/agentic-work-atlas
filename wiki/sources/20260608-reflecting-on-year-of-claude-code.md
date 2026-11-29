@@ -4,56 +4,38 @@ title: "Reflecting on a year of Claude Code"
 source_raw:
   - "[[20260608-reflecting-on-year-of-claude-code]]"
 created: 2026-06-12
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - claude-code
   - agentic-engineering
   - verification
   - context-engineering
+evidence_level: low
+claim_type: mixed
 ---
 
 # Reflecting on a year of Claude Code
+
+> Boris Cherny、Cat Wu，2026-06-08，[视频原始定位](https://www.youtube.com/watch?v=Hth_tLaC2j8)。第94轮回读本地完整文字稿各节；未复听音频、核企业内部数据或实际产品版本。第一方回顾与个人经验。
 
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **实际运行与验证循环补充自动化测试**
-  - 关键证据: Boris 描述 Claude 自己打开 CLI 测试自己写的 feature；Cat 用 desktop development skill 让 Claude 用 computer use 点击测试 UX
-  - 关键区分: 人们误以为 verification = lint/type check/unit test，但 能运行是获取证据的能力，不等于结果已通过正确、独立的验收
+- 从内部工具、早期易任务到多Agent，Boris称把错误反馈写入CLAUDE.md或Skill可维持长期运行；无复用成功率、对照或持续运行保证。Cat举desktop skill启动本地应用、computer use测试UX、遇staging问题查Slack并更新Skill；Boris回忆Opus4用CLI自测，以及iOS/Android/desktop loop。实际运行补充lint/type/unit test，仍须验证oracle、结果及生产差异。
+- Roles merging及Product or engineering段：设计师修按钮提PR、PM改应用、财务用Claude Code预测、数据科学家使用；工程师跨产品、法务、安全、营销协作并交付。Cat称设计师效率更高、客户通常工程师先采用再扩邻近职能，未给客户样本、质量、耗时或成本。Boris预测产品与工程角色融合，强调好奇、判断及端到端ownership。非所有职能可独立完成全部任务或不需专业审查。
+- Routines案例：监听voice mode反馈、提修复PR；另一routine看五小时未响应bug，人合并易验证修复。Boris称其他Claude已先修某bug；未给总尝试、重复操作、误修及事故分母。维护CI、rebase、review的自动化用途非无监督上线保证。loop/routine作为触发和调度方式，不替代持久任务状态、授权、去重及结果核验。
+- Auto mode：Boris偏好代替逐次审批及显式plan mode，认为4.6/4.7不必单列规划步骤；是个人选择，不是计划/检查点在所有任务中无用。Cat描述数千轨迹及权限请求训练或评估、红队和内部攻击测试，未披露数据划分、误判率及独立对照。99%同意是对注意力疲劳的叙述，非实测批准率或安全率。第73轮已核官方Auto-Mode相关研究，不能由访谈证明分类器可靠授权或覆盖所有攻击。
+- 工程组织/未来段：以计算机中心化类比组织变化，历史10–15年与AI更快是访谈判断，未核HBR原文。Boris称使用agent view/worktree/远程控制，个人约半数工程从手机进行、数百或数千Agent是自述而非实际同时并发、净产出或全体员工比例。
+- Context minimalism段：从早期prompt、context engineering转向最小必要指令和工具、按需获取；个人模型体验及产品设计偏好，不证明上下文工程已过时、约束可省或适用于所有模型任务。
 
-- **Auto mode：以分类器减少重复审批的厂商经验**
-  - 关键证据: 受访者称收集数千条轨迹与权限请求进行分类、红队/内部测试并改进；未披露训练/测试划分和对照错误率
-  - 核心机制: 受访者认为分类器可减少注意力疲劳；99% 是访谈表述，不是代表性批准率、事故率或对照结果
+### 2. 质疑与对标
 
-- **Context minimalism 是按需上下文设计偏好**
-  - 关键证据: Boris："Sonnet 3.5 时代需要 prompt engineering，Opus 4 时代需要 context engineering，今天的模型只需要最小 prompt + 工具，让模型自己拉取上下文"
-  - 关键区分: Boris 的个人偏好；不是对照试验证明旧方法过时，也不意味着可以省略目标、约束、证据或权限
-
-- **角色融合：PM/设计师/财务都在写代码**
-  - 关键证据: Anthropic 内部设计师提 PR、PM 改代码、财务团队用 Claude Code 做预测
-  - 组织影响: AI 让"谁写代码"不再重要，"谁有产品判断力"更重要
-
-### 2. 质疑
-
-- **关于"verification 是 agent 能自己跑"的质疑**: 这依赖 Claude 的工具使用能力足够强。如果 agent 无法访问运行环境（如 iOS 模拟器、生产数据库），verification 仍然是外部的。当前案例都在 Anthropic 内部，外部企业是否同样适用存疑。
-
-- **关于"auto mode 更安全"的质疑**: 这是 Anthropic 自己训练的分类器评估自己的产品。存在 self-serving bias。来源提到红队和内部测试，但未披露独立性与第三方对照审计结果。
-
-- **关于"context minimalism"的质疑**: 这是 Claude 特定模型能力下的建议。如果模型推理能力不足，过少 context 可能导致幻觉或错误决策。"minimal" 的边界在哪里没有给出。
-
-- **关于"角色融合"的质疑**: 选择性偏差——Anthropic 招的人本来就技术素养高。设计师提 PR 不等于所有公司的设计师都能提 PR。
-
-### 3. 对标
-
-- **Verification 概念**: 类似软件工程中的"测试金字塔"——unit test 是底层，integration test 是中层，agent 自主验证是顶层。但 agent verification 更接近"探索性测试"而非"规范测试"。
-
-- **Auto mode 安全机制**: 分类器是风险判定方式，不等于默认拒绝或确定性权限执行。仍需核查实际权限规则、执行点和错误率。
-
-- **Context minimalism**: 类似 Unix 哲学"做一件事做好"——给 agent 最小指令，让它自己组合能力。按需取证是上下文工程的一种策略，预置与动态获取可以组合；按任务质量、成本及证据充分性评估。
-
-- **角色融合**: 类似 1990 年代计算机进入办公室的转型期——不是"在旁边加一台电脑"，而是"电脑成为中心"。Boris 引用的 Harvard Business Review 案例直接对应。
+- [[Role-Merging]]、[[Cross-Disciplinary-Generalist]]：使用、实际交付、正式职责及独立胜任分开。Work at the Frontier为不同测量合同的消息研究，非内部案例质量或因果复现。
+- [[Agent-Verification]]、[[Auto-Mode]]、[[Custom-Policy-Guardrails]]：真实运行与独立验收、语义分类与授权分开；安全门不由候选自行变更。
+- [[Context-Minimalism]]、[[Agent-Loops]]、[[Plan-as-Agent-Checkpoint]]：按需上下文、可复用经验、恢复及任务调度互补，不以持续运行或写入次数证明改进。
+- 未取得内部PR、执行轨迹、真实安全评估、客户对照或验证跨角色长期结果。low/mixed限访谈观点和经验；不推广当前产品能力。
 
 ### 关联概念
 
@@ -63,3 +45,4 @@ tags:
 - [[Role-Merging]]
 - [[Claude-Code-CLI]]
 - [[Agent-Loops]]
+- [[Cross-Disciplinary-Generalist]]
