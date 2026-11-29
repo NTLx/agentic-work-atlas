@@ -3,11 +3,11 @@ type: entity
 title: Drew Breunig
 aliases:
   - Drew Breunig
-definition: "网络安全与技术分析博主，dbreunig.com 作者，提出网络安全正在变成 Proof of Work 博弈"
+definition: "AI工程工具开发者与作者；个人网站2026-11-29自述为Cmpnd共同创始人兼CEO，并编辑Context Engineering Handbook；本库主要关联其安全搜索预算类比"
 validated_source: "https://www.dbreunig.com/"
-validated_at: "2026-04-21"
+validated_at: "2026-11-29"
 created: 2026-04-21
-updated: 2026-05-27
+updated: "2026-11-29"
 tags:
   - person
   - cybersecurity
@@ -25,50 +25,20 @@ source_raw:
 # Drew Breunig
 
 > [!definition] 定义
-> **Drew Breunig** 是网络安全领域的技术分析博主，dbreunig.com 作者。他的核心贡献是提出网络安全正在从技术巧思博弈变成 token 成本博弈（Proof of Work）。
+> AI工程与技术作者。其[个人网站](https://www.dbreunig.com/)（2026-11-29回核）自述当前工作涉及Cmpnd、DSPy及O'Reilly《The Context Engineering Handbook》编辑，并曾从事数据科学、战略与数据产品工作。不把其概括为仅从事网络安全的研究员；职务为本人公开自述，非独立履历审计。
 
-## 可验证履历
+## 关键数据点
 
-| 时间 | 事件 |
-|------|------|
-| 2020s | dbreunig.com 技术分析博客作者 |
-| 2026-04 | 发表"Cybersecurity Looks Like Proof of Work Now"，提出安全 PoW 框架 |
-| 2026 | 持续关注 AI 安全能力评估、网络安全范式转变和 Agentic Coding 安全硬化 |
+- [[20260414-cybersecurity-proof-of-work]]（2026-04）：以Proof of Work类比安全搜索预算；此前已回核全文及[AISI评测原文](https://www.aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities)。计算投入可能提高发现机会，但不是投入超过攻击者即可确保防御成功的定律。实际风险还受攻击面、隔离、缺陷类别、验证、修复及剩余风险影响。
+- AISI报告特定模拟任务10次尝试3次完整完成，历史人类耗时为估计而非匹配对照；预算范围内仍有进展不证明收益不会递减。旧页美元估算不作为当前价格或安全ROI。
+- 开发、审查、安全硬化三阶段为作者预测；安全应贯穿设计、开发、验证、发布及维护，不须机械分三段。
+- [[AI and the Future of Cybersecurity Why Openness Matters]] 是Hugging Face Mitchell、Jernite、Delangue的独立相关观点，不是Breunig文章或其履历；已核摘要仅作相邻阅读，不构成预算假说的独立实证。
 
-## 核心观点
+## 前提与局限性
 
-### 网络安全即 Proof of Work
-
-Breunig 的核心洞察是：网络安全正在变成"Proof of Work"博弈——防御者需要花费比攻击者更多的 tokens 发现漏洞，而非依靠技术巧思。
-
-> "You don't get points for being clever. You win by paying more... to harden a system you need to spend more tokens discovering exploits than attackers will spend exploiting them."
-
-这意味着安全的经济模型正在从"谁更聪明"变成"谁愿意投入更多计算资源"。
-
-### Agentic Coding 三阶段循环
-
-Breunig 预测 Agentic Coding 将进入三阶段循环：
-
-| 阶段 | 瓶颈 | 说明 |
-|------|------|------|
-| 开发 | 人类意图 | 人类定义要构建什么 |
-| 代码审查 | Token 成本 | AI 审查代码质量 |
-| 安全硬化 | Token 成本 | AI 发现并修复安全漏洞 |
-
-这个框架把安全从"开发后的附加步骤"变成了"与开发同等重要的生产环节"。
-
-### Anthropic Mythos 的安全能力
-
-Breunig 引用了 AISI 对 Anthropic Mythos 模型的测试结果：Mythos 完成了 32 步企业网络攻击模拟（人类需 20 小时），在 100M tokens 预算（约 `$12,500`）下仍未显示边际收益递减。这说明前沿 AI 模型在安全攻防领域的能力正在快速提升，安全团队需要相应地调整防御策略。
+个人主页证实自述工作方向，未核所有历史任职及持续有效性；旧来源不证明其提出的经济类比具有普适性。以风险减少、修复验收和实际成本检验安全投入，不以Token消耗量作安全度量。
 
 ## 关联概念
-| 本库主题 | Breunig 的贡献 |
-|---------|---------------|
-| [[Cybersecurity-Proof-of-Work]] | 提出安全 PoW 框架 |
-| [[Security-Hardening-Phase]] | 预测安全硬化成为独立生产阶段 |
-| [[Verifiable-Agent-Engineering]] | 安全验证作为可验证工程的重要维度 |
-| [[AI-Labor-Bottleneck-Shift]] | 安全领域的瓶颈从"谁更聪明"迁移到"谁投入更多 token" |
 
-## 外部链接
-
-- [个人博客](https://www.dbreunig.com/)
+- [[Cybersecurity-Proof-of-Work]]、[[Security-Hardening-Phase]]
+- [[Verifiable-Agent-Engineering]]、[[Context-Engineering]]、[[AI-Labor-Bottleneck-Shift]]

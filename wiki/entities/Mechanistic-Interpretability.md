@@ -7,8 +7,8 @@ aliases:
   - Mech Interp
 definition: "通过测量、解码并因果干预模型内部激活与计算结构，解释模型为何产生某类行为的研究方法"
 created: 2026-10-18
-updated: 2026-10-18
-evidence_level: high
+updated: 2026-11-29
+evidence_level: medium
 claim_type: mixed
 tags:
   - interpretability
@@ -32,10 +32,10 @@ source_raw:
 ## 关键数据点
 
 - Ameisen 描述的标准路径是：在大量输入上记录 intermediate activations → 找稳定 representation / circuit 候选 → 直接修改内部状态 → 检查行为是否按预测变化。
-- Claude 的内部表征可以跨文本、图像、语言或不同上下文复用同一概念方向；访谈以地理概念和“eye”概念为例。
-- 模型可以在未显式输出的中间状态中提前编码后续目标；诗歌押韵实验显示后续 token 会反复利用这一内部计划。
+- 访谈描述跨模态、语言和上下文表征的复用，不能泛化为所有概念共享唯一方向。2024年Claude 3 Sonnet特征研究及2025年Claude 3.5 Haiku跨语言案例提供特定模型证据。
+- 特定诗歌任务存在提前表征韵脚、干预后改变生成的证据；不等同于所有token反复读取同一计划，或跨任务长程规划已获证明。
 - Golden Gate Claude 是可解释性因果干预的直观案例：持续增强特定概念特征后，模型行为系统性偏向该概念。
-- “36”异常案例显示，内部测量可以定位一个在实际计算前就已出现的强偏置，并帮助追溯到错误奖励数据。
+- “36”异常为研究者访谈中的调试案例：报告在计算前观察偏置、追溯错误标注训练样本；未取得独立实验报告或数据。
 
 ## 核心方法
 
@@ -57,9 +57,9 @@ refine the mechanism hypothesis
 
 Ameisen 在 2026-10 的访谈中给出两个关键层次：首先在大量文本上记录中间数值，寻找只在特定语言、对象或语义概念出现时稳定激活的模式；随后直接修改这些激活，检查模型行为是否发生预期变化。Golden Gate Claude 是这种因果干预思路的直观案例：研究者找到与 Golden Gate Bridge 相关的内部特征后持续增强它，模型行为随之系统性偏向该概念。
 
-**判断**：机制可解释性的证据强度来自“相关表征 + 因果干预”的组合，而不是给某组 activation 起了一个容易理解的名字。
+**判断**：相关表征可产生候选机制，干预可检验其因果作用；须另核重构保真度、干预特异性、自然行为中的必要性、替代解释、覆盖和泛化。命名特征或强制改变行为均不足以独立证明完整机制。
 
-- **证据**：[[20261018-lenny-emmanuel-ameisen-interpretability]]。
+- **证据**：[[20261018-lenny-emmanuel-ameisen-interpretability]]；补核[Mapping the mind（2024-05-21）](https://www.anthropic.com/research/mapping-mind-language-model)、[On the Biology of a Large Language Model（2025-03-27）](https://transformer-circuits.pub/2025/attribution-graphs/biology.html) Method Overview、Multi-step Reasoning、Planning in Poems、Multilingual Circuits、Limitations。后者使用跨层transcoder近似替代原模型，归因图不是精确计算图；Dallas→Texas→Austin之外还存在shortcut。两种韵脚特征干预在25首抽样诗的所报告实验中约70%生成目标韵脚，非自然规划率。作者自评约四分之一尝试提示获得满意洞察，非准确率或安全检测率；长提示、多步推理、注意力计算、未激活特征和重构误差限制覆盖。
 - **边界**：当前方法只能覆盖部分内部机制；被成功解码的 feature 不等于模型的完整内部算法，也不能把“未检测到异常”当成安全证明。
 
 ## 与 Model Introspection 的区别
@@ -94,7 +94,7 @@ mechanistic interpretability
 what internal state may have driven it?
 ~~~
 
-在“36”训练污染案例中，模型能算出正确答案 12，却被训练压力反复拉向 36；内部激活显示它在真正开始计算之前就异常强烈地表征了 36。这个案例说明：仅看最终推理文本可以看到异常行为，但内部测量能进一步定位异常偏置出现的时间和可能来源。
+受访者报告“36”案例中模型算出12但反复改答36，且计算前有相关激活，团队追溯到误标训练数据。该案例说明可能的诊断价值；无公开独立实验材料，不能据此确认所有类似失败的成因或检测可靠性。
 
 **判断**：对高自主 Agent，external verification 与 internal interpretability 是互补证据层。前者仍是生产正确性的主要门禁；后者更适合解释稳定失败模式、异常倾向和 alignment 风险，而不是替代可执行 oracle。
 
@@ -104,7 +104,7 @@ what internal state may have driven it?
 
 本库已有两类相邻证据：
 
-- [[20260923-latentspace-eric-biosecurity]] 讨论 biological mechanistic interpretability，即从 embeddings / activations 中寻找 biological structure；这说明“解释内部 representation”可以跨到科学模型，但当时仍处早期阶段。
+- [[20260923-latentspace-eric-biosecurity]] 讨论早期生物模型内部表征研究；嵌入相关性、已知属性的可解码性、内部因果机制与真实生物因果机制是不同层次。不能从表征空间直接推出临床或生物安全效果。
 - [[20261010-latentspace-biohub-deepmind-protein-folding]] 强调对 scientific AI 来说，mechanistic interpretability 不能替代 capability boundary、calibrated uncertainty、known failure modes 和 external validation。
 
 因此本实体的使用边界是：**mechanistic understanding 是可信系统的一层证据，不是可信系统的全部合同。** 在科学、软件 Agent 或高风险决策中，最终仍要回到外部可验证结果、已知失效模式和真实环境验证。
@@ -113,7 +113,7 @@ what internal state may have driven it?
 
 - **可解码不等于完全可解释**：某个稳定方向与概念相关，不意味着整个模型以离散、人类可读概念运行。
 - **干预可能有副作用**：内部 feature 往往不是完全局部模块；改变一个方向可能同时影响多个行为。
-- **覆盖问题仍然存在**：只能研究被工具发现和测量的机制；未知 circuit 不会因为没被看到就不存在。
+- **覆盖问题仍然存在**：方法观察不到某些机制；2025年论文选取成功案例，不以当时约四分之一的主观洞察覆盖估计代表现行所有方法。新引研究待正式晋升，未复现实验，未逐项查验所有模型或解释方法。
 - **术语需要功能化理解**：研究者说模型“有概念”“会规划”时，应理解为内部表征与行为功能，而不是自动推导出人类式主观体验。
 
 ## 关联概念
