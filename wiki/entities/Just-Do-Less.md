@@ -5,10 +5,10 @@ aliases:
   - Just Do Less
   - just do less
   - Do Less
-definition: "OpenAI 设计负责人 Ian Silber 提出的反直觉 AI 产品设计原则：在 AI 时代优先复用现有 system 组件、扩展已有功能，而非发明新功能或新组件；背后假设是产品快速变化 → 减少重设计风险"
+definition: "Ian Silber提出的克制设计原则：先确认需求，适当复用或扩展现有功能，按成熟度及后果分配设计投入"
 created: "2026-08-17"
-updated: "2026-09-20"
-evidence_level: medium
+updated: "2026-11-29"
+evidence_level: low
 claim_type: mixed
 tags:
   - design
@@ -27,81 +27,29 @@ source_raw:
 # Just Do Less（少做）
 
 > [!definition] 定义
-> **Just Do Less** 是 OpenAI Head of Design Ian Silber 在 AI 产品设计中的反直觉原则——面对模型快速演化、产品形态每天都在变的环境，主动克制"发明新组件/新功能"的冲动，优先复用现有 system primitives 或扩展已有功能。这与 [[Build-First-Business-Ontology]] 中"ontology 优先于 UI"的论证同构。
+> Ian Silber在2026年8月设计访谈提出的克制原则：先确认用户需要，优先利用或扩展适当的已有组件和功能，不为不必要的功能发明新设计；按变化速度、产品成熟度及后果分配设计投入。
 
-## 核心命题
+## 操作化（本库综合）
 
-> [!note] 证据身份
-> 这是 Ian Silber 在 OpenAI 设计语境中的一手工作原则；本页对其适用范围、与其他本库概念的映射属于综合判断，不应外推为通用产品设计定律。
+| 决策 | 条件 |
+|---|---|
+| 不新增 | 需求已有充分解决方案，新增无可验证收益 |
+| 复用或扩展 | 既有组件语义、可访问性、权限和可维护性满足新需求 |
+| 新建 | 既有抽象不适合，复用会损害理解、质量或长期维护 |
+| 深入打磨 | 高影响、难逆转、长期稳定的交互或关键任务 |
 
-
-```
-如果产品每 30 天都在变：
-  → 任何"重设计"的高成本投入都是浪费
-  → 复用 > 新建
-  → 扩展 > 创造
-  → 设计 effort 应集中在"durable"且"model-stable"的事物上
-```
-
-## Ian 的原话
-
-> "Just do less. Don't design it if you don't have to, maybe there's already an existing system or component or something that we can build on top of, or maybe we don't even need this feature. We actually just need to extend an existing feature."
-
-> "Pick your battles... focus the design effort on the things that will be durable and not change."
-
-## 与 Instagram "do the simple thing first" 的关系
-
-Ian 自陈从 Instagram 带到 OpenAI 的方法论迁移：
-
-| 公司 | 原则 | 速度假设 | 适用场景 |
-|------|------|----------|----------|
-| Instagram | "do the simple thing first" | 8 年成熟产品，慢节奏 | stable 产品功能 |
-| OpenAI | "Just do less" | 模型每月变化，产品每日变化 | research lab 节奏 |
-
-两者本质同构——"复用 > 发明"——但适用场景取决于产品 stability。
-
-## 适用边界（来自 Ian 自己）
-
-- **依赖前提**：产品已存在可复用的 system primitives（零起步产品不适用）
-- **依赖前提**：团队 velocity 极高、产品快速演化（slow-moving 产品不适用）
-- **Ian 自己说**："it depends on what stage you're at in the process... there are certain features for ChatGPT where we really obsess... and other things we really embrace building in public"
-- **没给出判别标准**：Ian 没明说"哪些 feature 走 sweat the details，哪些走 ship in 4 hours"
-
-## 反例与质疑
-
-- **stable enterprise 产品不适用**：在银行、医疗、政府软件等"模型不变、业务不变"的场景下，"Just do less" 可能退化为"功能不够"
-- **早期产品不适用**：从 0 到 1 的产品没有 primitives 可复用
-- **风险**：过度"do less"可能导致产品缺乏差异化（被 capability overhang 压缩）
-
-## 与相关概念的关系
-
-- [[Systems-Thinking]]：Just do less 是 systems thinking 在设计领域的具体应用——优先复用 system primitives
-- [[Capability-Overhang]]：当 capability overhang 严重时（多数人只用 5% 功能），"do less" 是合理策略
-- [[Build-First-Business-Ontology]]：ontology 优先于 UI 的原则与"Just do less"同构
-- [[Vibe-Coding]]：vibe coder 滥用"Just do less"会产出不可维护代码——边界要靠 taste 把握
+快速试验与长期打磨可以同时存在。新产品同样可以避免无必要功能；成熟企业系统同样可以减少冗余。复用不是目的，不把错误抽象或过时限制强加给新需求。依据真实任务完成质量、理解、错误率、可访问性、上线和维护成本验收，而非组件数量或速度单指标。
 
 ## 关键数据点
 
-- Ian Silber 2026-08 Lenny 访谈原文："Just do less. Don't design it if you don't have to"
-- Ian 自陈从 Instagram "do the simple thing first" 口号带到 OpenAI
-- 两档设计 effort：某些 feature "sweat the details"（100 try 99 throw out），某些 "ship in 4 hours"
-- 反例条件：stable enterprise 产品 / 早期产品 / 0→1 阶段不适用
-- OpenAI 模型每月变化、产品每日变化——research lab 节奏决定"Just do less"成立
+- [[20260816-openai-head-of-design-best-time]]转录32:08–36:47：Silber建议少做、扩展已有功能；对部分ChatGPT交互投入大量尝试，也对部分早期功能快速试验。100次尝试舍弃99、4h发布是例示，未披露统计分布、功能风险或具体验收指标。
+- 同访谈68:36附近回顾Instagram的简单优先原则，明确有时并非正确做法；技术、能力和时延变化可能改变交互需求。并未提出所有重设计浪费或每30天必须重做的规律。
 
 ## 前提与局限性
 
-- 依赖前提：产品已存在可复用的 system primitives（零起步产品不适用）
-- 依赖前提：团队 velocity 极高、产品快速演化（slow-moving 产品不适用）
-- Ian 自己承认："it depends on what stage you're at in the process"——判别标准未明说
-- 风险：过度 do less 可能导致产品缺乏差异化，被 capability overhang 压缩
-- 在银行/医疗等稳定业务中"Just do less" 可能退化为"功能不够"
+2026-11-29核[Lenny官方节目页](https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the)及[PodcastShelf转录](https://podcastshelf.com/en/podcasts/lennys-podcast/openais-head-of-design-this-is-the/transcript) L144–167、295–300。low/mixed，作者经验及本库操作化，不是受控设计效率试验；未复听原节目、核实际发布记录或独立用户效果。没有已证稳定企业/零起步产品不适用的排除条件，不与ontology优先于UI视为同一理论。不能因潜在能力与采用有落差就推断应该删减更多能力；保留必要安全、可控性及质量。
 
 ## 关联概念
 
-- [[Ian-Silber]] — 原则提出者
-- [[Systems-Thinking]] — Just do less 是 systems thinking 在设计领域的应用
-- [[Capability-Overhang]] — Overhang 严重时 do less 是合理策略
-- [[OpenAI-Design-Team]] — 团队层面的实践
-- [[Build-First-Business-Ontology]] — ontology 优先于 UI 与 Just do less 同构
-- [[Vibe-Coding]] — vibe coder 滥用 Just do less 的边界要靠 taste
-- [[Taste]] — Just do less 的边界判断靠 taste 把握
+- [[Ian-Silber]]、[[OpenAI-Design-Team]]、[[Systems-Thinking]]
+- [[Capability-Overhang]]、[[Build-First-Business-Ontology]]、[[Taste]]

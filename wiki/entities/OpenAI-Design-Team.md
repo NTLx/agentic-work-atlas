@@ -5,11 +5,13 @@ aliases:
   - OpenAI Design Team
   - OpenAI Design
   - OpenAI 产品设计团队
-definition: "OpenAI 内部产品设计团队，由 Ian Silber 领导（2023 至今）；设计 ChatGPT、Codex 及全产品体验；以 research lab DNA 为基础，强调 prototyping、systems thinking、well-rounded team composition"
-validated_source: "https://openai.com/"
-validated_at: "2026-08-17"
+definition: "OpenAI产品设计团队；2026年8月Silber访谈所述历史实践包括原型、可组合组件、系统思考和互补团队职责"
+validated_source: "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the"
+validated_at: "2026-11-29"
 created: "2026-08-17"
-updated: "2026-08-17"
+updated: "2026-11-29"
+evidence_level: medium
+claim_type: mixed
 tags:
   - organization
   - design
@@ -24,73 +26,26 @@ source_raw:
 
 # OpenAI Design Team
 
-OpenAI 产品设计团队。Ian Silber 自 2023 年起任 Head of Product Design，主导 ChatGPT、Codex 及全产品体验设计。
+OpenAI产品设计团队。本页记录Ian Silber于2026年8月访谈所述的历史组织实践，而非当前完整组织结构或招聘政策。其9月21日离职自述见[[Ian-Silber]]；现任负责人及内部调整尚未核实。
 
-## 团队 DNA（Ian 描述）
+## 历史实践与候选方法
 
-- **Research lab DNA**：从 OpenAI 创立之初作为 research lab 开始，"that DNA is deeply embedded in everything we do"
-- **Experimental**：所有设计师都被鼓励探索工具，没有"必须有 AI 背景"的硬要求
-- **Prototyping-first**：prototyping 能力是招聘硬指标
-
-## 招聘标准（Ian 描述）
-
-| 维度 | 标准 |
-|------|------|
-| AI 背景 | **不要求**——更看重 curiosity 和 aptitude |
-| 核心能力 | Prototyping + Point of view + Strategic thinking |
-| 关键能力（趋势上升） | Systems thinking——Lenny 提到连续 5 期 podcast 中都出现 |
-| 团队构成 | well-rounded team——generalists + visual designers + brand team + prototypers + product thinkers |
-| 个人偏好 | "people naturally are drawn to certain things"——不期待一人覆盖所有 |
-
-## 内部方法论
-
-- **「Just do less」**（[[Just-Do-Less]]）—— 复用 primitives > 发明新组件
-- **两档设计 effort**：某些 feature "sweat the details"（100 try 99 throw out），某些 "ship in 4 hours"
-- **Building in public + 快速反馈**—— Codex / super app 类 feature 的工作模式
-- **Capability overhang 优先**（[[Capability-Overhang]]）—— 默认极简，cutting edge 给 care 用户
-
-## 设计产品组合
-
-- **ChatGPT**（含 ChatGPT Work、Voice、Image、Writing blocks 等子产品）
-- **Codex**（coding agent 产品）
-- **OpenAI 全产品体验**（包括未来 super app 形态）
-
-## 内部调研观察
-
-Ian 提到"my own team when we do similar surveys internally"：
-- 工程师 10x–100x 产出（与 [[Jevons-Paradox-for-Knowledge-Work]] 同构）
-- 设计师未同等获益
-- 但团队整体幸福感较高（与 Lenny 公开 survey 的"设计师最不幸福"形成对比——可能因为 OpenAI 有 research lab DNA 与 well-rounded team）
-
-## 立场偏见提醒
-
-Ian 是 OpenAI 团队负责人。引用其内部观察时区分：
-- **一手观察**：内部 survey 数据、团队实践描述——可信
-- **方法论辩护**：Just do less / well-rounded team——可能是 OpenAI 文化适配建议，不是普适法则
+- 实验性研究文化、快速原型与反复用户反馈。既有重要交互可深入打磨，早期功能可快速试验；不要求全团队采用单一速度。
+- 通才与视觉、品牌、原型和产品战略等专长互补，保留工程质量和产品方向等职责。团队规模不同，角色组合可变。
+- 招聘访谈强调好奇心、学习能力、原型、观点、战略及系统思考；当时不要求既有AI背景，不等于正式通用岗位政策或所有候选人的硬性评分表。
+- 以可组合基础组件降低体验割裂；根据用户任务、上下文和能力需求设计默认体验及更丰富交互。[[Just-Do-Less]]、[[Capability-Overhang]]是候选方法而非普适定律。
+- 当时提出通用输入、主动帮助、语音、丰富视觉输出及可重复工作流的产品方向；未来super app是愿景，不是现有功能承诺。
 
 ## 关键数据点
 
-- Ian Silber 自 2023 起任 Head of Product Design——任期约 3 年至 2026-08
-- 团队 DNA：research lab DNA——"that DNA is deeply embedded in everything we do"
-- 招聘标准不要求 AI 背景——更看重 curiosity 和 aptitude
-- 核心能力：Prototyping + Point of view + Strategic thinking
-- 关键趋势能力：Systems thinking——Lenny 在 5 期 podcast 中连续听到
-- 团队构成：generalists + visual designers + brand team + prototypers + product thinkers
-- 内部观察：工程师 10x-100x 产出、设计师未同等获益、但团队整体幸福感较高
+- [[20260816-openai-head-of-design-best-time]] 04:24–07:26：Silber转述内部讨论中工程师10或有时100倍生产率、设计团队未达到同样幅度；无样本、分母、质量或对照，不能当实际部门平均人效。其对部分设计师兴奋感的描述非整体幸福感调查分数。
+- 2026-07-07 [Noam Segal/Lenny公开调查报告](https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026) Takeaway7：设计师受访者63%感到变化节奏令人不堪重负、61%疲惫、61%担忧同薪更多工作；与研究人员均有明显负面感受。自报调查不是人效研究，与Silber内部转述样本和问题不同，不能以研究文化解释两者差异。未取得角色样本量、底层数据或全文方法附录。
 
 ## 前提与局限性
 
-- 内部观察（工程师 10x、设计师未同等获益）来自 Ian 内部 survey，非公开数据
-- 招聘标准"不要求 AI 背景"是 OpenAI 特有，可能不适用于非 research lab 团队
-- "well-rounded team" 依赖高密度人才市场——小城市或非头部公司无法复制
-- "Just do less" 是 OpenAI 文化适配的方法论，未必普适
-- Lenny 公开 survey "设计师最不幸福" 与 OpenAI 内部 "幸福感较高" 形成对比——可能因为 OpenAI 有 research lab DNA
+2026-11-29核[官方节目页](https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the)、[第三方转录](https://podcastshelf.com/en/podcasts/lennys-podcast/openais-head-of-design-this-is-the/transcript) L86–93、118–167、171–196及上述调查公开段；原官方全文不可访问。medium/mixed限历史实践和公开调查，方法效果低证据。没有内部调查底账、当前团队名册、正式招聘规则或独立实测。撤回2023至今负责人、所有设计功能的具体归属及地域人才市场决定不可复制等未经证实结论；不把主持人五期访谈观察当跨岗位需求统计。新增调查待正式来源晋升。
 
 ## 关联概念
 
-- [[Ian-Silber]] — 团队负责人
-- [[Just-Do-Less]] — 团队方法论核心
-- [[Capability-Overhang]] — 团队设计哲学
-- [[Systems-Thinking]] — 团队招聘核心能力
-- [[AI-Era-Designer-Role]] — AI 时代设计师角色演化（forward reference，未建 entity）
-- [[OpenClaw-Agent-System]] — OpenAI 同期研究 Agent 系统的对比
+- [[Ian-Silber]]、[[Just-Do-Less]]、[[Capability-Overhang]]
+- [[Systems-Thinking]]、[[OpenAI]]、[[Model-Manager]]
