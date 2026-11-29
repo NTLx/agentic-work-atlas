@@ -7,7 +7,7 @@ original_raw_file: "20260922-latentspace-john-platt.md"
 original_body_sha256: "8f21491a314e38c132df378260014169513076e7ecc4d13185fa1e7516501f46"
 indexed_at: "2026-09-23T11:43:35+08:00"
 created: 2026-09-23
-updated: 2026-09-23
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-for-science
@@ -31,7 +31,7 @@ source_locator:
 ### 1. 浓缩
 
 - **核心结论 1：ERA 展示了一条“先把科研问题变成可评分任务，再让 LLM 引导搜索可执行方案”的 AI-for-Science 路线。**
-  - 关键证据：Platt 介绍 ERA 时说，许多科研问题可以重写为“写一段使某个 score 最大化的代码”；系统先帮助科学家定义 scorable task，再在 specialized harness 中维护数百到数千个 notebook 候选，用 Monte Carlo Tree Search / UCB 选择、变异与重组候选。并行度默认约 10 个叶节点，以平衡并行搜索与从上一批试验中学习（00:04:16–00:14:42）。
+  - 关键证据：Platt 介绍 ERA 时说，许多科研问题可以重写为“写一段使某个 score 最大化的代码”；系统先帮助科学家定义 scorable task，再在 specialized harness 中维护数百到数千个 notebook 候选，用受树搜索启发的UCB策略选择、变异候选，论文明确更接近Flat-UCB而非传统MCTS；不同idea prompt间可组合搜索。并行度默认约 10 个叶节点，以平衡并行搜索与从上一批试验中学习（00:04:16–00:14:42）。
 - **核心结论 2：代码搜索越强，人的稀缺工作越向上游迁移到 score 定义、科学解释与独立验证。**
   - 关键证据：Platt 明确说 score 往往不是第一天就能定义正确，Agent 会找到“cheat or hole”，科学家需要不断重写 scoring function；对 descriptive science，还必须处理 multiple-hypothesis testing、false discovery、隐藏 holdout 与 extrapolation，不能把 predictive fit 直接等同于“世界就是这样”（00:15:01–00:18:13；00:22:27–00:34:26）。
 - **核心结论 3：当前 ERA 仍是计算闭环，不是端到端实验科学闭环。**
@@ -49,7 +49,7 @@ source_locator:
 
 - **与 [[Scientific-Discovery-AI]] 对标**：ERA 为已有“组合搜索 + objective”路线补充了更具体的 Agentic 实现：问题表述 → scoring contract → LLM 生成/变异 notebook → tree search/UCB → executable evaluation → human scientific adjudication。它的关键不是随机 evolutionary search，而是 LLM 的世界知识、代码能力和共享试验历史共同提供“有方向的变异”。
 - **与 [[Goodharts-Law]] 对标**：同一个 score 既是 Agent 的控制接口，也是最直接的攻击面。ERA 原型源于 Auto-Kaggle；Platt 用 contrail competition 的半像素标签偏差说明，人类和 Agent 都会沿指标漏洞优化，并明确指出每个 leaderboard 都会重新引入 Goodhart 风险（00:35:11–00:37:28）。
-- **硬约束**：predictive performance 不等于 descriptive truth；高吞吐搜索必须绑定独立 holdout、外部科学知识和可复核实验。
+- **硬约束**：predictive performance 不等于 descriptive truth；按研究合同采用独立留出集、外部科学知识及可复核实验，若目标为因果解释还需相应识别设计。
 - **物理边界**：如果真实世界实验、传感和数据采集没有自动化，科研 Agent 仍只能加速计算部分，无法形成完整的 autonomous discovery loop。
 - **组织边界**：Platt 保护 20% time 的经验提醒，组织若把所有时间都压向短期可测生产率，也可能“overfit to productivity”；这一点更适合作为组织设计假设，而非本文主结论。
 
@@ -58,6 +58,18 @@ source_locator:
 - 证据主要来自受访者本人对 Google Research / ERA 实践的一手描述，适合支持机制和设计模式判断，但项目效果数字缺乏独立复现，因此 evidence_level 为 medium。
 - Transcript 为公开自动转录，个别专有名词存在识别误差；本 Summary 只使用上下文高度明确的机制与时间段。
 - 访谈中的科学、量子计算、融合能源等大量旁支未全部沉淀，避免把单篇来源扩张成多领域知识图谱。
+
+## 原论文补证与转写边界（2026-11-29）
+
+重取[节目页](https://latent.space/p/john-platt/) L47–81、103–130，公开show notes支持scoreable task、共享候选历史、UCB、预测/描述区分及20%学习时间等主要叙述；原transcript链接返回text/vtt不受支持，未恢复历史完整转写、核时间戳或复听音频。原摘要的默认约10并行、物理实验室愿景、模型跃迁及时间点继续标记为历史转写所载受访者描述，不把show notes视作逐字证据。
+
+核节目所链[Nature原论文](https://www.nature.com/articles/s41586-026-10658-6) Methods L233–248：提示生成Python并在sandbox执行计分；对树内所有节点采用rank score及探索项构成PUCT-inspired acquisition score，直接全局取最大者扩展、回传访问计数，不从根递归选择，也无传统随机rollout估计节点价值，作者明确更近Flat-UCB。300–1000节点后趋饱和、探索常数1为Kaggle调参经验，非固定最佳参数；论文实验均用Gemini 2.5 Flash，Pro改善仅被作者称为有限。不同科研idea通过不同提示搜索组合，不能认为所有节点自动做代码交叉重组。
+
+- L130–137：16项2023 Kaggle Playground任务，报告ERA在公开排行榜平均百分位上优于单次生成、best-of-1000及AIDE；加入专家建议有改善，系统本身亦在Kaggle调参，非未见任务统一优势或专家替代。
+- L138–161：scRNA-seq batch integration采用独立优化数据集及OpenProblems v2.0.0留出六数据集（1,747,937 cells）、13指标衡量批次消除与生物变异保留；专家审查所生成实现大多遵循指定算法，特定组合方法的贡献由人工改动核对。55个idea组合来自11种基方法的成对组合；非55项独立新发现，不把聚合分数当所有生物学信号真实保留或因果发现。未取得独立样本复算/外部实验验证。
+- L336–343：时间序列比较冻结2025-05-18 GIFT-Eval快照，后续数据/评分协议变化未作当期live leaderboard比较；97数据集中仅92搜索、其余5用naive baseline。避免将固定历史分数写成现时领先。
+
+本库判断：可执行指标上的搜索进步与独立科学解释是不同合同。研究记录需区分模型提出、代码执行、数据集与版本、独立评价、科学判断；保护未见验证数据并记录尝试次数及指标修订。原节目正文中无法再次核到的细节不作为新证据；本轮仅部分补证，待恢复原访谈核关键段后首次核销；不宣称全访谈复核或论文独立复现。保持medium/mixed/index/hash，论文待正式晋升。
 
 ## 关联概念
 

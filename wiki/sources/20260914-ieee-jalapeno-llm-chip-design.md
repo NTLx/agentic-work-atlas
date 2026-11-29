@@ -11,7 +11,7 @@ source_locator:
   - "How OpenAI’s LLMs accelerated Jalapeño’s design, paragraphs 1–6"
   - "AI was less useful for backend optimization, but that could change, paragraphs 1–6"
 created: 2026-09-21
-updated: 2026-09-21
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-chip-design
@@ -40,7 +40,7 @@ claim_type: mixed
 - **核心结论 2：可见的产能变化来自“更少的人做更多轮迭代”，但案例的速度不能归因于 LLM 单独作用。**
   - 关键证据：文章“OpenAI achieved fast results with a small design team”第 1–4 段报告，从架构到 first silicon 不到 20 个月、从首版 RTL 到 tape-out 9 个月，团队平均少于 100 人；同时 Broadcom 承担了从 gates onward 的 physical design，受访者认为合作方对进度至关重要。
 - **核心结论 3：LLM 作用可延伸到流片后的软件优化和部分物理设计，但人类仍保留系统级裁决，后端自动化尚未被案例证明。**
-  - 关键证据：文章“如何加速 Jalapeño 设计”第 5–6 段称，内部模型约 40 小时把某 DeepSeek kernel 的表现从理论上限的 0.31% 提高到 88.94%；文章“AI was less useful for backend optimization, but that could change”第 1–6 段称，矩阵乘单元相对优化的人类基线面积降低 10%，但后端主体由 Broadcom 执行，Ho/Leary 明确否认仅凭 Codex 就能自动构建前沿芯片。
+  - 关键证据：文章“如何加速 Jalapeño 设计”第 5–6 段称，内部模型约 40 小时把某 DeepSeek kernel 的表现从理论上限的 0.31% 提高到 88.94%；文章“AI was less useful for backend optimization, but that could change”第 1–6 段称，矩阵乘单元相对优化的人类基线面积降低约10%（11月官方补充明确为标准单元面积估计），但后端主体由 Broadcom 执行，Ho/Leary 明确否认仅凭 Codex 就能自动构建前沿芯片。
 
 ### 2. 质疑
 
@@ -60,6 +60,16 @@ claim_type: mixed
 - **跨域对标**：该案例与 [[Agentic-Engineering|Agentic Engineering]] 的共同结构是把复杂目标拆成可执行、可检查的代码/工具循环；LLM 加速的是可表达、可反馈的迭代环，而不是取消外部验证。
 - **组织约束**：OpenAI—Broadcom 的分工说明“AI 加速”与“端到端自主”是两件事：前者可以嵌入既有专业组织，后者仍受后端工具、制造交接和责任归属约束。
 - **迁移边界**：对软件工程可迁移的是“把高层意图映射到可验证中间表示，并用快速反馈扩大搜索”；芯片的物理实现和制造约束不能仅凭软件化表示直接迁移。
+
+## 官方后续材料回核（2026-11-29）
+
+重取[IEEE Spectrum原文](https://spectrum.ieee.org/llms-for-chip-design) L68–109；文章当前显示另一标题，保留历史题名和index/hash，未恢复历史字节。约20个月至first silicon、9个月first RTL至tape-out及平均不到100人的OpenAI团队均为访谈项目口径，不含Broadcom；项目起于2024-10，内部模型与公开模型均曾使用，不能把周期归因于单次模型版本。40小时内0.31%→88.94%是特定DeepSeek MLA kernel相对硬件算力/带宽理论上限的优化，并非整模型吞吐或客户延迟增益。
+
+[OpenAI 2026-08-25首批结果](https://openai.com/index/jalapeno-first-results/) L74–98、112：在InferenceX三种公开模型与指定比较系统中报告峰值吞吐功率效率1.5–1.9倍、端到端延迟改善1.7–3.6倍；功率归一化以公布芯片额定功率为基准（非实测全机房耗能），不能推出生产TCO或所有负载同样改善。文章当时计划年底开始部署，不据此认定已规模化服务。
+
+[OpenAI 2026-11-18后续公告](https://openai.com/index/advancing-chip-design-with-our-models/) L39–58：团队估计模型提出的修改使vector/matrix单元标准单元面积分别减约13%/10%，称在硅片bring-up验证；不是整个芯片面积或性能改善10%。与AMD合作特定GPU IP相对优化基线报告最高14% PPA改善，部分进入已送制造或未来版本生产设计文件；不是所有已流片/量产实测。RISC-V评测用PicoRV32和Ibex两个开放32位核，仿真失败或面积>原16倍计0，以隐藏负载IPC几何均值×Yosys估计频率作吞吐代理，并按观察最佳值归一化。约112k token相近预算下GPT-6.2 Astra平均分最高；该合约不等于全芯片PPA最优、真实流片或专业后端签核，未逐项核原始样本/模型和工具配置。
+
+由此保留中间表示、工具反馈、专业验证与分工的工程启发；不得把公司后续产品声明当独立复现。本轮未运行EDA、核原始Hot Chips完整演示、独立性能结果或最新部署终态；保持medium/mixed，新增公告待正式来源晋升。
 
 ## 关联概念
 
