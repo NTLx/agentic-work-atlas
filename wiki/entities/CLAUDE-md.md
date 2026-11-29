@@ -6,9 +6,9 @@ aliases:
   - Claude 项目上下文文件
   - 项目级 Agent 记忆
   - 架构上下文文档
-definition: "让 Claude Code 等编码 Agent 在项目中持续继承架构决策、业务规则、范围边界和工作流约束的 Markdown 上下文合约"
+definition: "Claude Code按范围及加载规则读取的持久Markdown指令文件，可承载架构决策和工作流约束；属于上下文而非强制权限策略"
 created: 2026-05-13
-updated: 2026-07-29
+updated: 2026-11-29
 tags:
   - AI-Agent
   - documentation
@@ -84,9 +84,17 @@ CLAUDE.md 的价值不在于给模型更多提示词，而在于把人类已经�
 | [[Compound-Engineering]] | Compound Engineering 强调经验沉淀复用；CLAUDE.md 是把沉淀写回代码库的常见机制 |
 | [[Technical-Debt-Avoidance]] | 技术债预防依赖验证和设计判断；CLAUDE.md 负责让这些判断跨会话可见 |
 
+## 官方机制回核（2026-11-29）
+
+依据[Claude Code官方Memory文档](https://code.claude.com/docs/en/memory) L139–183、199–225、251–278、362–429、455–499：CLAUDE.md与auto memory为不同机制，前者由用户维护指令，后者由模型记录经验，均不构成强制配置。组织、用户、项目及本地文件有不同作用域；工作目录及祖先文件启动加载，祖先到子级内容拼接而非覆盖；子目录按需加载。`.claude/rules/`可按paths匹配文件，匹配时机及版本限制以文档为准。`@path`导入会展开内容（递归最多4跳），项目外导入涉及额外授权。
+
+现行文档明确直接读取AGENTS.md要求v2.1.277及以上并启用相应内置插件；默认当工作目录及祖先无CLAUDE.md、.claude/CLAUDE.md、CLAUDE.local.md时读取AGENTS.md，组织/用户CLAUDE.md不阻止回退。可配置两者共同读取；早期版本或部分会话仍需通过CLAUDE.md的`@AGENTS.md`导入。直接读取与导入在InstructionsLoaded hook、额外目录和外部导入授权等方面有区别。不要仅靠文件存在推断已加载，可在具体会话检查`/context all`与`/memory`。这不构成对本库实际部署配置的验证。
+
+Auto memory通常按仓库在本机保存，同仓库worktree共享但不自动跨机器/云环境；启动时MEMORY.md索引最多200行或25KB（先达到者），详细主题按需读取；主会话auto memory默认不加载到普通子Agent，fork例外，子Agent可配置自己的记忆。限制针对MEMORY.md，不是所有CLAUDE.md通用200行上限。当前官方文档指出启动加载的CLAUDE.md超过4MiB会被跳过，子目录和路径规则另有限制；实际应精简而非逼近上限。后台与被其他Claude Code启动的会话有auto memory限制。不能把这套机制视为自动跨Agent/跨机器知识同步。
+
 ## 前提与局限性
 
-- CLAUDE.md 的有效性依赖团队持续维护；它不是一次性初始化文件。
+- CLAUDE.md 的有效性依赖团队持续维护；它不是一次性初始化文件。指令文件加载不等于模型遵循；权限、敏感操作、业务不变量由真实工具控制、hook及独立测试强制实施。文档的high只适用于已核产品机制，不证明旧页防止漂移的效果。历史六项source_raw未在本轮逐一重读核查，旧案例归因仍待复核，本Entity本轮暂不计首次核销。
 - 它适合记录稳定约束、重要权衡和可复用惯例，不适合承载所有临时任务上下文。
 - 它只能减少 Agent 猜测，不能保证模型理解正确；关键行为仍需要测试、lint、review 和运行时验证闭环。
 - 在多人或多 Agent 项目中，CLAUDE.md 还需要权限、变更审查和版本控制，否则会成为新的治理盲区。

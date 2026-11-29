@@ -4,12 +4,12 @@ title: "Agent Engineering: A New Discipline"
 source_raw:
   - "[[20260617-langchain-agent-engineering-new-discipline]]"
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
   - agent-harness
-evidence_level: medium
+evidence_level: low
 claim_type: mixed
 ---
 
@@ -17,27 +17,24 @@ claim_type: mixed
 
 ## 编译摘要
 
-### 1. 浓缩
-- **核心结论1**: Agent 工程是将非确定性 LLM 系统迭代为可靠生产体验的新学科，核心循环是 build-test-ship-observe-refine-repeat
-  - 关键证据: Clay、Vanta、LinkedIn、Cloudflare 等公司已在生产中部署 agent；ship 不是终点而是获取洞察的手段
-- **核心结论2**: Agent 工程需要三技能组合——产品思维（prompt 编写、任务定义、eval 设计）、工程（工具开发、UI/UX、持久执行运行时）、数据科学（性能度量、错误分析）
-  - 关键证据: 软件工程师写 prompt 和工具、PM 定义范围、数据科学家度量可靠性；团队快速迭代，角色间频繁交接
-- **核心结论3**: Agent 的"每个输入都是边缘案例"和"工作不是二元的"特征使传统测试方法失效，生产环境是主要教师
-  - 关键证据: 99.99% uptime 的 agent 可能仍然行为异常；小幅 prompt 调整可导致巨大行为偏移；成功团队将改进周期从季度缩短到天
+LangChain团队2025-12-09发布（本库2026-06-17剪藏），将Agent工程定义为迭代改进非确定性LLM应用，使其达到可靠生产体验的实践。核心是构建、测试、发布、观察、改进、重复。它描述一组现有团队责任，不是必须增设的岗位，也不是经验证唯一的生命周期模型。
 
-### 2. 质疑
-- **关于"三技能组合"的质疑**: 产品/工程/数据科学的划分是否过于理想化？大多数团队可能无法同时具备这三种能力；文中提到的公司（Clay、Vanta 等）均为资金充足的初创企业
-- **关于"生产即教师"的质疑**: 在高风险领域（医疗、法律、金融），"ship to learn" 可能导致严重后果；文章未讨论如何在安全边界内进行生产学习
-- **关于证据强度的质疑**: 文章主要是框架性描述，缺少量化数据（成功率、错误率、ROI）；案例以成功公司为主，缺乏失败案例分析
+### 1. 三类能力与工作方式
 
-### 3. 对标
-- **Agentic-Engineering**: 本文将 agentic engineering 定义为独立学科，与 [[Agentic-Engineering]] 概念一致但更侧重组织实践而非技术架构
-- **Agent-Harness**: 三技能组合（产品/工程/数据科学）可视为构建 [[Agent-Harness]] 的组织能力框架
-- **Compound-Engineering**: build-ship-observe-refine 循环是 [[Compound-Engineering]] 复利循环在 agent 领域的具体表现
-- **Verifiable-Agent-Engineering**: 文章强调 eval 和 trace 的重要性，但未深入讨论可验证性标准，与 [[Verifiable-Agent-Engineering]] 形成互补
+产品：定义任务、用户需求、行为与评价标准；工程：工具、交互界面、持久执行、暂停/恢复及记忆；数据科学：评测、监测、A/B及错误分析。角色可重叠，职责明确比固定人数或组织结构重要。长prompt是文中例示，不是质量目标。Clay获客、LinkedIn招聘及Vanta/Cloudflare是供应商列举案例，未披露成效对照或系统失败率；不能据此断言整项职业已可替代。
+
+### 2. 发布与验证边界（本库综合）
+
+作者强调通过真实使用发现未预料的输入，以trace及生产评测识别失败，将案例纳入回归集。99.99% uptime为说明可用性与行为正确性区别的假设例子，非测量值。每个输入均为边缘案例及传统方法失效是修辞；自然语言也有代表性分布，确定性组件、接口、权限、不变量、测试及版本管理仍然适用。trace展示可观测输入、输出、工具动作和部分解释，不等于模型内部完整因果决策过程。
+
+先建立风险相称的离线评测和明确验收；上线探索仅限已授权范围，使用灰度、影子评测、可逆操作、预算与异常升级；高风险任务不得以收集生产反馈为由跳过验证。生产数据采样需考虑隐私、留存、代表性与标注质量；避免把生产错误直接写入训练或指令而不经审核。速度不保证改进，发布前后需独立留出集及下游结果比较，必要时回滚。与[[Verifiable-Agent-Engineering]]、[[Compound-Engineering]]互补，而非替代软件工程。
+
+## 回核
+
+2026-11-29完整回读本地Raw及[官方正文](https://www.langchain.com/blog/agent-engineering-a-new-discipline) L9–81（2025-12-09）。三类职责、六步循环、案例和产品推广语境与Raw一致。供应商称天而非季度迭代，没有样本分母、独立质量或ROI数据；不确认因果或普适效果。medium→low/mixed，未运行LangSmith或独立核客户效果，原Raw不改。
 
 ### 关联概念
-- [[Agentic-Engineering]]
-- [[Agent-Harness]]
-- [[Compound-Engineering]]
-- [[Verifiable-Agent-Engineering]]
+
+- [[Agentic-Engineering]]、[[Agent-Harness]]
+- [[Compound-Engineering]]、[[Verifiable-Agent-Engineering]]
+- [[Agent-Verification]]、[[Rubric-Based-Evaluation]]
