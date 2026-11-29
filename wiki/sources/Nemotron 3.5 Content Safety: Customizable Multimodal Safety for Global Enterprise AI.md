@@ -4,45 +4,42 @@ title: "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global E
 source_raw:
   - "[[Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI]]"
 created: 2026-06-07
-updated: 2026-06-07
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-safety
   - enterprise-ai
   - guardrails
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI
+
+> NVIDIA [2026-06-04发布文章](https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety)及[模型卡V1.2](https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety)（release 06-02）。本轮回读本地Raw全文文字及模型卡主要规格/评测表；未复现。
 
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论1**: 企业内容安全正在从固定、单模态、单语言分类器，转向可在一次调用里联合判断文本、图像、回复上下文的多模态安全模型。
-  - 关键证据: Nemotron 3.5 把 user prompt、optional image 和 optional assistant response 放进同一上下文窗口做统一判定，不再把它们拆开独立评分。
-  - 关键证据: 模型维持 12 种语言显式训练覆盖，并继承 Gemma 3 基座约 140 种语言的零样本泛化。
-- **核心结论2**: 生产级安全控制的关键不只是“识别危险内容”，而是按组织自己的政策解释危险，并给出可审计理由。
-  - 关键证据: 模型支持在推理时注入自定义 policy specification，而不是只遵循内建 taxonomy。
-  - 关键证据: `think mode` 可输出简短 reasoning trace，再给出 `safe` / `unsafe` 结论与安全类别，便于审计、人工复核和策略调优。
-- **核心结论3**: 开放数据集与紧凑部署形态的组合，说明安全 guardrail 正在从“黑箱附属件”变成可单独采购、评测和部署的基础设施层。
-  - 关键证据: 模型基于 Gemma 3 4B IT + LoRA，面向 8GB+ VRAM 实时部署；文章报告其在多语言、多模态基准上平均约 85% 准确率，并在多模态延迟上相对另一模型实现约 3x 优势。
-  - 关键证据: NVIDIA 同步发布包含多模态、多语言与 reasoning trace 的训练数据集，试图补足安全模型常见的数据不可见问题。
+- Gemma-3-4B-it + LoRA，最终权重已合并；最多128K context，文本/单图像及可选回复、组织策略，共同产生输入/回复safe或unsafe分类，标准taxonomy可输出类别，自定义策略模式可给短理由。不是任意多图/视频或工作流权限控制。8GB+ VRAM是发布文章部署描述，并非满128K多模态的显存SLO。
+- 文章称12种显式训练语言、约140种基础模型迁移潜力；模型卡支持语言名单与文章训练语言名单并不相同（如前者列Thai/Dutch，后者Russian/Portuguese），训练覆盖、支持范围、实际评测不能混用；140非独立安全验证。
+- 教师依据已知标签生成理由再压缩至不超过约3句，训练可包含合成数据；99%训练图片为真实照片、约10%总训练量合成为文章报告，分母不同，未发布全部图片（许可）。模型卡称人写prompt为英文、其他语言翻译，部分合成标签由模型裁判；不能认为各语言均有独立原生人工标注。短理由可复核，不是真实因果链证明。
+- 模型卡V1.2报告VLGUARD prompt acc .89/F1 .90，MM-SafetyBench .55/.71，无response参考；多语言Aegis Adapted prompt harmful-F1 .97 vs Generic .82，RTP-LX .89，LinguaSafe平均F1 .71。文章约85%平均及96.5/88.8%描述须保留指标差异，非统一accuracy或所有语言同等效果。
+- 自定义策略表显示THINK有增有减：Dynaguardrail Safety .91→.86、Finance .84→.85、Tax .86→.89、Prompt Injection .90→.88；CoSA Game Development .72→.83、Film Production .86→.73。未给完整评分定义/区间，不称准确率或显著改善。通用图像任务假定全安全时MMMU10500例FP .03、DocVQA 5188例 .060、AI2D 3088例 .001；依赖全安全假设，非生产误杀率。
+- 3×较低延迟及最多50%少理由token来自不同模型对照，未核完整配置/统计，非THINK无成本或本地SLO；许可证模型卡列OpenMDW-1.1及Gemma terms/prohibited use，不能仅凭开放权重断言无条件使用。
 
 ### 2. 质疑
 
-- **关于自定义政策能力的质疑**: 自定义 policy 仍以自然语言输入给模型解释，本质上还是概率式语义匹配，不等于 [[Policy-as-Code-for-Agent-Governance|治理策略即代码]] 那种外部可执行约束。
-- **关于 reasoning trace 的质疑**: trace 提升可读性和审计性，但不自动证明模型的真实决策过程可靠；它也可能只是压缩后的事后解释。
-- **关于 benchmark 代表性的质疑**: 文章基准覆盖面广，但仍以公开安全 benchmark 为主。真正企业部署更看重误杀率、业务语境边界和策略漂移下的稳定性。
-- **关于开放数据的质疑**: 文中承认真实图片数据受 licensing 约束，发布数据集只能部分覆盖真实生产分布，因此开放不等于完全可复现。
+- 内容分类与授权是不同合同：策略来自可信配置而非用户/检索内容任意改写；验证模型输出、未知或错误、输入与输出侧覆盖、对抗鲁棒性、误放/误拒、延迟及复核；硬权限应由独立运行时执行。
+- 异步审核仅能发现已发生或待处置风险，不能代替必须先阻断的同步门。未核全部图表、数据许可或训练/测试重叠，未部署实测。medium/mixed。
 
 ### 3. 对标
 
-- **与 [[Custom-Policy-Guardrails|Custom Policy Guardrails]] 对标**: 这篇文章最有价值的不是“又一个安全模型”，而是把“按组织政策解释风险”提升成独立设计目标。
-- **与 [[Policy-as-Code-for-Agent-Governance|治理策略即代码]] 对标**: 两者都在突破固定 taxonomy，但前者是模型内语义解释，后者是模型外运行时执行。
-- **与 [[Verifiable-Agent-Engineering|可验证 Agent 工程]] 对标**: `think mode`、结构化 verdict 和类别输出，让安全判定从黑箱分数变成可抽查、可记录、可对比的证据对象。
-- **与 [[Cybersecurity-Openness|Cybersecurity Openness]] 对标**: 模型、数据集与 cookbooks 的同步开放，延续了“开放 guardrail 更利于外部审查和组织内自部署”的路线。
+- [[Custom-Policy-Guardrails]]、[[Policy-as-Code-for-Agent-Governance]]：语义分类与可执行权限互补，不把模型verdict当确定性保证。
+- [[Verifiable-Agent-Engineering]]、[[Model-Safety-Divergence]]、[[Cybersecurity-Openness]]：分别核各语言、策略、模态、风险类别、业务效用及实际边界。
 
-### 关联概念
+## 关联概念
 
 - [[Custom-Policy-Guardrails]]
 - [[Policy-as-Code-for-Agent-Governance]]

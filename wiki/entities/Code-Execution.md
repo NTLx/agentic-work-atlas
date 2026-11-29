@@ -3,9 +3,9 @@ type: entity
 title: Code Execution
 aliases:
   - Code Execution
-definition: "AI Agent 直接运行代码的能力，是 Agentic Engineering 的决定性能力"
+definition: "Agent 在获授权的运行环境中直接执行程序、脚本或测试并获得真实反馈的能力；支持迭代和验证，但不等同业务正确、权限充足或生产就绪。"
 created: 2026-04-10
-updated: 2026-06-15
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,70 +20,32 @@ source_raw:
 
 # Code Execution（代码执行）
 
-> **核心洞察**：代码执行是使 Agentic Engineering 成为可能的决定性能力。
-
-## 定义
-
-**Code Execution** 是 Coding Agents 的核心能力：能够直接运行生成的代码，而非仅仅输出代码文本。
-
-> [!important] 关键区分
-> 没有 Code Execution，LLM 输出的内容价值有限。
-> 有了 Code Execution，Agent 可以迭代出**可验证工作的软件**。
-
-## 为什么重要
-
-### 传统 LLM 编程的局限
-
-```
-User → LLM → 代码文本 → 人类复制粘贴 → 人类运行测试 → 人类反馈
-```
-
-### Coding Agent 的闭环
-
-```
-User → Agent → 代码 → 自动执行 → 测试结果 → 自动迭代
-                    ↑                              ↓
-                    ←←←← 反馈循环 ←←←←←←←←←←←←←←←←
-```
-
-## 能力层级
-
-| 层级 | 描述 | 例子 |
-|------|------|------|
-| **Read** | 读取代码库 | 理解项目结构 |
-| **Write** | 生成代码 | 创建新文件 |
-| **Execute** | 运行代码 | 执行脚本、测试 |
-| **Iterate** | 基于结果改进 | 测试失败 → 修复 → 再测试 |
-
-## 与 Vibe Coding 的区别
-
-| 维度 | Vibe Coding | Agentic Engineering |
-|------|-------------|---------------------|
-| 代码质量 | 原型级、未审查 | 生产级、已验证 |
-| 验证方式 | 无 | 自动测试 + 运行验证 |
-| 人类角色 | "忘记代码存在" | 验证者、迭代者 |
+> [!definition] 定义
+> Agent在获授权的运行环境中直接执行程序、脚本或测试并获得真实反馈的能力。它为编程及数据任务提供观察和迭代手段，但不是任务正确、生产就绪或安全性的充分条件。
 
 ## 关键数据点
 
-- Code Execution 是 Agent 迭代出可验证工作软件的关键能力
-- Coding agents 工具包括 Claude Code、OpenAI Codex、Gemini CLI
-- Agent 的核心定义：循环调用工具达成目标
-- LLM 不会从过去的错误中学习，但 coding agents 可以通过更新指令和工具配置来学习
+- [[What is agentic engineering? - Agentic Engineering Patterns]] 第90轮核本地全文及[原文](https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/)（创建2026-03-15、修改03-16，Raw标04-10）：Willison以write and execute code区分coding agents，工具循环反馈使软件有机会得到实际验证。作者定义及工程观点，非生产率对照或全部Agent的必要条件。没有目标环境执行能力时静态审查、人工或有权执行者反馈仍有价值。
+- [[20260218-forge-formal-policy-enforcement]] v4 Appendix C：Copilot Chat案例用编辑后扫描结果及因果覆盖约束push；scanner漏报、未覆盖动作与观测完整性仍限制保证。命令被拦截不等于修复完成，未重跑。
+- [[20260715-agent-user-permissions-interface-enforcement]] 调查明确分开用户规格、策略派生、运行时执行及继续控制；代码工具能力不等于有权运行任意代码。见[[Custom-Policy-Guardrails]]。
+- [[20260820-talking-postgres-simon-willison-ai]] 第77轮已核个人示例与TDD观点；先确认测试能识别原缺陷、再验证修复与回归，不能以测试数量代替覆盖或真实正确性。[[20260730-jeff-dean-1-rule-building-ai]] 第87轮回读微基准skill实践，无匹配收益量，需固定基线及更广泛回归。
 
 ## 前提与局限性
 
-- 依赖前提：代码库可访问且可执行环境可用
-- 适用边界：适用于软件开发、脚本编写、测试验证等场景
-- 局限性：无法执行需要外部硬件或特殊环境的代码
-- 安全风险：自动执行代码可能引入安全漏洞，需要沙箱环境
-- 验证成本：人类仍需验证 Agent 产出的正确性和鲁棒性
+| 证据 | 合同 |
+|---|---|
+| 运行能力 | 实际环境、权限、依赖、硬件及命令版本 |
+| 执行结果 | exit status、stdout/stderr、产物及实际副作用 |
+| 任务验证 | 独立测试、失败复现、修复后回归、业务验收 |
+| 生产准入 | 权限、隔离、变更审查、成本、安全及必要回滚 |
+
+- Agent可直接执行也可由独立服务或有权执行者完成，须区分谁提交命令、在哪运行、哪些证据已核、哪些未执行。测试环境与生产条件可能不同；成功退出仅说明命令执行状态，不能推出任务完成。
+- 按风险限制文件、网络、凭据、资源和写权限；生成代码视作未审查输入，真实外部效果、未知提交、撤销与恢复另核。不要以模型承诺、伪造日志或测试自己生成的oracle代替独立验收。
+- 固定权重不因项目错误自动改变，外部规则、测试和Skills可持久化经验，但须核实际加载、遵循与跨任务效果。Vibe Coding与Agentic Engineering区分审查/验证方式而非工具品牌；执行反馈不自动使产物达到生产标准。
+- 本轮核定义性文章与相关已核研究编译，未运行工具、生产代码或测性能，medium/mixed。
 
 ## 关联概念
 
-- [[Agentic-Engineering]] - 以此能力为基础的工程范式
-- [[Coding-Agents]] - 具备此能力的 Agent 类型
-- [[Vibe-Coding]] - 不强调验证的对比模式
-
----
-
-> **来源**：Simon Willison, "What is agentic engineering?" (Agentic Engineering Patterns, 2026)
+- [[Agentic-Engineering]]、[[Coding-Agents]]、[[Vibe-Coding]] — 开发方式与质量。
+- [[TDD-for-Agents]]、[[Agent-Verification]]、[[Verifiability]] — 运行及独立验收。
+- [[Agent-Containment]]、[[Agent-Security]]、[[Transparent-Tool-Handoff]] — 环境与执行边界。

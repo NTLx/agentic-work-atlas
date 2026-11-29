@@ -10,7 +10,7 @@ source_locator:
   - "taxonomy: specification → derivation → runtime enforcement"
   - "12/21 deterministic enforcement; six systems clearly support post-specification change/revocation"
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-security
@@ -21,28 +21,23 @@ claim_type: mixed
 
 # How Agents Ask for Permission: User Permissions for AI Agents, from Interfaces to Enforcement
 
+> Michael & Roesner，2026-07-15，[arXiv v1](https://arxiv.org/html/2607.13718v1) §3–6及Table1回核。本地Raw为定位摘编。
+
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论 1：权限不是一个按钮，而是一条链。**
-  - 论文把 Agent 权限拆成 user-facing/internal specification、从用户输入到内部策略的 derivation，以及 runtime enforcement；这三层可以由不同机制承担。
-- **核心结论 2：形式化、低用户负担和确定性执行目前没有在同一方案中同时闭合。**
-  - 对 21 个系统的调查中，12 个采用确定性非 AI enforcement，但作者没有发现同时实现低用户负担、形式化策略和确定性执行的方案。
-- **核心结论 3：持续控制/撤销是独立设计维度。**
-  - 只有 6 个系统明确支持在初始授权后修改或撤销权限；部分方案只支持会话间修改。商业产品 walkthrough 则显示频繁确认与低透明度 auto-review 之间的现实权衡。
+- 21项2024–2026用户级权限系统/提案，通过引文snowball和范围筛选；不包含仅产品全局策略的方案。PCAS与FORGE是同一研究的不同版本，作者明确分别纳入；不是21个独立成熟产品。五个商业Agent在2026年5月下半至6月第一周进行walkthrough，涉及两公司、三类交互形态；闭源内部策略不可见。
+- 分类区分user-facing/internal specification、derivation及runtime enforcement。低用户负担12项，形式化策略11项，确定性执行12项；最后一类按作者定义含3个预先请求用户判定的user-in-the-loop机制，并非12个全部自动确定性执行。由LLM逐次生成执行代码不计此类；FORGE允许明确启用外部LLM谓词、默认确定性，故作者将其纳入。
+- 该样本未找到同时低负担、形式化规格、确定性执行的方案；未找到已形式化验证实现的执行器。FORGE等形式分析架构不等于实现已验证。并非证明三目标无法兼得。
+- §5.1.3称21项仅6项明确允许首次设定后修改/撤销，其中两项仅会话间可改；紧接一句写“of those five”，与6有文字不一致，保留作者报告并不重算。另两项自动记忆用户决策却缺少阻止/撤销更新机制。一次许可不当然永久适用。
+- 商业产品观察主要为频繁确认、透明性不足的模型自动审核与持续控制的权衡；不能透过UI直接确定后端或当前版本。原文产品例仅为历史观察，不传播可利用的绕过细节。
 
-### 2. 质疑
+### 2. 质疑与对标
 
-- 这是文献调查与 closed-source walkthrough，不是统一任务上的安全因果实验。
-- 商业产品观察发生在 2026 年 5 月下旬至 6 月上旬，产品行为会变化；不能把当时 UI/审批行为当作长期实现事实。
-- “确定性 enforcement”只回答策略是否按规则执行，不证明策略本身正确，也不覆盖已提交副作用的恢复。
-
-### 3. 对标
-
-- 对 EX-005：把 **policy specification → derivation/binding → runtime enforcement → continued revoke/update** 明确拆开，避免把“有权限 UI”误写成“动作边界已被独立执行”。
-- 对 [[Agent-Security]]：authorization 必须记录 policy owner/version、derivation path、enforcement point 与 revoke/update semantics；用户确认负担本身也是可观测的运行成本。
-- 对 EX-006：策略能否到达 action boundary 与策略是否来自可信 authority 是不同问题；本调查主要覆盖前者的系统形态，不证明 provenance 完整性。
+- 样本非代表性市场普查，分类主要由第一作者迭代完成，研究范围、纳入标准及时间影响结果；无统一任务上的安全、用户负担或效率因果对照。
+- [[Agent-Security]]、[[Custom-Policy-Guardrails]]：策略所有者/版本、用户可理解规格、派生及绑定、独立执行、持续修改与撤销应单独测。确认按钮、确定性执行、可撤销配置不能证明已提交外部动作可恢复。
+- EX-005/006：区分权限意图到实际效果；测试不同作用域、过期、在途修改、拒绝、恢复与真实状态。未重跑商业产品或审计原代码，medium/mixed。
 
 ## 关联概念
 
@@ -50,3 +45,4 @@ claim_type: mixed
 - [[Least-Agency]]
 - [[Distinct-Principal-Identity]]
 - [[Verifiable-Agent-Engineering]]
+- [[Custom-Policy-Guardrails]]
