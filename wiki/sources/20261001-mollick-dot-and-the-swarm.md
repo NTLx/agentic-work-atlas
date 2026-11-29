@@ -7,7 +7,7 @@ original_raw_file: "20261001-mollick-dot-and-the-swarm.md"
 original_body_sha256: "1ad7713a4289aa236a94bdf24eae5d1039e9aeec9e2b47826b4fb7fcaf80bbe2"
 indexed_at: "2026-10-16T08:31:38+08:00"
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-orchestration
@@ -60,6 +60,14 @@ source_locator:
 - 来源为 Ethan Mollick 的个人博客文章，页面显示发布日期 2026-10-01；文章兼有个人体验、对公开项目的转述与趋势判断，故核心判断标为 low。
 - 页面讨论区不纳入正文哈希。本次哈希覆盖文章标题、正文及结论段；正文由页面提取，去除检索器行号和引用标记后以 LF 连接。它绑定本次正文提取结果，不是原始 HTML 哈希。
 - 产品排名、产品功能与发布状态等时点事实仅按文章叙述记录，未在本编译中另行验证；不将其作为稳定结论。
+
+## 原文及原始案例回核（2026-11-29）
+
+回读[canonical正文](https://www.oneusefulthing.org/p/the-dot-and-the-swarm) L16–61（2026-10-01，非评论区）。个人Agent发现permit编号错误并草拟更正、Muse发现航空额度并经请求联系航司是个人经历，未独立核记录、成功续期或权限配置；不能说主动发现等于自行获准执行。三Agent与十三Agent brainstorming为不同提示的一次展示，未测质量/预算/匹配对照，数量不等于收益。
+
+另核[OpenAI原始报告](https://openai.com/index/navier-stokes-solution/) L61–98（09-08发布，09-10更新）：Navier–Stokes求解组约万量级并发Agent，先有约百Agent的Euler子项目，随后人类重新分配资源、提供Euler结果、更新模型，并用Codex汇总中间成果再提示各组。约88h得到所报告解，另17h Lean形式化与验证；Navier–Stokes过程约270万消息、1300亿输出Token，全部尝试约490万消息、3000亿输出Token。不是全部计算成本、无人干预、无协调或普适数学能力的证明。原报告区分无外力Euler与其他研究者有外力Euler，并就优先权与数据使用陈述调查结论；本轮未独立复核训练/访问记录、正式证明/Lean代码或Clay接受状态，保持厂商自报边界，不将维基链接当正式认定。[Math and AI声明](https://mathandai.org/) L13–47主张理解、正确归因与理论整合的重要性，非该证明的技术审稿或判错；当前签名列表会变化，不固化人数。与[[Proof-Indigestion]]互补。
+
+Bitter Lesson是作者类比及自我修正，不证明组织设计或管理已普遍解决；文中也承认长期组织任务能力未知。Hugging Face及其他事件为作者转述，本轮未核原始日志或归因。安全事件、组织效率及任务正确性须分开测，保留权限、风险、独立验证、成本和人类目标责任。low/mixed，保留历史索引hash；新增原报告/声明待正式晋升，不复现实验或访问任何个人账号。
 
 ## 关联概念
 
