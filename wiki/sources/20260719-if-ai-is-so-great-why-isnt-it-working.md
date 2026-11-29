@@ -4,51 +4,52 @@ title: "If AI is so great, why isn't it working?"
 source_raw:
   - "[[20260719-if-ai-is-so-great-why-isnt-it-working]]"
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-deployment
   - ai-failure
   - agentic-engineering
   - organizational-change
-evidence_level: medium
+evidence_level: low
 claim_type: mixed
 ---
 
 # If AI is so great, why isn't it working?
 
-> Varick Agents 创始人 Daniel Kornum 基于与 100+ 美国大企业 C-Suite 的对话，论证 AI 企业部署失败（95%）的瓶颈不在模型而在流程：工程工作因 bounded/checkable/structured/verifiable 四属性独享 AI 红利，其他职能需先做流程审计与确定性分解。来源：公司博客（2026-07-19）。证据等级：medium（一手客户访谈但样本自述、无方法论披露；多机构失败率数据互证较强）。
-
 ## 编译摘要
 
-### 1. 浓缩
+Daniel Kornum（Varick Agents）以其自报过去12个月与100余名美国大型企业高管的对话，提出流程与业务逻辑是企业AI落地的重要约束。文章是服务商经验及商业主张，无访谈抽样、编码或客户成效数据；现官网日期为2026-04-29，历史Raw标07-19，保留Raw并记录差异。
 
-- **核心结论1**: 模型已不是瓶颈——多机构失败率数据在每一代模型改进中保持恒定（MIT NANDA 5%、BCG 4%、Deloitte 6%、RAND 80%+ 失败），证明失败率与模型能力脱钩
-  - 关键证据: BCG/Deloitte/RAND/IBM/Gartner/McKinsey 六家机构方法论各异但收敛于同一数字；同期模型能力大幅提升（GPT-o3 → Opus 4.7/GPT 5.5，价格暴跌，上下文窗口扩大，tool calling 精度提高）
-- **核心结论2**: 软件工程独享 AI 红利是因为工程工作具备四个其他企业职能不具备的属性——Bounded（输入输出明确）、Checkable（编译器/测试秒级反馈）、Structured（版本控制与确定性构建）、Verifiable（PR 是离散可评审产物）
-  - 关键证据: GitHub 2024: Copilot 用户快 55%；Anthropic 2025-08: 开发者任务时间缩短约 80%；Pichai 2026 初: Google 75% 新代码由 AI 生成并经工程师批准。对比财务结账（AP/AR/跨系统对账）四项属性全无
-- **核心结论3**: 成功的 5% 遵循五步模式：审计先行（4+ 周数字孪生映射实际工作流）→ 分解到大部分确定性（85% 代码 + 15% LLM）→ 单一编排层（杀死 agent sprawl）→ 模型无关路由 → 持续演化的基础设施专职团队
-  - 关键证据: conformance gap（SOP 与实际工作流的差距）通常 30%+，异常驱动流程超 70%；为文档流程构建 = 自动化 70% 流量 + 在 30% 上崩溃，30% 产生的工作量超过自动化前
+### 1. 失败率并非同一统计量
 
-### 2. 质疑
+| 来源 | 原始口径与边界 |
+|---|---|
+| Project NANDA 2025-07初步报告 | 综合300余公开项目、52组织访谈及153名高管会议调查。任务型工具成功按用户/高管报告持续生产率或损益改善定义；5%与95%为作者估计，样本及成功定义变化，不是代表性总体项目失败率。 |
+| BCG 2024 | 企业成熟度四类：25%早期、49%概念验证、22%规模化价值、4%最高成熟度。4%不代表其他96%项目失败。 |
+| RAND 2024-08-13 | 65名资深数据科学家和工程师访谈识别五类失败机制；80%以上为引用外部估计，非本研究测得。仅使用预训练LLM的提示工程不在其研究范围。 |
+| Deloitte/IBM/McKinsey等 | 文章所引6%一年ROI、75%未达预期、80%以上无EBIT影响等未逐条恢复原研究与分母，不能合并。 |
 
-- **关于"模型不是瓶颈"的质疑**: 失败率恒定也可能反映"组织消化能力"的恒定而非模型的无关性——每一代模型提升被组织同步扩大的部署野心抵消（Jevons 悖论式动态）。RAND 的"80%+ 失败率是普通 IT 项目两倍"恰说明 AI 项目的额外失败来自 AI 特有的不确定性，而非纯流程问题
-- **关于"四属性"框架的质疑**: 框架解释力强但有循环论证风险——"AI 在可验证领域成功"近乎同义反复（AI 需要反馈信号才能学习/对齐，可验证性本身就是反馈信号的存在）。更有生产力的问题不是"哪些工作可验证"，而是"哪些工作的验证成本可以被工程化降低"
-- **关于 85/15 比例的质疑**: "生产系统 85% 代码 + 15% LLM"是经验断言，无来源。这个比例随领域和模型能力变化——18 个月前可能是 95/5，下一代模型可能是 70/30。把特定时间点的快照当作架构原则有风险
-- **关于作者立场的质疑**: Varick Agents 自身销售 AI 部署服务，文章的结论（"你需要专职团队 + 6 个月部署路径"）恰好是其服务目录。"审计先行"的建议正确但激励结构值得注意——与 [[20260718-ai-mania-eviscerating-decision-making]] 中 Ludicity 的立场问题同构（咨询公司批评 AI 项目同时推销自己的方案）
+核[Project NANDA报告镜像](https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf) pp2–3、6–7关键段（PDF零基页1方法说明截图）、[BCG原文](https://www.bcg.com/publications/2024/wheres-value-in-ai)及[RAND官网报告](https://www.rand.org/pubs/research_reports/RRA2680-1.html)。三者时期、对象、成功定义与研究方法不同，没有模型代际同口径失败率时间序列。RAND明确列技术能力不足为可能根因之一，不能推出模型已无关。
 
-### 3. 对标
+### 2. 软件工程的证据与边界
 
-- **跨域关联1: 四属性 ≈ 生成-验证不对称**: 工程工作的四属性本质上是"验证比生成便宜"——编译器/测试让验证成本趋近零。这与 [[Grindability-vs-Verifiability]] 的核心命题一致：AI 杠杆率 = f(验证成本/生成成本)。财务结账之所以不 work，是因为其验证需要跨 NetSuite/Concur/三个银行/两个 ERP 的人工对账——验证成本高于生成成本
-- **跨域关联2: Conformance gap ≈ 地图与领土的偏差**: SOP 与实际工作流 30-70% 的差距，是组织知识中"未被写下的部分"（[[20260718-ai-mania-eviscerating-decision-making]] 中内部聊天机器人失败的同一根因：LLM 无法获取未被写下的知识）。两篇来源独立指向同一机制：组织的形式化描述系统性偏离实际实践
-- **跨域关联3: 模型无关路由 ≈ 供应链所有权**: "路由层吸收模型变更"与 [[20260727-langchain-own-your-intelligence]] 的 model optionality 主张完全一致——两篇来源（一篇咨询公司、一篇框架厂商）独立收敛于"拥有模型之上的层"
+- [GitHub 2022-09-07研究公告](https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/)（2024-05更新）所称约55%为指定编程任务用时比较，非全部真实生产任务、质量或维护成本。
+- [Anthropic内部工作研究](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic) 2025-08调查132名工程/研究人员、53访谈及Claude Code使用数据，报告约50%自评生产率提升、60%工作使用Claude、多数仅可完全委托0–20%；不能将这些数据解释为任务耗时统一下降80%。本文引用的80%未找到对应证据。
+- Google 75%新代码、销售配额/财务周期/营销贡献等为作者转引，未独立核原始口径。工程工作也可能缺乏规格、可靠测试与确定性构建；财务等领域可以有结构化对账及明确校验。Bounded、Checkable、Structured、Verifiable是任务设计属性，不是某职业独占优势。
+
+### 3. 可复用工作方法（本库综合）
+
+作者建议先审计实际工作流，按判断需求分解确定性代码和模型调用，共享基础设施、保留模型可替换性、持续维护。85%代码/15%LLM、30–70%流程偏差、4周审计、5–10步及6个月部署路径是作者经验或建议，无统一分母、抽样或对照，不作为固定设计规范。
+
+与[[20260825-enterprise-ai-workflow-redesign]]相互参照：先核真实案例、输入和结果，测异常与返工；为人机交接设置权限、验收及异常路径；按任务选择规则、模型或人工，独立比较质量调整后的完整成本、周期及下游效果。共享控制面不要求所有Agent共用一个进程、身份或上下文，也不能仅凭路由层认定模型可无损替换。作者同时销售企业AI部署服务，需独立验证。
+
+## 回核
+
+2026-11-29完整回读本地Raw及[Varick官网正文](https://www.varickagents.com/blog/if-ai-is-so-great-why-isn-t-it-working) L6–129相关段；核上述原始报告的关键方法和结果、GitHub公告索引及Anthropic正文L49–75。NANDA为第三方镜像，方法页截图成功，另页截图失败；未验证原始字节、完整微数据或复算，也未核所有转引。medium→low/mixed；原研究待正式来源晋升。
 
 ### 关联概念
 
-- [[AI-Deployment-Valley-of-Death]] — 六机构失败率数据是该实体最密集的外部证据集
-- [[Grindability-vs-Verifiability]] — bounded/checkable/structured/verifiable 四属性是该概念的操作化版本
-- [[Verifiability]] — 四属性中 checkable/verifiable 直接对应
-- [[Agent-Orchestration]] — "单一编排层杀死 agent sprawl"
-- [[AI-Ready-Organization]] — "process is the bottleneck" 指向组织就绪度
-- [[Machine-Readable-Processes]] — 审计与数字孪生即流程的形式化
-- [[Building-Effective-Agents]] — 文章直接引用 Anthropic 该文献的"最简方案"结论
+- [[AI-Deployment-Valley-of-Death]]、[[AI-Ready-Organization]]
+- [[Grindability-vs-Verifiability]]、[[Verifiability]]
+- [[Machine-Readable-Processes]]、[[Agent-Orchestration]]、[[Building-Effective-Agents]]
