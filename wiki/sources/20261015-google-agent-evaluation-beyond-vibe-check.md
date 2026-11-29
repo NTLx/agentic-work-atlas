@@ -7,7 +7,7 @@ original_raw_file: "20261015-google-agent-evaluation-beyond-vibe-check.md"
 original_body_sha256: "4dc6e9b0be0fa4aba1dee320d3d0ca2eb8363060d67cd26aad8c594e518fe882"
 indexed_at: "2026-11-06T08:59:07.828Z"
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-evaluation
@@ -25,7 +25,7 @@ source_locator:
 
 # Evaluating AI agents: moving past the vibe check
 
-> 一手来源：[Google Developers Blog（2026-10-15）](https://developers.googleblog.com/evaluating-ai-agents-moving-past-the-vibe-check/)，作者 Hugo Selbie、Dani Zamora、Jesse Carah、John DeMartino。2026-11-06 已阅读原文。本文为自撰编译及定位索引，未复制原文全文；具体引用应回到官方页面核验。作者所述示例与实践建议不自动构成通用实证结论。
+> 一手来源：[Google Developers Blog（2026-10-15）](https://developers.googleblog.com/evaluating-ai-agents-moving-past-the-vibe-check/)，作者 Hugo Selbie、Dani Zamora、Jesse Carah、John DeMartino。2026-11-06 已阅读原文，2026-11-29 再核 CUJ / full stack / Four traps / Day 0–2 原文。本文为自撰编译及定位索引，未复制原文全文；具体引用应回到官方页面核验。作者所述示例与实践建议不自动构成通用实证结论。
 
 **原文保留边界**：本来源按官方稳定链接结算为可恢复索引（raw_state: index）。临时 Raw 仅为注册用来源记录，original_body_sha256 是该记录的哈希而非原网页正文哈希；不可据此宣称保存或校验了全文。须按 canonical URL 与 source_locator 回查证据。
 
@@ -42,14 +42,14 @@ source_locator:
   - **关键区分**：**布尔式 LLM Judge 仍是模型判定，不是确定性程序测试**。只有可通过代码或权威状态检查的 contract，才可升级为硬性确定性断言。
 
 - **核心结论 3：从 Day 0 人工识别 failure mode，到 Day 1 固定回归，再到 Day 2 PR merge gate，逐步形成可审计反馈环。**
-  - **原文证据**：Day 0 阅读并标注少量原始执行 Trace，找出工具误用、参数幻觉、重试与冗长动作；Day 1 用 agent-eval 等工具运行多轮场景，且用人工标注反向校准 judge，改模型、提示或工具描述时保持测试集不动；Day 2 将总通过率阈值（95% 是作者举例）与核心指标零回归作为两道 PR 门，并存 prompt hash、模型版本、Trace JSONL、时延与 token 账单。生产失败案例再经审阅提升为新测试。
+  - **原文证据**：Day 0 阅读并标注少量原始执行 Trace，找出工具误用、参数幻觉、重试与冗长动作；Day 1 用 agent-eval 等工具运行多轮场景，且用人工标注反向校准 judge（判断误差需另外测量），改模型、提示或工具描述时保持测试集不动；Day 2 将总通过率阈值（95% 是作者举例）与核心指标零回归作为两道 PR 门，并存 prompt hash、模型版本、Trace JSONL、时延与 token 账单。生产失败案例再经审阅提升为新测试。95%/核心零回归是示例门禁而非实证最优阈值；对随机系统需明确重复次数、波动容许度与关键不可妥协断言。
   - **与已有知识衔接**：[[20261008-google-aqua-production-agent-quality]] 负责部署后的质量故障发现与聚类，本篇负责明确在上线前/每次变更时如何定义验收 oracle。
 
 ### 2. 质疑
 
 - **Golden dataset 冻结 vs 真实案例持续沉淀**：二者并不冲突，但应给测试集版本、固定比较窗口、扩展测试集单独评估。若每次评测都暗改样本与权重，前后指标不可比较。
 - **人工标注仍需质量控制**：20 条 Trace 可快速发现具体 bug，但可能漏掉稀有失败与长尾场景；标注者间分歧、真实生产分布漂移、泄漏到训练/提示的答案都可能使 Oracle 退化。
-- **Judge 校准和独立性**：布尔化消除了部分评分歧义，但无法天然消除判定者共模错误、评价污染或奖励黑客；关键发布门应优先由权限、工具状态、业务数据等程序可核验事实支撑。
+- **Judge 校准和独立性**：布尔化旨在减少部分评分歧义，未必实际降低误差，且无法天然消除判定者共模错误、评价污染或奖励黑客；关键发布门应优先由权限、工具状态、业务数据等程序可核验事实支撑。
 - **平台适用性**：原文展示 Google 的 agent-eval/Gemini 平台集成，是工程方法与样例，不是对所有框架或行业达到指定准确率的实证证明；“50–60 次调整”不是固定规律。
 
 ### 3. 对标与约束（跨来源综合，不作为原文事实）
@@ -63,7 +63,7 @@ source_locator:
 | 生产外环 | 生产 traces 发现新 failure mode 回灌测试集 | [[20261008-google-aqua-production-agent-quality]] |
 
 - **对 LLM WiKi/ChatGPT Worker 的综合推论**：把“队列返回 started / 工具返回成功 / Discord 已发出”分别对应不同的验证状态；每个 Worker 应有关键用户旅程、终态验收条件、故障回放语料和可解释的成功判据。是否引入 agent-eval 工具应先看现有 n8n traces 是否具备采集契约，不凭文章自动升级技术栈。
-- **约束分类**：硬约束是可信外部状态与权限；软约束是团队选定的 release threshold 和预算；可调整假设是使用哪个 Agent 框架、哪个 judge、多少人工评测样本。
+- **约束分类**：硬约束可包含获准范围、关键不可逆副作用、必需外部终态及强制预算/SLA；release threshold 与预算数值由风险及业务契约决定，不能一概视为软约束；可调整假设是使用哪个 Agent 框架、哪个 judge、多少人工评测样本。
 
 ## 重要判断（Claim / Evidence / Boundary）
 

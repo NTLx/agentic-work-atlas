@@ -4,39 +4,42 @@ title: "OpenAI LifeSciBench: 750 任务生命科学 Benchmark"
 source_raw:
   - "[[20260617-openai-lifescibench]]"
 created: 2026-06-18
-updated: 2026-06-18
+updated: 2026-11-29
 tags:
   - source-summary
   - benchmark
   - evaluation
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 ---
 
 # OpenAI LifeSciBench: 750 任务生命科学 Benchmark
 
+> 回核本地完整官方博客 Raw 及 [OpenAI 2026-06-17 发布页](https://openai.com/index/introducing-life-sci-bench/) 的 Dataset construction、Validating LifeSciBench、Results、Limitations。未重跑任务或审查全部题目/评分器。
+
 ## 编译摘要
 
 ### 1. 浓缩
-- **核心结论1**: LifeSciBench 是首个基于真实生命科学研究工作流的 benchmark——750 任务、7 工作流、7 生物领域、19020 个评分标准
-  - 关键证据: 173 名 PhD 科学家编写；79% 任务需要多步推理（平均 4 步）；1062 个附件；453 名评审一致性超 96%
-- **核心结论2**: GPT-Rosalind 以 36.1% 通过率领先，但远未饱和——22.8% 的任务无模型通过，34.8% 的任务最佳通过率低于 20%
-  - 关键证据: Scientific Communication 71.1%、Translation 57.7% 表现最强；Design 30.7%、Analysis 30.3% 仍困难；artifact 使用是瓶颈（45.1%→28.1%）
-- **核心结论3**: 精确输出（序列/结构/数值）是最大短板——GPT-Rosalind 数值任务仅 14.8%，序列/结构仅 24.0%
-  - 关键证据: 14% 的任务获得部分分数但未通过 70% 阈值；模型常"走到一半"但缺少关键约束或计算
+
+- LifeSciBench 评估贴近产业生命科学工作的一组独立任务：750题、7类工作流、7个生物领域、19,020 rubric criteria；173位具博士训练及行业经验的科学家参与编写。79%题目要求多步推理或决策，平均4步；1,062个附件，53%任务需要解释或综合至少一个 artifact。
+- 任务接受前以可验证答案或专家共识为依据，要求相关领域评审至少90%认同；另有453名未参与编题的专家评阅任务，四类质量指标总体认可率96.5%–98.3%。这些是任务质量认可率，不是模型正确率、评审者两两一致性、评分器准确率或独立重复模型评测。
+- 通过阈值为单题 rubric 得分70%；pass rate 和平均 rubric score 为不同指标。作者报告 GPT-Rosalind overall pass rate 36.1%，GPT-5.5 25.7%；科学交流71.1%（仅9题）、转化57.7%、设计优化预测30.7%、分析30.3%。在指定模型和评测设置下，文本题45.1%与含 artifacts 或 URL 题28.1%有差异；数值题14.8%、序列/结构输出24.0%。不能由题型间比较认定 artifact 是因果瓶颈。
+- GPT-Rosalind 有109题通过率低于20%但至少获得50% rubric reward；局部有用与达到完整验收条件不同。撤回旧版未由所存博客定位的22.8%无模型通过及34.8%最佳通过率低于20%，待对应论文表格核验后再使用。
 
 ### 2. 质疑
-- **关于"GPT-Rosalind 领先"**: OpenAI 自建 benchmark 且评估自家模型，独立性存疑；但 453 名外部评审的一致性（96%+）提供了部分制衡
-- **关于"远未饱和"的解读**: 750 任务可能不代表所有生命科学领域；benchmark 的领域覆盖偏差可能影响"饱和度"判断
-- **关于 artifact 使用瓶颈**: 模型在处理复杂图形、大型序列文件时的失败可能反映的是多模态能力不足而非科学推理不足
+
+- 作者构建并评估自家模型；独立任务评阅增加构建阶段的可信度，不意味着运行评分独立或排除污染、评分偏差。未核验全量 rubric、评分器及重复实验，证据级别 medium。
+- 不同题型难度、输出判分严格程度、工具可达性及附件处理均可能影响结果；需要控制变量的比较才能识别机制。交流类仅9题，不能据此对科学工作整体排序。
+- 任务为封闭短程工作，不直接衡量真实研发周期、实验成功率、研究方向选择、发现价值或经济收益。不得将70% rubric 阈值等同于临床、实验或生产放行标准。
 
 ### 3. 对标
-- **Evaluation-Set**: LifeSciBench 是 [[Evaluation-Set]] 概念在生命科学领域的实例——专家编写的标准比自动生成更可靠
-- **Research-Taste**: "79% 任务需要多步推理"与 [[Research-Taste]] 中研究判断能力的评估方向一致，但 LifeSciBench 更侧重领域知识而非方向选择
-- **Scientific-Discovery-AI**: LifeSciBench 评估的是 [[Scientific-Discovery-AI]] 的下游工具能力——模型能否辅助而非替代科学家
-- **Dominator-Analysis**: 验证器设计（19020 标准、70% 通过阈值）与 LangChain Legal Verifiers 中的验证策略形成跨领域对照
+
+- [[Evaluation-Set]]：领域专家定义验收是构建有效任务的一种方法，非必然优于所有自动生成方法。
+- [[Research-Taste]]、[[Scientific-Discovery-AI]]：任务级能力与研究方向、持续实验及长期结果分开衡量。
+- [[Dominator-Analysis]]：部分分数和实际成功分离，值得检验关键决策与验收依赖；此评测本身并未验证 dominator 方法。
 
 ### 关联概念
+
 - [[Evaluation-Set]]
 - [[Research-Taste]]
 - [[Scientific-Discovery-AI]]

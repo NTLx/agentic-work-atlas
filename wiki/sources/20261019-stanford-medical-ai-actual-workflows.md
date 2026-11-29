@@ -7,7 +7,7 @@ original_raw_file: "20261019-stanford-medical-ai-actual-workflows.md"
 original_body_sha256: "e4a9bd1f06e4fa4135ec77e1f850e1acf42a871dc7484abf719afe95e9903d24"
 indexed_at: "2026-11-08T00:00:00+08:00"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-evaluation
@@ -30,7 +30,7 @@ source_locator:
 
 # Measuring What Medical AI Can Actually Do
 
-> 来源：[Stanford HAI，2026-10-19](https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do)，Nigam Shah、Jonathan Chen；2026-11-07 已读取原文，并查阅文章所链接的 PhysicianBench（[arXiv:2605.02240](https://arxiv.org/abs/2605.02240)）与 HealthAdminBench（[arXiv:2604.09937](https://arxiv.org/abs/2604.09937)）**论文摘要**作交叉核对。尚未逐页审阅两篇论文的全部方法、统计表或开源仓库，数据和解释主要归于 Stanford 作者。官网是研究传播与整合文章而不是单独新 benchmark 论文。
+> 来源：[Stanford HAI，2026-10-19](https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do)，Nigam Shah、Jonathan Chen；2026-11-07 已读取原文，并查阅文章所链接的 PhysicianBench（[arXiv:2605.02240](https://arxiv.org/abs/2605.02240)）与 HealthAdminBench（[arXiv:2604.09937](https://arxiv.org/abs/2604.09937)）**论文摘要**作交叉核对。2026-11-29 再读官方文章及 PhysicianBench v1 的 §3.2、§4.1、Appendix C.2 和结果关键段；HealthAdminBench 仍以论文摘要及作者官网文章为主。未重跑评测或独立核验数据。官网是研究传播与整合文章而不是单独新 benchmark 论文。
 
 **来源保留边界**：官方原文通过 canonical URL 和章节定位可回查；Wiki 保存原创分析，不复制外部全文。临时 Raw 只用于 Registry 来源登记，original_body_sha256 **只对应此登记记录，不是官方原文正文的哈希**；不能将本页视为全文镜像或独立 Evidence。
 
@@ -61,7 +61,7 @@ source_locator:
 ### 2. 质疑、冲突与限制
 
 1. **不同 benchmark 的分母不可互换**：MedHELM 的成对胜率、MedAgentBench 的相对简单任务、PhysicianBench 的长程会诊、HealthAdminBench 的行政 GUI 是不同的对象。原文明确指出 **46% 和 36.3% 不能直接比较**，因为环境、接口、判定器和参与模型不同；不应用这两项排名某一个模型的通用临床能力。
-2. **与原始论文摘要存在细节不一致**：Stanford HAI 文称 PhysicianBench 测了 **12 models**、测试于 **synthetically reconstructed patient records**；[PhysicianBench arXiv 摘要](https://arxiv.org/abs/2605.02240) 则写 **13 agents**、EHR 环境中的 **real patient records**。可能源于模型与 agent 配置计数、版本或描述差异，但**本次没有阅读全文核实原因，不自行调和，也不把“real records”当作已确认隐私边界**。两边的核心任务数 100、平均 27 次工具调用和 46% single-run 一致。
+2. **数据边界已部分澄清，模型计数仍有冲突**：[PhysicianBench v1 正文](https://arxiv.org/html/2605.02240v1) §3.2、§4.1、Appendix C.2 说明：使用源自 STARR 的去标识临床数据，进一步扰动日期、人口学及临床值并由医生复核；结构字段与叙述均经处理，放入每任务隔离的 HAPI FHIR R4/H2 环境。真实来源与重建记录并不互斥；不是生产病历操作，亦非完全虚构病例。未独立审计去标识效果。摘要列13 agents，Introduction/贡献列表和 Stanford HAI 文列12模型或agents，不能擅自统一；核心任务数100、平均27次调用、46% pass@1一致。
 3. **Benchmark 的临床真实性 ≠ 临床部署安全**：PhysicianBench 任务来源于真实临床会诊并经医生审核，不等于临床试验中真实病患接受 Agent 决策；HealthAdminBench 由合成患者和模拟系统构成，更不涉及真实付款人或真实患者结果。外推仍需真实系统权限治理、隐私保护、human oversight、异地验证和 prospective outcome 研究。
 4. **测量器组合不天然准确**：脚本能可靠检查订单存在与否，但不一定证明医学上应该开该医嘱；LLM Judge 评估推理/病历则可能与临床专家有误差。MedHELM 报告校准了 LLM jury 与医生间一致性，不能替代对其他两项研究各自 Judge 的独立审计。
 5. **重复运行样本与稳定性**：28% 三次全成功不能直接与 46% single-attempt 推导独立重试成功率；模型输出、环境状态、tool budget 和错误相关性需要在实验设计中核对。
@@ -84,7 +84,7 @@ source_locator:
 
 ## 重要判断（Claim / Evidence / Boundary）
 
-- **判断（综合）**：高风险多步骤 Agent 评测必须从答案质量转向执行效果，控制单步评分与整项完成之间的错误激励，验证真实外部状态并进行多次独立重复。
+- **判断（综合）**：高风险多步骤 Agent 评测应同时覆盖答案质量、临床适切性、授权范围、真实外部执行效果与重复稳定性。执行正确不取代判断正确；作者提出记忆/Harness 改善方向，但两项 benchmark 未随机验证其相对于模型升级的因果贡献。
   - **证据**：Stanford HAI 原文「Tasks Are Workflows」「PhysicianBench and MedAgentBench」「HealthAdminBench」「Reading the Benches Together」，辅以两篇 arXiv 摘要交叉确认样本规模和主要结果。
   - **边界**：这些结果是模拟/重建环境下的研究评测，不是已被证明可自治执行临床医嘱或支付等不可逆行动的现实许可。
 
