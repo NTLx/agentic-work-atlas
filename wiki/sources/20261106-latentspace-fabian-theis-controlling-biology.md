@@ -7,7 +7,7 @@ original_raw_file: "20261106-latentspace-fabian-theis-controlling-biology.md"
 original_body_sha256: "3279065151a08fbfb68af7e351c2cabf3f96c5804c5bd07415d0e43c8456c85e"
 indexed_at: "2026-11-07T16:18:32+08:00"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-30
 tags:
   - source-summary
   - ai-for-science
@@ -50,7 +50,7 @@ source_locator:
 #### 核心结论 2：复杂模型是否值得存在，先由问题难度、正确基线与评估指标决定，再由规模化规律证明。
 
 - **证据 16:04–19:59**：访谈区分小样本时有用的生物归纳先验与数据极大时模型自己习得结构的可能。Theis 表示强先验可能提高可解释性与样本效率，也可能限制纯预测能力；他预计在大数据条件下柔性表征模型会更有竞争力，但这是其个人判断，非所有生物任务已证实的 scaling law。
-- **证据 20:00–25:48**：NicheFormer 引出较难的相邻细胞状态推断任务，用单细胞自身的表达预测其微环境或反过来推断邻居状态，比单个细胞分型更需要空间关系。Theis 讨论自监督表示学习所用 masked、contrastive、JEPA、tabular 目标尚无统一最优做法，且早期 cellular foundation model 论文常缺乏严格 scaling-law 证据。他口述某一名为 scConcert/scConcept 的项目已有约 3.5 亿细胞、约 1 亿参数与约 16 物种的数据训练尺度；**专名转写与具体版本未独立核对**。
+- **证据 20:00–25:48**：NicheFormer 引出较难的相邻细胞状态推断任务，用单细胞自身的表达预测其微环境或反过来推断邻居状态，比单个细胞分型更需要空间关系。Theis 讨论自监督表示学习所用 masked、contrastive、JEPA、tabular 目标尚无统一最优做法，且早期 cellular foundation model 论文常缺乏严格 scaling-law 证据。他口述某一名为 scConcert/scConcept 的项目已有约 3.5 亿细胞、约 1 亿参数与约 16 物种的数据训练尺度；**本轮已核正式名称为scConcept；现行模型卡与访谈约数不同，见补证**。
 - **证据 24:11–25:26**：单纯的静态 representation learning 不等于 perturbation prediction。Theis 提议先学习较好的 state-space embedding，再用 flow matching / cell-flow 之类的条件生成动态模型模拟给定 action 后的 push-forward，并称这在团队的 CellFlow 研究中已有表现；具体论文接受状态与幅度仍需对原论文复核。
 - **证据 25:54–30:53**：细胞类型分型时 logistic regression/CellTypist 是强基线；简单 cell line 的 knockout 与 perturb-seq 中，平均预测、线性或潜空间线性偏移也常不易被深度模型超过。Arc Virtual Cell Challenge 使这一问题广泛受到关注，但固定指标可能奖励“预测平均值”或可被利用的模式；主持人提到近期论文指出重新校准 metric 后深度模型可以胜出，Theis 也提到 flow-matching 方案。不能由一次排行榜推导「复杂模型全无用」，也不能由换指标推导「新模型胜利已无争议」。
 - **关键判断（综合）**：验证科学基础模型要同时做 **naive mean / linear / pseudobulk baseline、跨细胞/跨扰动/跨组织/跨实验 holdout、效应特异性指标、真正较难的下游任务、数据与参数 scaling curves**；先把错误度量与数据泄漏问题排除，复杂模型才具有可被检验的增量价值。
@@ -58,7 +58,7 @@ source_locator:
 #### 核心结论 3：从“预测生物反应”走向“控制生物反应”，需要将正向模型、逆向实验建议、现实测量与研究者决策封闭到持续循环。
 
 - **证据 46:56–48:22**：Theis 用“map（细胞图谱）→ predict（状态/反应）→ steer（设计下一次实验）”概括领域演进。现状常止于一篇生成模型论文与有限验证，然后研究者转向新项目，数据没有形成持续迭代的 model-to-experiment 过程。
-- **证据 48:22–48:53**：Theis 口述一个当时拟在 bioRxiv 发布的 **Lab Compass**（逆向生成模型）：给定正向 world model 和目标细胞状态，提出应施加的干预动作；与 Cambridge 的造血研究合作，声称进行了三到四轮实验—模型迭代。**该发表状态、实验规模和结果是采访当时口述，并非本次已核验的公开论文**。
+- **证据 48:22–48:53**：Theis 口述一个当时拟在 bioRxiv 发布的 **Lab Compass**（逆向生成模型）：给定正向 world model 和目标细胞状态，提出应施加的干预动作；与 Cambridge 的造血研究合作，声称进行了三到四轮实验—模型迭代。**采访时的表述为口述；本轮补核公开预印本登记及团队四轮迭代报告，未审全文实验结果**。
 - **证据 48:53–50:02**：瓶颈不只是算法最优动作的选择，还包括湿实验人员愿不愿对模型建议投入真实实验周期、仪器与材料；细胞系和培养条件干预风险/成本更高。Theis 认为实时自动机器人尚受 assay cycle time 限制，**当前更接近 active learning，端到端 reinforcement learning 是愿景，而非已完成的产业能力**。
 - **与现有研究的关系（综合）**：[[Lab-in-the-Loop]] 既有的 live/replayable 分类强调 observation 的现实性。此访谈补上第二个维度：从已有前向预测模型走向 **inverse design + human experimental governance**。闭环只有在下一次实际测量后调整模型/假设，才是真正持续学到新的 biological evidence。
 
@@ -123,7 +123,17 @@ source_locator:
   - **边界**：未有统一多组织、多尺度评测证明该路线在所有场景超越传统模型，仍应保持简单基线。
 - **判断**：可用的实验闭环应使模型建议成为现实实验的待检验假设，并将现实观测回灌；仅在 learned simulator 内循环不足以提升独立自然证据。
   - **证据**：Transcript 46:56–50:02（Theis 自述 Lab Compass 与造血协作）+ [[Lab-in-the-Loop]] 的既有真实实验/预测量对照。
-  - **边界**：Lab Compass 的发布和性能未独立核查；当前更多是 active learning，不能写为成熟 autonomous scientific RL。
+  - **边界**：LabCompass已有公开预印本登记（见第156轮补证），性能仍未独立核查；当前更多是 active learning，不能写为成熟 autonomous scientific RL。
+
+## 第156轮补证（2026-11-30）
+
+重取[官方节目及转写](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/controlling_biology_-_fabian_theis_helmholtz_munich_1) L33–81、86–103、108–112、124–140、153–161、166–183，覆盖扰动空间、表示/预测、基线、组织与实验闭环主要论点，未重新逐句校勘全部50分钟。访谈把约20k维表达向量作为简化说明，不等于每个细胞实际检测到20k个基因；RNA测量也不代表完整细胞状态。组织间分类及预测更难是研究者观点，具体任务需独立验证。
+
+- [scConcept官方模型卡](https://huggingface.co/theislab/scConcept) L108–115、173–175：正式名scConcept（contrastive cell pre-training）。当前列出的多物种checkpoint为360M细胞、170M参数、16物种；另有40M人类细胞、30M参数的默认embedding模型。访谈约350M及100M为口述近似，不用现行模型卡反推采访时确切版本。规模是训练语料与参数口径，不代表独立样本量或已证明跨物种预测能力。
+- [Theis Lab研究页](https://theislab.bio/research/perturbation-modelling/) L62–71及[LabCompass官方项目记录](https://theislab.bio/publications/10.64898-2026.10.07.756550/) 确认已有相应研究登记，团队报告四轮真实测量反馈迭代；[软件页](https://theislab.bio/software/labcompass/) L49–76列BSD-3-Clause及当时尚无正式release。原摘要所称发表状态未核验现补为已有预印本登记及软件入口；未审全文方法、独立验证、数据或临床应用，不推导通用自主控制能力。CellFlow与scConcept为不同职责，不能以同一尺度比较。
+- 导语所引[校准扰动评测指标论文](https://www.nature.com/articles/s41587-026-03307-w) 直接访问失败，搜索索引确认题名与比较模型，未核完整方法/结果，仍不能判断哪些模型在何种数据与指标上胜出；不以换指标后的报告泛化所有扰动任务。
+
+本轮只补正式项目身份、模型卡版本及公开研究状态，保留访谈观点与证据边界；未重跑、下载权重、复现实验或核全部文献。保持medium/mixed及历史index/hash，新增材料待正式晋升。
 
 ## 关联概念
 

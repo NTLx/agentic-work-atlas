@@ -7,7 +7,7 @@ original_raw_file: "20261021-openai-distributed-biological-reasoning.md"
 original_body_sha256: "6eff462b111764b243b62728c1812b02252281e2152a14b2e1a889c8314155f5"
 indexed_at: "2026-10-22T09:55:17+08:00"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-30
 tags:
   - source-summary
   - scientific-discovery
@@ -42,6 +42,14 @@ source_locator: "正文：Big experiments, unexpected clues；Divide the work, d
 - **与 [[Lab-in-the-Loop]] 的区别**：Leash 把真实 measurement 包装成 sequential environment 让 Agent 主动选择下一批实验；本例主要对固定 atlas 做并行解释与文献连接，然后把结果推到“下一项值得做的真实实验”。
 - **与 [[Agent-Orchestration]] 的连接**：当任务天然可分解为大量相对独立的 perturbation，横向并行比把整个 corpus 塞给单 Agent 更能避免 attention/search collapse；但最终仍需要跨 Agent consolidation 与人类科研判断。
 - **硬边界**：如果 perturbation 之间存在强交互、全局 context 不能局部分解，简单 one-agent-per-perturbation 可能遗漏系统级机制。
+
+## 原始发布回核（2026-11-30）
+
+重取[OpenAI官方发布](https://openai.com/index/scaling-ai-research-for-complex-biological-data/) L42–56、59–76。32分钟指对既有实验数据的并行分析和解释，不含产生原始实验数据或随后湿实验验证的耗时；人类数月至一年为团队按逐扰动分析作的估计，不是实际人机对照测量。reasoning atlas连接实验效应、文献及可能机制，后者应显式作为候选解释而非已验证因果边。最大工作量下11与700余文献为作者报告的引用数量，不等于经过独立验证的有效、唯一或互相独立的证据数；75%为盲评比较中专家选择分布式报告的比例，不是准确率、机制确认率或所有专家的一致性。
+
+定位原始预印本[DOI 10.64898/2026.10.15.759436](https://www.biorxiv.org/content/10.64898/2026.10.15.759436v1)，正文与full入口均403；检索索引确认题名及摘要，但未核论文全量方法、资源预算、具体盲评样本或统计不确定性。官方文章明确称同模型同资源比较，仍未获得足够细节判断有效token预算、检索并行度、失败重试及整合成本是否完全一致。未下载atlas或复现分析，不将索引片段视为已读论文。
+
+对Wiki的可检验迁移（综合判断）：比较相同任务、模型和资源预算下的单Agent与分块检索/并行分析；评价独立正确性、证据覆盖与去重、跨块关系遗漏、冲突识别及总成本。分解适合可相对独立的证据单元，整合阶段应保留证据依赖、反例和不确定性；并行结果数量不等于知识增量。保留medium/mixed、历史index/hash；原始预印本仍待进一步复核及正式晋升。
 
 ## 关联概念
 

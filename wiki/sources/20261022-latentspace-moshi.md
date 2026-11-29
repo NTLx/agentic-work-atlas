@@ -7,7 +7,7 @@ original_raw_file: "20261022-latentspace-moshi.md"
 original_body_sha256: "61dd6ee3067454a1945f9b28335f297e91688efaf76c4c7957e4e760ae413a13"
 indexed_at: "2026-10-22T23:30:00+08:00"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-11-30
 tags:
   - source-summary
   - agentic-analytics
@@ -142,6 +142,14 @@ AIE 会后与 Moshi 接触的一批 AI engineers 被描述为面对管理层压�
 - 与 [[AI-Deployment-Valley-of-Death]]：给出“系统做完、用户仍不点击”的极简 adoption failure，强调交付 artifact 与改变 workflow 之间仍有独立鸿沟。
 - 与 [[AI-Labor-Bottleneck-Shift]]：`you are the team` 把执行杠杆转成更大的 architecture / reliability / product-responsibility surface。
 - 与 [[Context-Advantage]]：交易员的 trusted analysts、subscriptions、internal data 和 portfolio context 是通用模型原本不知道的信息；把这部分编码进系统，才可能缩小人与 Agent 的 context gap。
+
+## 原文回核（2026-11-30）
+
+旧www.latent.space带showTranscript参数的入口本轮不可访问，重取发布者迁移后的[官方节目及转写](https://latent.space/p/moshi/) L47–72、140–154、157–175、180–188。已编译主要论点得到原文关键段支持；不声称恢复历史字节或重新收听。创业者描述的ontology与n-dimensional graph是其产品架构自述，没有披露图模型、推理语义、数据模式或对照检索实验，不能推定采用特定图数据库，也不证明二三阶关联具有因果或投资预测能力。
+
+可信来源偏好与事实可靠性应分离。confidence score计算及校准未披露，不能当作事件为真的概率；来源差异可能来自发布时间、统计口径、共源转引、错误或市场观点差别。先比较事件身份、有效时间、单位及证据链，再保留真实冲突。PDF上传到云版并入数据库是受访者描述的方式，自建VLM不证明所有私有数据均不出域或没有日志留存；需另核合同、实际执行与租户权限。会后注册、会议与购买意向不同于成交或留存，内部邮件无人点击及10人变1人压力为来访者轶事。4天2500申请为单次招聘自报，不作行业供需或候选人质量统计。
+
+对Wiki的迁移（综合判断）：推送应以有明确用户价值的变化、冲突或待决任务为触发，而非以停留时间或点击量为最终目标；保留主动查询及停止订阅能力。评价实际应用、遗漏与误报、引用和维护成本。未实测产品、数据权限、模型、推荐准确率或交易收益。保持medium/mixed及index/hash。
 
 ## 编译决策
 
