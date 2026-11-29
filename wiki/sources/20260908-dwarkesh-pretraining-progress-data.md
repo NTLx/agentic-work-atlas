@@ -7,7 +7,7 @@ original_raw_file: "20260908-dwarkesh-pretraining-progress-data.md"
 original_body_sha256: "fa27a1ac0db6c5ac3f466ac1ee23cf3b425907bdfc89751732f8285628df20ef"
 indexed_at: "2026-09-09T18:28:43+08:00"
 created: "2026-09-09"
-updated: "2026-09-09"
+updated: "2026-11-30"
 tags:
   - source-summary
 evidence_level: medium
@@ -16,7 +16,7 @@ claim_type: mixed
 
 # Pretraining progress is mostly coming from data
 
-> Dwarkesh Patel（2026-09-08）发布的一项小规模预训练分解实验。文章的实证价值在于把 2019–2025 年代表性模型 recipe 与数据 corpus 交叉组合并测量 compute multiplier；结论只覆盖预训练、有限算力和 OLMES 这类下游评测，不能直接代表前沿模型或全部 AI 进步。
+> Dwarkesh Patel 与 Jerry Han（2026-09-08）发布的一项小规模预训练分解实验。文章的实证价值在于把 2019–2025 年代表性模型 recipe 与数据 corpus 交叉组合并测量 compute multiplier；结论只覆盖预训练、有限算力和 OLMES 这类下游评测，不能直接代表前沿模型或全部 AI 进步。
 
 ## 编译摘要
 
@@ -26,7 +26,7 @@ claim_type: mixed
   - 关键证据：在 1e19 FLOPs 预算下，从 2019 到 2025，数据改进的 compute multiplier 为 12.0x，模型改进为 3.7x；两者相除约为 3.24x。
   - 关键证据：对比的是 GPT-2 + OpenWebText 基线与 OLMo-2 + UltraFineWeb 端点，并组合测试 2019–2025 年代表性 recipe 和 corpus。
 
-- **核心结论 2：数据和模型改进在该实验中大体可加，复杂交互不是主要解释**
+- **核心结论 2：在该固定预算下的样本分数上，加性模型解释多数观测方差；未证明两类改进独立**
   - 关键证据：在 3.16e18 FLOPs 的组合网格上，OLMES 分数的线性模型中，模型效应与数据效应的加性项解释了约 88% 的方差。
   - 关键证据：作者报告的年同比 compute-efficiency gain 为模型侧 1.24x、数据侧 1.51x、联合 1.57x；这不是更大尺度前沿训练的直接估计。
 
@@ -69,6 +69,16 @@ claim_type: mixed
 ## 与既有知识的关系
 
 本文与 [[20260619-the-data-black-hole-at-the-center-of-ai]] 的“进步主要来自更大、更好的数据分布”判断方向一致，但新增了一个可检验的分解：在有限尺度的预训练实验中，数据侧 compute multiplier 高于模型侧。它同时收窄了原判断的适用范围：数据收益不等于 sample efficiency 已经改善，也不削弱模型研究对可扩展训练的基础作用。
+
+## 方法补证（2026-11-30）
+
+重取[作者原文](https://www.dwarkesh.com/p/pretraining-progress-is-mostly-data) L19–43、48–61、72–116、128–143。五档名义计算预算，C=6ND（N不含embedding），同GPT-2 tokenizer、2048 context、262144 token batch；按各自语料held-out loss选择计算最优参数/数据量，再在OLMES下游分数的scaling curve上找首次达到同一参考水平的预算比。不是固定参数下训练速度、实际GPU小时或同成本推理比较；NeoX和Pile部分multiplier来自外推，存在评测噪声及训练不稳定。
+
+- 计算曲线每点至少3个seed，误差条为seed间标准差；multiplier区间来自参数bootstrap的一个标准差，非95%置信区间，未充分覆盖超参不确定性。固定3.16e18预算的7×7网格每格仅1 seed；R²=0.88不能分离剩余交互与噪声，非跨尺度统计独立。
+- 12.0/3.7约3.24是两个累计计算倍率的比，不是数据贡献占全部AI进步的比例或数据投资ROI。模型年度1.24（区间1.19–1.29）、数据1.51（1.45–1.57）、联合1.57（1.49–1.65）；注7明确联合以两个历史端点同时改变直接计算，不能乘1.24×1.51。OLMES分数加性与计算倍率可乘性是两种不同合同。
+- Pile跨领域成分在英文网页选择题评测中可能收益较小；不同规模、编程/数学任务及语料覆盖可改变排序。未测新专家/合成数据、后训练、tokenizer或GQA推理优化。规模可行性与有限预算效率分别衡量。
+
+保留medium/mixed及历史index/hash；未重跑训练、取得所有图表底层数据、独立复算bootstrap或核完整代码，不以实验外推前沿模型数据价值。
 
 ## 关联概念
 

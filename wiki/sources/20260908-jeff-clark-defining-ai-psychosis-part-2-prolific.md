@@ -6,12 +6,12 @@ source_raw:
 canonical_url: "https://jeffs.blog/p/defining-ai-psychosis-part-2-prolific"
 raw_state: full
 created: "2026-09-10"
-updated: "2026-09-10"
+updated: "2026-11-30"
 tags:
   - source-summary
   - ai-psychosis
   - agentic-engineering
-evidence_level: medium
+evidence_level: low
 claim_type: mixed
 ---
 
@@ -56,6 +56,12 @@ claim_type: mixed
 
 - **原文事实**：作者提出 prolific AI psychosis 的定义，描述 agent harness 的能力与失败模式，并明确标出若干成因判断为推测。
 - **本次综合判断**：AI 时代的关键生产力门槛从“能否生成”转向“能否持续辨认、验证和拒绝低价值生成”；这是对本文与既有 Agent Harness、Verification 页面综合后的判断，不是作者的原句。
+
+## 回核补证（2026-11-30）
+
+完整回读本地Raw及[原文](https://jeffs.blog/p/defining-ai-psychosis-part-2-prolific) L13–31、33–57、59–83（包括脚注）。作者明确承认增量产出也可能有生产力，软件与小说类比不完美；其老虎机、失眠、个体特征与资历风险解释均为假说或个人经验，不是医学评估或经验证的职业心理学量表。不能用是否同意项目方案、代码体量或并发Agent数判定个人状态。
+
+对Wiki的可检验迁移（本库判断）：用独立任务质量、原文定位准确率、返工与维护负担、错误传播及实际复用率分别检查收益。把运行完成、产物存在、知识正确、后续应用获益分开；若无明确增量，允许审查后不修改页面或停止扩张。该验收原则不要求所有生成由人逐字审核；按实际后果与证据选择机械校验、专家复核或真实任务验证。未开展用户行为研究或证明任一心理机制，medium→low/mixed；原Raw不动。
 
 ### 关联概念
 

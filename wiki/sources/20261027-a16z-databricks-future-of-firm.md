@@ -9,7 +9,7 @@ indexed_at: "2026-11-26T12:31:43+08:00"
 author: Ben Horowitz, Michael McGuiness
 published: '2026-10-27'
 created: '2026-11-26'
-updated: '2026-11-26'
+updated: '2026-11-30'
 tags:
 - source-summary
 - organization
@@ -49,6 +49,18 @@ source_locator:
 ## 前提与局限性
 
 此为投资机构战略文章而非独立的 Databricks 产品测试或经济学实证研究。商业数据、客户案例、技术能力均以原文报告时点为限；未独立复核厂商财务和技术实现。
+
+## 官方补证与选型边界（2026-11-30）
+
+重取[投资机构原文](https://www.a16z.news/p/databricks-and-the-future-of-the) L19–34、47–81、87–97、115–137；保留历史index/hash，未恢复历史字节。其SORA四问（事实、含义、许可、是否有效）是系统职责框架，非要求所有数据迁到一个数据库。两家银行为假设例；交易成本降低可能同时扩大内部协作及外部采购能力，不单向决定企业规模、工资或管理层级。未核Coase/Simon原典全文，保留为作者援引。17M数据库/日仍为投资方叙述，未取得计数方法或去重/生存期数据。
+
+[Databricks 8月13日官方公告](https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales?itm_category=company&itm_component=general-asset-card&itm_location=body&itm_offer=databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales&itm_page=newsroom) L13–30确认当时70亿美元run-rate及>80%同比、Lakebase超过1亿美元run-rate，非实际全年确认收入。现行[Lakebase权限文档](https://docs.databricks.com/aws/en/oltp/projects/manage-project-permissions) L132–161明确平台项目管理权限与Postgres数据权限独立、无自动同步；创建分支权限不等于访问数据或调用外部业务系统的授权，分支隔离也非跨系统回滚。
+
+- [6月原始发布](https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents) L75–77、102：内部28题比较，Genie首尝试84.5%，最强通用coding agent 52.4%，最弱25%。原投资文章“ontology使准确率从约50%升至84.5%”误将跨系统比较表述成单因素消融；未获同一Agent开关ontology对照及详细分母。
+- [2026-11-11 GA公告](https://www.databricks.com/blog/announcing-ga-genie-ontology) L25–57：Genie Ontology正式可用；从工作产物提取Ontology Snippets，与显式认证指标/领域/Pages组合，OntoRank按来源权威、认证、人员相关性、使用及新鲜度选择上下文；Genie MCP可向外部Agent提供上下文。流行度及新鲜度不是正确性充分条件，已认证定义也需版本、作用域及撤权检查。GA为公告状态，非本轮账户实测。
+- [11月新评测](https://www.databricks.com/blog/genie-genie-ontology-delivers-16-accuracy-less-half-tokens) L30–76、106–115：与Turing合作构造虚拟英国能源公司，含陈旧/冲突的真实感workspace资产；同问题每Agent每题5次、预定rubric。Genie/A/B通过率91/45/58%，平均秒100.3/434.6/306.5，平均tokens 431829/889019/1051070。91%为任务运行通过率，非每项都稳定正确；两匿名对手经Databricks toolbelt，明确排除Genie MCP。native系统、harness、可访问上下文及模型共同变化，非同一模型+索引开关实验。公开博客未列任务总数/完整逐题记录或费用，benchmark需联系account team取得；非无条件可复现公开数据或独立ROI研究。作者承认新workspace/简单表查询差异可能更小。
+
+本库候选验收：以当前Markdown作为权威知识，构造有明确标准答案、含冲突/过期/撤权及跨文档关联的任务；对比原文读取、全文检索、派生语义检索与图谱增强，在同模型/工具/预算及独立留出条件下测准确、拒答校准、引用有效性、调用及净维护成本。未实施，不据该厂商结果认定图数据库为必要条件；low/mixed不变，新增公告及文档待正式晋升。
 
 ## 关联概念
 
