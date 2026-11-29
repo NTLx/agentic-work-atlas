@@ -10,12 +10,12 @@ work_id: "wiki_compile:vercel-agent-production-safety:20261026:recovery-v1"
 correlation_id: "knowledge-promotion:week-of-2026-10-26"
 raw_state: full
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-security
   - verification
-evidence_level: high
+evidence_level: medium
 claim_type: mixed
 source_locator:
   - "The plan determines the permissions: investigation/plan/scope boundary"
@@ -58,6 +58,17 @@ Vercel Agent 作为应用代表用户执行，获得的权限受用户现有权�
 - 与 [[Agent-Security]]：为“授权 → 执行”接口补充一个生产架构样本，把用户 authority、plan scope、短期 token 与 API enforcement 串成同一链。
 - 与 [[Least-Agency]]：least privilege 不只是工具数量少，也可以按 plan 动态授予时间/任务受限 scope。
 - 与 [[Verifiable-Agent-Engineering]]：真正可验证的不是 prompt 里写了“不要改生产”，而是系统外部是否存在可观测、可拒绝的授权/执行边界。
+
+## 原文回核与新增限制（2026-11-29）
+
+回读本地有限证据Raw及[Tom Dale原文](https://vercel.com/blog/how-vercel-agent-accesses-production-safely) L126–237（2026-10-23）。补回原摘编遗漏的关键机制：
+
+- 截至发文，自动批准基线包括所有注册的`read:` scopes；超出基线或受支持外部动作须批准整体plan，含其中只读步骤。短查询可无plan。Vercel凭证通常按team及scope，不因计划指定deployment X自动约束到X；外部GitHub PR权限则按owner/repo，使用不同提供方凭证。有效scope仍可能过宽。
+- 规划、审批与token准备复用scope registry定义；会话加载缓存，拒绝未知/畸形scope，不静默降级成更宽权限。缓存刷新前可能滞后；未公布实际时效SLA。
+- 持久plan记录状态、批准者、时间、任务及权限。恢复时重新检查active；stopped plan不再被选用，即使token未过期；批准与停止竞态通过条件状态迁移及再次检查处理。新增权限的替代计划需独立批准。该运行时选择门不等于已经签发token在所有入口即时无效，也不证明已派发请求被取消。
+- 多资源操作、stage/publish需不同授权；拒绝可能源于缺scope、资源错误或本应禁止，不能一概扩大权限。只读仍需限制数据访问与传播，作者还列沙箱、网络、secret、限流、审计与服务授权。
+
+本库综合：区分计划意图、实际资源级scope、凭证选择、API强制、在途动作与终态。验收应覆盖越权对象、停止/批准并发、恢复后旧凭证、外部provider以及已提交副作用，不因一次计划批准或API拒绝成功认定全覆盖。未审计实现、实际token生命周期、竞态测试、漏洞或生产结果；high→medium/mixed（厂商设计说明），保留原Raw及注册标识。
 
 ## 重要判断
 
