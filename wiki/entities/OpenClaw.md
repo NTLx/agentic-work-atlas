@@ -5,9 +5,9 @@ aliases:
   - Open Claw
   - OpenClaw Agent
   - OpenClaw 项目
-definition: "由 Peter Steinberger 在 2025 年 11 月开源、本地优先的个人 Agent 运行时——以'养龙虾'隐喻让用户迭代 Agent 学习自己的数字足迹，被广泛视为 Agent 元年的标志事件"
+definition: "源于Peter Steinberger 2025年11月Clawd项目、2026年1月更名的开放个人Agent运行时；本地或自管Gateway连接模型、工具与消息渠道"
 created: 2026-08-21
-updated: 2026-08-21
+updated: 2026-11-29
 tags:
   - agent
   - agent-infra
@@ -36,68 +36,31 @@ claim_type: mixed
 # OpenClaw
 
 > [!definition] 定义
-> **OpenClaw** 是 Peter Steinberger 于 2025 年 11 月开源、本地优先的个人 Agent 运行时与生态——用户通过「养龙虾」隐喻（heartbeat 循环、主动 spawn 任务）迭代 Agent 学习自己的数字足迹。它被多位行业观察者视为「Agent 元年」的标志事件：从研究 → 工程、从模型 → Agent 的转折点。
+> 开放个人Agent运行时。Peter Steinberger的[2026-01-29发布文](https://openclaw.ai/blog/introducing-openclaw)回顾2025年11月Clawd、Moltbot至OpenClaw的名称演进；本地或自管Gateway可连接模型、工具及消息渠道。本地部署不等于所有推理、联网和数据处理留在本机。
 
 ## 关键数据点
 
-- **作者**：Peter Steinberger（工程师/架构师，非 ML 研究员）
-- **发布时间**：2025 年 11 月
-- **爆发节奏**：从上线到 GitHub 20 万关注用 84 天（对比 React 用了近十年）（来源：20260528-agentic-ai-2026-landscape）
-- **架构特征**：开源 + 本地优先 + heartbeats 循环 + 极客扩圈（类 Linux 传播路径）
-- **当前状态**（2026 年中后期）：Peter 已加入 OpenAI，项目由基金会运营；OpenAI 战略重心转向 Codex
-- **同期同类**：Hermes（Nous Research）、Claude Code（Boris Cherny）、Codex（OpenAI）、Qoder（Coding Agent）
-- **峰值使用案例**：钱宇超 Raft（Slock）峰值 ~1B Tokens/天、账单 `$300-400`/天（同类 Agent 通信平台）
-- **Peter 工作密度**：单日提交 627 次代码（约 2.3 分钟一次）—— AI 时代开发者工作密度的极端案例
+- [基金会公告](https://openclaw.ai/blog/introducing-openclaw-foundation)声明由美国501(c)(3)非营利组织维护MIT许可的开放独立项目，Peter加入OpenAI后仍承担技术维护，OpenAI为支持者与捐助方。未独立核法人登记、资助或治理效果；不能写成OpenAI产品或推断公司整体战略。
+- [[20260819-valley101-e249-token-economic-pivot]] 等历史讨论把其视为Agent普及信号；用户量、地区传播速度、开发周期及Raft开销不是已审计OpenClaw指标。[[20260613-qoder-human-bottleneck]]转述627次单日提交，活动量非产出质量或真实提交间隔。[[20260528-agentic-ai-2026-landscape]]等生态观察非运行率或采纳因果证据。
+- [[20260630-loop-engineering-andrew-ng]]、[[20260617-langchain-art-of-loop-engineering]]：heartbeat/cron与反馈循环是候选持续执行机制，不代表任务自动产生、正确执行或被授权。历史访谈案例不当作当前默认功能。
 
-## 为什么「标志 Agent 元年」
+## 当前架构核验（2026-11-29）
 
-OpenClaw 的历史地位不是技术突破，而是**范式信号**——证明 Agent 不再是研究玩具，而是工程师一周可以搭出、普通人可以用起来的工程产物（来源：20260819-valley101-e249-token-economic-pivot）：
+| 层次 | 官方文档描述 | 应验收的边界 |
+|---|---|---|
+| 运行时 | Gateway及会话、工具、渠道 | 实际身份、执行位置、权限、终态和日志 |
+| 记忆 | 默认Memory Core使用持久文件与SQLite索引；不同记忆插件可有独立存储 | 写入授权、来源、时效、检索范围、删除与原始记录 |
+| 晋升 | 来源分类、session kind、supersession；文档称cron/heartbeat/subagent不产生可晋升的持久记忆候选，已召回材料不重新抽取 | 防止运行时噪声和自我引用；验证实际版本、配置与旁路文件写入 |
+| 安全 | 一个Gateway对应一个互信边界；默认会话可见性较广 | 互不信任用户用独立Gateway，最好独立OS用户或宿主；限制跨会话访问、工具及密钥 |
 
-> 「最近有人跟我说，OpenClaw 之所以会引发那么大的反响，是因为这是第一次有一大批非技术背景的人，真正体验到了最新的 agentic 模型。对他们来说，之前对 AI 的理解，基本就停留在『ChatGPT 这个网站』上。」——Karpathy 补充
-
-## 关键技术贡献
-
-### Heartbeat 循环
-OpenClaw 把 Agent 从「被动响应」转为「主动 spawn 任务」——例如：
-- Zoe Agent 每天扫描 error log，发现新错误就 spawn Codex → 自动开 PR
-- 哨兵 Agent 扫描 GitHub Trending / arXiv，按重要性排序推送技术情报
-
-这是 [[Agent-Loops|Agent 循环]] 的代表性实践：把 Agent 嵌入 always-on 的反馈循环（来源：20260617-langchain-art-of-loop-engineering、20260630-loop-engineering-andrew-ng）。
-
-### 「养龙虾」隐喻
-迭代 Agent 学习用户的数字足迹——东旭把它定位为「信息过滤」而非「决策代理」（来源：20260819-valley101-e249-token-economic-pivot）。这是 [[Agent-Containment|Agent 收容]] 的一种隐式实践。
-
-### 工程师密度信号
-Peter 在 OpenClaw 开发期间曾单日提交 627 次代码（约 2.3 分钟一次），这是 AI 时代开发者工作密度的极端案例（来源：20260613-qoder-human-bottleneck）。
-
-## 已知局限
-
-- **质量未打磨**：大规模部署有 config / 稳定性问题
-- **记忆是持续痛点**：压缩而非存储 → 回滚、Token 浪费（来源：20260819-valley101-e249-token-economic-pivot）→ 与 [[Agentic-Memory-Dosage|Agentic 记忆剂量]] 问题同源
-- **企业级缺失**：本地优先的设计在企业场景下面临合规、协作、审计挑战
-
-## 与同类产品的位置
-
-| 维度 | OpenClaw | Hermes（Nous Research） | Claude Code |
-|------|----------|------------------------|-------------|
-| 形态 | 本地优先 Agent 运行时 | 本地 Agent 框架 + Skills 蒸馏 | 终端编码 Agent |
-| 记忆策略 | 压缩（不持久） | 蒸馏为 Skills | 项目级上下文 |
-| 作者背景 | 工程师/架构师 | 研究型团队 | Anthropic 内部 |
-| 商业模式 | 开源 + 基金会 | 与模型厂商谈渠道折扣 | 闭源 + 订阅 |
-
-（来源：20260819-valley101-e249-token-economic-pivot）
+依据[Memory architecture](https://docs.openclaw.ai/concepts/memory-architecture)（设计原则、Provenance、Recall-loop prevention）与[Security trust model](https://docs.openclaw.ai/gateway/security/trust-model)（Scope、Gateway and node trust）。这是当前文档合同，不是实际部署安全测试。旧页“记忆仅压缩、不持久”“企业能力缺失”等无版本泛化撤回；不将当前机制倒写为历史版本。
 
 ## 前提与局限性
 
-- **社区叙事偏差**：OpenClaw 在华人开发者圈传播速度远高于英语圈，部分原因是 Peter 与华人开发者社群（东旭为代表）关系密切；评价需考虑这一来源偏差
-- **「标志 Agent 元年」是回顾性叙事**：当时（2025 年 11 月）多数人未意识到其历史地位；事后建构的解释可能高估其范式意义
-- **当前项目已转向基金会运营**：核心维护力量变化，未来发展路径有不确定性
+复读原页十项关联Source的相关内容及先前裁决（经济访谈、生态、能力差异、loop、Qoder、loss function、采用、misalignment及CIO实践）；没有重访所有历史原文，移除跨产品表格、地区比较及未经核实的量化指标。新机制以官方文档为准，未安装、审源码、实测安全或核全部企业能力。新增公告/文档待正式晋升。
 
 ## 关联概念
 
-- [[Agent-Harness]] / [[Harness-Engineering]] — OpenClaw 是 Harness 层的代表性工程实践
-- [[Agent-Native]] — OpenClaw 推动 Agent-Native 概念从理论走向产品
-- [[Agent-Loops]] — heartbeat 是 Agent 循环的早期示范
-- [[Agentic-Memory-Dosage]] — OpenClaw 暴露的 memory 痛点对应此概念
-- Peter Steinberger — 作者，后加入 OpenAI
-- [[Token-Maxing-vs-Token-Efficient]] — OpenClaw 是 Token Maxing 阶段的代表性产物，其工程纪律性预示 Token Efficient 阶段
+- [[Agent-Harness]]、[[Harness-Engineering]]、[[Agent-Native]]
+- [[Agent-Loops]]、[[Agentic-Memory-Dosage]]、[[Memory-Architecture]]
+- [[Prompt-Injection-Risk]]、[[Agent-Verification]]

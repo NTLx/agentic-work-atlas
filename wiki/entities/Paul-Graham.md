@@ -3,9 +3,9 @@ type: entity
 title: Paul Graham
 aliases:
   - Paul Graham
-definition: "Y Combinator 联合创始人，创业思想家，以品味、设计和技术创业文章著称"
+definition: "程序员、作者、投资人，Viaweb及Y Combinator联合创始人；本库关联其设计品味与Founder Mode观点"
 created: 2026-04-10
-updated: 2026-06-01
+updated: 2026-11-29
 tags:
   - person
   - entrepreneurship
@@ -22,83 +22,28 @@ source_raw:
   - "[[Taste for Makers]]"
   - "[[Good Taste the Only Real Moat Left]]"
   - "[[20260530-ceo-knee-deep-building-ai]]"
-validated_source: "https://www.paulgraham.com/"
-validated_at: "2026-04-14"
+validated_source: "https://www.paulgraham.com/bio.html"
+validated_at: "2026-11-29"
 ---
 
 # Paul Graham
 
 > [!definition] 定义
-> **Paul Graham** 是 Y Combinator 的联合创始人，硅谷最具影响力的创业思想家之一。他以撰写关于创业、技术和品味的深度文章而闻名，这些文章塑造了无数创业者的思维方式。
+> 程序员、作者、投资人。[本人履历](https://www.paulgraham.com/bio.html)（2026-11-29核）：1995年与Robert Morris创立Viaweb，1998年被Yahoo收购，2005年与Jessica Livingston、Robert Morris、Trevor Blackwell创立Y Combinator；著有Hackers & Painters等。未独立核全部履历。
 
-## 可验证履历
+## 关键数据点
 
-| 时间 | 事件 |
-|------|------|
-| 1964 | 出生于英国，后移居美国 |
-| 1990s | Viaweb 联合创始人（后被 Yahoo 收购，成为 Yahoo Store） |
-| 2001 | 开始发表技术/创业文章（paulgraham.com） |
-| 2005 | 与 Jessica Livingston 等人联合创立 Y Combinator |
-| 2014 | 卸任 YC 总裁，专注写作和绘画 |
+- [[Taste for Makers]]（[2002-02原文](https://www.paulgraham.com/taste.html)）：作者以设计经验论证品味可改善，讨论简洁、解决正确问题、可再设计、约束、领域能力与人才场域。历史案例及原则不是统一客观量表、教学对照或AI时代的实测结论。
+- [[Good Taste the Only Real Moat Left]] 为Raj Nandan Sharma 2026-04-08文章，不是Graham续篇；后者为AI语境迁移。品味、责任、资源、客户需求与竞争效果须分别检验；不能证明品味为唯一壁垒或永久人类专属。
+- [[20260530-ceo-knee-deep-building-ai]]：2026-05-30帖子支持高管亲手构建AI；同期对AI代写邮件的反感是个人偏好，未重访X原站，不将评论者对其意图的解释当作原帖陈述。对照Rich Ziade的原型治理批评（非Paul Ford原创）及Rauch的供应商观点。
+- BetterUp 2025-09调查的40%为过去一个月收到workslop的美国全职desk workers自报（n=1,150，另版41%差异未统一），非定期发生率；Ohio State为208成人朋友消息情景实验，不证明AI辅助商务邮件必然欺骗或高管构建效果。
 
-## 核心观点
+## 前提与局限性
 
-### 品味（Taste）作为可训练的判断力
-
-Graham 在 [[Taste for Makers|《Taste for Makers》]] 中反对"品味只是主观偏好"的相对主义。他的论证逻辑是：创作者会在实践中变好；如果品味能变好，旧品味就不只是不同，而是更差。这意味着品味不是神秘天赋，而是一种可训练的判断能力。
-
-好设计跨领域共享一组稳定特征：
-
-| 特征 | 说明 |
-|------|------|
-| 简单 | 迫使人面对 substance，而非装饰 |
-| 耐久 | 避开 fashion，追求 timelessness |
-| 解决正确问题 | 比表面最短路径更重要 |
-| 有暗示性 | 启发而非指令 |
-| 困难约束下显得自然 | 优雅来自约束内的自由 |
-| 可再设计 | 伟大创作者承认初稿错误 |
-| 敢于违背坏共识 | 拒绝平庸的"行业标准" |
-
-这一框架为本库的 [[Taste]] 和 [[Refusal]] 概念提供了底层定义。
-
-### 品味作为 AI 时代的护城河
-
-[[Good Taste the Only Real Moat Left]] 将 Graham 的品味框架放入 AI 时代语境：当 AI 可以生成大量"表面正确"的输出，"解决正确问题""剔除伪复杂度""敢于拒绝坏共识"仍需要人类 [[Judgment|判断力]]。Graham 的品味理论从设计领域扩展到了 AI 产出审查领域。
-
-### Cook vs Chef
-
-Graham 区分了 Cook（模仿者）和 Chef（理解者）：Chef 理解什么打动人、为什么打动，Cook 只是复制配方。这个区分在本库主要用于解释为什么 AI 会快速商品化“照着做”的工作，却难以替代方向感、品味和拒绝能力。
-
-### 场域与人才密度
-
-Graham 用 Florence、Bauhaus、Manhattan Project、New Yorker、Skunk Works、Xerox PARC 等例子说明伟大工作常集中发生在少数热点。天赋不够，还需要与相关问题上的强者一起工作。这为 [[AI-Apprenticeship-and-Lehrwerkstatt|教学工坊]] 提供了理论支撑：学习不只发生在个人身上，也发生在人才密度高的场域中。
-
-### AI 时代的 CEO 参与（2026）
-
-2026 年 5 月，Graham 在 X 上发帖将 [[Founder-Mode]] 扩展到 AI 使用：
-
-> "The only thing worse than having the CEO knee-deep in building stuff with AI is not having the CEO knee-deep in building stuff with AI."
-
-这一表述与 [[Guillermo-Rauch]]（Vercel CEO）的"CEO 回归编码"形成呼应。Graham 强调 CEO 必须亲手使用 AI 来理解其能力边界，而非完全依赖二手报告。
-
-**AI 使用的"正确方式"**：Graham 在同期批评创始人用 AI 写冷启动邮件（"It feels like being lied to"），但当被质疑"认知失调"时回应："You're supposed to use it, but in the right way. Like any technology." 这暗示存在"right way"和"wrong way"——CEO 亲手用 AI 构建是 right way，用 AI 替代自己的声音去欺骗收件人是 wrong way。
-
-**关键数据点**：
-- 2026-05-30 发帖"CEO knee-deep in building stuff with AI"，231.2K 浏览
-- 2026-05-25/26 批评 AI 写的创始人邮件，引发广泛讨论
-- BetterUp Labs 研究佐证：40% 员工定期收到低质量 AI 生成内容，53% 感到恼火
+复读三项先前已核Source、本人履历及Taste原文的既有裁决。旧页Cook vs Chef具体归因未定位到Graham该文，撤回而非补造出处。主动学习、反馈与领域实践是候选方法，不把名人经验当普适成功规律。未复现实验、核全部履历或当前社媒互动量。
 
 ## 关联概念
-| 本库主题 | Graham 的贡献 |
-|---------|-------------|
-| [[AI-Era-Taste-and-Judgment]] | 《Taste for Makers》提供了品味的底层定义 |
-| [[AI-Era-Taste-and-Judgment]] | Cook vs Chef 区分用于解释 AI 时代的品味与判断力 |
-| [[Refusal]] | 品味框架支撑了"拒绝平庸输出"的判断力 |
-| [[AI-Apprenticeship-and-Lehrwerkstatt]] | 场域理论支撑了教学工坊的人才密度要求 |
-| [[Founder-Mode]] | CEO 应保持技术参与度的管理哲学 |
-| [[Vibe-Coding]] | AI 使用的"right way"vs"wrong way"区分 |
 
-## 外部链接
-
-- [个人文章网站](https://www.paulgraham.com/articles.html)
-- [YC 文章合集](https://www.ycombinator.com/library/carousel/Essays%20by%20Paul%20Graham)
+- [[Taste]]、[[Judgment]]、[[Refusal]]、[[AI-Era-Taste-and-Judgment]]
+- [[Founder-Mode]]、[[CEO-Hands-On-AI]]、[[Guillermo-Rauch]]
+- [[AI-Apprenticeship-and-Lehrwerkstatt]]

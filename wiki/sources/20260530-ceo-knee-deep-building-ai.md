@@ -4,7 +4,7 @@ title: "CEO 回归亲手构建：Paul Graham 与 Guillermo Rauch 论高管与 AI
 source_raw:
   - "[[20260530-ceo-knee-deep-building-ai]]"
 created: 2026-06-01
-updated: 2026-11-28
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,7 +19,7 @@ tags:
 
 ## 编译摘要
 
-2026-11-28全文回读Raw并核对Aboard、Forbes、BetterUp及Ohio State原页面。Raw作为历史材料保留，不将其中编辑归因当作原文事实。
+2026-11-28已核Aboard、Forbes、BetterUp及Ohio State原页面；第138轮再全文回读本地Raw L1–283，补核[Paul Graham本人履历](https://www.paulgraham.com/bio.html)和[Vercel 2025-09-30融资公告](https://vercel.com/blog/series-f)，后者确认3亿美元融资、93亿美元估值及Rauch身份，非当前估值或收入证明。Raw作为历史材料保留，不将其中编辑归因当作原文事实。未重取X原帖、全部衍生演讲或独立审核财务。
 
 - Graham 5-30及Rauch 5-31的帖子为观点及供应商轶事，后者明确趋势能否持续未知；未独立打开X原帖。互动量仅历史快照。Graham关于邮件的个人偏好不是所有AI辅助沟通的效果证据。
 - [Aboard 2026-05-20](https://aboard.com/dear-vibe-coding-ceo-please-stop/) 原作者为Rich Ziade，非Paul Ford；文中引用合伙人Ford。批评的是高管原型作为隐性指令增加团队负担，同时理解CEO实践动机。撤回旧归因和“Rauch无条件支持”的二元叙事。
@@ -29,14 +29,14 @@ tags:
 
 ## 质疑与对标
 
-直接体验与专业团队观察均可提供证据，原型不自动成为生产需求。高管能力、授权、机会成本、实际业务验收及团队负担需分别测量。工业革命/Blockbuster/Linux/Codecademy类比没有独立因果识别，撤回其证明身份。原三方观点非互斥，参见 [[CEO-Hands-On-AI]]。外部管理研究仅作候选，非现行AI因果证明。
+直接体验与专业团队观察均可提供证据，原型不自动成为生产需求。训练语料熟悉度、默认技术栈与部署便利性可能影响分发，但Forbes的部署关联不识别训练数据或平台选择的因果效应。高管能力、授权、机会成本、实际业务验收及团队负担需分别测量。工业革命/Blockbuster/Linux/Codecademy类比没有独立因果识别，撤回其证明身份。原三方观点非互斥，参见 [[CEO-Hands-On-AI]]。外部管理研究仅作候选，非现行AI因果证明。
 
 ### 关联概念
 
 - [[Paul-Graham]] - 原帖作者，Y Combinator 联合创始人
 - [[Guillermo-Rauch]] - 引用帖作者，Vercel CEO，coding agents 的积极推动者
 - [[Vibe-Coding]] - CEO 亲手用 AI 编码的实践，存在"原型质量 vs 生产级"的张力
-- [[Founder-Mode]] - Graham 2024 年提出的管理哲学，CEO 应保持技术参与度
+- [[Founder-Mode]] - Graham的管理观点，可与高管技术参与比较；不要求CEO必须直接写代码
 - [[Coding-Agents]] - 使 CEO 回归编码成为可能的技术基础
 - [[Forward-Deployed-Engineer]] - Carlos E. Perez 提出"每个 CEO 都需要一个 FDE 坐在办公室"
 - [[Agentic-Engineering]] - 与 Vibe Coding 对比的生产级工程范式

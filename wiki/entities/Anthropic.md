@@ -4,9 +4,9 @@ title: Anthropic
 aliases:
   - Anthropic
   - Anthropic Inc
-definition: "由 Dario Amodei、Daniela Amodei 等人于 2021 年创立的前沿 AI 公司，Claude 系列模型开发方；本页汇总其公开技术、产品与政策材料，并区分公司一手事实与本库综合判断。"
+definition: "2021年成立的Claude模型与产品开发公司；本库关联其AI研发自动化、Agent工程、治理研究及产品发布，区分历史自报、政策倡议与独立证据。"
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -41,103 +41,51 @@ validated_at: "2026-06-06"
 # Anthropic
 
 > [!definition] 定义
-> **Anthropic** 是 2021 年由前 OpenAI 研究者 Dario Amodei 与 Daniela Amodei 共同创立的 AI 公司，开发 Claude 系列模型。2026 年 6 月其公开材料系统披露了内部使用 Claude 参与研发的若干自报指标；这些指标是公司一手披露，但“递归自我改进时代”的意义判断属于本库综合，不作为外部共识事实。
+> 2021年成立的Claude系列模型与产品开发公司。本页用于导航公开研究、产品与政策材料，不从单项指标或公司声明推断整体能力、治理效果或隐藏动机。
 
 ## 关键数据点
-| 指标 | 数值 | 时间 |
-|------|------|------|
-| 创立 | 2021 | — |
-| 主要产品 | Claude 系列模型 + Claude Code CLI + Claude Cowork | — |
-| 2026-05 代码量 | Anthropic 合并进代码库的代码 80%+ 由 Claude 写 | 2026-05 |
-| 2026-05 工程师产出 | 8x vs 2024 同期 | 2026-05 |
-| Code quality parity | 2025 末"差于人类" → 2026 中"达 parity" | 2025-2026 |
-| Open-ended task 成功率 | 76% | 2026-05 |
-| 研究判断胜率 | Mythos Preview 64% | 2026-04 |
-| 员工自评生产率 | 4x | 2026-03 |
-| 产品团队规模 | 5 名 product engineers（2023，Dianne Penn 作为首个 technical PM 加入）→ 30-40 PMs | 2023-2026 |
 
-## 产品组织形态（2026-07 一手访谈）
+### 研发自动化：不同测量合同
 
-Dianne Penn（Head of Product, AI Research & Labs）披露的组织结构与工作方法（⚠️ 供应商视角，成效主张需打折）：
+[[20260604-anthropic-recursive-self-improvement]]（2026-06-04，[原文](https://www.anthropic.com/institute/recursive-self-improvement)及脚注先前已核）：
 
-- **五大 PM 团队并行**：research PM team（model feedback → research + model launch shepherd）、Claude developer platform（APIs + managed agents）、Claude Code + Cowork、Enterprise（cost controls/RBAC/security）、Growth。
-- **Labs 孵化模式**：独立团队识别并拉扯"不连续大赌注"的线头（Claude Code、skills、Claude design、MCP 均出自 Labs）；文化原则为"strong opinion on theme, weakly held on prototype"；pod 极小（一个工程师可启动一个 bet），失败的 bet 一至两代模型后 revisit。
-- **TPM 角色定义**：first principles thinking（非 pattern matching）+ 全栈工程师背景 + 产品 taste；hiring 偏好"engineers with great product taste"而非更多 PMs；designers 多有 frontend engineering 背景。
-- **核心工作法**："evals are the new PRDs"（[[Evals-as-PRD]]）——用户反馈经失败轨迹归因凝结为 eval set，evals 同时是模型评估与产品定义工具；管理者必须 hands-on shipping 以保持对模型能力边界的 theory of mind。
-- **模型×产品互放大**：Opus 3（训练 long-form code 而非 autocomplete）是差异化起点；Opus 4.5 的采用爆发被归因于模型与 Claude Code"互为放大器"——"you need frontier products in order to have frontier models"。
+| 历史指标 | 实际口径与限制 |
+|---|---|
+| >80% | 2026-05归因Claude的合并行数，归因管线有缺口；非全部研发工作占比 |
+| 约8× | 典型工程师每日合并行数相对2024年；作者认为可能高估真实生产率 |
+| 76% | 最开放式Claude Code会话的模型judge成功率；非独立生产验收 |
+| 52× | 特定优化任务Mythos Preview相对原始代码加速；人类也有约4×优化，非AI比人快52倍 |
+| 51%/64% | Opus 4.5/Mythos Preview在129个选定研究决策节点被判更佳的比例；另一127节点子集约20%，非一般研究胜率 |
+| 约4× | 2026-03员工调查中位自估既有项目产出，非独立实测 |
 
-## 2026-06 标志性动作：把"AI 改 AI"摆上公共议程
+代码可维护性相当为部分员工评价，任务视野为不同模型的人类参考时长而非真实执行耗时。文章讨论停滞、复合效率与完整RSI三种情景，明确完整RSI尚未成立且非必然；可验证暂停为政策倡议。参见[[Recursive-Self-Improvement]]、[[Task-Horizon]]。不从叙事结构推断机构动机。
 
-Anthropic 在 2026-06-04 由 [[Anthropic-Institute]] 发布《When AI builds itself》，报告以下内部指标；该材料不是领域首次公开的证明，也不是独立复现或递归自我改进已经成立的证明：
+## 产品与工程
 
-- **任务视野（Task Horizon）翻倍**：4 分钟（Opus 3, 2024-03）→ 90 分钟（Sonnet 3.7, 2025-03）→ 12 小时（Opus 4.6, 2026-03），每 4 月 ×2
-- **代码质量 parity 达成**：晚 2025 仍"差于人类"，2026 中"基本对齐"
-- **实验执行加速**：Mythos 在优化任务上比人类 baseline 加速 52x
-- **研究判断 64% 胜率**：超过 Opus 4.5 的 51%，半年度涨 13 个点
+- [[20260730-lenny-anthropic-first-technical-pm-dianne-penn]]：2026-07访谈（索引、此前关键段已核）讨论产品团队分工、Labs孵化及evals；历史人员数量口径不同，不能直接比较5名工程师与30–40 PMs。PRD与eval互补，团队经验和模型产品互放大为受访者观点，不是经独立验证的因果链。未重核全部访谈。
+- [[Claude-Code-CLI]]、[[Claude-Cowork]] 为产品实例；能力及访问随版本与部署变化。
+- [[20260610-anthropic-ai-exploits-security-patches]]：先前回核受控研究，强调补丁后风险与防御更新；不外推全部漏洞或普适修复时限。[[N-Hour]]。
+- [[20260816-anthropic-claude-text-watermark]]：官方描述文本统计水印与文件来源凭证；发布声明非全部现行覆盖，检测信号非事实真实性、用户身份或法律责任证明。
 
-博文把未来切成三种 case（stall / compounding / full recursive），并主张 frontier 实验室间建立 [[Verifiability|verifiable]] 暂停机制——尽管作者自己承认 training run 比导弹井更容易隐藏。
+## 政策与公众证据
 
-## 组织形态与机构策略
+- [[20260610-ai-exponential-policy]]：2026-06-10 Advanced AI Framework及Dario个人长文为政策提案、非现行法律。建议门槛为模型训练>10²⁵ FLOP且（企业年AI收入>5亿美元或年AI研发支出>10亿美元），并讨论独立评估、透明度、执法和社会韧性。见[[Frontier-Developer-Obligations]]、[[Societal-Resilience]]。
+- [[20260613-anthropic-public-record]]：2025-11-01至12-11 YouGov线上样本51,993名美国16岁以上受访者、人口加权，2026-06发布；64%担心就业流失、56%认知依赖、52%错误信息，15%信任AI公司作开发及使用决策，71%支持政府参与。问题口径与态度非实际风险或政策有效性，不代表当前全球公众。
 
-> [!note] 本库综合
-> 下述段落是对公开政策文本的修辞/机构分析，不是 Anthropic 对自身动机的可验证陈述。
+## 军方合同争议：时间与证据层次
 
-Anthropic 这篇博文同时向风险治理与能力扩张两类受众传递信息，其文本结构可以从以下角度阅读：
-
-- 主标题三个未来都默认"AI 在改 AI 还会继续"
-- 对齐不确定性只放在第三种未来的脚注里
-- 既让监管者读起来觉得"他们在自我反思"
-- 又让算力扩张派读出来"反正还是要扩"
-
-这种"在不确定中也要做出选择"的姿态，是 AI 安全派 + 算力扩张派的稳定公约数。
-
-## 2026-06 Advanced AI Framework 政策提案
-
-Anthropic 在 2026-06-10 发布了 [[AI-Policy-Framework|Advanced AI Framework]]，包含：
-
-- **开发者义务**: [[Frontier-Developer-Obligations]] — 测试、透明度、独立评估、安全、执法
-- **社会韧性**: [[Societal-Resilience]] — 生物和网络威胁的预防、检测、准备
-- **触发门槛**: 模型 >10²⁵ FLOP + 公司 >`$500M` AI 收入
-- **四类风险**: 生物武器、网络攻击、AI 失控、自动化研发
-- **执行权**: 政府有权阻断部署，民事处罚与全球年收入挂钩
-
-配套发布 Dario Amodei 个人长文《Policy on the AI Exponential》，论述 AI 指数级进步与政策响应速度的矛盾。
-
-## 2026-06 Anthropic Public Record：公众态度基线
-
-Anthropic 在第一轮 [[20260613-anthropic-public-record|Anthropic Public Record]] 中把研究对象从 Claude 用户扩展到美国公众。该调查显示，公众最担心的是工作流失、认知依赖和错误信息，而不是只围绕模型失控；同时只有 15% 受访者信任 AI 公司自行决定 AI 如何开发和使用。这让 Anthropic 的政策叙事从“前沿模型风险”扩展到“公众授权、问责和社会许可”。
-
-## 2026-02 Pentagon 红线事件：承诺信用的代价验证（2026-07-16 编译新增）
-
-Alex Turner（TurnTrout）离职叙事 `[[20260715-why-i-left-google-deepmind]]` 从外部视角验证了 Anthropic 安全承诺的"代价绑定"性质，与 Google DeepMind 形成对照：
-
-- **Anthropic 守住红线**：拒绝 Pentagon"取消致命武器安全限制"要求 → 被 Hegseth 威胁列为"供应链风险"（强制所有军方承包商停用 Claude）+ 取消 `$200m` 合同 + 援引 Defense Production Act 强制供货。Anthropic 起诉 Pentagon 并守住红线。
-- **Google 没守住**：与 Pentagon 签署机密 AI 合同，限制甚至比 OpenAI 更弱，未限制致命自主武器或大规模 AI 监控。高管曾坚称"不会签"但最终签署。
-- **承诺信用判据（07-16 think 追本）**：承诺信用 = 已支付代价的总和。Anthropic 守住因其付了 Pentagon 诉讼代价，Google 没付。一个组织的"AI 安全承诺"若无对应代价支付记录，则与 motivated mislabeling 同构——从未被测量的量，从未被支付的账。
-
-此事件与 07-16 深度思考的"AI 监督 AI 同质性失效"形成互补：前者（Turner）讲人/组织层的承诺信用如何被压力侵蚀，后者讲 AI 层的监督如何被同质性失效侵蚀——两层共享同一根（共压 + 有穷性）。
-
-## 关联概念
-| 本库主题 | Anthropic 的贡献 |
-|---------|---------------|
-| [[Recursive-Self-Improvement]] | 提供第一手 frontier 实验室数据，定义术语 |
-| [[Task-Horizon]] | 把"任务视野"作为 AI 能力的可信度量推上公共议程 |
-| [[AI-Capability-Gap]] | 与 Karpathy 等其他前线观察者互相验证 |
-| [[Agentic-Engineering]] | Claude Code 实践 + 内部 80% 数据 |
-| [[Verifiability]] | 提出 "verifiable pause" 协调机制 |
-| [[AI-Psychosis]] | 一手数据可校准 AI 能力的过度乐观/悲观 |
-| [[Allocation-Economy]] | 工程师 8x 写码但团队规模不变 → R&D 成本结构重写 |
-| [[AI-Policy-Framework]] | Advanced AI Framework 政策提案 |
-| [[Frontier-Developer-Obligations]] | 前沿开发者义务体系 |
-| [[Societal-Resilience]] | 社会韧性框架 |
-| [[N-Hour]] | Mythos 实证驱动的网络安全新范式 |
+- [[20260715-why-i-left-google-deepmind]]：Alex Turner的个人离职叙事，包含本人行动、媒体转述、无法独立核对的私人沟通及伦理判断。作者2026-10-31更新正文并补记Jeff Dean 8月离职；不能把7月状态写成当前状态，也不能据此证明其他公司的全部合同条款或个人动机。
+- Anthropic的[2026-02-27声明](https://www.anthropic.com/news/statement-comments-secretary-war)及[SEC公开提交的公司披露](https://www.sec.gov/Archives/edgar/data/2130357/000213035726000014/filename1.htm)记录公司公开反对大规模国内监控及完全自主武器，政府指令、3月4日两项供应链风险通知及诉讼。DPA为曾被提议的手段，不等于已实际强制供货；未确认旧页2亿美元合同实际取消损失。
+- 上述公司披露分别记载加州北区法院2026-08-27大体支持公司主张、D.C.巡回法院2026-09-25以2:1驳回Section 4713风险认定复核请求。不同法定依据与程序，不能概括为公司完全胜诉或败诉。未核所有后续案卷与最终合同状态；不作法律意见。
+- 承诺、具有约束力的条款、执行/监督记录、实际后果和可观察成本是不同证据。付出成本可能提供可信信号，却不是承诺可信度的充分量表，也不证明未公开付出成本即无承诺。
 
 ## 前提与局限性
 
-（边界条件、反例与适用场景）
+第138轮复读七项历史关联Source，补核Public Record完整本地Raw及官方方法、Turner当前原文关键段和SEC披露。未独立核全部公司历史、内部日志、原始调查微数据、保密合同或完整司法卷宗；Turner source尚需余下段落与外引审查，单独保留待核销。实体仅以有证据的限定性描述闭合，不声称关联来源均已全量验证；新增披露待正式晋升。
 
-## 外部链接
+## 关联概念
 
-- [Anthropic 官网](https://www.anthropic.com)
-- [Anthropic Institute](https://www.anthropic.com/institute)
-- [When AI builds itself 原文](https://www.anthropic.com/institute/recursive-self-improvement)
+- [[Anthropic-Institute]]、[[Recursive-Self-Improvement]]、[[Task-Horizon]]
+- [[Agentic-Engineering]]、[[Evals-as-PRD]]、[[Verifiability]]
+- [[AI-Policy-Framework]]、[[Frontier-Developer-Obligations]]、[[Societal-Resilience]]
+- [[Claude-Text-Watermark]]、[[N-Hour]]

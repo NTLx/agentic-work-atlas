@@ -4,11 +4,11 @@ title: Kun Chen
 aliases:
   - Kun Chen
   - kunchenguid
-definition: "前 Meta/Microsoft/Atlassian L8 Principal Engineer，构建 Bing 搜索引擎、Windows、Facebook Games 等大规模系统。近年在 Atlassian 构建前沿 coding agents，日常 ship 40-50 production commits/天。开源了 AXI、Lavish、No Mistakes、gnhf、Treehouse、First Mate 等 agentic engineering 工具链。"
-validated_source: "https://www.youtube.com/watch?v=iQyg-KypKAA"
-validated_at: "2026-06-22"
+definition: "以kunchenguid公开发布Agent工程工作流及工具的工程师；2026年6月视频自述大规模系统开发经历和委派实践"
+validated_source: "https://github.com/kunchenguid"
+validated_at: "2026-11-29"
 created: 2026-06-22
-updated: 2026-06-22
+updated: 2026-11-29
 tags:
   - person
   - agentic-engineering
@@ -22,49 +22,23 @@ source_raw:
   - "[[20260620-l8-principal-agentic-workflow]]"
 ---
 
+# Kun Chen
+
 > [!definition] 定义
-> Kun Chen 是一位从大规模系统工程转向 agentic engineering 工具链构建的工程师，以"船长模型"（Captain Mindset）和 AXI（Agent-first 工具设计标准）为核心贡献。
-
-## 职业时间线
-
-| 年份 | 角色 | 贡献 |
-|------|------|------|
-| 早期 | Microsoft 工程师 | Bing 搜索引擎、Windows |
-| 中期 | Meta L8 Principal Engineer | Facebook Games 大规模系统 |
-| 近年 | Atlassian | 构建前沿 coding agents，帮助工程团队有效使用 |
-| 2026 | 独立工具构建者 | 开源 agentic engineering 工具链 |
-
-## 核心贡献
-
-### 工具链
-
-| 工具 | 定位 | 解决什么问题 |
-|------|------|-------------|
-| AXI | Agent-first 工具设计标准 | 工具对 Agent 的 token 效率和延迟优化 |
-| Lavish | 交互式 HTML artifact 规划 | 替代 text wall 的可视化需求讨论 |
-| No Mistakes | 验证管线 | 自动化 adversarial review + e2e + PR babysitting |
-| gnhf | 长时运行任务循环 | Agent 自主运行直到停止条件 |
-| Treehouse | Worktree 生命周期管理 | 消除手动 worktree 管理的认知负担 |
-| First Mate | Meta-orchestrator | 管理多 Agent session 的切换和编排 |
-
-### 思想贡献
-
-- **Captain Mindset**: 人从 sailor（写代码）到 captain（指挥 Agent 团队）的角色转型
-- **Agent Ergonomics**: 工具应以 Agent 为第一公民设计，AXI 十原则
-- **Validation over Review**: 不审 diff，看管线生成的证据
-- **Memory + Skills 渐进式架构**: global memory（极简偏好）→ project memory（集体学习）→ skills（按需加载）
+> 以kunchenguid公开发布Agent工程工作流与工具的工程师。[[20260620-l8-principal-agentic-workflow]]为2026年6月个人经验分享；其曾任职机构及职级属于历史自述，不视为独立履历核验。
 
 ## 关键数据点
 
-- 日常 ship 40-50 production commits（非 demo，是 well-tested production code）
-- 所有工具免费开源
-- GitHub: kunchenguid
-- Linktree: https://linktr.ee/kunchenguid
+- 视频报告日常约40–50项交付；转录单位不够明确，旧Raw头注称commits。无独立日志、质量或工时对照，不能称每天40–50个已验证生产提交。
+- AXI为作者提出的工具接口设计指南，非正式行业标准。[公开项目](https://github.com/kunchenguid/axi)及此前已核研究：GitHub 425次、浏览器490次运行；同一Claude Sonnet 4.6担任Agent与judge，各配置能力及提示不同，不能归因CLI/MCP协议本身，也不能外推生产效果。
+- [公开GitHub主页](https://github.com/kunchenguid)（2026-11-29核）列First Mate、No Mistakes、Lavish等仓库；历史视频另举gnhf、Treehouse。未逐一审计许可证、当前命令、维护状态与安全性；不声称全部免费或可靠。
+- Captain Mindset：将人力集中于需求、授权、风险及验收；作者低风险时少看diff、高风险仍复核。验证管线与源码审查按风险互补，不是完全不审代码。worktree隔离工作目录，不隔离全部共享资源或权限。
+
+## 前提与局限性
+
+复读先前已全文回核的视频摘要及原始评测边界，补核公开项目主页；未复听视频、核完整任职或重跑工具。个人案例与作者benchmark不可替代组织级交付质量及净成本评估。
 
 ## 关联概念
 
-- [[Agentic-Engineering]] — 整体实践框架
-- [[Agent-Ergonomics]] — AXI 工具设计原则
-- [[Validation-Pipeline]] — No Mistakes 验证管线
-- [[Captain-Mindset]] — 角色转型理念
-- [[Agent-Orchestration]] — First Mate 编排模式
+- [[Agentic-Engineering]]、[[Agent-Ergonomics]]、[[Validation-Pipeline]]
+- [[Captain-Mindset]]、[[Agent-Orchestration]]、[[Agent-Verification]]

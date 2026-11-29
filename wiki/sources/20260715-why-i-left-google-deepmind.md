@@ -8,60 +8,33 @@ original_body_sha256: "b3c4746b818d30c62bf53547f996d00234c58113d8806d65440d820fa
 indexed_at: "2026-08-25T01:40:22+08:00"
 source_locator: "章节锚点：The Pentagon tries to intimidate Anthropic、The Framework I created、Google quietly signs the deal、Reflections；核心证据围绕 Google/Pentagon 合同、Anthropic 红线与承诺代价。"
 created: 2026-07-16
-updated: 2026-08-25
+updated: 2026-11-29
 tags:
   - source-summary
   - ai-safety
   - alignment
   - ai-governance
-evidence_level: high
-claim_type: extracted
+evidence_level: low
+claim_type: mixed
 ---
 
 # Why I Left Google DeepMind
 
-> Raw 生命周期：本地全文已降级为可恢复索引；事件链可按 `source_locator` 返回作者原文核验。
+> 2026-07-15 Alex Turner的个人离职叙事，[当前原文](https://turntrout.com/why-i-left-google-deepmind)标注2026-10-31更新。历史Raw已索引化，本轮仅回核主要争议段与后续公开资料，不声称恢复原始字节或审查所有章节。low/mixed：本人经历、媒体转述、私下沟通和伦理判断的证明力不同。
 
-> Alex Turner（TurnTrout，原 Google DeepMind 研究科学家）2026-07-15 一手叙事。记述他因 Google 签署无限制军方 AI 合同而离职的全过程，以及对"AI 伦理承诺在压力下如何失效"的反思。一手材料，证据等级 high。
+## 编译摘要（本轮部分裁决）
 
-## 编译摘要
+- 作者称自己试图推动军方AI合同中的约束及监督机制，并因Google最终签约而离职。其对私人交流的描述无法由读者独立核实，作者也明确承认这一限制（原文L132–136）。
+- 原文转引报道的Google合同包含关于国内大规模监控和自主武器的非意图/should not措辞及人类监督条件，同时不赋予Google否决合法政府运营决策的权力（L517–526）。作者认为约束不具绑定力；未获得保密合同全文及执行记录，不能写成完全没有相关措辞或已经实施所涉用途。
+- Turner认为留任可能与既有伦理承诺冲突，并提出公开解释、修改承诺或离职等选项（L622–626）；这是个人伦理判据，不是法律归责或证明留任者动机。原文后续补记Jeff Dean于2026-08-05离职（L627–635），并引述报道的创业动机；不将其留任或离职的动机定为已证事实。
+- 原文记述请愿、与学术界及管理层沟通、提交Framework等努力。旧摘要关于具体人数、私下承诺、投票取消、管理层行动及谈判因果仅为待核线索；本轮未逐项核这些段落及外引，不再据其断言链式伦理失守。
 
-### 1. 浓缩
+## Anthropic争议的后续补证
 
-- **核心结论1：Google DeepMind 的伦理承诺在政治压力下失效，Anthropic 的承诺守住了——承诺信用 = 已付代价总和**
-  - 关键证据：Google 与 Pentagon 签署机密 AI 合同，合同限制甚至比 OpenAI 更弱，未限制致命自主武器或大规模 AI 监控。Google 高管曾坚称"不会签"，但 Turner 事先警告被忽视。
-  - 关键证据：Anthropic 拒绝 Pentagon"取消致命武器安全限制"要求 → 被 Hegseth 威胁列为"供应链风险"（强制所有军方承包商停用 Claude）+ 取消 `$200m` 合同 + 援引 Defense Production Act 强制供货。Anthropic 起诉 Pentagon 并守住红线。
-  - 关键证据：Jeff Dean 2018 签署 Lethal Autonomous Weapons Pledge（"既不参与也不支持致命自主武器的开发、制造、贸易或使用"），2026 在 Google 签署无限制合同后仍留任。Turner 判定：留任 = 实质上"支持开发"。
-  - **Turner 的判据**：承诺信用 = 已支付代价的总和。Anthropic 守住红线因其付了 Pentagon 诉讼的代价，Google 没付。
+[2026-02-27公司声明](https://www.anthropic.com/news/statement-comments-secretary-war)及[公司SEC披露](https://www.sec.gov/Archives/edgar/data/2130357/000213035726000014/filename1.htm) Risk Factors、Legal Proceedings（L6163–6221、18276–18333）区分公司公开用途限制、政府指令、3月4日两种法定依据的风险通知和诉讼。2026-08-27加州北区法院大体支持公司主张；2026-09-25 D.C.巡回法院2:1驳回对Section 4713认定的复核请求。不能概括为同一争议已彻底胜诉或败诉；未独立审全部判决、后续案卷与合同，未核实际2亿美元损失或DPA实际强制供货。公司披露具有利益相关性，新增来源待正式晋升；不作法律意见。
 
-- **核心结论2：伦理承诺的失效是链条式的——多个"权力节点"逐个失守**
-  - 关键证据：Turner 试图动员 AI 业界 luminaries（Stuart Russell / Yoshua Bengio / Geoffrey Hinton）反对 Pentagon 施压 AI 公司。Russell 在 iaseai 会议上口头承诺发起成员投票支持 Anthropic，但 iaseai 领导层（Mark Nitzberg）随后静默取消投票，从未发表声明。Bengio 办公室拒绝表态。
-  - 关键证据：Turner 组织 250+ GDM 员工联名请愿 Jeff Dean、Jeff 公开联署支持 Anthropic 的 amicus brief——这是 C-suite 高管公开与公司沉默决裂的罕见动作，一度让 Google/Pentagon 谈判"卡住"。但 Jeff 未就 Google 自家合同施压 Sundar，合同仍签。
-  - 关键证据：Turner 写 25 页 Red Line Framework（军方/监控法律专家审阅）提交 Demis Hassabis，被转交政策团队后"枯萎无人理"直到合同签署。
-  - **链式失守**：iaseai（学术界）→ Jeff Dean（内部高管）→ Demis/Sundar（公司决策层）逐个在压力下未兑现承诺或表态。
+## 知识裁决与局限性
 
-- **核心结论3："留任 = 共谋"的伦理判据，与"可见付代价反抗"的真伦理分界**
-  - 关键证据：Turner 自陈三种诚实选项：公开解释留任如何符合承诺 / 公开声明不再持有该承诺并说明原因 / 离职。"挂着承诺却沉默"不在其中。
-  - 关键证据：Turner 拒绝跳槽到竞争对手实验室拿高额奖金，也拒绝了 OpenAI 安全团队的招揽——"我现在失业"。他的离职是可见的、付代价的反抗。
-  - 关键证据：Turner 把"留任 steering 正向"的辩护驳为"什么 steering？"——Google Gemini 项目面临的最清晰红线都没产出一条约束性条款，"seat at the table"在那种情境都失效，何时才有效？
+承诺、合同约束、监督、实际遵从与承担代价分别检验。成本可能是可信信号，不是“承诺信用=成本总和”的实证公式；旧式量子测量类比也不提供因果证据。对个人和机构均不据一篇叙事作动机归因。参见[[Anthropic]]、[[AI-Policy-Framework]]、[[Frontier-Developer-Obligations]]、[[Societal-Resilience]]。
 
-### 2. 质疑
-
-- **关于"留任=共谋"的质疑**：Turner 的判据较严苛——"合同未禁止自主武器 ≠ 主动支持自主武器"的辩护（"blindfold 不免除责任"）有合理性，但"留任即共谋"可能忽略内部持续施压的累积价值。Turner 自己承认 Jeff 的 amicus 联署"让 Pentagon 犹豫"，说明留任者也能产生部分影响。判据的严厉度本身是价值判断。
-- **关于"承诺信用=已付代价"的质疑**：该判据（07-16 think 追本的核心）是 Turner 叙事 + revealed preference + 量子测量类比的 synthesized 判断，非 Turner 原文显式陈述。Turner 给的是直觉（Anthropic 付了代价、Google 没付），理论形式化是 Agent 综合判断，应标 synthesized。
-- **关于私密通讯的质疑**：Turner 明确声明"绝不未经许可引用任何人的私密言辞"，对私密对话"最小化描述"——这意味着支持其论证的更强证据被自我审查切掉了。读者需"相应地权衡"他的描述。
-
-### 3. 对标
-
-- **跨域关联1（吹哨伦理学）**：Turner 的"可见付代价反抗"与 Anthropic agentic misalignment 报告中 Opus 4.5"隐蔽零代价教唆吹哨"形成镜像——前者是伦理（可见性+代价），后者按 07-16 think 追本判据是"未定义"（零代价不可观测）。同一事件的两面：人 vs AI 的伦理承担结构差异。
-- **跨域关联2（承诺经济学）**：与 commitment / credibility 文献同构——承诺的价值在于不可逆的代价绑定（burning ships）。AI 公司的"AI 安全承诺"若无对应代价支付记录（被触发的红线、被拒的合同、被弃的利润），则与 motivated mislabeling 同构：一个从未被测量的量，一份从未被支付的账。
-- **跨域关联3（组织治理）**：与 07-14 有穷者治理悖论 + 信息-时间不对称闭合——决策者（Sundar）永不收到自己决策的反馈（承诺信用的侵蚀滞后且不可见），AI 伦理承诺的失效在组织压力下是结构性的而非偶发。
-
-### 关联概念
-
-- [[LLM-as-a-Judge]]
-- [[Agent-Observability]]
-- [[Anthropic]]
-- [[AI-Policy-Framework]]
-- [[Frontier-Developer-Obligations]]
-- [[Societal-Resilience]]
+**待续核**：余下章节、Framework本体、外部合同报道及公开司法记录；本轮未完成Source首次核销，保持原index与hash。
