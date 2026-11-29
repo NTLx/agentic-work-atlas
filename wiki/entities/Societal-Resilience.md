@@ -7,7 +7,7 @@ aliases:
   - Societal Resilience Framework
 definition: "社会层面抵御和恢复 AI 可能加速或启用的威胁（特别是生物和网络威胁）的预防、检测和准备能力"
 created: 2026-06-12
-updated: 2026-06-16
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,7 +25,7 @@ source_raw:
 # Societal Resilience
 
 > [!definition] 定义
-> Anthropic (2026) Advanced AI Framework 中提出的社会韧性框架：在 AI 开发者义务之外，政府和社会需要投资建设预防、检测和准备能力，使生物或网络攻击更难实施、更易恢复。
+> Anthropic 2026 年 Advanced AI Framework 中的政策建议：在开发者义务之外，跨政府和社会部门建设预防、检测、准备与恢复能力。它是政策提案，不是生效法规、投资成效或全球适用标准。
 
 ## 关键数据点
 
@@ -47,9 +47,11 @@ source_raw:
 
 ## 前提与局限性
 
+已核 [Anthropic 政策框架官方摘要](https://www.anthropic.com/policy-on-the-ai-exponential) 的 Societal resilience 段：生物、网络的预防检测准备及失控/自动化研发的研究不足均为作者提出的方向。细项沿用既有编译；本轮未逐条核对完整附件、执行成效或各辖区法律。
+
 - **前提**:
-  1. 最重要的韧性投资（监控系统、库存、加固基础设施）需要数年建设，不能在危机中临时搭建
-  2. 生物和网络韧性措施无论威胁来源如何都有价值
+  1. 部分基础设施投资可能需要较长建设周期；具体时间取决于项目和现有能力
+  2. 部分韧性措施可跨威胁来源复用，仍需评价净收益、隐私、可行性和副作用
   3. AI 既可能加速威胁，也可能帮助构建防御
 - **局限性**:
   1. 失控和自动化研发的韧性议程远不如生物和网络成熟
@@ -58,7 +60,7 @@ source_raw:
 
 ## 关联概念
 
-- [[Frontier-Developer-Obligations]] — 上游开发者义务是韧性防御的第一层
+- [[Frontier-Developer-Obligations]] — 政策提案的另一互补部分，不是已证明有效的层级
 - [[AI-Policy-Framework]] — 韧性是政策框架的第二支柱
 - [[N-Hour]] — 网络韧性需要匹配 AI 加速的攻击速度
-- [[Mythos]] — 驱动韧性需求的具体能力证据
+- [[Mythos]] — 作者援引的风险能力案例，不能直接证明政策措施有效

@@ -4,9 +4,9 @@ title: Dario Amodei
 aliases:
   - Dario Amodei
   - Dario
-definition: "Anthropic 联合创始人兼 CEO，AI 安全与政策领域最具影响力的倡导者之一"
+definition: "Anthropic 联合创始人兼 CEO，关注前沿 AI 研发、安全和政策治理"
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-11-29
 tags:
   - person
   - AI-policy
@@ -18,14 +18,14 @@ related_entities:
   - "[[Collingridge-Dilemma]]"
 source_raw:
   - "[[20260610-ai-exponential-policy]]"
-validated_source: "https://www.anthropic.com/about"
-validated_at: "2026-06-12"
+validated_source: "https://www.anthropic.com/company/leadership"
+validated_at: "2026-11-29"
 ---
 
 # Dario Amodei
 
 > [!definition] 定义
-> Dario Amodei 是 Anthropic 联合创始人兼 CEO，前 OpenAI 研究副总裁。他是 AI 安全和前沿 AI 监管最活跃的倡导者之一，2026 年 6 月发布《Policy on the AI Exponential》长文，系统论述 AI 指数级进步与政策响应速度的矛盾。
+> Dario Amodei 是 Anthropic 联合创始人兼 CEO，前 OpenAI 研究副总裁。其任职经 Anthropic 官方领导团队页面复核（2026-11-29）。2026 年发布《Policy on the AI Exponential》长文，系统论述 AI 指数级进步与政策响应速度的矛盾。
 
 ## 关键数据点
 
@@ -40,8 +40,8 @@ validated_at: "2026-06-12"
 
 ## 前提与局限性
 
-- **前提**: AI 指数级进步将持续，政策必须跟上
-- **局限性**: 作为 Anthropic CEO，其政策建议可能带有机构利益考量
+- **前提**: 作者预计 AI 能力快速进步并主张政策适应；预测非事实或监管时点的充分依据
+- **局限性**: 作为 Anthropic CEO，其政策建议可能带有机构利益考量；[Policy on the AI Exponential 原文](https://darioamodei.com/post/policy-on-the-ai-exponential) §1 是作者立场，非现行法律或独立政策效果评估。
 
 ## 关联概念
 
