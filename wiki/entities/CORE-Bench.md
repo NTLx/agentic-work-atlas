@@ -7,7 +7,7 @@ aliases:
   - 计算可复现性智能体基准
 definition: "评估 Agent 根据研究论文的代码与计算环境复现指定研究结果的基准；不等同通用推理、实际科学发现或任务视野测量。"
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,19 +25,31 @@ source_raw:
 # CORE-Bench
 
 > [!definition] 定义
-> CORE-Bench（Computational Reproducibility Agent Benchmark）面向科学论文的计算可复现性任务。原始论文描述了来自计算机科学、社会科学、医学三个领域的90篇论文及270项任务。给定论文相关代码与任务，三个难度层级分别提供已有计算输出、Dockerfile 或仅代码及说明；Easy 主要提取结果，Medium/Hard 涉及运行或建立计算环境。270项任务对应181个问题，并非270篇独立论文。原论文 Table 5 中最佳基线 CORE-Agent/GPT-4o 的 Hard 平均准确率21.48%，不是所有设置的起始通过率。并非 Computer-Use Reasoning Benchmark 或通用复杂推理基准。
+> Computational Reproducibility Agent Benchmark：评估Agent使用研究代码和数据取得指定计算结果的基准，不等同通用推理、科学假设验证或任务视野测量。
+
+## 任务构造
+
+[原论文arXiv:2409.11363v2](https://arxiv.org/html/2409.11363v2)（2026-06-22修订，初稿2024-09-17）§2、Table 3：从CodeOcean预筛选90篇可复现论文，45训练/45测试；同一论文在三个难度复用相同问题，270任务、181个独特问题（每论文1–8个）。Easy提供已运行输出；Medium提供Dockerfile及README；Hard需自行安装依赖、找命令并运行。全部问题正确才计该任务成功；作者人工复现每个capsule三次，以预测区间评价随机数值（17/181问题有随机答案）。因此结果评价与执行轨迹、真正独立复现及科研有效性须区分。
 
 ## 关键数据点
 
-- 定义核查：原论文 [arXiv:2409.11363](https://arxiv.org/html/2409.11363) 摘要及第2节；[作者仓库](https://github.com/siegelz/core-bench)。一手来源用于勘误，待正式来源晋升，不新增 source_raw。
-- 已有 Anthropic 2026-06-04 报告将 CORE-Bench 从低个位数到饱和概括为约15个月。该句不是完整的可比时间序列；本轮未核各模型、难度分层、版本、执行预算与饱和阈值，不将其当作领域进步速度的定量证明。
+| 测试集，Table 5 | Easy | Medium | Hard |
+|---|---:|---:|---:|
+| CORE-Agent / GPT-4o | 60.00% | 57.78% | 21.48% |
+| CORE-Agent / GPT-4o-mini | 44.44% | 32.59% | 16.30% |
+| AutoGPT / GPT-4o | 35.56% | 37.78% | 6.67% |
+| AutoGPT / GPT-4o-mini | 8.89% | 2.22% | 2.22% |
+
+2024年模型快照，CORE-Agent三次运行均值、AutoGPT一次；每任务2小时、API费用上限4美元，不含全成本。附录C Table A3的Easy GPT-4o数字60.60%与Table 5的60.00%不一致，本页保留主表，未复算。Hard GPT-4o的附录C.3–4以至少一次成功与每次成功区分：三次pass@3 31.1%，pass^∧3 8.89%；与主表三次平均pass@1不是同一统计量。不能用重复尝试中的最好结果代替持续可靠性。
+
 ## 前提与局限性
 
-- 成功复现指定计算结果不等于证实论文假设、真实世界效果、方法独立性或新的科学发现。评测结果也受环境、依赖、评分与模型/harness 组合影响。
-- [[SWE-Bench]] 评估软件问题解决，[[Task-Horizon]] 估计给定成功率下相应的人类任务时长；不同目标、分母和评分规则，不能直接据饱和用时比较通用推理进步速度。
+2026-11-29回核v2摘要、§2–3关键段、Table5、§4.1–4.3及附录C.2–4、A.4；未重新运行、核全部附录/任务或复算数据。选择已可复现论文意味着不能估计实际发表论文总体可复现性。CORE-Agent通过程序检查report.json键及针对训练集失败调整提示，不能证明所有改进由某单一机制产生。环境、依赖、评分、预算及模型/harness均影响成绩。
+
+Anthropic [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement) L46–53将该基准2024年约20%至十五个月后饱和概括为能力增长例子，并非低个位数（旧Raw摘编错误）；未给逐点可比成绩、设置及独立饱和验证，故不将其当作完整增长曲线。[[20260604-anthropic-recursive-self-improvement]]已修正该口径。保持medium/mixed，原论文待正式来源晋升。
 
 ## 关联概念
 
-- [[SWE-Bench]] — 软件问题解决基准
-- [[Task-Horizon]] — 另一类能力度量，不由 CORE-Bench 分数直接推出
-- [[Agentic-Engineering]] — 计算环境、代码与结果验证
+- [[SWE-Bench]] — 不同软件任务与验收
+- [[Task-Horizon]] — 人类参考时长与成功率，非本基准指标
+- [[Agentic-Engineering]] — 执行环境及可复现证据

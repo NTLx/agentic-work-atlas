@@ -4,7 +4,7 @@ title: "The Orchestrator's Tax"
 source_raw:
   - "[[20260728-fowler-orchestrator-tax]]"
 created: 2026-07-29
-updated: 2026-11-28
+updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
@@ -15,7 +15,7 @@ claim_type: mixed
 
 # The Orchestrator's Tax
 
-> Rahul Garg（Thoughtworks Principal Engineer，发表于 martinfowler.com，2026-07-28）的探索性文章：subagent 通常以省时和并行来辩护，但在长时程多 agent 工作中最重要的不是这个——orchestrator 上下文中的每个 token 都在竞争它的注意力，**subagent 的真正价值是它把什么挡在那个上下文之外，而不是它跑得多快**。核心概念 cognitive locality（需要同一心智模型的任务应当待在一起）。来源：martinfowler.com。证据等级：medium（基于单一真实 incident 的探索性工作，作者自认"开放式问题多于定论"，成本排序是 orchestrator 自评而非实测；阈值针对 Claude Sonnet 5 校准）。
+> Rahul Garg（Thoughtworks Principal Engineer，发表于 martinfowler.com，官网日期2026-07-16（历史Raw为07-28））的探索性文章：subagent 通常以省时和并行来辩护，但在长时程多 agent 工作中最重要的不是这个——orchestrator 上下文中的每个 token 都在竞争它的注意力，**subagent 的真正价值是它把什么挡在那个上下文之外，而不是它跑得多快**。核心概念 cognitive locality（需要同一心智模型的任务应当待在一起）。来源：martinfowler.com。证据等级：medium（基于单一真实 incident 的探索性工作，作者自认"开放式问题多于定论"，成本排序是 orchestrator 自评而非实测；阈值针对 Claude Sonnet 5 校准）。
 
 ## 编译摘要
 
@@ -46,6 +46,10 @@ claim_type: mixed
 - **第四种 harness ↔ [[Harness-Engineering]]**: Böckeler 三种 + 本文编排过程型。"feedforward 规则 + feedback 自评 + 人类掌舵更新"= harness 棘轮效应（将失败转为可验证、可修订的约束）的微观实例；flywheel（session 暴露 gap → 人类注意到 → 判断 → 永久规则 → 下一 session 验证）是棘轮的人类在环版本
 - **永久规则经济学 ↔ [[CLAUDE-md]]**: "every extra line in a standing instruction file is a cost paid again on every future session" = CLAUDE.md 的写作经济学；state-the-fact 启发式（陈述事实而非规定程序）可作永久指令文件的候选写作原则，按实际风险、权限及任务验证
 - **跨域类比: 空管工作记忆**: orchestrator ≈ 空中交通管制员——管制员的价值不在于并行指挥更多飞机，而在于**什么不该进入他的注意力**；cognitive locality ≈ 康威定律的认知版（系统分解应遵循心智模型边界而非任务列表）（综合判断）
+
+## 回核补充（2026-11-29）
+
+回读[原文](https://martinfowler.com/articles/orchestrator-tax.html) L74–189，官方日期07-16；前三个任务约12/5.5/7分钟，第四个仍在运行；约12与25分钟仅前三任务并行实报与假设串行之比较。Git stash/pop未导致实际损坏；技能未继承为当时运行时观察。轮询成本排序未计量；上下文成本受实际重复输入、缓存及压缩策略影响。修正日期，保持原Raw不动。状态查询应按需提供进度、错误和证据入口，而不是完全禁止轮询；必要审批不能以减少仪式为由移除。该Source已核销，不重计。
 
 ### 关联概念
 

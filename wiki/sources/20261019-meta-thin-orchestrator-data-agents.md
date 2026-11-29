@@ -7,7 +7,7 @@ original_raw_file: "20261019-meta-thin-orchestrator-data-agents.md"
 original_body_sha256: "b4d84448ae2644f36dc39001e0179c534b449b530558af8398ecf47ebcdabd7d"
 indexed_at: "2026-11-07T09:48:40+08:00"
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-11-29
 tags:
   - source-summary
   - agent-orchestration
@@ -34,7 +34,7 @@ source_locator:
 
 ### 1. 浓缩
 
-- **核心结论 1：协调和领域推理是两个不同层次，中央编排器应尽量只持有确定性状态转移，而不要吸收所有业务知识。**
+- **核心结论 1：协调和领域推理是两个不同层次，在此任务中中央编排器仅负责路由、状态和可靠性协议，不承担领域推理；是否适用于其他任务仍须验证。**
   - **原文证据（The Problem / The Approach）**：Meta 在推荐系统数据列 onboarding 场景中处理横跨 3 个仓库、3 种语言及最多 6 个 pipeline 阶段的关联变更。最初让单一 Agent 读取 schema、代码生成、10 多个数据源规则、验证等全部知识，出现跨子系统命名和代码生成模式错用。另一个经工程师按任务手工调 prompt 的单 Agent 方案成功率约 70–80%，减少人工定制提示后约 10–20%，这两个值是**不同条件的内部比较**，不能当作严格可比的总体模型能力指标。
   - **改造结构**：约 1,300 行编排器协调 14 个按领域隔离的 subagent，覆盖 20 多个工作流。中央仅负责路由、收集字段、检查 guard、顺序和结果确认，文中明确称不直接改代码、生成配置或执行业务推理；domain knowledge 仅在对应专家上下文加载。
   - **重要措辞边界**：“Deterministic orchestrator” 是设计规定的七步状态/检查协议，不等于所有用户意图分类都可由纯程序在任意输入下无误完成；如果分类由 LLM 实际完成，其内部推理仍具有概率性，需分离评测。
@@ -45,7 +45,7 @@ source_locator:
   - **推论**：workflow template 与专业 worker 是独立的可演进单元；模板负责顺序及依赖，Worker 负责专业性、工具和局部故障；source knowledge 的版本变动应记录 provenance，避免“自动读取最新”导致运行不可复现。
 
 - **核心结论 3：效率改善伴随清晰的评估边界，降低上下文污染和失败传播是可测试的因果假说。**
-  - **原文证据（Results / Why This Works）**：作者称人工准备数据列配置需 3–4 天，早期 config-driven 流程约一天，thin orchestrator 流程不到一小时；约三分之二变更无需实质人工编辑。文章将提升归因于 isolation、deterministic gate 和模板复用，但没有披露总任务数、复杂度分布、成功判据、同任务配对样本或独立统计验证。
+  - **原文证据（Results / Why This Works）**：作者称人工准备数据列配置需 3–4 天，早期 config-driven 流程约一天，thin orchestrator 流程不到一小时；约三分之二变更无需实质人工编辑；不是无人审核通过率或所有工作流成功率。文章将提升归因于 isolation、deterministic gate 和模板复用，但没有披露总任务数、复杂度分布、成功判据、同任务配对样本或独立统计验证。
   - **架构机制**：专家 A 不加载数据源 B 的代码模式，降低错误规则迁移；专业 Agent 失败交由编排器重试或升级，避免损坏其它 Agent 的会话上下文/全局状态；模型版本、单个知识文件和 workflow template 可分层变更。
   - **仍属未来**：「What's Next」指出根据生产失败自动发现模式并建议修订知识文件、由人工审核后发布仍在探索，不是当前已完成的 self-improving loop。
 
@@ -80,6 +80,10 @@ source_locator:
 - **判断（综合）**：可靠多 Agent 的关键并非“更多智能层级”，而是将可决定性的控制逻辑、局部领域推理与跨域终态核验分离，使变更能在各层独立度量和复现。
 - **证据**：Meta 原文「The Approach: A Thin Router With Specialist Workers」「What We Built: Workflow Templates, Not New Agents」「Results」；跨来源对照 [[20261015-meta-forum-ai-native-engineering]] 讨论环境可观测与工程师终态签核。
 - **边界**：单篇工程案例的自报效率不可外推为各类 Agent 的普遍性能承诺；采用薄编排器本身不保证事务完整性、数据安全或评测独立性。
+
+## 回核（2026-11-29）
+
+重新回读[官方正文](https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/) L0–87（正文及致谢）。1,300行、20+工作流、14专家、25+知识文件均为作者自报规模，三类时间指标是配置准备时间而非整个上线生命周期；70–80%与10–20%为另一单Agent方案有/无逐任务手工prompt的自报结果，无样本量与配对对照。确定性协议不能单独证明源数据正确、状态未损坏或跨域不变量；失败隔离、模型升级改善所有专家是作者机制判断。未来自动反馈仍属探索。与[[Orchestrators-Tax]]比较：Garg协调者保留设计理解及委派判断，并非同样的固定路由器。与[[20261013-pydantic-the-code-is-the-graph]]比较：固定状态机和普通代码是流程表达方式的不同选择，持久恢复与外部副作用约束需独立验证。本轮未独立核Mount Sinai研究、Meta内部代码/日志、图像或运行系统，保留medium/mixed及历史索引hash。
 
 ## 关联概念
 
