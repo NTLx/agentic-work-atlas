@@ -4,42 +4,40 @@ title: "Coding Agent 下半场：从个人提效到组织级研发体系"
 source_raw:
   - "[[20260613-coding-agent-organizational-engineering]]"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-11-29
 tags:
   - source-summary
   - coding-agent
   - agent-harness
+evidence_level: medium
+claim_type: mixed
 ---
 
 # Coding Agent 下半场：从个人提效到组织级研发体系
+
+> AgentScope社区，2026-06-13。本轮回读本地Raw全文，补核Open SWE发布文章及其链接的三家案例。原文为框架介绍及架构建议，不是独立部署效果研究。
 
 ## 编译摘要
 
 ### 1. 浓缩
 
-- **核心结论1**: Stripe Minions、Ramp Inspect、Coinbase Cloudbot 三家独立开发的组织级 Coding Agent 收敛到几乎相同的架构——这不是巧合，而是同一组工程问题（沙箱隔离、会话恢复、多通道接入、额度管控）逼到同一条路上
-  - 关键证据: LangChain Open SWE（2026.3）将这三家的共同模式提炼为开源框架
-  - 关键证据: 核心设计理念 "Meet engineers where they already work"——Agent 钻进 Slack、GitHub Issue、IM 里
-
-- **核心结论2**: 组织级 Coding Agent 与个人 Coding Agent 的工程约束完全不同——"Isolate first, then give full permissions inside the boundary"
-  - 关键证据: 类比私家车 vs 出租车运营车辆——需要行车记录仪、GPS 追踪、里程限制、紧急制动
-  - 关键证据: AgentScope Harness 四阶段演进（本机 CLI → Docker 沙箱 → 多副本分布式 → 可观测与限流）
-
-- **核心结论3**: 组织级 Coding Agent 的行业共识架构要素：per-session 隔离沙箱、确定性 thread ID 路由、middleware 拦截链、message queue 注入、repo 级指令文件、draft PR 输出契约
-  - 关键证据: Stripe 约 500 个工具但强调 "tool curation matters more than tool quantity"
-  - 关键证据: Draft PR 作为输出契约——Agent 不直接改生产代码
+- [Open SWE发布文章](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)（2026-03-17）确实以Stripe Minions、Ramp Inspect、Coinbase相关案例提炼隔离环境、精选工具、现有工作流入口、上下文预加载和子Agent等模式。Open SWE基于Deep Agents/LangGraph，持久thread sandbox、确定性thread ID、消息队列hook、错误处理、PR兜底；这些是框架设计，不证明三家均使用相同thread算法、middleware、AGENTS.md或draft PR流程，也不是当前版本配置。
+- [Stripe Minions](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)（02-09）：自报每周逾1000个完全由Minions生成且合并的PR，仍有人审；没有全部尝试分母、合并占比、总成本或因果效率。隔离devbox预热约10秒、无生产资源和互联网直接访问、goose fork及确定性步骤；Toolshed逾400个MCP工具，Minions获精选子集，而非每次暴露500个。局部lint后至多两轮CI是其资源策略。Agent准备PR，人可审查、打开、请求review或继续修订；PR存在不证明验收通过。
+- [Modal Ramp案例](https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal)（02-19）：OpenCode及完整开发服务、浏览器和人工编辑器在session sandbox；30分钟更新环境snapshot，队列、锁及共享session支持协作。正文称约半数前后端合并PR由Inspect发起（导语称写成，口径不同），不等于一半代码或一半研发自主完成。80% Inspect本身代码由Inspect编写亦为自报。未核部署日志、基线或质量。
+- Open SWE链接的[Coinbase文章](https://www.coinbase.com/blog/building-enterprise-AI-agents-at-Coinbase)正文聚焦内部业务自动化、SOP、可观测、确定性与概率节点分离及人审；不能凭该链接确认Cloudbot内部实现或Agent Councils。保留其为二手叙述的待核线索，不据此认定三系统独立趋同或相互未参考。
+- AgentScope Java 2.0文中描述FilesystemSpec、session/user作用域、快照、Redis持久状态、thread dispatcher、预算hook、80K字符卸载、只读plan mode、四阶段部署；是社区文章中历史框架示例，本轮未核代码、版本、故障转移、权限或真实运行。确定性路由不等于身份/授权，快照与Redis不保证所有在途操作恢复，沙箱全权限不得穿透外部凭据、网络及资源端权限。
 
 ### 2. 质疑
 
-- **关于"架构趋同"的质疑**: 三家公司收敛到相似架构可能不是因为问题域本身的必然性，而是因为公开分享的只是"安全可说的部分"，真正的差异化在内部实现中
-- **关于 AgentScope Harness 的质疑**: 文章是 AgentScope 社区的技术推广，对框架能力的描述可能偏乐观；生产验证数据（吞吐量、故障率、token 成本）未提供
-- **关于"4 阶段演进"的质疑**: 线性演进模型假设组织可以平滑过渡，但 Stage 2→3（单机→分布式）实际是一个架构跳跃，涉及状态一致性、故障转移等复杂问题
+- 相似的组织问题支持复用模式，不证明唯一架构、必然线性演进或“生产级”效果。厂商案例缺少统一任务、质量、成本及失败分母；PR数量、自动创建、CI通过与生产结果分开。
+- 隔离、授权、会话恢复、消息去重、预算、审查及可观测按任务风险配置；明确触发者权限、目标仓库/分支、在途状态、实际产物及最终准入。简单工作不需要为了组织级名义部署全部组件。
+- 本轮核原文文字及上述官方/供应商文章，未运行AgentScope/Open SWE或验证三个组织的实际部署；medium/mixed。
 
 ### 3. 对标
 
-- **跨域关联1**: 组织级 Coding Agent 的架构趋同类似微服务架构的趋同——不同团队独立演化后收敛到 API Gateway + Service Mesh + 分布式追踪
-- **跨域关联2**: "Isolate first, then give full permissions" 与 [[Agent-Containment]] 和 [[Agent-Verification]] 的安全原则一致
-- **跨域关联3**: Draft PR 作为输出契约类似 CI/CD 中的 "no direct push to main" 策略——变更必须经过审查门
+- [[Coding-Agents]]、[[Agent-Harness]]：目标导向执行与服务化约束分层。
+- [[Agent-Containment]]、[[Agent-Verification]]、[[Plan-as-Agent-Checkpoint]]：授权隔离、恢复和独立验收。
+- [[Three-State-Protocol]]：消息确认、任务完成、结果交付及副作用核验分开。
 
 ### 关联概念
 
@@ -47,3 +45,5 @@ tags:
 - [[Coding-Agents]]
 - [[Agent-Containment]]
 - [[Agentic-Engineering]]
+- [[Plan-as-Agent-Checkpoint]]
+- [[Agent-Verification]]

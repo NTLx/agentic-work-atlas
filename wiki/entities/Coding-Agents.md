@@ -3,10 +3,10 @@ type: entity
 title: Coding Agents
 aliases:
   - Coding Agents
-definition: "能够自主完成编程任务的 AI Agent——理解需求、编写代码、运行测试、修复 bug、提交 PR，形成完整开发循环"
+definition: "具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体；实际自主程度、任务成功、权限及交付质量需要独立验证。"
 created: 2026-04-10
-updated: 2026-09-19
-evidence_level: high
+updated: 2026-11-29
+evidence_level: medium
 claim_type: mixed
 tags:
   - AI-Agent
@@ -39,113 +39,36 @@ source_raw:
 # Coding Agents（编码智能体）
 
 > [!definition] 定义
-> **Coding Agents** 是能够自主完成编程任务的 AI Agent——理解需求、编写代码、运行测试、修复 bug、提交 PR，形成完整开发循环。与代码补全工具（如 Copilot）不同，Coding Agents 具有目标导向的自主性和多步骤的执行能力。
-
-## Coding Agents vs 代码补全
-
-区别不在于代码质量，而在于**控制流**：
-
-| 维度 | 代码补全（Copilot） | Coding Agent |
-|------|-------------------|-------------|
-| 控制流 | 人主导，AI 辅助补全 | AI 主导循环，人监督审查 |
-| 自主性 | 逐行补全 | 理解需求→规划→实现→验证→迭代 |
-| 人类角色 | 作者 | 编辑（审阅和修改 Agent 草稿） |
-
-## 核心要点
-
-### 范式转换：从"人写代码"到"人定义任务"
-
-自动编码的梦想从 1950 年代就开始了：代码生成器 → CASE 工具 → 低代码/无代码 → Copilot 补全 → Coding Agents。
-
-关键拐点：
-- **2022**: Copilot 证明了 LLM 能写出可用代码
-- **2024-2025**: Claude Code、Devin 等证明了 Agent 能**自主完成多步骤任务**
-
-### Coding Agent Loop
-
-```
-人类: "做什么"
-  ↓
-需求理解 → 步骤规划 → 代码实现（Agent 自主循环）→ 测试验证 → 人类审查（关键 checkpoint）→ 完成/迭代
-```
-
-人类只在关键 checkpoint 介入，**程序员从作者变为编辑**——你不再创作原文，你审阅和修改 Agent 的草稿。
-
-### 能力边界
-
-Coding Agent 擅长**边界清晰、可验证、有据可查**的任务。随着任务变成长程，能力边界越来越由 Harness 决定：上下文是否能压缩、工具是否稳定、测试是否可执行、失败状态是否能保留并继续。Pi 的 compaction 机制提供了一个具体例子——长会话需要把旧上下文压缩为结构化摘要并保留近期消息，否则上下文窗口本身会成为执行瓶颈。
-
-**不适用场景**：
-- 需要创造性探索的需求（"做一个有趣的数据可视化"）
-- 涉及复杂遗留代码和隐性知识（"修复那个只在生产环境出现的偶发 bug"）
+> 具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体。与逐步补全相比，区别主要在控制流及多步执行，而非品牌、代码质量或是否有人参与。能够提出PR不等于可靠完成所有编程任务。
 
 ## 关键数据点
 
-- 2022 Copilot 证明 LLM 能写可用代码；2024-2025 Claude Code、Devin 证明 Agent 能自主完成多步骤任务
-- Coding Agent Loop = Understand → Plan → Implement → Verify → Iterate
-- 范式隐喻：程序员从作者变为编辑——"I don't write code, I edit it"
-- CREAO 案例：99% 生产代码由 AI 编写，14 天内每天 3-8 次部署（Peter Pang, 2026）
-- Agentic AI landscape 中 Coding Agent 相关项目 78 个，累计 Star 386 万，2026 年 4 月参与者 14,019（蚂蚁 OpenDigger, 2026）
-- Top 100 Agentic AI 项目中 92 个至少使用一种 coding agent 配置，平均每个项目使用 2.8 种；Claude Code 覆盖率最高（81%），OpenAI Codex 69%（蚂蚁 OpenDigger, 2026）
-- 三条路线并行：CLI-first（Claude Code、Codex）、IDE-first（Cursor）、cowork/cloud worker（Devin、OpenHands）（蚂蚁 OpenDigger, 2026）
-- Agent 会话平均工具调用次数近两月上升约 30%，Agent 正在承担更复杂工作（Cursor, 2026 春季）
-- Mega PR（≥1000 行变更）日益常见，2026 年 1 月出现明显跳跃（Cursor, 2026 春季）
-- AI 生成代码 60 分钟存活率：年初 76% → 当前 81%（Cursor, 2026 春季）
+- [[What is agentic engineering? - Agentic Engineering Patterns]] 第90轮核Willison原文：coding agents写与执行代码，循环工具并反馈。人可定义任务、编写代码、协作、审查或授权；程序员从作者变编辑是角色隐喻，不是必须退出实现或普遍职业预测。
+- [[20260613-coding-agent-organizational-engineering]] 第91轮核Raw及Open SWE 2026-03-17[发布文章](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)：参考模式为隔离环境、精选工具、现有入口、预加载上下文、subagents；Open SWE另有持久thread、确定性路由、middleware、PR兜底。Stripe、Ramp、Coinbase不因此具有完全相同架构；所链Coinbase原文是业务自动化而非Cloudbot技术细节。
+- [Stripe 02-09](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)自报每周逾1000个Minion生成且合并的PR，仍需人审；Toolshed逾400工具、Agent获精选子集；预热devbox、局部lint、至多两轮CI是该部署策略。[Modal Ramp 02-19](https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal)正文称约半数前后端合并PR由Inspect发起，非完全自主编写占比；30min环境snapshot、session队列/锁及浏览器/编辑器支持续作。无统一尝试分母、独立质量或成本对照，不能从PR数量推出净生产率。
+- [[20260528-agentic-ai-2026-landscape]] 已核编译：226项目多标签样本Coding Agent78项目/14019参与者；OpenRank Top100中92个配置痕迹、均2.8种、Claude Code81%痕迹，不是实际运行或市场份额。CLI/IDE/云端是接口与部署方式，可在同一产品并存。
+- [[20260530-cursor-developer-habits-report]] 已核：平均工具调用113.63→145.08（03-01至05-16，约+28%），已接受AI代码行60min保留76.6→80.6%（01-07至05-16），Mega PR≥1000变更行、01月跳升；P75每PR新增行同比约2.5×。遥测排除部分隐私用户，活动/留存非复杂度、正确率或生产收益。
+- [[20260413-why-ai-first-strategy-wrong]] 已核：CREAO25人公司99%生产代码AI编写、14日每天3–8部署均自报无独立审计。[[20260613-qoder-human-bottleneck]] 已核：单周634 issue→190判有效→25 CR→12合入，非未合入均失败；并行有审查及切换成本。[[20260530-ceo-knee-deep-building-ai]] 已核：Vercel公司历史数据经媒体转述，Claude客户略高于1%/部署近15%，Agent相关部署近5→超21%、后者近70%来自Claude Code；无CEO分母或质量，PLG为Rauch判断。
+- [[20260816-earendil-pi-compaction]] 第91轮：08月文章20K最近token及独立摘要；现文档16384 reserve/20000 keep、追加entry及历史投影、分支摘要与失败hook；压缩、状态恢复与目标验收不同。详见Source。
+- 其他frontmatter来源保留；本轮未重核Boris Cherny访谈、Normaltech、Claude Code expertise或building-effective-agents全部原文，不将历史工具能力或个人意见作为通用自主性结论。
 
 ## 前提与局限性
 
-- **前提**: Code Execution 是 Coding Agent 的决定性能力——无此能力则输出价值有限
-- **前提**: 任务边界清晰、可验证、有据可查时效率最高
-- **局限**: 创造性探索需求（无明确成功标准）效率急剧下降
-- **局限**: 复杂遗留代码和隐性知识（无文档的生产 bug）处理能力不足
-- **局限**: 人类审查质量仍是重要边界，但并非唯一质量门；自动测试、静态分析、权限边界、独立 verifier 与可回放 trace 可以把部分质量责任从人的即时注意力中移出。
-- **长程局限**: context window、compaction、prompt cache 和持久状态会影响任务连续性；因此“同一个模型”在不同 Harness 中可能表现出明显不同的长期能力。
+| 合同 | 应核验 |
+|---|---|
+| 任务与能力 | 目标、规格、依赖、实际测试能力及不确定项 |
+| 执行与隔离 | 目标仓库/分支、身份、资源端授权、环境及预算 |
+| 持久状态 | 会话、工作区、版本、在途动作及重新接手条件 |
+| 质量与交付 | 实际diff、独立测试、安全审查、PR/合并/发布及真实业务结果 |
+| 运营 | 失败、重试、并发冲突、人工审查时间、全部成本及维护 |
+
+- 长程能力由模型、任务分布、数据、工具、Harness与人的判断共同决定。创意探索及复杂遗留问题不是绝对不适用，需按成功标准、风险及实际效果选择；清晰任务也可能失败。远端/离线候选与即时协作可以并存。
+- 服务化无需默认引入所有组件；确定性控制不能仅靠prompt，沙箱隔离不替代外部权限。Review/CI各有覆盖边界，不能用提交或PR计数代替正确性。按合格任务全成本与质量测量收益，保留必要人工决定及实际责任。
+- 本轮核两篇Source及相关原始材料、回读既核编译，未运行产品、获取全部企业日志或独立测生产率；high降medium。
 
 ## 关联概念
 
-- [[Agentic-Engineering]] — Coding Agents 是 Agentic Engineering 的核心工具
-- [[Code-Execution]] — Coding Agents 的决定性能力
-- [[Claude-Code-CLI]] — Coding Agent 的具体实现
-- [[Vibe-Coding]] — Coding Agent 产出的原型级代码 vs 生产级代码
-- [[Harness-Engineering]] — Coding Agent 作为主要构建者时，需要完整的系统框架来保证稳定、可靠、安全
-- [[Decision-Quality]] — Coding Agent 时代程序员的核心价值从代码产出转向决策质量
-- [[Carbon-Silicon-Division]] — Coding Agent 推动的碳基-硅基分工模式
-- [[Sleep-Token]] — Coding Agent 工作方式的终极演进：离线产出候选结果
-- [[Agent-Infra]] — Coding Agent 作为 Agent Infra 的第一波规模化入口
-- [[Founder-Mode]] — Coding Agents 使 CEO 回归编码成为可能
-
-## 组织级 Coding Agent 的架构趋同（2025-2026）
-
-2025 年底到 2026 年初，Stripe（Minions）、Ramp（Inspect）、Coinbase（Cloudbot）三家公司独立开发的内部 Coding Agent 收敛到几乎相同的架构。LangChain 的 Open SWE（2026.3）将这一共同模式提炼为开源框架。
-
-**架构共识要素**：
-- Per-session 隔离沙箱（"Isolate first, then give full permissions"）
-- 确定性 thread ID 路由（GitHub Issue → SHA-256 → UUID → session）
-- Middleware 拦截链（消息队列注入、预算管控、PR 兜底）
-- Repo 级指令文件（AGENTS.md / CLAUDE.md / copilot-instructions.md）
-- Draft PR 作为输出契约（Agent 不直接改生产代码）
-
-**个人 vs 组织级 Coding Agent 的本质区别**：个人工具优化的是"我打字更快"，组织级优化的是"团队任何成员触发、Agent 远端运行、无人盯着、产出 draft PR 供 review"。类比私家车 vs 出租车运营车辆。
-
-**工作进化路径**（泮圣伟, 2026）：Cursor（更快打字）→ CLI Agent（自主执行）→ 并发 Agent（调度时间吞噬收益）→ 三层委派（人压缩到决策位）→ [[Sleep-Token|睡后 Token]]（离线产出候选结果）。瓶颈从模型能力转移到人的注意力带宽——"并发没有消灭工作，只是把等待时间换成了调度时间"。
-
-## PLG-fication of Enterprise（2026）
-
-Guillermo Rauch（Vercel CEO）在 2026 年 5 月提出 coding agents 正在引发企业级 Product-Led Growth（PLG）革命：
-
-> "Coding agents are the ultimate PLG-fication of the enterprise. Bad, legacy software can't hide anymore. The stack that works is self-evident to the entire organization, from intern to CEO."
-
-**核心机制**：当从实习生到 CEO 都能亲手使用 coding agents 验证技术栈时，差的遗留软件再也藏不住了。C-suite 不再需要等到后期才理解基础设施，而是可以直接动手体验。
-
-**Vercel 数据佐证**（Forbes, 2026-03）：
-- Claude 用户占 Vercel 用户的 ~1%，但贡献 ~15% 部署量（15 倍超代表）
-- AI agent 部署占比从 5%（2025-06）增至 21%（2026-02）
-- 其中 ~70% 来自 Claude Code
-
-**CEO 回归编码**：Rauch 报告上市公司 CEO 主动 DM 他，讲述"重新爱上发布软件"的故事——coding agents 让高管重新获得亲手构建的体验。
-
-## 来源
-
-- [[What is agentic engineering? - Agentic Engineering Patterns]]
-- [[building-effective-agents-complete]]
-- [[20260413-why-ai-first-strategy-wrong]] — CREAO CTO Peter Pang: "99% 的生产代码由 AI 编写"
+- [[Agentic-Engineering]]、[[Code-Execution]]、[[Vibe-Coding]] — 方法、能力及质量。
+- [[Agent-Harness]]、[[Harness-Engineering]]、[[Plan-as-Agent-Checkpoint]]、[[Context-Engineering]] — 运行与恢复。
+- [[Agent-Verification]]、[[Agent-Containment]]、[[Agent-PR-Review]] — 安全与验收。
+- [[Sleep-Token]]、[[Decision-Quality]]、[[Founder-Mode]] — 工作组织与角色。
