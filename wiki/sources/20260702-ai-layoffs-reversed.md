@@ -4,7 +4,7 @@ title: "AI 裁员后重新招聘：企业决策纠偏案例"
 source_raw:
   - "[[20260702-ai-layoffs-reversed]]"
 created: 2026-07-05
-updated: 2026-11-29
+updated: 2026-11-30
 tags:
   - source-summary
   - enterprise-ai
@@ -30,7 +30,11 @@ claim_type: mixed
 
 ### 3. 未核案例及边界
 
-CNBC canonical URL本轮直接访问失败，限定域搜索受robots限制。本地摘编全文已读，但Ford、CBA、IBM的重新招聘/计划及引语仍是二手转述，未逐个核原始公告。IBM的HR请求覆盖与初级岗位招聘计划是不同指标及工作范围，不可把未覆盖6%直接解释成新增人力需求或Jevons证据。人才管道风险可作候选机制，不是量化3–5年枯竭预测。不得将再培训计划或后续招聘声明当作实现效果。
+第152轮以前CNBC canonical直接访问失败，限定域搜索受robots限制。本轮再次回读本地摘编，补核CBA工会材料；Ford、IBM的重新招聘/计划及引语仍待原始公告。IBM的HR请求覆盖与初级岗位招聘计划是不同指标及工作范围，不可把未覆盖6%直接解释成新增人力需求或Jevons证据。人才管道风险可作候选机制，不是量化3–5年枯竭预测。不得将再培训计划或后续招聘声明当作实现效果。
+
+## CBA后续补证（2026-11-30）
+
+[Finance Sector Union 2025-08-21公告](https://www.fsunion.org.au/win-cba-backflips-on-customer-service-job-cuts-admits-they-got-it-wrong/) L41–56称CBA撤回45个客服岗位削减计划，工会称呼入量上升，管理层承认未充分考虑持续数月的来电增长；仍向选择离开的受影响员工提供退出补偿。[2026-02-24同一工会公告](https://www.fsunion.org.au/cba-cuts-300-jobs-following-5-billion-profit-union-says-future-workforce-program-must-support-displaced-workers/) L41–57却概述前一年45名员工已被裁，并讨论新的培训/转岗承诺。两份材料措辞不能直接合并为45名员工全部返岗或全部离职。工会为事件直接参与方但有自身利益，未获得CBA人事实际记录、Fair Work Commission完整裁决或全部人员最终去向。确认撤回计划的报道，区分计划、实际减员、选择补偿离职、恢复岗位与重新雇佣；转岗承诺不等于结果。新增工会材料待正式晋升。本轮只作补证，不将该来源首次核销。
 
 ## 回核与应用
 
