@@ -6,23 +6,22 @@ aliases:
   - Proof Abundance
   - Proof Scarcity to Abundance
   - 证明消化不良
-definition: "Tao 在 ICM 2026 提出的相变概念——AI 时代从 proof scarcity（生成是瓶颈）转向 proof abundance（消化是瓶颈）；5-stage pipeline（solve/verify/communicate/digest/canonicalize）各阶段速度失配导致结果无法被 community 内化"
+definition: "Tao提出的条件性风险：AI生成数学成果的速率超过验证、解释、共同体接纳或理论整合能力，导致潜在积压"
 created: 2026-08-20
-updated: 2026-09-21
+updated: 2026-11-29
 tags:
   - knowledge-management
   - ai-capability
   - proof-verification
   - mathematical-research
-evidence_level: high
-claim_type: extracted
+evidence_level: low
+claim_type: mixed
 related_entities:
   - "[[Terence-Tao]]"
   - "[[Mathematical-Canonicalization]]"
   - "[[Slopocalypse]]"
   - "[[Goodharts-Law]]"
-  - "Theorem Economy Fall（forward reference，未建 entity）"
-  - "Validation Pipeline（参考 wiki 中已有 [[Validation-Pipeline]]，fix link）"
+  - "[[Validation-Pipeline]]"
   - "[[Knowledge-Compilation]]"
 source_raw:
   - "[[20260820-arxiv-2608.16753-mathematics-ai.pdf]]"
@@ -32,97 +31,42 @@ source_raw:
 # Proof Indigestion（证明消化不良）
 
 > [!definition] 定义
-> **Proof Indigestion** 是 Terence Tao 在 ICM 2026 演讲中提出的相变概念：**AI 时代从 proof scarcity 转向 proof abundance**——历史上生成是瓶颈（解决新问题稀缺），现在消化是瓶颈（理解、验证、表述、接纳、规范化全链路过载）。5-stage pipeline 各阶段速度失配导致结果无法被 community 内化。
+> Tao在2026年ICM演讲及其论文§7中提出的条件性风险：若AI研究能力充分提升，而社区制度和处理能力未相应变化，数学成果的生成、验证、沟通、接纳与规范化可能发生速率失配。这不是已经测得的全球数学研究相变。
 
-## 5-Stage Pipeline 失配
+## 五阶段问题求解流程
 
-| Stage | AI 加速 | Community 承载 | 失配模式 |
-|-------|---------|----------------|----------|
-| **Solve** | 极高（First Proof 7/10） | 低（理解问题） | 生成 > 评估 |
-| **Verify** | 高（autoformalization） | 中（形式化检查） | 验证 > 沟通 |
-| **Communicate** | 高（语法流畅） | 中（实质理解） | 表述 > 接纳 |
-| **Digest & Accept** | 低（人类 referee） | 极高（专家时间） | 接纳 ≪ 生成 |
-| **Canonicalize** | 极低（AI 难以融入理论） | 极高（共识建构） | 规范化 ≪ 所有上游 |
+| 阶段 | 目标 | 可能积压 |
+|---|---|---|
+| Solve | 获得新解 | 待验证的证明 |
+| Verify | 检查正确性 | 正确但未能清晰解释的证明 |
+| Communicate | 使结果可被理解 | 待同行评价的稿件 |
+| Digest & Accept | 共同体吸收与接纳 | 尚未纳入相关工作的结果 |
+| Canonicalize | 纳入成熟理论与工具箱 | 已发表但尚未整合的成果 |
 
-**Impedance mismatch**：前 3 阶段 AI 加速，后 2 阶段无法 AI 加速——产生"indigestion"。
-
-## 从 Scarcity 到 Abundance
-
-```
-Scarcity Era（pre-AI）：
-  Solve (稀缺) → Verify (困难) → Communicate (缓慢) → Accept (慢) → Canonicalize (慢)
-  瓶颈：solve。所有上游慢导致下游也慢——pipeline 同步
-
-Abundance Era（post-AI）：
-  Solve (AI 加速) → Verify (AI 加速) → Communicate (AI 加速) → Accept (人类瓶颈) → Canonicalize (人类瓶颈)
-  瓶颈：accept/canonicalize。前 3 阶段速率远超后 2 阶段——pipeline 异步失配
-```
-
-## 4 种 indigestion 模式
-
-Tao 列出 pipeline 各阶段的失配症状：
-
-1. **AI-generated proofs accumulate faster than can be verified**
-2. **Verified proofs accumulate faster than can be given readable write-up**
-3. **Well-written proofs overwhelm traditional peer review (volunteer labor)**
-4. **Even published proofs are too numerous for community to canonicalize**
-
-每种 indigestion 对应一个 stage 与一个 value——Tao 把"失配"重新框架为"哪个 value 被瓶颈"
-
-## 为什么这是"indigestion"而非"abundance"
-
-- **Abundance** 是中性：结果多
-- **Indigestion** 是问题：结果多但 community无法内化
-- **类比**：食物吃太多无法消化（胃胀），不是好事；结果太多无法消化（社区认知过载），也不是好事
-- **解药**：不是减少 generation，而是**增强 digestion 能力**
-
-## 从“消化”到“有动机的解释”
-
-- **判断**：Proof indigestion 的一个具体症状，不只是 proof 数量超过评审容量，还包括“技术上已证明但共同体尚未真正理解”的 exposition backlog。
-  - **证据**：Grant Sanderson 将 AI-generated proof 称为未解决的 open exposition problem，并以 Erdős Problem 1196 区分“有 proof”与后来对关键想法的解释、清理和推广（[[20260918-terence-tao-if-math-more-than-proof]]）。
-  - **边界**：这是对 proof indigestion 的工作层细化，不等于证明所有 AI proof 都缺乏解释，也不等于解释质量已经有与形式验证同等可靠的度量。
-- **判断**：消化能力需要被拆成“动机化解释”和“canonicalization”两个不同接口：前者回答“为什么这样想、为什么值得问”，后者回答“如何进入自然一般性、邻近理论和标准工具箱”。
-  - **证据**：本篇定义 motivated explanation 的范围；[[Mathematical-Canonicalization]] 已定义后续的 restate/connect/absorb 阶段。
-  - **边界**：两者在真实研究中会反复交织，不能据此假设存在严格线性流水线。
-
-## 与相关 concept 的关系
-
-- **[[Slopocalypse]]**：Slopocalypse 是 noise flooding；Proof Indigestion 是 structure flooding——两者都是 AI 生成量超载的不同形态
-- **[[Goodharts-Law]]**：Proof Indigestion 是 Goodhart 在知识生产域的具体表现——当 proof 数成为 metric，community 误把"数量"当"价值"
-- **Theorem Economy Fall（forward reference，未建 entity）**：Bessis/Tao 主张 shift from proof generation to proof digestion——Proof Indigestion 是这一 shift 的实证依据
-- **Validation Pipeline（参考 wiki 中已有 [[Validation-Pipeline]]，fix link）**：验证管线是 stage 1-2 的工程化，但 stage 3-5 缺乏等价工程化
-- **[[Knowledge-Compilation]]**：canonicalization 是知识编译的最终阶段，Proof Indigestion 揭示这一阶段最稀缺
+原文Figure 4及Goals 6.1–6.5逐步显化目标，§7列出四处相邻阶段的潜在失配。作者也认为AI将改善解释能力、可辅助审稿筛选，故不能断言后两阶段完全无法被AI加速，或预设各阶段的定量速率。流程可反复迭代，非严格单向生产线；理论构建、教学、指导和共同体服务还需分别分析。
 
 ## 关键数据点
 
-- First Proof 第二批 7/10 通过（2026-05-28 models）
-- 每题 compute 成本 tens-hundreds USD
-- Erdős problems database 已有 dozens of AI-generated proof submissions
-- 多数 AI-generated submissions 无人 expert 验证
+- First Proof第二批（[原报告](https://arxiv.org/html/2606.18119v1) §1.2–1.3、Table 3–4）：四系统、10题、39份提交（一次技术失败未提交），至少两名专家评每份；合计7题至少一份达到通过标准，含基本无瑕疵或小修（可能仍有数学缺口或引文问题）。非单系统70%准确率，也非普遍科研成功率。
+- Table 4各提交成本约8–951美元；A/B/C为计费金额，D按日志和标价估算，服务器及人工研究成本另计，非独立每成功题全成本。
+- Tao称Erdős数据库已有数十份AI生成证明提交，且相当一部分未获专家验证/担保；非“多数错误”或精确积压统计。
 
-## 应对策略（Tao 建议）
+## 从验证到理解
 
-1. **Decrease emphasis on proof generation**：减少"first to solve" 奖励
-3. **Increase emphasis on proof digestion**：exposition / refereeing / publication / canonicalization
-2. **AI tools as filters**：journals 用 AI triage submissions（controversial）
-3. **Human referees cannot be removed**：自动过滤 ≠ 替代同行评审
-4. **New workflows**：structured problem databases / video journals / negative results venues
+Sanderson在Tao博客的客座文章（[[20260918-terence-tao-if-math-more-than-proof]]）提出open exposition problem：已经有证明仍可能需要解释为何提出问题、如何发现关键构造及在何处迁移。Erdős #1196的后续论文（https://arxiv.org/abs/2605.00301）报告由GPT-5.4 Pro输出启发的von Mangoldt加权Markov链方法及其他应用；这是一例后续理论扩展，非解释效果的受控实验。解释与[[Mathematical-Canonicalization]]互补，不替代正确性。
+
+## 应用建议（本库综合）
+
+按队列分别记录待核结果、核验通过、说明充分度、实际复用、反例及维护责任；把资源向真正瓶颈分配。AI可辅助筛查、形式化、找反例和整理解释，但独立验证、正确归因与共同体评价不能被同一生成过程的自评替代。既可限制低价值生成，也可提高消化能力，避免以论文/证明数为唯一目标。
 
 ## 前提与局限性
 
-- **前提 1**：AI 生成的 proof 量大于 community 消化能力（conditional 在 Working Hypothesis）
-- **前提 2**：消化阶段无法用 AI 加速（canonicalize 需 broad consensus）
-- **边界**：pipeline 是 problem solving 单维度展开；theory building / teaching 是独立维度
-- **未量化**：indigestion 各阶段的 backlog 大小未在 paper 中给出
-- **未实证**：abundance 假设依赖 First Proof 7/10 等数据点外推
+2026-11-29回核[Tao arXiv v1](https://arxiv.org/html/2608.16753v1) §3–10、附录A及Sanderson正文；另核First Proof §1.2–1.3、§2.1–2.2选题及测试条件相关段与成本表、#1196后续论文摘要。Working Hypothesis是条件而非作者要求相信的事实；原文未量化各阶段吞吐或积压，未证明所有AI成果缺理解。low/mixed（规范性分析与有限案例）；没有重做数学证明或独立复评。历史PDF索引及hash不改，新增原始材料待正式晋升。
 
 ## 关联概念
 
-- [[Terence-Tao]] — 概念提出者
-- [[Mathematical-Canonicalization]] — pipeline 最瓶颈阶段
-- [[Slopocalypse]] — noise flooding 的同构
-- [[Goodharts-Law]] — AI 触发 proxy divergence
-- Theorem Economy Fall（forward reference，未建 entity） — shift from generation to digestion
-- Validation Pipeline（参考 wiki 中已有 [[Validation-Pipeline]]，fix link） — stage 1-2 工程化
-- [[Knowledge-Compilation]] — canonicalization 的知识生产域对应
-- [[20260918-terence-tao-if-math-more-than-proof]] — Grant Sanderson 提出 motivated explanation 与 open exposition problem
+- [[Terence-Tao]] — 条件分析与目标显化
+- [[Mathematical-Canonicalization]] — 理论整合
+- [[Slopocalypse]] — 低质量产物拥堵；证明积压也可包含正确结果
+- [[Goodharts-Law]] — 代理指标与实际目标的潜在偏离
+- [[Validation-Pipeline]]、[[Knowledge-Compilation]] — 相邻工程与知识治理方法

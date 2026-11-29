@@ -5,21 +5,19 @@ aliases:
   - Mathematical Canonicalization
   - Canonicalization
   - 数学规范化
-definition: "Tao 在 ICM 2026 提出的 knowledge lifecycle 终极阶段——把数学结果 restated in its natural generality、given its right proof、connected to its neighbors、absorbed into standard toolkit；最慢、最不易被 AI 优化、**最有价值**"
+definition: "Tao描述的数学成果整合：以适当一般性重述、改进证明、连接相邻理论并纳入共同体常用工具"
 created: 2026-08-20
-updated: 2026-08-20
+updated: 2026-11-29
 tags:
   - knowledge-management
   - mathematical-research
   - canonicalization
-evidence_level: high
-claim_type: extracted
+evidence_level: low
+claim_type: mixed
 related_entities:
   - "[[Terence-Tao]]"
   - "[[Proof-Indigestion]]"
   - "[[Knowledge-Compilation]]"
-  - "Theorem Economy Fall（forward reference，未建 entity）"
-  - "Natural Proof Friction（forward reference，未建 entity）"
   - "[[Human-Curation]]"
   - "[[Tacit-Knowledge-Lock-In]]"
 source_raw:
@@ -29,90 +27,36 @@ source_raw:
 # Mathematical Canonicalization（数学规范化）
 
 > [!definition] 定义
-> **Mathematical Canonicalization** 是 Tao 在 ICM 2026 提出的 knowledge lifecycle 最终阶段：**把数学结果 restated in its natural generality、given its right proof（而非 first proof）、connected to its neighbors、absorbed into standard toolkit**。这是 pipeline 5 阶段中最慢、最不易被 AI 优化、**最有价值**的阶段。
+> Tao在2026年ICM演讲改编论文§6描述的数学结果整合过程：在适当一般性下重述结果，寻找更合适的证明，连接相邻理论并纳入共同体的常用工具及参考材料。作者认为该阶段往往最慢、最难由AI优化，且价值很高；这是其价值判断与过程分析，不是测得的普遍排序。
 
-## Canonicalization 的 4 个动作
+## 四项工作
 
-1. **Restate in natural generality**：从特殊 case 重述为一般形式
-2. **Give right proof**：从 first proof 演化为 right proof（最自然、最优雅的证明）
-3. **Connect to neighbors**：与 adjacent theorems、theories 建立显式连接
-4. **Absorb into standard toolkit**：进入教科书、参考材料、教学大纲
+| 工作 | 含义 |
+|---|---|
+| 自然一般性 | 明确有效条件、适用范围与可推广形式 |
+| 合适的证明 | 寻找能揭示机制且适合用途的论证；不必唯一或最短 |
+| 邻近连接 | 查证相关结果、先例、适用关系及来源 |
+| 工具箱吸收 | 形成可理解、可复用、可教与可维护的理论资产 |
 
-## Pipeline 5 阶段中的位置
-
-```
-Solve → Verify → Communicate → Digest & Accept → Canonicalize
-                                                ↑
-                                          最慢、最有价值
-                                          最不易被 AI 优化
-```
-
-## 为什么最慢
-
-- **需要 broad deliberative consensus**：community 多数学家共同判断"right proof"
-- **需要 long temporal scale**：从 first proof 到 right proof 通常几十年
-- **需要跨 field 知识**：canonical form 必须连接相邻领域
-- **需要 teaching iteration**：通过教学反馈反复修订
-
-## 为什么最有价值
-
-> "Many applications of mathematics only become feasible once the underlying theory has been fully digested in this way."
-
-- **应用触发**：数学应用的可行性依赖 canonical 形式（如微积分在物理学应用）
-- **训练数据**：AI 工具的训练数据是 canonicalization 的产物——**AI 的有效性能建立在人类 canonicalization 之上**
-- **自指结构**：canonicalization 是 AI 能工作的前提
-
-## 为什么最不易被 AI 优化
-
-- AI 缺乏 broad consensus 建构能力
-- AI 缺乏 long temporal scale 的判断
-- AI 缺乏跨 field integration 的全局视角
-- AI 缺乏 teaching iteration 的反馈循环
-
-## 与 Knowledge-Compilation 的关系
-
-| 维度 | [[Knowledge-Compilation]] | Mathematical Canonicalization |
-|------|---------------------------|-------------------------------|
-| 域 | 一般知识管理 | 数学研究 |
-| 动作 | source → entity → topic | restate → right proof → connect → absorb |
-| 主体 | AI agent + human reviewer | 数学 community |
-| 终态 | wiki/entity 节点 | 教科书/参考材料 |
-| 时间尺度 | 月-年级 | 10-50 年级 |
-
-Mathematical Canonicalization 是 Knowledge-Compilation 在数学研究域的具体形态，且时间尺度更长（canonical proofs 需要几十年而非几年）
-
-## 与 Theorem Economy Fall（forward reference，未建 entity） 的关系
-
-- 共同主张：shift from proof generation to proof digestion
-- Canonicalization 是 digestion 的最高阶段
-- Bessis "Fall of the Theorem Economy" 与 Tao 的 canonicalization 论断同源
+Figure 4将其置于求解、验证、沟通及消化接纳之后，但原文明确流程仍可能过度简化；现实中这些工作会反复交织。共同体认可不代替正确性，正式发表也不保证成为标准理论。
 
 ## 关键数据点
 
-- 提出者: Terence Tao（ICM 2026 演讲，2026-08 arXiv）
-- 引用项目: Mathlib、Lean、Mathematical Discourse、Erdős database、SAIR competitions、First Proof、Palomar
-- 关键论断: "AI 的有效性能建立在人类 canonicalization 之上"
+- 2026-08-17提交的[arXiv v1](https://arxiv.org/html/2608.16753v1)，正文日期08-24，§6 Goals 6.4–6.5及Figure 4。
+- Tao认为规范化形成的数学知识有助于后续应用，也是AI数学训练资源的重要基础；不据此推断所有训练数据来自规范化成果或证明AI无法协助规范化。
+- 原文没有给出10–50年、通常几十年或任何阶段速度统计；撤回旧页数字。
+- Mathlib、Mathematical Discourse、Palomar等为附录中的基础设施示例，非已经证明规范化收益的实验。
+
+## 与知识编译的关系（本库综合）
+
+[[Knowledge-Compilation]]可借鉴这一机制：从记录结果发展到校准定义、保留条件及反例、查证关系、合并重复且检验真实复用。Wiki页面存在、链接数或阅读次数不等于理解与吸收；可用独立问题求解、迁移、来源定位及修正成本衡量效用。不预设所有知识域都有统一终态。[[Proof-Indigestion]]描述潜在积压，不等于规范化必然为唯一瓶颈。
 
 ## 前提与局限性
 
-- **前提 1**: 知识生命周期确实有 canonicalization 这一阶段（Tao 主张）
-- **前提 2**: canonicalization 不易被 AI 优化（结构限制）
-- **边界**: 4 个动作是数学域的展开；其他知识域可能有不同动作集
-- **自指**: AI 优化 canonicalization 受限于"AI 自身依赖 canonicalization"的循环——可能存在 structural limit
-
-## 应对策略
-
-1. **强调 canonicalization 价值**：在 hiring / promotion / grant 中纳入 canonicalization 贡献
-2. **结构化基础设施**：Mathlib / Mathematical Discourse / Palomar 等新 venue
-3. **Human-in-the-loop canonicalization**：AI 提议，community judge
-4. **教学反馈回路**：canonical form 通过教学迭代完善
+2026-11-29回核Tao v1 §6–9及附录A，Sanderson客座文的解释工作作为相邻概念。Tao关于广泛审议、慢速与价值的判断非受控研究；AI可以辅助比较证明、检索、形式化及教学材料，但真实质量和共同体采纳须另验。不把作者的训练数据类比当作结构性不可能定理。low/mixed；未验证全部数学案例、形式化工具或教育收益。原PDF索引及hash保留。
 
 ## 关联概念
 
-- [[Terence-Tao]] — 概念提出者
-- [[Proof-Indigestion]] — canonicalization 是 bottleneck
-- [[Knowledge-Compilation]] — 知识生命周期对应
-- Theorem Economy Fall（forward reference，未建 entity） — 强调 shift
-- Natural Proof Friction（forward reference，未建 entity） — canonicalization 的 input
-- [[Human-Curation]] — canonicalization 是 curation 的最高形式
-- [[Tacit-Knowledge-Lock-In]] — canonicalization 传递 tacit knowledge
+- [[Terence-Tao]]、[[Proof-Indigestion]]
+- [[Knowledge-Compilation]]、[[Human-Curation]]
+- [[Tacit-Knowledge-Lock-In]] — 解释可传递部分经验，非同义或完备传输
