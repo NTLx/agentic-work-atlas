@@ -13,7 +13,7 @@ source_locator:
   - "More than a chatbot: agents working the back end overnight：托管人文件摄取、定价、对账、初步 NAV 与来源追溯"
   - "Where Databricks Genie One becomes the answer / FAQ：Genie Ontology、权限治理、人工审批和产品能力主张"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-11-29
 tags:
   - source-summary
   - enterprise-ai
@@ -40,7 +40,7 @@ claim_type: mixed
 ### 2. 质疑
 
 - **案例证据不足**：文章没有提供具名客户、部署前后指标、错误率、节省工时、审计结果或独立评估；“实时”“每个数字可追溯”“每个早晨”等表述是产品能力主张，不能当作已验证生产成效。
-- **引用的宏观收益未经本文展开**：文中转述 BCG 2026 研究估计 Agentic workflows 可提升投资运营产能 55–65%、降低运营成本约 40%，但没有给出研究标题、样本、方法或原始链接。该数值不可由本文独立核验，也不能外推为本产品效果。
+- **引用的宏观收益未经本文展开**：文中转述 BCG 2026 研究估计 Agentic workflows 可提升投资运营产能 55–65%、降低运营成本约 40%，但没有给出研究标题、样本、方法或原始链接。第143轮定位BCG原始报告第三章，数字确为其潜在收益估计；非实测总体或Genie产品效果，详见补证。
 - **本体不是自动正确性保证**：把定义和业务关系显式建模有助于语境一致，但基金主数据、估值规则、侧信条款、权限与时间状态仍可能缺失或过期；语义层会稳定传播错误口径，除非有责任人和变更治理。
 - **后台自动化扩大了责任链**：托管文件、价格源、应计、映射、对账和人工批准任一环节都可能引入错误。文章未说明异常分流阈值、回滚、模型/Agent 版本控制、审计日志留存或操作权限的具体实现。
 - **监管表述不是合规证明**：列举 SEC、Form PF、GIPS、AIFMD 说明问题环境，不代表 Genie One 已获监管认可或能自动满足相应义务。
@@ -55,8 +55,14 @@ claim_type: mixed
 ## 证据边界
 
 - 页面事实：文章发布日期为 2026-10-02，作者为 Andrea DeSosa、Soheyl Rafi、Ralph Laite、Paul Signorelli、Kim Hatton；产品工作流和功能均为 Databricks 自述。
-- 本文是观点/产品介绍，不是研究论文或可复核的客户案例；证据等级因此标为 low。外部 BCG 数字未在本次材料中独立核验。
-- 原文可从 canonical URL 恢复。哈希基于页面 `article--content` 主体文本，去除 HTML 并合并连续空白后计算；不是 HTML 哈希。
+- 本文是观点/产品介绍，不是研究论文或可复核的客户案例；证据等级因此标为 low。本轮定位BCG公开章节的数字出处，但未得到可复算的方法或独立实际效果验证。
+- 本轮重取canonical公开正文，未恢复或逐字核验历史Raw。哈希基于页面 `article--content` 主体文本，去除 HTML 并合并连续空白后计算；不是 HTML 哈希。
+
+## 回核补证（2026-11-29）
+
+[Databricks原文](https://www.databricks.com/blog/capital-markets-buy-side-runs-nav-finance-protects-fee) L23–78，FAQ明确Genie不作投资、估值或赎回决定；后台生成初步NAV供估值人员复核，非自动发布最终NAV。未见具名实际客户及可复核结果。“每项行动有人在环”为产品陈述，不能据此断定每次后台读取、计算都逐项人审；批准及执行权限须按部署明确。
+
+追溯[BCG《Rebuilding Asset Management for an AI-First World》](https://www.bcg.com/publications/2026/rebuilding-asset-management-for-an-ai-first-world)，Global Asset Management Report 2026第三章L758–768、794–797。55–65%投资运营产能提升及约40%运营成本下降确为该章估计，语境为AI-first流程重构，不是Databricks独立业绩；该段无对应样本、基线、计算表或因果方法，不能复算或承诺ROI。非同一指标，不直接换算岗位减少。新增BCG来源待正式晋升，未审报告完整PDF或客户记录。语义层定义、来源链、权限、金额精度/估值时点、外部对账和批准分别验收；保留low/mixed、index/hash。
 
 ## 关联概念
 
