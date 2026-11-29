@@ -3,9 +3,9 @@ type: entity
 title: Model Manager
 aliases:
   - Model Manager
-definition: "分配经济中的人的核心角色，负责分配 AI 工作资源、评估质量、迭代改进"
+definition: "Dan Shipper提出的任务委托、模型选择、质量评估及编辑角色；效果取决于实际任务和成本风险"
 created: 2026-04-10
-updated: 2026-06-15
+updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,91 +23,39 @@ source_raw:
 
 # Model Manager（模型管理者）
 
-> **角色转变**：从 doer 到 delegator，从 maker to manager
-
-## 定义
-
-**Model Manager** 是分配经济中的核心角色。当 AI 能完成大部分执行工作时，人类的核心价值转向：
-
-1. **分配工作** - 决定哪些任务交给 AI
-2. **评估质量** - 判断 AI 输出是否达标
-3. **迭代改进** - 提供反馈让 AI 改进
+> [!definition] 定义
+> Dan Shipper在2024年文章中提出的角色：向AI模型分配任务、选择适当执行者、评估和编辑输出。不是所有个人贡献者必然成为正式管理者，也不意味着领域知识不再重要。
 
 ## 核心能力
 
-### 1. Coherent Vision（连贯愿景）
+| 能力（Shipper原框架） | 操作化（本库综合） |
+|---|---|
+| Coherent vision | 明确目标、上下文、约束、交付物及验收标准 |
+| Clear taste | 能解释偏好、质量问题与可接受差异，不以主观满意替代事实和安全 |
+| Evaluating talent | 用代表性任务测试模型、工具与组合成本；选择、分解或不委托 |
+| Knowing when to get into the details | 根据风险、证据和可逆性设置检查点、升级及最终验收 |
 
-清晰、具体、有目的的愿景表达能力：
+## 委托决策
 
-- 提示越具体简洁，工作成果越好
-- 语言模型可以帮助提炼愿景
+[[Management as AI superpower]]中Mollick提出三个变量：人工基准时间H、单次达到质量门槛的概率p、每次请求/等待/评估的总过程时间A。以下是本库在明确假设下的形式化，并与GDPval原论文附录A.2.1一致，而不是Mollick文章中独立验证的通用公式：
 
-### 2. Clear Taste（清晰品味）
-
-知道想要什么，能表达为什么不对：
-
-> 最差的管理者说"不对"，但无法解释问题。
-> 最好的管理者有清晰品味，AI 能更好地创造连贯内容。
-
-### 3. Talent Evaluation（人才评估）
-
-评估 AI 模型能力：
-
-- 哪个模型适合什么任务
-- 如何拆分复杂任务给不同模型
-- 快速测试新模型是否足够好
-
-### 4. Detail Management（细节管理）
-
-知道何时深入、何时放手：
-
-- 不像 micromanager 亲力亲为
-- 不像 hands-off manager 完全放任
-- 知道问什么问题、何时检查
-
-## Delegation Equation
-
-Ethan Mollick 提出的委托决策公式：
-
-```
-是否委托 AI = f(Human Baseline Time, Probability of Success, AI Process Time)
-```
-
-- **Human Baseline Time**: 你自己做需要多久
-- **Probability of Success**: AI 一次成功的概率
-- **AI Process Time**: 请求、等待、评估的时间
-
-## 与传统管理的区别
-
-| 维度 | 传统管理 | Model Manager |
-|------|---------|---------------|
-| 资源稀缺性 | 人才稀缺 | "人才"充裕廉价 |
-| 委托原因 | 不能自己做 | AI 更快更便宜 |
-| 核心挑战 | 找到好人才 | 知道要什么 |
-
----
+- 一次尝试后，若识别为不合格便由人从头完成：期望时间为 A + (1-p)H；相对人工节省 pH-A。若A小于pH且风险可接受，才有预期时间收益。
+- 若每次尝试独立、p及A固定且大于零，最多尝试n次后人工兜底：期望时间为 A[1-(1-p)^n]/p + (1-p)^n H。无限重试的A/p是理想数学极限，不是生产策略。
+- p应以真实任务和独立验收校准，而非直接用benchmark胜出率；若误收错误、纠正代价非H、迭代学习或并行等待存在，须改变模型。区分人工投入、端到端时延、模型/工具成本及风险损失；不应重复计入A已经包含的审查时间。
 
 ## 关键数据点
 
-- GPT-5.2 Thinking 和 Pro 模型在 GDPval 任务中平均 72% 的时间打平或击败人类专家
-- 人类专家完成 GDPval 任务平均需要 7 小时，AI 只需几分钟但检查需要 1 小时
-- 如果任务需要 1 小时，AI 只需几分钟但检查需要 30 分钟，只有高成功率才值得委托
-- 如果一个任务需要 10 小时，值得花数小时与 AI 合作
-- 委托决策公式：是否委托 AI = f(Human Baseline Time, Probability of Success, AI Process Time)
+- Shipper [2024-01-19原文](https://every.to/chain-of-thought/the-knowledge-economy-is-over-welcome-to-the-allocation-economy) L38–96：四种能力、逐步委托微技能及采用惯性是观点，非人员绩效试验。
+- Mollick [2026-01-27原文](https://www.oneusefulthing.org/p/management-as-ai-superpower) L16–59：四天创业课堂原型及相较以往整学期进展约一个数量级为教师估计；未报告样本量、匹配对照或商业结果。
+- [GDPval v1](https://arxiv.org/html/2510.04374v1) A.2.1：220题gold子集人工基准均值404分钟（经专家复核的自报），专家评分时间均值109分钟（监测首轮比较），非每题固定7h和1h。原论文以模型胜率作为代理，Table 2 GPT-5一次+兜底速度/成本1.12x/1.18x，无限重试模型1.39x/1.63x，未计人工交付审查或灾难性错误。非实测工作流。
+- [GPT-5.2发布表](https://openai.com/index/introducing-gpt-5-2/) 2025-12-11：Thinking/Pro胜或平70.9%/74.1%，明确胜出49.8%/60.0%，强制分胜负61.0%/67.6%，不同评分口径。Mollick约72%和1h检查为情景近似，不可直接等同p或实测节省3h。
 
 ## 前提与局限性
 
-- 依赖前提：AI 速度足够快且成本足够低，使得委托的 overhead 值得
-- 适用边界：适用于 Human Baseline Time > AI Process Time × (1/Probability of Success) 的场景
-- 局限性：对于看似 plausible 但实际失败的任务，检查和纠正可能比自己做更耗时
-- 领域专业知识是关键：专家知道给什么指令、能更快发现错误、更擅长纠正
-- 不是所有任务都适合委托：需要明确输出标准的任务比开放性任务更适合
+2026-11-29回读两项本地Raw全文及canonical正文，核GDPval v1附录A.2.1与发布表。medium/mixed：委托框架及明确数学假设可复核，生产效果需验证。专家知识有助于规格、检测和纠错，不是被委托替代的必要剩余物；模型自评、权限与责任不同于人类管理。优先进行低风险、可恢复、可验收任务的小样本对照；设有限预算、真实终态及独立检查。未复算GDPval逐题数据、测实际工作流或课堂效果。新增论文及官方发布材料待正式来源晋升。
 
 ## 关联概念
 
-- [[Allocation-Economy]] - Model Manager 是分配经济中的核心角色
-- [[Agentic-Engineering]] - Model Manager 管理 coding agents 的工程范式
-- [[Taste]] - Clear Taste 是 Model Manager 的核心能力之一
-- Delegation to AI - 委托决策公式的具体应用（详见 raw: *Management as AI superpower*）
-
-> **来源**：Dan Shipper (Every), Ethan Mollick (Wharton)
+- [[Allocation-Economy]]、[[Dan-Shipper]]、[[Ethan-Mollick]]
+- [[Agentic-Engineering]]、[[Taste]]、[[Judgment]]、[[Decision-Quality]]
+- [[Agent-Verification]]、[[Input-Output-Outcome]]
