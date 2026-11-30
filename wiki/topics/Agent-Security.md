@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261029-openai-updated-model-spec]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
   - "[[20261027-verge-anthropic-ipo-safety-governance]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
@@ -56,6 +57,14 @@ source_raw:
 ---
 
 # Agent Security（Agent 安全）
+
+## 行为规范、上下文证据与执行授权分层（2026-10-29）
+
+[[20261029-openai-updated-model-spec]] 记录 OpenAI Model Spec 的五项价值重组及对上下文、自治、副作用和人类监督的更新。
+
+- **判断（综合）**：行为价值、指令权威、上下文事实与实际执行权限是不同控制层；历史记忆可帮助解释意图，但不自动赋予行动权。模型可进行语义风险判断，外部执行器仍需独立核对授权、风险和实际效果。
+  - **证据**：[[20261029-openai-updated-model-spec]]；[版本化规范](https://model-spec.openai.com/2026-10-29.html) 的 chain of command、context、oversight 与 side effects 条款。
+  - **边界**：规范证明厂商所声明的目标行为，不证明生产模型完全遵从、提示注入已解决或具备强制执行能力。用户可纠正推断并撤销授权的机制仍须实际测试。
 
 ## Deferred tool call：把人工批准实现为可持久化暂停/恢复，而非聊天承诺（2026-11）
 
