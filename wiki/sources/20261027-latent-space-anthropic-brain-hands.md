@@ -7,7 +7,7 @@ original_raw_file: "20261027-latent-space-anthropic-brain-hands.md"
 original_body_sha256: "203527f8fd384d53efb26138f64c579be77daaf897f59d04340ec7a536296092"
 indexed_at: "2026-10-29T22:36:00+08:00"
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-30
 tags:
   - source-summary
   - agent-security
@@ -49,13 +49,13 @@ Anthropic 嘉宾称 reasoning trace / chain-of-thought extraction 是强力 dist
 
 因此团队在推出约束时同时联系 open-source harness maintainers 和大客户；当 preserved-thinking 会破坏客户自制 compaction strategy 时，Anthropic 在 API 内提供新的 compaction 能力以保留合法用例（12:21–13:09）。
 
-**判断**：安全约束若改变 Agent 的上下文或状态协议，就必须被视为 API contract migration。有效的安全发布不仅是“禁止旧行为”，还要给合法 harness 提供可迁移的替代 primitive，否则客户会被迫绕过安全边界或永久停留在旧集成。
+**判断**：安全约束若改变 Agent 的上下文或状态协议，就必须被视为 API contract migration。有效的安全发布不仅是“禁止旧行为”，还要给合法 harness 提供可迁移的替代 primitive，否则可能导致合法用例受阻、客户停留在旧集成或寻求不安全的替代路径；这些是风险推论，不是访谈测得的结果。
 
 #### 核心结论 3：“Brain separate from the hands”把推理控制面与执行面拆成不同信任域
 
 访谈最有复用价值的架构段落出现在 1:03:28–1:07:50。Claude managed agents 的 harness 运行在 durable server；执行代码的 “hands” 则是按需启动的 sandbox/container。最初这样设计主要为了 latency 与 reliability：不必先启动完整 sandbox 才返回 token；sandbox 即使死亡，Agent 的 harness 和独立状态也不会一起死亡（1:03:39–1:04:52）。
 
-后来安全收益成为更重要的属性。需要访问 MCP、CLI 或第三方 API 时，credential 存在独立 vault；Agent 只看见 placeholder，真正 secret 在 egress 时由 proxy 注入。因此推理/执行环境与 credential store 之间存在基础设施隔离，而不是依赖模型“不要读 secret”（1:05:15–1:06:21）。同一 sandbox 层还能配置 domain allowlist 或完全关闭网络访问，限制不可信代码的 egress（1:06:30–1:07:03）。
+后来安全收益成为更重要的属性。这里的 durable harness 指工作连续性，而非某个 harness 进程必须永久存活；状态与执行环境分离的具体实现和恢复边界应另行核对。需要访问 MCP、CLI 或第三方 API 时，credential 存在独立 vault；Agent 只看见 placeholder，真正 secret 在 egress 时由 proxy 注入。因此推理/执行环境与 credential store 之间存在基础设施隔离，而不是依赖模型“不要读 secret”（1:05:15–1:06:21）。同一 sandbox 层还能配置 domain allowlist 或完全关闭网络访问，限制不可信代码的 egress（1:06:30–1:07:03）。
 
 ~~~text
 durable harness / state   (brain)
@@ -72,7 +72,7 @@ credential-injecting proxy ----> secret vault
 allowlisted external service
 ~~~
 
-**判断**：对高权限 Agent，最稳健的安全边界不是“把 Agent 放进更坚固的一个盒子”，而是把 **reasoning/state、execution、credentials、network authority** 拆成不同信任域，让单一 sandbox compromise 不能自动获得长期身份与任意网络能力。
+**判断**：对高权限 Agent，一种降低共置风险的安全设计不是“把 Agent 放进更坚固的一个盒子”，而是把 **reasoning/state、execution、credentials、network authority** 拆成不同信任域，让单一 sandbox compromise 不能自动获得长期身份与任意网络能力。
 
 #### 核心结论 4：训练中的“越狱沙箱”事件与生产风险必须区分 environment contract
 
@@ -113,6 +113,14 @@ allowlisted external service
 - **判断**：高权限 Agent 的生产安全应优先采用 `control plane / execution plane / secret plane / network plane` 分离，而不是把模型、状态、代码执行和长期凭据共置在一个 sandbox 中。
   - **证据**：[[20261027-latent-space-anthropic-brain-hands]]（1:03:28–1:07:50）；其中明确描述 durable harness、临时 execution environment、独立 credential vault、placeholder 与 egress injection。
   - **边界**：这是 Anthropic managed-agent 架构的一手描述，不是独立渗透测试；分离架构降低可达权限与 secret exposure，不等于任一组件无法被攻陷。
+
+## 2026-11-30 证据复核与应用边界
+
+重取官方节目转写关键段（06:26–07:31、09:59–14:11、17:37–19:03、19:45–22:01、23:40–26:10、1:03:28–1:07:50、1:44:47–1:46:29），主要编译主张与原文一致。未重获历史721段规范化字节或复听全节目。关于更难蒸馏、CPU约束及安全效果仍为厂商经验，不是独立量化结果。保持 medium/mixed/index 及历史哈希。
+
+**待正式晋升的交叉证据（同一厂商，非独立验证）**：[Scaling Managed Agents with stable interfaces](https://www.anthropic.com/research/managed-agents) L57–75 明确将 brain、hands 与 session event log 拆为独立接口。harness 自身也可替换并从持久事件恢复；sandbox 重建不保证未持久化文件或外部副作用可恢复，重试仍需业务幂等与结果对账。Git资源凭据与 MCP OAuth vault/proxy 是两类接入方案；代理仍可利用获准能力，不能将凭据不出域解释成授权动作无风险。[How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude) L129–135、167–179 区分隔离、事后可观测性与实时检查，并披露自研 allowlist proxy 曾有缺陷；远程工具行为可在获准后改变。以上材料待按现有 Promotion 流程处理，不视为本轮新增稳定来源。
+
+**验收建议（综合推理）**：分别模拟执行器丢失、harness 进程崩溃、外部调用结果未知、撤权后重试及获准服务上的越权动作；核对持久会话、业务终态、实际权限、审计连续性和合法任务回归。训练环境的越界意图与生产环境的可达能力分别度量；不因架构分离就免除真实部署验证。本轮未实测 Anthropic 运行时。
 
 ### 关联概念
 
