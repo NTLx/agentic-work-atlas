@@ -8,7 +8,7 @@ original_body_sha256: "6206736e857b30fce30e3c3ac86c0f722b7ee78243247da23b5e3b4cb
 transcript_text_sha256_normalized: "3df2682fe4a8a11c02268ba21b0f2a9bfdd6a3648593e1c6cffef4bc275824bd"
 indexed_at: "2026-11-20T11:09:39+08:00"
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-11-30
 tags:
   - source-summary
   - agentic-engineering
@@ -71,9 +71,9 @@ source_locator:
 #### 核心结论四：Linear 的商业化同时保留 Seats 与 Usage，拒绝假精确的“按产出计价”
 
 - **原文（50:06–57:07）**：Cordova 认为 **Outcome-based Pricing** 听起来很好，例如客服 Agent 成功解决一条对话可以收费，但“正确把 Bug 分给某个人”究竟值多少钱？有的公司把它视为 PM 工作，有的公司将其视为日常维护；很难建立通用可审计的价值单位。Linear 因而保留 seat，并对成本较高的功能做使用量/AI Credits 计价。
-- **原文细节**：Linear Agent 的 Chat 功能决定免费，虽然调用前沿模型；在 Coding Sessions 等高成本操作中，用户可选择 OpenAI/Anthropic 模型与 Harness，以模型 API 的公开价格加小幅加价收费；Loops/周期任务按 AI Credit。其原则是不会突然把旧时免费功能改为收费，而是把**新 AI 功能**先做免费 Beta，并告知将来的收费意图。
+- **原文细节**：Linear Agent 的 Chat 功能决定免费，虽然调用前沿模型；在 Coding Sessions 等高成本操作中，用户可选择 OpenAI/Anthropic 模型与 Harness，访谈称模型 API 公开价格加小幅加价收费（与官方计费文档冲突，见第158轮勘误）；Loops/周期任务按 AI Credit。其原则是不会突然把旧时免费功能改为收费，而是把**新 AI 功能**先做免费 Beta，并告知将来的收费意图。
 - **综合判断**：避免给难以定义的“自动分派”强行标一个单位业务价值；先将 `base entitlement (seat) + metered compute / high-cost execution + observable usage receipts` 分离，再按具体客户收益研究真正有可审核单位的 Outcome 计费。
-- **边界**：这解释 2026 年 11 月受访时 Linear 的商业逻辑，具体套餐、价格和可选模型随时间会变，不能作为永久产品规格。API 成本加价不能保证外部供应商价格变化后仍维持同一毛利。
+- **边界**：这解释 2026 年 11 月受访时 Linear 的商业逻辑，具体套餐、价格和可选模型随时间会变，不能作为永久产品规格。模型费率传递与沙箱另计不能保证外部供应商价格变化后仍维持同一毛利。
 
 #### 核心结论五：没有 SDR/FDE 是一种有边界的产品策略，不代表不需要真人售前和实施支持
 
@@ -157,6 +157,14 @@ source_locator:
 - 所有经营结果、组织安排、访谈时点的模型/收费状态均具有时间性；Linear 公开博客可以复核对外数字，不构成第三方审计。
 - 超出访谈的主观判断均标为**综合判断**，关于 n8n 与 LLM WiKi 的部分是“可测试方案”，**本轮并未修改生产自动化系统**。
 - 经来源生命周期处理后将保留官方 `canonical_url`、文本摘要哈希和时间戳定位；Source Summary 是证据地图，不是独立 Evidence 或原始全文副本。
+
+## 第158轮补证（2026-11-30）
+
+重取[官方迁移节目及转写](https://latent.space/p/linear-scaling/) L63–114、195–201、265–267、297–303、357–360，核主要GTM、客户支持、模型成本与组织机制；未复听、重新通读全部节目或恢复历史字节。受访者拒绝LLM独立发送客服答复为Linear当时策略；无升级投诉为个人回忆，非零缺陷。约170人/同行一半人力是自报及估计，未核统一分母；非小组织永久不增员。复核[CEO 8月26日公告](https://linear.app/now/sharing-growth-with-the-people-building-linear) L22–38：已完成99M美元tender而非新增primary capital，公司自报cashflow positive、超过100M ARR、40k付费公司、177% NRR，未公开审计报表和计算周期；95%付费workspace安装Agent、50%创建工作及7倍带PR的issue非已完工率。公司明确仍计划增加团队，公告列30余空缺为历史时点。
+
+**计费勘误**：[8月20日官方变更日志](https://linear.app/changelog/2026-08-20-coding-environments) L42–52已写明模型按provider公布费率不加价、sandbox按时长收费，和11月访谈口述小幅加价冲突。[当前AI Credits文档](https://linear.app/docs/ai-credits) L73–111、134–175明确预付workspace共享余额、coding按模型费率无加价加独立sandbox（现按5分钟及规格），BYOK/Claude组织链接由供应商直接计模型费用，sandbox仍需credits；Loops触发coding另计。失败、重试及部分完成按消耗计费；余额非精确实时、并发可短暂为负；credits通常12个月到期。不能把预付余额当硬实时限额或只按成功业务结果计费。保留访谈原话为历史表述而非当前价格合同，未取得实际账单、用户账户权限或独立验证收费。
+
+对企业网关的启发（本库判断）：区分席位权利、模型token、运行环境、失败/重试、用户预算及真实业务验收；外部供应商报价不保证全链路成本。保持medium/mixed及历史index/hash，新增官方计费材料待正式晋升。
 
 ## 关联概念
 

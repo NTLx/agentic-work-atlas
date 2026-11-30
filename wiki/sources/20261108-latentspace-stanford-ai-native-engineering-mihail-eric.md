@@ -8,7 +8,7 @@ original_body_sha256: "39473441f59b5074b913b4258dbc4841e048f5883e64ae7355e939202
 transcript_text_sha256_normalized: "63da36c03da72c4f76f44f78bdf427181d7615c3654c0379b3e8224c60615bf5"
 indexed_at: "2026-11-09T13:35:18+08:00"
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-30
 tags:
   - source-summary
   - coding-agents
@@ -119,6 +119,16 @@ source_locator:
 - **判断（综合）**：生产 Agent 扩容的真正前提是可运行、可回滚、可验证的工程工作区与严格的状态/权限控制，而不是增加模型数量。
   - **证据**：官方访谈 59:21–1:12:37、1:20:37–1:41:22；Monaco [一手工程博客](https://www.monaco.com/blog/agent-developer-workspaces)。
   - **边界**：团队规模、历史云基础设施和业务敏感度影响适用性。统一网关、自动审查和软件工厂的架构推测需另行技术验证。
+
+## 第158轮补证（2026-11-30）
+
+重取[官方迁移页及转写](https://latent.space/p/cs146s/) L66–86、177–196、199–202、285、378、392–412、454–463。当前课程为Fall 2026，访谈时约第二周，OSS真实维护者反馈是课程设计，并非所有学生已完成合并；保留先修和独立评价要求。[课程官网](https://themodernsoftware.dev/) L13–28、51–56列CS111/CS161等价编程经验、建议CS221/229，说明先修不只是会使用工具。原文反对用AI生成速度代替理解；数百行核心循环是教学抽象，不能推导完整Harness复杂度。关于OSS供应链，受访者明确指出安全净效应未证实；自建也会引入新错误。Faros数字仍仅show notes二手引述，本轮未核原始数据，不新增定量结论。
+
+[Monaco工程原文](https://www.monaco.com/blog/agent-developer-workspaces) L42–53：应用运行时采用已有docker-compose而非额外引入Kubernetes到每个工作区，数据库golden与clone在Kubernetes，使用脱敏快照作为seed、受限凭据访问及workspace-scoped数据库；内部AMI预装系统依赖以减少容器嵌套及AWS集成复杂性。区分平台编排层、应用运行层及数据层；脱敏seed/只读Datadog等为设计声明，不能证明生产环境完全隔离、无再识别或所有权限安全。未部署或审实际配置。
+
+[Geoffrey Litt原文](https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html) L119–148：literate diff按有意义顺序解释改动，作者仍阅读实际diff；五题测验是个人理解门槛，HTML/Notion为输出选项。模型生成的解释及测验也可能遗漏或误导，理解检查不能证明行为正确或安全。可用独立测试、实际代码定位及失败解释验证理解与正确性，不强制所有改动额外生成文档。
+
+本轮复核已编译关键段而非重新通读全部两小时、复听或重算规范化哈希。保持medium/mixed/index/hash，未核教学成效、真实生产安全、Monaco净成本或第三方PR研究。
 
 ## 关联概念
 

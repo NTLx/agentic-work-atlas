@@ -7,7 +7,7 @@ original_raw_file: "20261102-latent-space-legora-legal-agents.md"
 original_body_sha256: "7cdb50e751db8c482a1627e17a72053c829ae20564d72ca06b6e838363cb28f4"
 indexed_at: "2026-11-03T12:36:28+08:00"
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-11-30
 tags:
   - source-summary
   - agent-evaluation
@@ -42,7 +42,7 @@ source_locator:
 
 主持人提出把真实 trace 用 LLM paraphrase 成 synthetic trace；Lauritzen 的回答很保守：仅去掉名字并不一定安全，团队倾向选择信息泄露风险最低的表示。可接受的信号更接近“属于哪一种任务 / practice area / 已知 failure mode”的分类，而不是保留一条语义接近原始客户工作的完整替身（27:39–28:34）。
 
-**判断**：当生产数据不能进入供应商学习环时，eval engineering 的核心问题会从“如何采更多样本”变成 **如何在 privacy budget 内最大化可辨识信号**。这是一条观测性—隐私 frontier：越接近真实 trace，学习价值越高，但泄露面也越大；越压缩为 coarse label，越安全，但对未知失败和长尾分布的可见性越低。
+**判断**：当生产数据不能进入供应商学习环时，eval engineering 的核心问题会从“如何采更多样本”变成 **如何在 privacy budget 内最大化可辨识信号**。这是一条观测性—隐私 frontier：越接近真实 trace，学习价值越高，但泄露面也越大；压缩为coarse label通常降低可识别信息，仍需评估小样本、组合推断和实际处理路径；同时会降低对未知失败和长尾分布的可见性。
 
 #### 核心结论 2：领域 Agent eval 应建模完整项目世界，而不是只测单轮答案
 
@@ -130,6 +130,14 @@ domain workflow model
 #### 对标 [[Tacit-Knowledge-Lock-In]]：看不到 traces 会削弱供应商吸收客户隐性知识的能力
 
 这与传统 FDE/生产反馈飞轮形成反向案例。客户若不开放真实 traces，供应商较难把客户的边界案例直接沉淀为自身平台能力；但如果客户自己的 workflow、eval rubric 和 precedent abstraction 没有可导出地保存在内部，也仍可能通过配置和产品依赖形成另一种锁定。
+
+## 第158轮补证（2026-11-30）
+
+重取[官方节目及转写](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/building_legal_agents_when_you_can_t_see_the_data_-_jacob_lauritzen_cto_of_legora) L33–59、185–207、247–266、360–364，回核模型选择、项目型评测、隐私、供应商及真实trace主要论点；未重获原511片段固定字节或逐句复听。10000文件data room为评测世界示例，不是已公开真实客户数据集。模型70%→99%引用改善为受访者自报，未定义准确率分母/任务分布、版本或独立对照。模型选择器已经加入（并非永久隐藏模型选择）；按任务维护质量/成本/延迟的权衡仍是产品理念。不能把项目型评测等同于训练已完成或所有领域工作通过。
+
+公开[EU预批准子处理方清单](https://legora.com/legal/eu-pre-approved-sub-processors) L44–101、133–191、232–295分别列地区、处理目的、数据类别和驻留，包括Microsoft、AWS、Google、OpenAI及其他服务。与访谈Azure历史叙述区分；批准列表不意味着所有客户均使用所有服务，也不证明每个请求路径、驻留或转移合同已符合客户要求。[安全页面](https://legora.com/security) L98–134描述留存、访问治理、BYOK及SSO等企业能力，不等于所有套餐/租户已启用或零留存。供应商不能查看生产trace的访谈说法不等于系统不处理客户内容或没有任何日志；其也承认特定情况下取得真实trace极有价值，具体授权及例外未知。粗分类信号需最小化、授权、访问控制和再识别风险验证，不是形式化差分隐私或零泄露保证。匿名合成样本和实际流量分布不能假定一致；可考虑客户侧独立评测、聚合报告与失败升级（本库建议，未实施）。
+
+未核客户合同、子处理方实际调用日志、独立安全/法律质量审计或模型评测结果；保持medium/mixed、历史index/hash，新增官方材料待正式晋升。
 
 ### 关联概念
 
