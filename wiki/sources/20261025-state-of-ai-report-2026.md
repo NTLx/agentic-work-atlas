@@ -22,7 +22,7 @@ claim_type: mixed
 
 ### 1. 浓缩
 - **Harness 会显著改变同一模型的任务表现，跨模型/Agent 比较必须披露执行 harness 并控制变量**：报告引述实验称，同一模型更换 harness 在 SWE-Bench Mobile 上有 6 倍提升；另一个 3 模型 × 3 harness、100 个 SWE-bench Verified 任务的实验中，GLM-5.1 从 minimal harness 的 52.5% 到 full harness 的 65.5%，该实验中 harness 引起的表现方差是模型方差的 7.8 倍（PDF 第 8 页，印刷页/slide 7，“Same model, better harness = stronger agent”）。这些是报告转述的研究结果，不是 Air Street 自行实验。
-- **AI 正进入研究工作的执行环节，但“活动量”不能直接等同于完整研究能力**：报告摘要称 Claude 在 Anthropic 2026年8月原型研发自动化指数中主导（AL4）26%的加权工作，人类仍监督，并强调选择值得做的实验仍是下一前沿（PDF 第 4 页，印刷页/slide 3）；另处称 OpenAI 报告每个人类工作日对应 3.1 agent-workdays，并明确这是活动度量而非等价产出（本轮恢复文本定位slide 23；原记录slide 41尚待原版页面复核）。前者的原始口径依赖 Anthropic 的测量，后者是 OpenAI 自报指标。
+- **AI 正进入研究工作的执行环节，但“活动量”不能直接等同于完整研究能力**：报告摘要称 Claude 在 Anthropic 2026年8月原型研发自动化指数中主导（AL4）26%的加权工作，人类仍监督，并强调选择值得做的实验仍是下一前沿（PDF 第 4 页，印刷页/slide 3）；另处称 OpenAI 报告每个人类工作日对应 3.1 agent-workdays，并明确这是活动度量而非等价产出（PDF 第24页/slide 23；第170轮原版复核确认历史slide 41定位错误）。前者的原始口径依赖 Anthropic 的测量，后者是 OpenAI 自报指标。
 - **报告用增长、供给约束与未兑现预测并列描绘产业状态，不能把趋势叙事当成确定预测**：例如它列出 OpenAI 与 Anthropic 合计约 1,050 亿美元年化收入运行率，同时在预测部分单列未来 12 个月的九项判断（PDF 第 83–84 页/印刷页 82–83；第 239 页/印刷页 238）。运行率是特定月份的年化截面，不是全年确认收入；报告将预测与已发生事项分开呈现。
 
 ### 2. 质疑
@@ -38,12 +38,12 @@ claim_type: mixed
 
 ### 证据定位与类型
 - **报告作者归纳/判断**：slide 3 的年度摘要、slide 7 的“harness matters”叙事、slide 238 的 2026 预测；属综合叙事/预测，不作为独立观测事实。
-- **公司披露**：Anthropic 的模型研发工作占比（slide 3）、OpenAI 的 agent-workdays（本轮恢复文本定位slide 23，历史slide 41待核）、OpenAI / Anthropic 的运行率（slide 82）。这是被报告转述的当事方披露。
+- **公司披露**：Anthropic 的模型研发工作占比（slide 3）、OpenAI 的 agent-workdays（PDF 第24页/slide 23）、OpenAI / Anthropic 的运行率（slide 82）。这是被报告转述的当事方披露。
 - **二手引用/外部研究**：slide 7 的 benchmark 结果；slide 82 对 Financial Times 的毛利率口径引用；slide 83 对 Exponential View 与 The Economist 行业规模估计的并列转述。需沿报告页脚引用回到原始研究或报道再做投资/决策用途。
 - **时间边界**：封面日期 2026-10-08；正文主要分析此前 12 个月，收入数字明确截至 2026 年 7–8 月，2025 预测复盘与未来 12 个月预测各自有单独时间窗。
 - **本报告核验结果**：未在此 PDF 中找到“AI 产品毛利率约 52%”或“推理成本占收入约 23%”这两个精确表述；同名旧年份/其他统计口径不能据此视为本版报告的佐证。
 
-## 2026-11-30 定向复核（尚未首次核销）
+## 2026-11-30 定向复核（第164轮历史记录）
 
 原canonical PDF直接获取因40,746,525 bytes超工具上限失败；[Air Street镜像PDF](https://stateofai-pdfs.airstreet.workers.dev/State-of-AI-Report-2026.pdf)可检索到slide 3、7、23、82–83的正文（L60–67、236–240、1063–1068、3352–3402），但页面截图均因大小/缓存失败，文本未覆盖尾部预测和披露页。结合[发布方2026年10月8日发布文](https://press.airstreet.com/p/state-of-ai-2026)核日期及身份，[官方数据页](https://www.stateof.ai/2026-explore/data/agents) L13–35核Harness主张，[官方预测数据页](https://www.stateof.ai/2026-explore/data/predictions)核上年10项预测为2命中/5部分/3未命中及本年9项预测；这是发布方自评，非独立预测审计。原PDF哈希、slide 41原定位、240披露及完整报告未再次核实；保留历史记录和索引身份，不把镜像文本等同于原始字节。
 
@@ -51,6 +51,10 @@ claim_type: mixed
 - [Anthropic研发自动化指数](https://www.anthropic.com/institute/measuring-pace-of-ai-development) L38–52、105–118：2026年8月26%为冻结2026年7月任务篮子中AL4加权工作；未测得AL5，超过90%至少AL3。方法每周随机抽各相关部门20%员工，整理约15000任务、542树节点/378叶，按人周任务等分估算权重，不是实际耗时、研究贡献或替代人数。Claude评价依赖内部证据和同家模型；精确人机一致率59%、人人35%、相差不超过一级97%，均不等于真实准确率。固定篮子亦不能直接衡量新增任务或劳动替代。
 - [OpenAI研究加速报告](https://openai.com/index/research-acceleration-view-inside-openai/) L59–79、98–109：3.1是2026年8月中旬8小时工作日口径的Agent运行时间与人类劳动之比，不是3.1倍研究产出。实验增加同时受算力增长影响，规划仍占Agent输出token较小比例，复杂任务仍常需人类干预。不可与Anthropic AL4指标直接比较或相加。收入105B系不同月年化运行率相加，且有会计口径争议，不代表同月、已确认或经审计收入。
 - 综合裁决：模型与Harness需用配对任务、固定预算、真实验收和成本分布分别比较；研究Agent应分开测投入时长、任务自动化、独立正确性、成果与人类关键判断，避免代理指标混用。新增原研究待按Schema晋升；保持medium/mixed、历史索引/hash。本轮仅补证，未完整复核原报告，不增加核销数。
+
+## 2026-11-30 原版恢复与语义复核（第170轮）
+
+Vercel Sandbox 已从 canonical URL 下载 40,746,525 bytes、244 页 PDF，SHA-256 `93f9a0202726d90446ac4954339ba529e446a88de40e338aeb68db0a0298c739` 与历史 `body_sha256` 完全一致。回核 PDF 第3、4、8、24、42、83–84、238–239、241页的文本定位及关键主张：第24页/slide 23 才是 3.1 agent-workdays 的位置，原文明确只表示活动，不等于研究输出；第42页/slide 41 实际讨论 FrontierSWE 与 MirrorCode 的任务、评估预算和排名差异，不是该指标出处。第8页明确 7.8 倍方差比仅限该实验；第4页的26%为 Anthropic 受监督的被测研发工作，AL4、时间与权重来自前述原始材料。第83–84页确认收入时间截面与不同统计范围；第238–239页分别为上年预测结果表和未来12个月九项预测，第241页确认作者投资/顾问利益披露。原版已恢复并核实摘要范围内关键主张；未逐页审阅全部244页未入摘要的产业内容，也不宣称独立验证全部二手研究。保留medium/mixed及索引身份；前轮新增原研究仍走正式晋升，勿重复编译。
 
 ### 关联概念
 - [[Agent-Harness]]

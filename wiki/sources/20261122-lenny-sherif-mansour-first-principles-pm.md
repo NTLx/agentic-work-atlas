@@ -10,7 +10,7 @@ transcript_archive_url: "https://www.dropbox.com/scl/fo/yxi4s2w998p1gvtpu4193/AM
 transcript_archive_member: "Sherif Mansour.txt"
 indexed_at: "2026-11-23T09:05:33+08:00"
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-30
 tags:
   - source-summary
   - product-management
@@ -124,6 +124,10 @@ source_locator:
 ## 前提与局限性
 
 官方全文已验证来源且可以从发布者公开档案恢复；访谈的公司案例仍属于自述。Teamwork Lab 有样本和方法描述，但采用率不是实际业务产出。研究、访谈及本人博客的相关性不能升级为独立因果证据。当前文档以 medium / mixed 标记，源材料的事实与本库迁移建议分离；本次未运行独立组织对照实验。
+
+## 2026-11-30 官方全文再恢复与语义复核（第170轮）
+
+Vercel Sandbox 通过原公开档案的正常下载方式恢复 ZIP，提取 `Sherif Mansour.txt` 91,226 bytes，278 个时间戳，末段 01:21:12；SHA-256 `6a3493940098ad353160472af0845005091a84c19da7f95d0cedff88829168eb` 与历史官方全文哈希完全相同。原始登记文件哈希仍与转写哈希分离。逐项定向回核现有摘要的七组主张：02:14–02:43 中大型组织的客户/产品市场/商业三种context；11:44–12:11 GM/Scientist/Artist是自然发现路径；24:48–25:36 角色合并实验暴露方向而非吞吐瓶颈；32:48–34:15 新人学习与资深领域判断的互补；48:03–48:52 观察开放界面内反复使用模式；52:56 既有产品重构的渐进约束；01:07:12–01:09:12 异议处理与FYI意图标签。原摘要区分案例自述、建议和独立实证的做法仍成立。此轮恢复的是同一份完整官方转写并回核主张，不将补充 Teamwork Lab 的采用指标升级为生产率因果证据；保持medium/mixed、原索引/哈希，不重复增加Entity。
 
 ## 关联概念
 
