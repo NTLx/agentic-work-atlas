@@ -3914,6 +3914,17 @@
       "summary_path": "wiki/sources/20261029-openai-updated-model-spec.md",
       "updated_at": "2026-11-30T17:30:42+08:00"
     },
+    "20261029-openrouter-pdf-table-extraction.md": {
+      "body_sha256": "067a7aea0ed94436261a2de98ff0dfe4bf5cead608d3287c027d4f5cba7e554e",
+      "canonical_url": "https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/",
+      "compiled_at": "2026-11-30T17:33:32+08:00",
+      "indexed_at": "2026-11-30T09:33:30Z",
+      "raw_file": "20261029-openrouter-pdf-table-extraction.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261029-openrouter-pdf-table-extraction.md",
+      "updated_at": "2026-11-30T17:33:37+08:00"
+    },
     "20261031-latent-space-arca-agent-harness.md": {
       "body_sha256": "fa9079ba338bfb563e59913a2d06f768f74b6114495659896d4ef5c4c52ed7a8",
       "compiled_at": "2026-11-05T16:03:36+08:00",
@@ -4742,6 +4753,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-11-30T17:32:06+08:00",
+  "updated_at": "2026-11-30T17:33:37+08:00",
   "version": 1
 }

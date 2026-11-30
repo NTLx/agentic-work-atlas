@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261029-openrouter-pdf-table-extraction]]"
   - "[[20261125-oneill-weekend-machine-mathematics]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
   - "[[20261020-tessl-verifying-intent-not-code]]"
@@ -105,6 +106,12 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## PDF 表格抽取：结构合法不等于业务数据完整（2026-10）
+
+- **判断（综合）**：文件解析、传输成功、输出结构、内容覆盖、字段语义与落盘验收是独立验证层。对于预期有表格的文件，空输出应触发失败或复核；截断后的 JSON 修复不可恢复缺失数据。还须按源文档核验页/表覆盖、行数、单位、重复及小计，保留来源定位。
+  - **证据**：[[20261029-openrouter-pdf-table-extraction]]（Step 3–4；五份合成 PDF、六页、644 单元格的单轮路由对照中，纯文本解析扫描件返回 HTTP 200 和空行集，Response Healing 可使截断的 58 行表格仅返回 5 行合法 JSON）。
+  - **边界**：该小样本并不证明原生 PDF 模型零错误；非空、正常终止与 strict schema 也不是内容正确性的充分条件。合法空表需区别于失败，选型应基于目标文档 golden set、隐私边界、真实成本与重试率。
 
 ## 机器数学：证书的存在不能替代对验收语义的复核（2026-11）
 
