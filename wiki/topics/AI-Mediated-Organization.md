@@ -3,7 +3,7 @@ type: topic
 title: AI-Mediated Organization
 description: "AI 中介组织：系统梳理人与人、人与 AI、AI 与 AI 三类关系如何重塑协作、权力、责任、学习和组织形态"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -28,6 +28,7 @@ related_entities:
   - "[[Chosen-vs-Seen]]"
   - "[[人机对齐]]"
 source_raw:
+  - "[[20261130-openai-the-future-of-the-firm]]"
   - "[[20260502-most-companies-arent-ready-for-ai]]"
   - "[[Enabling agent-first process redesign]]"
   - "[[The layoffs will continue till we learn to use AI]]"
@@ -45,6 +46,20 @@ source_raw:
 
 > [!summary] 核心洞察
 > AI 对组织的影响不是单一的“提效”。它同时重写三类关系：人与人如何对齐和学习，人与 AI 如何分工和承担责任，AI 与 AI 如何协作和被治理。组织形态的核心问题，从“谁做事”变成“权力、信息、责任和反馈如何在混合主体之间流动”。
+
+## AI 在组织层级中的三种位置（2026-11，情景框架）
+
+[[20261130-openai-the-future-of-the-firm]] 提供一个组织拓扑的候选分析框架，而不是实证确认的演化阶段：
+
+| 模式 | 名义位置 | 关键治理问题 |
+|------|----------|-------------|
+| Promoting（晋升） | 个人的下属式 Agent | 人是否拥有真实资源授权、验收和例外处理能力 |
+| Interleaving（交错） | 经理所辖的 AI 同事/职能团队 | 跨人机接口、端到端结果和责任归属 |
+| Layering（夹层） | 上下级之间的 AI 顾问/协调层 | 信息过滤、监督权限、申诉及决策权集中 |
+
+- **判断（分析框架）**：AI 参与组织的名义位置与实际控制权应分别考察；比较三类结构时，应分别追踪目标权、观测权、资源调用权、审批权与结果责任，而不能仅凭汇报关系判断分权程度。
+  - **证据**：[[20261130-openai-the-future-of-the-firm]]（The Promoting / The Interleaving / The Layering，作者情景推演）；本主题既有的人机治理关系提供概念对照，不构成独立效果证据。
+  - **边界**：三种模式可以共存；未验证它们的普及程度、生产率或就业效应。AI 顾问不自动获得人事决策权，数字可见性不等于真实贡献；员工监督需要明确目的、权限、独立核验及纠错途径。
 
 ## 第一性原理：组织是关系系统
 

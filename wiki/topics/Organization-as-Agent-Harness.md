@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261130-openai-the-future-of-the-firm]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
   - "[[20261027-verge-anthropic-ipo-safety-governance]]"
@@ -66,6 +67,14 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## 从工具采用到职能委托：采用成本的不对称性（2026-11，待验证命题）
+
+[[20261130-openai-the-future-of-the-firm]] 提出一个有价值的假设：局部工具通常依赖使用者学习与嵌入流程，更大范围的 Agent 职能若能主动适应组织，可能降低管理者直接委托的门槛；与此同时，覆盖更大职责范围增加了系统构建难度。该文为作者个人情景推演，不是 OpenAI 企业部署研究。
+
+- **判断（候选机制，未实证）**：比较任务工具与职能 Agent，应把使用者学习成本、组织集成成本、持续运营成本、异常处置和授权风险分开计量；用户操作更简单并不意味着总采用成本更低。
+  - **证据**：[[20261130-openai-the-future-of-the-firm]]（The escalator of scope；Firms learn technology; labor learns the firm）；[[20261027-a16z-databricks-future-of-firm]] 提供共享组织状态与业务语义的相邻战略论述，不是独立采用效果测量。
+  - **边界**：上下文、权限、接口、真实结果反馈以及专业责任仍是必要的部署检查对象。对低风险原型与高后果业务流程使用不同审批和验收机制；不能由模型可执行任务范围推出企业应立即重组或取消中间管理。
 
 ## Atlassian：共享判断与双向人才学习是组织能力，而非人数配方（2026-11）
 

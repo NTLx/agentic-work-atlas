@@ -4090,6 +4090,17 @@
       "summary_path": "wiki/sources/20261129-lenny-simon-willison-coding-is-solved.md",
       "updated_at": "2026-11-30T10:47:28+08:00"
     },
+    "20261130-openai-the-future-of-the-firm.md": {
+      "body_sha256": "926bb2ff0626f1a532591ad4833094fd26e39e509889de7d2fc38cc9d0e12b05",
+      "canonical_url": "https://openai.com/index/the-future-of-the-firm/",
+      "compiled_at": "2026-11-30T12:05:22+08:00",
+      "indexed_at": "2026-11-30T04:05:37Z",
+      "raw_file": "20261130-openai-the-future-of-the-firm.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261130-openai-the-future-of-the-firm.md",
+      "updated_at": "2026-11-30T12:05:52+08:00"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "body_sha256": "bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4",
       "compiled_at": "2026-08-22T14:01:13+08:00",
@@ -4709,6 +4720,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-11-30T10:47:28+08:00",
+  "updated_at": "2026-11-30T12:05:52+08:00",
   "version": 1
 }
