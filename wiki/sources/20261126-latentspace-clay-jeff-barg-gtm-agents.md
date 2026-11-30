@@ -6,7 +6,7 @@ source_raw:
 canonical_url: "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai"
 raw_state: full
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 tags:
   - source-summary
   - agentic-engineering
@@ -61,7 +61,7 @@ source_locator:
 
 - **来源（34:16–36:59）**：Barg 称大多数客户不愿面对模型选择，不应要求每个客户追踪每次新模型在各用例上的评测。计划推出 Auto Mode，按任务挑选模型；查 Apple CEO 与查不知名公司的 CEO 需要不同能力。仍保留手选模型，尤其面向 agency 等熟练用户。主持人提出自动模式的 token 消耗信任问题。
 - **综合判断**：将模型能力、价格、限流、数据边界和质量回归封装到路由控制面；给用户简单默认、成本上限、可追踪账单和必要的手动覆盖，而不是暴露不断变化的模型清单。自动路由必须记录实际选择、fallback 与结果，以便验证其不劣于基线。
-- **边界**：没有已上线 Auto Mode 的效果、满意度、成本或对照结果；“多数客户讨厌选择器”是定性自述，不是统计问卷。主持人举的 5% 不是 Clay 实测用户比例。
+- **边界**：访谈没有提供 Auto Mode 的实际效果、满意度、成本或对照结果；当前产品状态见后文复核；“多数客户讨厌选择器”是定性自述，不是统计问卷。主持人举的 5% 不是 Clay 实测用户比例。
 
 #### 五、Eval 应分层：工具轨迹、实际产物、业务成果；三者不能互相替代
 
@@ -122,6 +122,13 @@ source_locator:
 ## 前提与局限性
 
 本篇 medium / mixed 表示一手访谈支撑有限的架构事实和经验描述，不为销售效果、推理价格、模型性能或组织战略赋予独立因果证据。附带的完整 SRT 保存精确时间范围，属于本次用户提供的证据；不将自动字幕视作嘉宾审订稿。全文存为 Raw，保留原有字句及时间轴，不向正文追加分析。以上迁移为综合建议，未在 n8n 或生产系统实施。
+
+## 2026-11-30 消化复核：能力入口、路由与结果契约
+
+- 重读完整摘要并回核发布者[访谈转写](https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/)的 Sculptor 工具表达力、后训练经济性、模型路由、三层评测、负载突发、公平性、CLI/MCP 和 trace 诊断等关键段（网页 L236–283、L305–318、L369–378）。三层评测是实践方向而非业务增量实证；Jev 扫描估算仍保留原摘要的口算差异。未重新计算历史 SRT 全文哈希。
+- 待晋升的一手产品材料：[Workflows](https://university.clay.com/docs/workflows)（L154–203）当前明确新建 Claygent 默认 Auto，按研究任务选模型并按实际模型计费；旧 agent 保留原模型，可手动指定；workflow 可暴露为 API/CLI/MCP routine，作为 Claygent 工具的入口仍渐进开放，修改暴露范围受角色限制。故访谈中的计划不应继续当作现行产品缺失；默认路由也不等于成本固定或质量已实证优于手选。
+- 待晋升的[Clay MCP 重启公告](https://www.clay.com/blog/clay-relaunches-its-mcp-as-a-flagship-partner-with-the-new-chatgpt-for-sales)（L511–545、L565–572）称 ChatGPT 端从调用团队已共享功能扩展到创建 audience、编辑 workflow、启动 campaign；其他客户端更新不能由此推断已全部完成。入口能力、角色授权、方案预览、实际外部终态与业务效果是五个不同验收对象。公告中的可视化预览不能证明发送、CRM 写入等副作用已正确完成；未进行账号级或实际业务操作测试。
+- 裁决：保留原有 medium/mixed 边界。可复用领域原语与一致授权优先于 Harness 入口之争；对 ServerFS/Broker 的迁移应分别验收读写权限、最终状态、重复投递、租约及租户饥饿，不因产品公告直接扩大生产权限或重建队列。
 
 ## 关联概念
 
