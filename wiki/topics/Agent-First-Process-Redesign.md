@@ -177,6 +177,7 @@ FDE 的现场工作把流程问题暴露出来；Agent-First 的设计原则把�
 ## 与现有 Topic 的关系
 
 - [[Organization-as-Agent-Harness]]讲组织作为 Agent 运行时需要目标、流程、权限和学习层。
+- [[AI-Mediated-Organization]]讲人与人、人与 AI、AI 与 AI 的关系及权力、信息、责任和反馈如何重新组织。它是关系层，不等同于本页的具体流程重构，也不等同于组织运行环境。
 - [[AI-Labor-Bottleneck-Shift]]讲 AI 让瓶颈从生成迁移到对齐、集成和结果。
 - [[AI-Apprenticeship-and-Lehrwerkstatt]]讲 Agent 使用过程如何成为组织学习资产。
 - 本 Topic 聚焦流程层：如何把旧工作流改造成 Agent 可以稳定运行的系统。

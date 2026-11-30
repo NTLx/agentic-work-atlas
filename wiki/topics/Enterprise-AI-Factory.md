@@ -119,7 +119,7 @@ Klarna、Lightspeed 和 Mercado Libre 补充了 P&G 之外的另一条路径：�
 
 ## 与 FDE 模式的关系
 
-FDE 模式强调从外部进入客户现场，穿越 [[Integration-Wall|集成之墙]]，再把一次性解法回流为产品能力。
+[[Forward-Deployed-AI-Enablement|FDE 式赋能]]强调进入真实业务现场，穿越 [[Integration-Wall|集成之墙]]，再把一次性解法中可迁移的部分回流为产品或组织能力。两者的适用条件、互补回路及过早平台化风险见 [[AI-Factory-vs-Forward-Deployed-AI-Enablement]]。
 
 P&G 的 AI 工厂是内部版本：不是外部 FDE 进入企业，而是企业自己把业务嵌入、工程化、平台化和学习机制建出来。两者共享同一个原则：AI 落地必须从真实工作流出发，并且每次部署都要留下可复用资产。
 

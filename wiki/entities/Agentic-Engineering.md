@@ -88,6 +88,8 @@ Agent 软件：
 3. 将结果反馈给 LLM
 4. 循环直到目标达成
 
+工程实践与控制流是两个层次：[[Agentic-Engineering-Patterns]] 组织编码代理的工程纪律；[[Building-Effective-Agents]] 区分预定义 workflow 与由模型动态决定过程的 agent，并说明何时采用最小充分架构。确定性流程仍可承载工具调用、权限和验收；使用模型或工具循环本身不构成生产质量保证。
+
 ### Code Execution：决定性能力
 
 > [!important] 核心洞察
