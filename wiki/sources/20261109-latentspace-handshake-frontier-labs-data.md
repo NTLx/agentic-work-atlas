@@ -8,7 +8,7 @@ original_body_sha256: "1dd4575b2735cd63d1ed805f49e020d43876cd10daada5383c7fb63df
 transcript_text_sha256_normalized: "b9b5a808619706836aa4bc72e1a235d59418924db63272b820fadf4435ad3230"
 indexed_at: "2026-11-10T08:49:07+08:00"
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-30
 tags:
   - source-summary
   - AI-Agent
@@ -148,6 +148,13 @@ source_locator:
 - ATLAS-Finance 不同版本（口述 / v1.1.0）中的 rubric 权重、dependency gate、关键错误损失函数及 grader 人机一致性；哪些公开数据可复现？
 - CAREBench 的多利益相关方标注协议，拒绝后继续“安全帮助”的分类边界，如何与误拒率和具体企业政策协调？
 - 专家主导数据生成的单位成本、真实训练收益和供给上限；市场规模预测是否有独立统计支持？
+
+## 2026-11-30 定向补证（仍待首次核销）
+
+- [ATLAS-Finance 技术文章](https://joinhandshake.com/research/benchmarks/articles/atlas-finance-evaluating-ai-agents-inside-a-bank/) L35–57：v1.0.0有100任务、13模拟环境、每任务42–486个二元标准、合计14600（均值146）；通过须满足全部关键标准（权重≥3）且无负向惩罚。该批评测生成于2026-09-03至09-10。分数、pass rate与现实业务正确性不可互换。
+- [ATLAS-Finance 产品页](https://joinhandshake.com/research/benchmarks/atlas-finance/) L38–60：当时v1.1页面中位标准数124.5，最高展示pass rate 14%；版本、模型与运行配置未统一，不能由两版本数字推断进步/退步。厂商自报非独立复现。
+- 技术文章L60–81另述Project Osprey，Python shadow model的既有goodwill处理错误传播到Excel。与访谈Project Falcon是否为同一匿名案例未核，不合并身份。多份一致结果可能共享同一业务假设错误；应独立核业务规则、原始证据、参考结果及验证器。与[[Agent-Verification]]的HelixForge案例构成机制上的跨域对照，非同一统计研究。
+- [官方评测目录](https://joinhandshake.com/research/benchmarks/) L32–54：VIALS针对科研视觉材料理解，CAREBench覆盖500 prompts/12类儿童安全风险；不代表整个科研或生产安全闭环。仅定向复核节目导读和部分转写，未重新读取全部974段或重算历史哈希，仍需回核采购、科研和安全部分。保持medium/mixed/index/hash；新增证据待按Schema晋升。
 
 ## 关联概念
 

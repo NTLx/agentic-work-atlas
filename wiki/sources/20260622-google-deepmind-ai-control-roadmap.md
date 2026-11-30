@@ -10,7 +10,7 @@ source_locator:
   - "R1–R3 risk-conditioned monitoring/response requirements"
   - "R2 >99% coverage targets are roadmap requirements, not deployment results"
 created: 2026-09-19
-updated: 2026-11-29
+updated: 2026-11-30
 tags:
   - source-summary
   - observability
@@ -25,9 +25,9 @@ claim_type: mixed
 
 ### 1. 浓缩
 
-- **coverage、recall、latency 是三个独立的 assurance 量**：看了多少、抓住多少、多久响应不能用一个“有监控”概括。
+- **coverage、recall、latency 是独立的 assurance 维度**：异步监控覆盖、异步检测召回、从标记到调查的时间，以及同步响应覆盖和阻断召回须分别评估；不能用一个“有监控”概括。
 - **高风险 observability 必须接到 synchronous response**：路线图把 block/resample/escalate 等 action prevention 计入 response coverage。
-- **roadmap 给出具体目标但不是实绩**：R2 的 coverage >99%、asynchronous response <24h 等属于 mitigation requirements。
+- **roadmap 给出具体目标但不是实绩**：R2 异步监控覆盖与同步响应覆盖均>99%（分母为达到R2能力阈值的内部Agent流量）、异步响应<24h等属于 mitigation requirements；非实际部署结果。
 - **CoT visibility 有能力边界**：随着 oversight awareness / opaque reasoning 增强，路线图主动从 CoT 转向 behavior-based monitoring，并考虑更高级内部监控。
 
 ### 2. 质疑
@@ -45,6 +45,12 @@ claim_type: mixed
 ## 部分补证（2026-11-29，待续核）
 
 [DeepMind官方介绍](https://deepmind.google/blog/securing-the-future-of-ai-agents/)发布于2026-06-18，区分D1–D4检测规避能力与R1–R3危害执行能力；报告已分析约百万coding agent任务、并搭建监控原型，规模不是召回率或达到路线图目标的证明。原始PDF两次获取超时，搜索索引中§3.5.2明确>99%分母为达到R2能力阈值的内部agentic traffic，而非所有流量；同步阻断目标为最高严重度攻击的压力测试目标。其余定义/阈值沿用本地历史locator，非本轮原PDF逐页回核。未取得PDF截图或完整正文，报告版本日期待核（官方介绍与本地6月22日不同）；本轮仅补证，不计首次语义核销。后续须恢复原报告核表与定义。
+
+## 同作者后续版本复核（2026-11-30）
+
+原Google Storage PDF仍超时；[arXiv v1](https://arxiv.org/abs/2607.13087)（7月13日提交，[36页PDF](https://arxiv.org/pdf/2607.13087)文内日期7月16日）已取得并核印刷页20、21、28截图。p.20定义异步监控覆盖、轨迹检测召回、flag至调查的时间，以及同步防护覆盖、正确阻断攻击轨迹召回；Table 14的D3强调不依赖CoT访问的行为监控，D4进一步考虑监控器串谋及内部信号。p.21 Table 15区分R1渐进扩大覆盖和缩短响应、R2两种覆盖>99%及异步响应<24h、R3较具推测性的额外措施。p.28 §3.5.2明确R2覆盖分母；联合访问控制与同步响应阻断最高严重度攻击>99%是压力测试理想目标，不是已实现成绩。
+
+保留high/mixed仅就正式路线图定义、要求和明确证据边界而言，不代表生产防护实绩高置信。当前本地Raw为定位摘录，原六月版字节及版本差异未核；后续版本不算独立研究或原版完整恢复。本轮补证不作首次核销。
 
 ## 关联概念
 
