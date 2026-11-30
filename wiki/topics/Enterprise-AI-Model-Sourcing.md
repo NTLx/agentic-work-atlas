@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Model Sourcing
 description: "企业 AI 模型采购不应默认等于买最大 frontier API，而应按任务分布、评测证据、成本曲线、部署约束和组织能力分层选择"
 created: 2026-05-24
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Closed-Frontier-Models-vs-Open-Model-Economy]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261029-figma-fluent-editing-model]]"
   - "[[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]"
   - "[[The Return of the Deployment Company]]"
   - "[[Open and closed models are on different exponentials]]"
@@ -35,6 +36,12 @@ source_raw:
 
 > [!summary] 核心洞察
 > 企业 AI 采购的默认问题不应是“哪家 frontier API 最强”，而应是“这个工作流需要哪种模型来源、哪种部署形态、哪种评测证据和哪种组织能力”。最大模型仍然重要，但在可验证、高频、分布清楚的任务中，专门化小模型可能改写质量、成本和稳定性的排序。
+
+## Figma：专业化编辑模型与通用模型按任务协作（2026-10）
+
+- **判断（综合）**：领域模型的竞争力不仅来自参数或训练，还来自原生状态表示、操作工具、真实任务分布和独立验收；路由可将高频局部编辑与开放探索分配给不同模型。
+  - **证据**：[[20261029-figma-fluent-editing-model]]，未发布的 Qwen 3.8 27B 后训练编辑模型 v3 在 Figma 内部编辑评测为 77.8%，Sol 6.1 为 76.9%；实际产品组合使用自有模型与第三方模型。
+  - **边界**：内部任务、样本量和统计区间未公开，不能确认差异显著或推广到其他任务；GA 产品指标由模型、工具和 Harness 共同变化产生，不能单独归因于后训练。应实测质量、延迟、路由失误及全生命周期成本。
 
 ## 为什么这是模型采购问题
 

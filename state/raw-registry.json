@@ -3892,6 +3892,17 @@
       "summary_path": "wiki/sources/20261028-latent-space-supabase-agents.md",
       "updated_at": "2026-11-05T16:03:38+08:00"
     },
+    "20261029-figma-fluent-editing-model.md": {
+      "body_sha256": "953054915826d904d2b139f010470fc881c85cc1d24ebabfe622069b18a3fb83",
+      "canonical_url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+      "compiled_at": "2026-11-30T17:32:00+08:00",
+      "indexed_at": "2026-11-30T09:31:57Z",
+      "raw_file": "20261029-figma-fluent-editing-model.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261029-figma-fluent-editing-model.md",
+      "updated_at": "2026-11-30T17:32:06+08:00"
+    },
     "20261029-openai-updated-model-spec.md": {
       "body_sha256": "075f539c8baf2d8fb6298a7fd26f2e4de05ae6f3ff433e5c0f6770e3f6439651",
       "canonical_url": "https://openai.com/index/updated-model-spec/",
@@ -4731,6 +4742,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-11-30T17:30:42+08:00",
+  "updated_at": "2026-11-30T17:32:06+08:00",
   "version": 1
 }

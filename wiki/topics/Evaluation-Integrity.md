@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20261029-figma-fluent-editing-model]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
   - "[[20261027-ai2-novelty-bench]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
@@ -35,6 +36,12 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Figma：主观任务的质量分解与专家校准（2026-10）
+
+- **判断（综合）**：非完全可验证任务可以分解为局部可检验属性、语义质量与真实用户结果，而不是要求一个模型 judge 判断全部质量。将结构合法、请求满足、组件使用、无关内容保持和视觉体验分别检查，并用独立专家与真实反馈校准。
+  - **证据**：[[20261029-figma-fluent-editing-model]]（原生文件表示、教师候选、确定性 validator、视觉 judge、专家校准；典型失败包括元素重叠和裁切）。
+  - **边界**：厂商未公开完整评测集、评分细则及独立测试；主观审美和真实意图不能被局部结构检查替代。生成与评价模型的共同偏差、分布外编辑和产品指标归因需单独验证。
 
 ## G2i：跨系统业务世界的实体一致性和训练收益需要独立验收（2026-11）
 
