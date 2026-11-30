@@ -4081,6 +4081,15 @@
       "summary_path": "wiki/sources/20261128-latentspace-g2i-gabe-greenberg-training-data-market.md",
       "updated_at": "2026-11-28T11:22:40+08:00"
     },
+    "20261129-lenny-simon-willison-coding-is-solved.md": {
+      "body_sha256": "d9068c085219b2a42056f64b8794a46cbbc5860cf8bc45e6da513ba18b45dabf",
+      "compiled_at": "2026-11-30T10:47:28+08:00",
+      "raw_file": "20261129-lenny-simon-willison-coding-is-solved.md",
+      "raw_state": "full",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261129-lenny-simon-willison-coding-is-solved.md",
+      "updated_at": "2026-11-30T10:47:28+08:00"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "body_sha256": "bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4",
       "compiled_at": "2026-08-22T14:01:13+08:00",
@@ -4700,6 +4709,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-11-28T16:49:23+08:00",
+  "updated_at": "2026-11-30T10:47:28+08:00",
   "version": 1
 }

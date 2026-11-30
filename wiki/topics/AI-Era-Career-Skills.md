@@ -2,7 +2,7 @@
 type: topic
 title: AI-Era Career Skills
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Evals-as-PRD]]"
   - "[[Excellence-as-Operating-System]]"
 source_raw:
+  - "[[20261129-lenny-simon-willison-coding-is-solved]]"
   - '[[20260127-claude-coding-notes]]'
   - '[[Forward deployed engineering at OpenAI]]'
   - '[[Forward Deployed Engineer (FDE) - NYC]]'
@@ -39,6 +40,14 @@ source_raw:
 ---
 
 # AI-Era Career Skills
+
+## 执行成本下降后的决策密度与注意力瓶颈（2026-11）
+
+- **判断（综合）**：工程专长的价值可能从逐行实现迁移到目标选择、可行性判断、反馈设计与高后果决策；当常规执行和局部上下文保留可被 Agent 承担时，人的工作未必变轻，反而可能因并行任务和关键决策占比上升而增加认知负荷。
+  - **证据**：[[20261129-lenny-simon-willison-coding-is-solved]]（Willison 自报半年约 98% 的代码由模型代写、一天发布六项更新、同时推进多个项目并经历睡眠不足；以 AI mania 描述过度投入，以 Deep Blue 描述技能身份焦虑）；[[20260127-claude-coding-notes]]（Karpathy 的个人工作流变化）。两人自述支持现象存在，不提供一般人群的因果估计。
+  - **边界**：代码代写比例不等于节省的工时或价值；AI mania 不是临床诊断。任务并行、自动化验收、组织激励与休息约束决定负荷变化；管理经验和资历层级的收益仍缺独立比较数据。
+- **实践推论**：将 Agent 的在制任务数、待裁决队列、验收返工和实际用户价值纳入管理，避免以 Agent 持续工作或发布数量为唯一目标。人的 agency 在此指选择值得解决的问题及承担行动后果的治理角色，而非对机器自主性上限的经验断言。访谈也收窄了其早期“中级工程师最受冲击”预测，未提供足以裁决不同资历层级就业结果的数据。
+
 
 > [!info] 主题概述
 > 本主题探讨 AI 时代职业技能的演化——从 Prompt 到 Skill，从知识积累到智慧工作，以及如何利用 AI 工具重构工作流程。

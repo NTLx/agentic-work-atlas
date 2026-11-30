@@ -3,7 +3,7 @@ type: topic
 title: Agentic Engineering Patterns
 description: "Simon Willison 的 Agentic Engineering 指南系列，定义 AI 编程代理时代的工程范式"
 created: 2026-04-10
-updated: 2026-11-28
+updated: 2026-11-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -39,6 +39,7 @@ related_entities:
   - "[[ALIGN-Framework]]"
   - "[[Agent-Environment-Misalignment]]"
 source_raw:
+  - "[[20261129-lenny-simon-willison-coding-is-solved]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
   - "[[20261015-meta-forum-ai-native-engineering]]"
   - "[[20261008-claude-effective-agent-automations]]"
@@ -69,6 +70,16 @@ source_raw:
 ---
 
 # Agentic Engineering Patterns
+
+## 从代码生成到可观测闭环：Willison 的个人实践（2026-11）
+
+- **判断（综合）**：可自动化的工程单元正在从单次代码生成扩展到目标明确、工具可用、反馈可观测的迭代循环。工程师的杠杆来自知道什么可行、选择任务与反馈环境、界定终止条件，并校验现实结果；循环次数或持续时间本身不是成功标准。
+  - **证据**：[[20261129-lenny-simon-willison-coding-is-solved]]（访谈中五台设备定位报警声的案例，约 1.5 小时、报告定位约 40 cm；另一游戏案例约 12 小时、模拟约 1,000 场战斗，作者主观评价更有趣）；[[20260410-code-is-cheap]]（代码生成成本与工程成本的区别）；[[20261015-meta-forum-ai-native-engineering]]（运行状态感知和隔离验证）。后两来源支撑相邻机制，不是对该访谈实验结果的独立复现。
+  - **边界**：定位与游戏分别依赖真实传感反馈和代理指标；模拟结果不能替代独立用户体验。访谈的个人效率、自报模型能力与游戏效果未独立复现，不外推为所有工程任务均可自治完成。
+- **判断（综合）**：安全修复也必须区分候选发现、有效性分诊、修复验证、发布和实际部署状态；只有风险暴露得到核验才算闭环。
+  - **证据**：[[20261129-lenny-simon-willison-coding-is-solved]]（受访者报告一次发布修复约 13 个安全问题，并指出大量已部署设备的更新困难）。
+  - **边界**：提示注入抵抗能力改善不是权限隔离或安全证明；不将访谈转述的行业事件及模型版本视作独立已核实事实。参见 [[Agent-Security]]。
+
 
 ## Stanford CS146S：从 Coding Agent 演示迈向真实工程能力（2026-11）
 
