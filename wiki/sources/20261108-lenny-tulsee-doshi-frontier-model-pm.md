@@ -6,7 +6,7 @@ source_raw:
 canonical_url: "https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier"
 raw_state: full
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-30
 tags:
   - source-summary
   - product-management
@@ -51,7 +51,7 @@ source_locator:
 #### 结论三：Evals 与 Vibes 并不矛盾；从 5–20 条真正关心的任务建立质量直觉
 
 - **原文依据（L312–L366）**：Doshi 招聘倾向于每天实际使用模型、有独立判断、能看数据与长轨迹、能亲手做 eval、能够迅速调整路线图的 PM。她建议先挑 **5 个 prompt** 做小规模自评，再积累到能区分模型 A/B 的 **20 个 prompt**，以熟悉且切身相关的场景开始。对长程、多轮行为而言，“怎样才算好”本身就是产品研究。
-- **原文依据（L380–L410）**：她举出 Fitzpatrick 六档肤色尺度与目标场景失配的经历：原尺度为不同的医疗目的而设计，并不能充分表示全球肤色分布。团队采纳 Monk 十档肤色表征并修改产品/模型评价方式。这里的因果机制是**指标是否测量正确对象**，不是“从六档变成十档就自动公平”；访谈未给出可复核的公平性改善幅度。
+- **原文依据（L380–L410）**：她举出 Fitzpatrick 六类皮肤分型被转用于技术肤色评价、与目标场景失配的经历：原尺度用于医疗皮肤分型，受访者认为它不适合全球肤色代表性评价；不能把临床分型与连续肤色的测量当成同一个任务。团队采纳 Monk 十档肤色表征并修改产品/模型评价方式。这里的因果机制是**指标是否测量正确对象**，不是“从六档变成十档就自动公平”；访谈未给出可复核的公平性改善幅度。
 - **编译判断（综合）**：`可观察用户任务 → 专家/用户示例 → 失败与反例 → rubric → 人类校准 → 真正生产栈的回放/运行`。Vibe 适合发现评测没有提出的新问题；Judge/benchmark 适合稳定比较，但也会错；少量探索样本不等于风险发布门禁或统计稳健性。
 
 #### 结论四：60/20/20 是能力演进下的产品期权组合，不是固定投资指令
@@ -104,6 +104,13 @@ source_locator:
 - **判断（综合）**：Harness 是模型外的运行时能力适配层，可以因模型变化而改进；治理不变量必须超越模型能力变化继续有效。
   - **证据**：原附件 L466–L540，并与 [[Agent-Harness]] 的已编译资料交叉参照。
   - **边界**：原文建议“持续重测”，不等于主动取消全部 Skills、状态/安全约束或独立验证。
+
+## 2026-11-30 消化复核：评价对象、技术期权与组织能力
+
+- 完整重读Summary，定向回读本地完整Raw L81–111、123–202、237–274、287–367、381–411、423–447、467–541、547–621、651–743，全部回读revision一致。官方节目页（https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier，L21–53）仍为付费Transcript入口，但身份、日期及主要议题吻合。原附件为本篇一手文本依据，本轮未重新计算历史附件hash或重听音频。原文明确60/20/20数字可变，5–20个prompt用于探索与形成质量直觉；不能据其设置发布风险容忍度。团队共享Skill和拟办workshop不代表已实现10倍效率，受访者关于150%工时为口语，不是测量结果。原文的data/insight分工是工作建议，不否认模型可辅助形成洞察，也不免除数据准确性验证。
+- 补充一手证据（待晋升）：[Google 2022年MST发布](https://blog.google/innovation-and-ai/products/monk-skin-tone-scale/) L228–238、[研究介绍](https://blog.google/innovation-and-ai/technology/research/ai-monk-scale-skin-tone-story/) L273–286，调查对象为美国成年人，评价的是主观代表性感受，十档在表达覆盖与标注可用性之间取舍；不能由此推出全球代表性、模型公平或临床正确性已经验证。评价尺度的构念效度、标注者一致性和真实产品分组效果须分别测试。
+- 补充一手证据（待晋升）：[Stanford HCI 2014 Flash Teams论文登记](https://hci.stanford.edu/publications/paper.php?id=284) L8–14证实Doshi为合作者；[项目说明](https://stanfordhci.github.io/flash-teams/about.html) L1–4、21–29表明Foundry由人定义模块任务、交接、角色与流程，运行时支持弹性组队和进度协调。不能把人类众包研究等同于LLM自主涌现协作，也不把论文登记中工时约减半的自报结果迁移成多Agent提速；未审论文全部方法与样本。
+- 综合裁决：产品评测先区分被测构念、真实用户任务及风险边界，再验证judge和serving；探索集可快速迭代，发布门禁和holdout应独立。旧harness的性能补丁可通过回归删除，权限和审计不变量不可因新模型更强而取消。人才培养用可验证的工作产物、专业判断与持续质量作指标，不用prompt数量、Skill数量或工时代理。本轮保持medium/mixed与原Raw，未运行模型或组织试验。
 
 ## 关联概念
 
