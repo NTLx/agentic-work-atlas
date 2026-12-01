@@ -12,7 +12,7 @@ tags:
   - source-summary
   - agent-verification
   - code-review
-  - testing
+  - regression-testing
 evidence_level: medium
 claim_type: mixed
 source_locator:
