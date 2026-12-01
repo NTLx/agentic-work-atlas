@@ -1639,16 +1639,16 @@
       "summary_path": "wiki/sources/20260727-langchain-own-your-intelligence.md",
       "updated_at": "2026-07-27T12:29:14+08:00"
     },
-    "20260727-openai-work-at-the-frontier.pdf": {
-      "body_sha256": "3ffb4cc2bb97aaac8dc0f5bf715ee17f6f4b4629097b89558aa9d8ab199d4781",
+    "20260727-openai-work-at-the-frontier.md": {
+      "body_sha256": "b68c6dd43d76c38ef240a5825b030553ff8c33bc49de9eed7c05e6ccd00d5252",
       "canonical_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/",
       "compiled_at": "2026-07-28T13:52:35+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260727-openai-work-at-the-frontier.pdf",
-      "raw_state": "index",
+      "raw_file": "20260727-openai-work-at-the-frontier.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260727-openai-work-at-the-frontier.pdf SHA-256 3ffb4cc2bb97aaac8dc0f5bf715ee17f6f4b4629097b89558aa9d8ab199d4781，Git 635cfec964cdbd97ba1908595dc2151ad2456bbf；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-openai-work-at-the-frontier.md",
-      "updated_at": "2026-08-25T01:13:08+08:00"
+      "updated_at": "2026-12-01T08:09:53.734Z"
     },
     "20260727-palantir-ai-sovereignty-alpha-playbook.md": {
       "body_sha256": "12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a1189ce614",
@@ -2185,27 +2185,27 @@
       "summary_path": "wiki/sources/20260819-valley101-e249-token-economic-pivot.md",
       "updated_at": "2026-08-21T18:32:18+08:00"
     },
-    "20260820-arxiv-2608.15304-cognition-induced-risks.pdf": {
-      "body_sha256": "8d4fa7fd9fe4d021a2a976d7c2c0cca3fa17e412acf8d2710fe48b523d9702a6",
+    "20260820-arxiv-2608.15304-cognition-induced-risks.md": {
+      "body_sha256": "b277bd3550a05b619a9814c7504a5756abfbbcb2820fb9bc0005bca1be24fb7c",
       "canonical_url": "https://arxiv.org/abs/2608.15304",
       "compiled_at": "2026-08-20T12:20:59+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260820-arxiv-2608.15304-cognition-induced-risks.pdf",
-      "raw_state": "index",
+      "raw_file": "20260820-arxiv-2608.15304-cognition-induced-risks.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260820-arxiv-2608.15304-cognition-induced-risks.pdf SHA-256 8d4fa7fd9fe4d021a2a976d7c2c0cca3fa17e412acf8d2710fe48b523d9702a6，Git fdd402c5aa7af2a843f9bf6d45c96862614f84f4；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-arxiv-2608.15304-cognition-induced-risks.md",
-      "updated_at": "2026-08-25T01:13:09+08:00"
+      "updated_at": "2026-12-01T08:09:53.734Z"
     },
-    "20260820-arxiv-2608.16753-mathematics-ai.pdf": {
-      "body_sha256": "ea1d16a81ec79f362914f85b832996e3eb8c3b81b1c983358fc6d76ac7420ee0",
+    "20260820-arxiv-2608.16753-mathematics-ai.md": {
+      "body_sha256": "9c22758bc67878cb7b0725226e94970bc55f1774f9325a21dc339437475b9d96",
       "canonical_url": "https://arxiv.org/abs/2608.16753",
       "compiled_at": "2026-08-20T12:18:02+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260820-arxiv-2608.16753-mathematics-ai.pdf",
-      "raw_state": "index",
+      "raw_file": "20260820-arxiv-2608.16753-mathematics-ai.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260820-arxiv-2608.16753-mathematics-ai.pdf SHA-256 ea1d16a81ec79f362914f85b832996e3eb8c3b81b1c983358fc6d76ac7420ee0，Git fdd402c5aa7af2a843f9bf6d45c96862614f84f4；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-arxiv-2608.16753-mathematics-ai.md",
-      "updated_at": "2026-08-25T01:13:10+08:00"
+      "updated_at": "2026-12-01T08:09:53.734Z"
     },
     "20260820-bytebytego-graphrag.md": {
       "body_sha256": "600110977ecdd0781756230a27f64472408ffe1743332029eee67af0bb22f20e",
@@ -4795,6 +4795,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T16:04:16+08:00",
+  "updated_at": "2026-12-01T08:09:53.734Z",
   "version": 1
 }

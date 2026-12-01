@@ -2,10 +2,9 @@
 type: source-summary
 title: "Work at the Frontier: How AI is expanding what people do at work"
 canonical_url: "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/"
-raw_state: index
-original_raw_file: "20260727-openai-work-at-the-frontier.pdf"
-original_body_sha256: "3ffb4cc2bb97aaac8dc0f5bf715ee17f6f4b4629097b89558aa9d8ab199d4781"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260727-openai-work-at-the-frontier]]"
 created: 2026-07-28
 updated: 2026-11-29
 tags:
@@ -48,3 +47,7 @@ claim_type: mixed
 - [[Role-Merging]]
 - [[Cross-Disciplinary-Generalist]]
 - [[Labor-Market-Impact]]
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260727-openai-work-at-the-frontier.pdf`，Git `635cfec964cdbd97ba1908595dc2151ad2456bbf`）原字节 SHA-256 已核对一致：`3ffb4cc2bb97aaac8dc0f5bf715ee17f6f4b4629097b89558aa9d8ab199d4781`。从全部 16 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `b68c6dd43d76c38ef240a5825b030553ff8c33bc49de9eed7c05e6ccd00d5252`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。
