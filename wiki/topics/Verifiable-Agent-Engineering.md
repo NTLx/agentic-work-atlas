@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-11-30
+updated: 2026-12-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261103-addy-osmani-critical-thinking]]"
   - "[[20261029-openrouter-pdf-table-extraction]]"
   - "[[20261125-oneill-weekend-machine-mathematics]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
@@ -106,6 +107,12 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## Agent 验收：绿色检查不是完整责任（2026-11）
+
+- **判断（综合）**：将验收条件前置，并区分可执行检查、实际外部效果、重要决定及未覆盖风险。先审查关键命令及其结果，再读完成摘要；明确检查能证明什么、不能证明什么。Agent 可承担大量执行和审计，但最终责任不能因生成与自检成功而自动移交。
+  - **证据**：[[20261103-addy-osmani-critical-thinking]]（Verification as a habit；Actually paying attention to what's generated；Quality in, quality out）。作者以事务边界/默认值的隐蔽变化、实现与测试共享错误前提说明机械放行的风险；建议前置定义完成、抽样解释、列出决策与假设，并按风险聚焦审查。
+  - **边界**：600 行 PR 是示意例而非已报告事故。独立上下文、自我批评和测验不等于独立验证；关键结果仍须与真实状态、反例和必要的专业验收比较。不得以人工逐行审查取代适当的可执行门禁。
 
 ## PDF 表格抽取：结构合法不等于业务数据完整（2026-10）
 

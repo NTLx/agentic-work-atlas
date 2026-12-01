@@ -7,7 +7,7 @@ aliases:
   - 认知让步
 definition: "人在AI参与判断时未经充分反思便接受其结论，将其作为自己的决定；需与合理认知委托、辅助绩效及长期能力变化区分。"
 created: 2026-05-27
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - cognitive-work
   - education
@@ -23,6 +23,7 @@ related_entities:
   - "[[Zero-Friction-Scope-Creep]]"
   - "[[AI-Amish]]"
 source_raw:
+  - "[[20261103-addy-osmani-critical-thinking]]"
   - "[[Choosing to Stay Human]]"
   - "[[20260531-thoughts-hmmz]]"
   - "[[I Am Retiring from Tech to Live Offline]]"
@@ -40,6 +41,14 @@ source_raw:
 - [[Choosing to Stay Human]] 转引BCG 758人实验，AI适配与不适配任务效果不同；不能据此证明长期顾问能力下降。土耳其数学三臂RCT：GPT Base辅助练习+48%、无辅助考试相对对照−17%；GPT Tutor练习+127%、无辅助考试未见显著差异。台北Python试验两组都有AI tutor，比较自适应与固定题序，无辅助期末约+0.15 SD；不是有AI与无AI的直接比较。
 - [[20260201-how-ai-impacts-skill-formation]]：52人随机试验，无AI理解测验组间差4.15原始分，完成时间无显著差异；使用方式分型仅探索性关联，不能宣称解释型辅助已被随机证明完全保护学习。
 - [[20260613-anthropic-public-record]]：56%受访者担心认知依赖，为风险感知而非实际认知损伤。[[20260531-thoughts-hmmz]] 和 [[I Am Retiring from Tech to Live Offline]] 属个人反思，提示范围漂移或技术生活选择，不是同一现象的独立实证。
+
+## Agentic 工作流中的认知所有权（2026-11）
+
+Addy Osmani 在 [[20261103-addy-osmani-critical-thinking]] 中把认知卸载、认知让渡（deferral）和认知投降区分为三个工作状态：有意识地委托但保有结果责任；未经检验便把输出当作后续输入；不再主动判断是否需要复核。流畅且通常正确的输出可能掩盖从审查到机械放行的变化。
+
+- **判断（综合）**：把认知所有权落实为风险相称的决策权与可拒绝条件。低风险、易逆转、可独立验证的工作可完整委托；重要决定须能解释目标、关键假设、反证和剩余风险，并保留责任归属。对大型系统，不要求记忆全部细节，而应能够根据原始证据重建相关局部理解。
+- **证据**：[[20261103-addy-osmani-critical-thinking]]（Offloading, deferral and surrender；The questions I ask myself；Practices for the everyday）。作者建议在委托前形成可修订的假设，在验收时追问代做决定，并定期练习不可丢失的技能。
+- **边界**：经验性方法论，非受控实验；三段谱系不是经过量化验证的阶段模型。可解释并不保证正确，按需重建也不能代替所有独立能力。已有实验支持按任务、使用方式和风险区分结果，而非将所有认知卸载视作投降。
 
 ## 前提与局限性
 
