@@ -3778,16 +3778,16 @@
       "summary_path": "wiki/sources/20261025-prime-agent-rust-rewrite.md",
       "updated_at": "2026-10-25T15:00:31+08:00"
     },
-    "20261025-state-of-ai-report-2026.pdf": {
-      "body_sha256": "93f9a0202726d90446ac4954339ba529e446a88de40e338aeb68db0a0298c739",
+    "20261025-state-of-ai-report-2026.md": {
+      "body_sha256": "65a9e3e4370912051a4788b87317913fe9f707148ec11ce1f8ebc9210ee20262",
       "canonical_url": "https://www.stateof.ai/State-of-AI-Report-2026.pdf",
       "compiled_at": "2026-10-25T14:58:20+08:00",
-      "indexed_at": "2026-10-25T06:57:45+00:00",
-      "raw_file": "20261025-state-of-ai-report-2026.pdf",
-      "raw_state": "index",
+      "raw_file": "20261025-state-of-ai-report-2026.md",
+      "raw_state": "full",
+      "retention_note": "官方 PDF 40,746,525 bytes / 244 页，原字节 SHA-256 93f9a0202726d90446ac4954339ba529e446a88de40e338aeb68db0a0298c739 与历史 Registry 一致；官网 CC BY 4.0；逐页保留全部可提取文本及原始页面链接，图形/布局不保证完整。旧登记 Git 8e150af1cfcff69447b3ef562c7bc7395b4c39f0。",
       "status": "compiled",
       "summary_path": "wiki/sources/20261025-state-of-ai-report-2026.md",
-      "updated_at": "2026-10-25T14:58:22+08:00"
+      "updated_at": "2026-12-01T09:29:07.409Z"
     },
     "20261026-latent-space-minos-ai-scientist-eval.md": {
       "body_sha256": "3cadd87f8bb0fd07218a52741416ced161f0cc45134a3d13a1f0dd8b8997fe20",
@@ -4826,6 +4826,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T09:11:53.252Z",
+  "updated_at": "2026-12-01T09:29:07.409Z",
   "version": 1
 }

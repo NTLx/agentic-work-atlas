@@ -2,10 +2,9 @@
 type: source-summary
 title: "State of AI Report 2026 - FINAL"
 canonical_url: "https://www.stateof.ai/State-of-AI-Report-2026.pdf"
-raw_state: index
-original_raw_file: "20261025-state-of-ai-report-2026.pdf"
-body_sha256: "93f9a0202726d90446ac4954339ba529e446a88de40e338aeb68db0a0298c739"
-indexed_at: "2026-10-25T06:57:45+00:00"
+raw_state: full
+source_raw:
+  - "[[20261025-state-of-ai-report-2026]]"
 created: 2026-10-25
 updated: 2026-11-30
 tags:
@@ -60,3 +59,7 @@ Vercel Sandbox 已从 canonical URL 下载 40,746,525 bytes、244 页 PDF，SHA-
 - [[Agent-Harness]]
 - [[Agent-Verification]]
 - [[Agentic-Engineering]]
+
+## 原文恢复（2026-12-01）
+
+从[官方 PDF](https://www.stateof.ai/State-of-AI-Report-2026.pdf)重新获取 40,746,525 字节的 244 页报告，原始 PDF SHA-256 `93f9a0202726d90446ac4954339ba529e446a88de40e338aeb68db0a0298c739` 与历史 Registry 一致；发布方[官网](https://www.stateof.ai/)明确标注报告内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留作者 Nathan Benaich / Air Street Capital、2026-10-08 发布日期、全部可提取文本层、物理页定位及 56 条页面超链接目标，转换后的 Markdown 正文 SHA-256 `65a9e3e4370912051a4788b87317913fe9f707148ec11ce1f8ebc9210ee20262`。图形、图片内文字及图表空间布局不保证完整，视觉证据仍以原 PDF 为准；不复制第三方图片，不重新改写原文或改变历史研究判断。旧 PDF index 登记可从 Git `8e150af1cfcff69447b3ef562c7bc7395b4c39f0` 追溯。本次完成原版文本留存，不代表逐篇独立复核报告所引用研究。
