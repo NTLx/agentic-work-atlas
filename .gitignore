@@ -47,8 +47,15 @@ public/
 # Playwright MCP 缓存
 .playwright-mcp/
 
-# docs 目录不属于知识库内容
-docs/
+# 本地行动记录不跟踪；正式工程协议纳入 Git
+docs/*
+!docs/automation.md
+!docs/recompile.md
+!docs/diagnostics.md
+!docs/tooling.md
+
+# 未获公开再分发授权的原文副本，仅本地保存
+/raw/private/
 
 # AI Coding 工具配置目录
 .codebuddy/
