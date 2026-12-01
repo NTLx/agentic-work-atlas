@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-11-28
+updated: 2026-12-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -95,6 +95,7 @@ source_raw:
   - "[[20261002-latentspace-rlm-alex-zhang]]"
   - "[[20261014-latentspace-dyna-world-action-model]]"
   - "[[20261025-state-of-ai-report-2026]]"
+  - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261025-prime-agent-rust-rewrite]]"
   - "[[20261027-latent-space-anthropic-brain-hands]]"
 ---
@@ -217,14 +218,13 @@ Anthropic 的 Justin Young 在 Claude Agent SDK 上实验了跨多个 context wi
 
 综合判断：Agent Harness 不只是让模型“能调用工具”，而是规定它能看到哪些证据、能触碰哪些状态、如何从失败中恢复，以及哪些结果才允许离开系统。
 
-## Harness 是模型能力比较中的控制变量（2026-10）
+## Harness 是评测对象与归因的控制变量（2026-10 / 2026-12）
 
-《State of AI Report 2026》汇总的 benchmark 结果显示，同一模型切换 harness 会造成显著表现变化；一个 3 模型 × 3 harness、100 个 SWE-bench Verified 任务的实验中，GLM-5.1 从 minimal harness 的 52.5% 升至 full harness 的 65.5%，该实验的 harness 方差是模型方差的 7.8 倍（[[20261025-state-of-ai-report-2026]]，印刷页/slide 7）。
+最初经 [[20261025-state-of-ai-report-2026]]（PDF 第8页/slide 7）认识到 Harness 的影响；现回溯一手论文 [[20260507-zhang-harness-aware-agent-evaluation]]（§4.2 Table 2、Appendix B/E）。固定 100 个 SWE-bench Verified 分层任务、三模型×三 Harness、每格两次运行。GLM-5.1 的通过率从 52.5% 升至 65.5%，其余两个模型均 +8.5 个百分点。根据表内 9 格重新计算平均 Harness 方差 18.48、模型方差 2.37（百分点平方），比值 7.796875；9 个模型对/配置对组合有 6 次严格排名反转。年度报告与论文是同一证据链。
 
-**判断**：Agent 能力评估的实验对象是“模型 × harness × 任务与环境”，单独报告模型名无法支持可靠横向比较。报告转述的结果支持将 harness 作为显式控制变量；它不证明某个 harness 在不同任务上都优于模型升级。
-
-- **证据**：[[20261025-state-of-ai-report-2026]]，PDF 第 8 页/印刷页 7；报告引述的实验与 benchmark，不是报告作者自测。
-- **边界**：样本限于报告列明的 benchmark、模型版本与特定 harness；任务分布、实现和评测时间不同会改变结果，不能把 7.8 倍方差比当作普遍常数。
+- **归因（综合）**：比较模型时锁定并披露 Harness；比较生产 Agent 时评价完整 model×harness×环境；研究 Harness 时固定模型或使用至少 2×2 交叉对照，单组件归因另做消融。披露 ETCSOVG（Execution、Tool、Context、Scheduling、Observability、Verification、Governance）只是配置清单，不要求新增架构层。
+- **闭环诊断**：作者提出 Stability、Context Drift、Control Lag，建议记录异常恢复率、任务相关上下文留存及异常检测到纠正信号送达的步数。它们未在网格实验中量化；诊断共变不等于因果。详见 [[Verifiable-Agent-Engineering]]。
+- **边界与反例**：H2 的模型间方差 1.17，小于 H1 的 1.72，H3 则增至 4.22 pp²。较强控制既可吸收模型差异，也可暴露它；选取的模型/配置/任务集决定方差范围，7.8 不是普适常数。固定步数不等于固定成本，强 Harness 不总是便宜或最优。原文为预印本，尚无本库独立运行复现。
 
 ## Harness 作为生产安全控制平面：Brain / Hands 分离（Anthropic，2026-10）
 

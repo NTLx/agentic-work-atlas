@@ -465,6 +465,15 @@
       "summary_path": "wiki/sources/20260507-envtrustbench-evidence-grounding.md",
       "updated_at": "2026-09-19T15:53:41+08:00"
     },
+    "20260507-zhang-harness-aware-agent-evaluation.md": {
+      "body_sha256": "df1285e24a333dbd0e5065169e761dda5586a4833cceaec9a5938d8b6b498cc5",
+      "compiled_at": "2026-12-01T17:43:03+08:00",
+      "raw_file": "20260507-zhang-harness-aware-agent-evaluation.md",
+      "raw_state": "full",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20260507-zhang-harness-aware-agent-evaluation.md",
+      "updated_at": "2026-12-01T17:43:03+08:00"
+    },
     "20260512-finops-for-ai-token-level-visibility.md": {
       "body_sha256": "659cfa3fff68f5d838bc535308efabfabf087406b379d70cbc26c078deaf7a1e",
       "compiled_at": "2026-07-09T13:16:22+08:00",
@@ -4826,6 +4835,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T09:29:07.409Z",
+  "updated_at": "2026-12-01T17:43:03+08:00",
   "version": 1
 }
