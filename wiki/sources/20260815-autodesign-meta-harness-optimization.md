@@ -2,10 +2,9 @@
 type: source-summary
 title: "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design"
 canonical_url: "https://arxiv.org/abs/2608.13560"
-raw_state: index
-original_raw_file: "20260815-autodesign-meta-harness-optimization.pdf"
-original_body_sha256: "9e9b8532f29ab9d12756f4dba5cc8d1577feb9b0057ae1ae6f2bcc9f04ce06d8"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260815-autodesign-meta-harness-optimization]]"
 created: 2026-08-16
 updated: 2026-11-28
 tags:
@@ -129,3 +128,7 @@ venue: "arXiv:2608.13560 (Tech Report, v1, submitted 2026-08-13)"
 | arXiv ID | 2608.13560 |
 | 作者 | 14 人，Yaxin Luo & Haobin Jiang 共同一作；Xiaotong Li & Zhiqiang Shen 通讯 |
 | 机构 | Meituan + MBZUAI + HUST + PKU + 清华 + CUHK + 上海交大 |
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260815-autodesign-meta-harness-optimization.pdf`，Git `4050ba5793816aae7f0cf84f736aef6855b517f3`）原字节 SHA-256 已核对一致：`9e9b8532f29ab9d12756f4dba5cc8d1577feb9b0057ae1ae6f2bcc9f04ce06d8`。从全部 29 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `1180f16affe6ddce7f0873260c7d6b124087aab82932e263509091fdef18e1c8`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

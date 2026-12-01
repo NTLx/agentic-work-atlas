@@ -2,10 +2,9 @@
 type: source-summary
 title: "AI Agent Traps"
 canonical_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438"
-raw_state: index
-original_raw_file: "20260707-ai-agent-traps.pdf"
-original_body_sha256: "603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260707-ai-agent-traps]]"
 created: 2026-07-07
 updated: 2026-11-29
 tags:
@@ -59,3 +58,7 @@ claim_type: extracted
 - [[Multi-Agent-System-Pathology]] — 多 Agent 病理（互补视角）
 - [[Agent-Containment]] — 防御侧的核心概念
 - [[Model-Safety-Divergence]] — 安全行为分歧
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260707-ai-agent-traps.pdf`，Git `706c4609f7a900bd6c571ab2c894f9ae1f8755e7`）原字节 SHA-256 已核对一致：`603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c`。从全部 25 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `98a366536178ac4da2e630b1c751b3ce38503ed2d03a45da0716faa20b557181`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

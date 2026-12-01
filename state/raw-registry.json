@@ -1374,16 +1374,16 @@
       "summary_path": "wiki/sources/20260706-martin-fowler-fragments.md",
       "updated_at": "2026-07-09T13:16:34+08:00"
     },
-    "20260707-ai-agent-traps.pdf": {
-      "body_sha256": "603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c",
+    "20260707-ai-agent-traps.md": {
+      "body_sha256": "98a366536178ac4da2e630b1c751b3ce38503ed2d03a45da0716faa20b557181",
       "canonical_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438",
       "compiled_at": "2026-07-09T13:16:45+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260707-ai-agent-traps.pdf",
-      "raw_state": "index",
+      "raw_file": "20260707-ai-agent-traps.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260707-ai-agent-traps.pdf SHA-256 603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c，Git 706c4609f7a900bd6c571ab2c894f9ae1f8755e7；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260707-ai-agent-traps.md",
-      "updated_at": "2026-08-25T01:13:08+08:00"
+      "updated_at": "2026-12-01T08:15:00.979Z"
     },
     "20260707-intelligence-is-free-data-systems-for-of-by-agents.md": {
       "body_sha256": "f7527b1c979e8924a085382b4cf0ae29052677211041137ad5746dcdb3bfd71c",
@@ -2107,16 +2107,16 @@
       "summary_path": "wiki/sources/20260814-i-remain-a-skeptic.md",
       "updated_at": "2026-08-19T08:19:15+08:00"
     },
-    "20260815-autodesign-meta-harness-optimization.pdf": {
-      "body_sha256": "9e9b8532f29ab9d12756f4dba5cc8d1577feb9b0057ae1ae6f2bcc9f04ce06d8",
+    "20260815-autodesign-meta-harness-optimization.md": {
+      "body_sha256": "1180f16affe6ddce7f0873260c7d6b124087aab82932e263509091fdef18e1c8",
       "canonical_url": "https://arxiv.org/abs/2608.13560",
       "compiled_at": "2026-08-16T16:19:49+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260815-autodesign-meta-harness-optimization.pdf",
-      "raw_state": "index",
+      "raw_file": "20260815-autodesign-meta-harness-optimization.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260815-autodesign-meta-harness-optimization.pdf SHA-256 9e9b8532f29ab9d12756f4dba5cc8d1577feb9b0057ae1ae6f2bcc9f04ce06d8，Git 4050ba5793816aae7f0cf84f736aef6855b517f3；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260815-autodesign-meta-harness-optimization.md",
-      "updated_at": "2026-08-25T01:13:09+08:00"
+      "updated_at": "2026-12-01T08:15:00.979Z"
     },
     "20260815-engineers-history-reinvention.md": {
       "body_sha256": "51d4b92df12a965b8b3f8289c60ecaacb11a10d9abd0747adc85c31826fec399",
@@ -4795,6 +4795,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T08:12:39.298Z",
+  "updated_at": "2026-12-01T08:15:00.979Z",
   "version": 1
 }
