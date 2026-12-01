@@ -1,11 +1,10 @@
 ---
 type: source-summary
 title: "Can AI automate AI R&D yet?"
-canonical_url: "https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet"
-raw_state: index
-original_raw_file: "20261009-epoch-ai-automate-ai-rd.md"
-body_sha256: "59fe510cdc86446ca6d24286756bd4a4d1918045a7c686e1a98fa4a34ca09daf"
-indexed_at: "2026-10-25T20:43:28+08:00"
+canonical_url: "https://epoch.ai/publications/innovationeval"
+raw_state: full
+source_raw:
+  - "[[20261009-epoch-ai-automate-ai-rd]]"
 created: 2026-10-25
 updated: 2026-11-29
 tags:
@@ -48,3 +47,7 @@ claim_type: mixed
 - [[Agent-Verification]]
 - [[Evaluation-Integrity]]
 - [[Reward-Hacking]]
+
+## 原文补全（2026-12-01）
+
+现保存 David Owen / Epoch AI 于 2026-10-07 发布的[正式长报告](https://epoch.ai/publications/innovationeval)，其页面许可明确为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留作者署名、正文、附录评测提示词及注释；网页转 Markdown，静态图示文字可得时保留，交互图表及外部资源未复制。原 2026-10-09 [Substack 摘要](https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet)索引的登记正文 SHA-256 为 `59fe510cdc86446ca6d24286756bd4a4d1918045a7c686e1a98fa4a34ca09daf`，并非本次正式报告的字节或正文哈希；历史记录见 Git `a5585081d79e11f69a5bc317aaca9e3629a75517`。当前 Markdown 正文 SHA-256 为 `bda59c43f530c3cf8b3c1f4c6485ea1b249fcc684d62cf4dde7793c0bd0cd627`。正式长报告已在此前编译中作为同源证据，现补足其原文留存，未重新运行或独立复现实验，也不把两种发表载体计为独立研究。
