@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-11-30
+updated: 2026-12-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261113-anthropic-claude-tag-startups]]"
   - "[[20261130-openai-the-future-of-the-firm]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
@@ -67,6 +68,14 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## Claude Tag：共享工作界面、授权与组织学习（2026-11）
+
+[[20261113-anthropic-claude-tag-startups]] 访谈八家创业公司，归纳事件初筛、线程到 PR、企业知识问答、自助数据分析及定期报告五类用途；NavigateAI 自报约 223 个线程发起 PR、134 个合并，开到合并中位两小时。Moritz 自报交班准备由约一小时变为五分钟编辑。
+
+- **综合判断**：工作频道既是任务入口，也是专家共同提供上下文、修正错误和示范使用方式的组织学习界面；知识仍须经来源核验和维护者批准后进入正式规则与文档，业务权威状态留在实际系统。频道身份/权限 bundle、个人连接器权限、输出受众与动作授权是不同控制面。
+- **证据**：原文 01–06 节；与 [[20260819-anthropic-claude-tag-oncall]]、[[20260603-anthropic-self-service-data-analytics]] 互补，非独立厂商验证。
+- **边界**：成功案例访谈不证明平均 ROI、数据准确率或安全性；从低副作用、易验收任务试点，测有效解决、返工、泄露、注意力负担和总成本再扩展。原文列出 beta 合规限制，实际部署须复核当前正式产品与组织政策。
 
 ## 从工具采用到职能委托：采用成本的不对称性（2026-11，待验证命题）
 

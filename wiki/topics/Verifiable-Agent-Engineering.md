@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261112-openrouter-self-correcting-localization]]"
   - "[[20261110-openrouter-structured-output-llm]]"
   - "[[20261103-addy-osmani-critical-thinking]]"
   - "[[20261029-openrouter-pdf-table-extraction]]"
@@ -108,6 +109,12 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## 自纠错的增量工程：源版本、确定性检查和反馈回归（2026-11）
+
+- **综合判断**：将衍生内容绑定源版本，按变更增量处理；可判定不变量交给代码，语义错误交给带证据的审核，已知缺陷进入回归集，个别例外以受控 override 保留。额外审核或 Agent 只有证明净收益才值得保留。
+  - **证据**：[[20261112-openrouter-self-correcting-localization]]（The pipeline、What the pipeline adds over the bare model、The feedback loop）。同一模型 454 个本地化用例（裸模型一例格式错误），规则不合格 147/453 对 4/454，三个模型 judge 的 critical error 计数 203 对 109；回译 90.8% 对 89.3%。额外 judge 曾造成大量误返工，移除后最终结果不变。
+  - **边界**：厂商内部对照，judge 计数非独立错误数，指标分母与语义不同；未做独立专家复核。被 verifier 拒绝的稿件仍可能进入待审 PR，高风险文案必须有明确发布阻断。Git 指纹和失败回归不是知识正确性证明，不能要求所有知识重编译。
 
 ## 结构化输出：类型契约不等于结果验收（2026-11）
 

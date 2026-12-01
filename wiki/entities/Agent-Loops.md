@@ -7,7 +7,7 @@ aliases:
   - 时间驱动 Agent
 definition: "让 Agent 按时间或事件持续运行、检查状态、修复问题和汇总反馈的自动化编排模式"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - AI-agent
   - claude-code
@@ -27,6 +27,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261112-openrouter-agent-infinite-loop]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260630-loop-engineering-andrew-ng]]"
   - "[[20260617-langchain-art-of-loop-engineering]]"
@@ -45,6 +46,14 @@ source_raw:
 
 > [!definition] 定义
 > **Agent Loops** 是一种时间驱动的 Agent 自动化模式：让 Agent 以固定频率或持续监听方式运行，反复检查状态、执行修复、整理反馈、推进后台任务，并把结果交给人类或上层系统验收。
+
+## 有界探索：进展检测、每次运行及跨运行总预算（2026-11）
+
+[[20261112-openrouter-agent-infinite-loop]] 研究单个失败工具诱发的内层循环，区别于本页长期周期调度。六模型每种三轮，启用重复检测前后分别 314 与 64 次实际工具调用；4/18 未启用检测的运行达到40步上限，启用后16/18 轮仅两次实际调用。参数变体可能绕过严格相等检测。
+
+- **综合判断**：工具语义等价检测、状态进展判断、连续失败和 step/cost/deadline 门、网关及跨 run 总预算是互补控制。对同一工单的重新调度不得重置总预算与终止原因；合理轮询要有真实进展条件。语义判重与防重复副作用的幂等不是同一问题。
+- **证据边界**：OpenRouter Agent SDK 0.11.0 示例中轮后 stopWhen 可执行已请求的调用（40步41次实际工具执行），不是调用前硬门；供应商额度还受在途请求、BYOK及实际配置限制。人工故障和只读单工具测试不能证明生产故障率或副作用安全。真实验收须观察实际动作、账单、停止及恢复，不能靠提示词要求停止。
+- 关联 [[Agent-Harness]]、[[Verifiable-Agent-Engineering]]、[[Agent-Workflow-Patterns]]；与 [[20261113-anthropic-building-always-on-agents]] 的短 run / 持久事件结构互补。
 
 ## 为什么重要
 

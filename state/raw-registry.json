@@ -4058,6 +4058,28 @@
       "summary_path": "wiki/sources/20261110-wiz-cyber-model-arena-benchmark.md",
       "updated_at": "2026-12-01T16:03:20+08:00"
     },
+    "20261112-openrouter-agent-infinite-loop.md": {
+      "body_sha256": "65f2ba114362c4a5d0cc99f57504ea186c6d0b4339ef392700792e12b4eadd02",
+      "canonical_url": "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/",
+      "compiled_at": "2026-12-01T16:19:00+08:00",
+      "indexed_at": "2026-12-01T08:18:57Z",
+      "raw_file": "20261112-openrouter-agent-infinite-loop.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261112-openrouter-agent-infinite-loop.md",
+      "updated_at": "2026-12-01T16:19:06+08:00"
+    },
+    "20261112-openrouter-self-correcting-localization.md": {
+      "body_sha256": "251be8865dd37acf0c65ead0033cef0e8e0fed7ffe8692bc57ee6c21682a9836",
+      "canonical_url": "https://openrouter.ai/blog/announcements/openrouter-in-8-languages/",
+      "compiled_at": "2026-12-01T16:18:15+08:00",
+      "indexed_at": "2026-12-01T08:18:13Z",
+      "raw_file": "20261112-openrouter-self-correcting-localization.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261112-openrouter-self-correcting-localization.md",
+      "updated_at": "2026-12-01T16:18:20+08:00"
+    },
     "20261113-anthropic-building-always-on-agents.md": {
       "body_sha256": "7333a0811230bddb01b46029f1e8b741221dafedec874486d5ad4503fe13b3ba",
       "canonical_url": "https://claude.com/resources/articles/building-always-on-agents",
@@ -4069,6 +4091,17 @@
       "status": "compiled",
       "summary_path": "wiki/sources/20261113-anthropic-building-always-on-agents.md",
       "updated_at": "2026-11-17T15:07:25+08:00"
+    },
+    "20261113-anthropic-claude-tag-startups.md": {
+      "body_sha256": "064785470f966c8205d173ab14e16371eef2d403935024c6ee33455658e687f4",
+      "canonical_url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "compiled_at": "2026-12-01T16:17:57+08:00",
+      "indexed_at": "2026-12-01T08:17:55Z",
+      "raw_file": "20261113-anthropic-claude-tag-startups.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261113-anthropic-claude-tag-startups.md",
+      "updated_at": "2026-12-01T16:18:06+08:00"
     },
     "20261113-oreilly-what-makes-agent-self-evolving.md": {
       "body_sha256": "67bd91fa6f54dc138e13a28d4b8dfb12f95eb9948d8c0164628a802a8bcdc549",
@@ -4795,6 +4828,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T08:15:00.979Z",
+  "updated_at": "2026-12-01T16:19:06+08:00",
   "version": 1
 }
