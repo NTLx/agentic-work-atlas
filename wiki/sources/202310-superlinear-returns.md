@@ -2,10 +2,9 @@
 type: source-summary
 title: "Superlinear Returns"
 canonical_url: "https://paulgraham.com/superlinear.html"
-raw_state: index
-original_raw_file: "202310-superlinear-returns.md"
-original_body_sha256: "6efe542e3cebbcf7d8cdf69bece05ab8074f728cce202ff8865e3fd6e91fc959"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[202310-superlinear-returns]]"
 source_locator: "Paul Graham 官方单页文章：正文围绕 exponential growth 与 thresholds 两类成因、学习的复利效应、机会与不平等展开；原文无分节标题。"
 created: 2026-08-13
 updated: 2026-11-30
@@ -63,3 +62,7 @@ claim_type: synthesized
 - [[Jevons-Paradox-for-Knowledge-Work]]
 - [[Taste]]
 - [[Judgment]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`6efe542e3cebbcf7d8cdf69bece05ab8074f728cce202ff8865e3fd6e91fc959`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

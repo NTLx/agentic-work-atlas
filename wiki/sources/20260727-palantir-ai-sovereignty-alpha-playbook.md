@@ -2,10 +2,9 @@
 type: source-summary
 title: "AI Sovereignty is Your Alpha: How to Avoid Transferring Your Alpha to a Hosted Model Provider"
 canonical_url: "https://blog.palantir.com/ai-sovereignty-is-your-alpha-how-to-avoid-transferring-your-alpha-to-a-hosted-model-provider-774a1b35bf98"
-raw_state: index
-original_raw_file: "20260727-palantir-ai-sovereignty-alpha-playbook.md"
-original_body_sha256: "12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a1189ce614"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[20260727-palantir-ai-sovereignty-alpha-playbook]]"
 source_locator: "Palantir 官方博客：§1 Contractually Protect Your Alpha（含 ZDR）、§2 Track and Permit Only Services、§3 Clamp Down on Unilateral Changes、§4 Mitigate Risk of Operational Disruption、Key Takeaways。"
 created: 2026-07-30
 updated: 2026-11-28
@@ -44,3 +43,7 @@ robust ZDR在§1.1是作者拟定的严格目标：避免持久日志、人审�
 - [[Alpha-Transfer]]、[[Reverse-Information-Paradox]]、[[Moats-in-AI-Era]]
 - [[Zero-PHI-Policy]]、[[Policy-as-Code-for-Agent-Governance]]
 - [[Exit-Sovereignty]]、[[Hardware-Sovereignty]]、[[Tacit-Knowledge-Lock-In]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a1189ce614`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

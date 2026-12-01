@@ -32,13 +32,12 @@
       "body_sha256": "6efe542e3cebbcf7d8cdf69bece05ab8074f728cce202ff8865e3fd6e91fc959",
       "canonical_url": "https://paulgraham.com/superlinear.html",
       "compiled_at": "2026-08-13T10:54:31+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "202310-superlinear-returns.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留指数增长/阈值机制与局限，可由 Paul Graham 官方文章恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/202310-superlinear-returns.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T07:35:50.664Z"
     },
     "20250319-patchdiff-swe-bench-correctness.md": {
       "body_sha256": "170107ad81853842d334aa7ff279e9d12efc4174fc3975173863c60250119836",
@@ -1232,13 +1231,12 @@
       "body_sha256": "8058fa61279bdeb19279056a577cbb2ffd863c46f88be62bfb162582828c10cc",
       "canonical_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "compiled_at": "2026-07-09T13:16:32+08:00",
-      "indexed_at": "2026-08-25T15:29:10+08:00",
       "raw_file": "20260626-anthropic-economic-index-june-2026-report.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留章节、图表、样本量与关键指标定位，可由 Anthropic 官方报告恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260626-anthropic-economic-index-june-2026-report.md",
-      "updated_at": "2026-08-25T15:30:11+08:00"
+      "updated_at": "2026-12-01T07:36:48.789Z"
     },
     "20260626-llm-as-judge-healthcare.md": {
       "body_sha256": "134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561",
@@ -1292,13 +1290,12 @@
       "body_sha256": "47e2b1c5a6bf0dfc0aab8ec82c3e7913a3da7d0d72c3be7676fd72a701c5b24b",
       "canonical_url": "https://www.dwarkesh.com/p/grant-sanderson-2",
       "compiled_at": "2026-07-09T13:16:33+08:00",
-      "indexed_at": "2026-08-25T15:29:10+08:00",
       "raw_file": "20260701-grant-sanderson-ai-math-future.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留关键结论、质疑、对标及节目时间戳，可由官方页面恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260701-grant-sanderson-ai-math-future.md",
-      "updated_at": "2026-08-25T15:30:11+08:00"
+      "updated_at": "2026-12-01T07:37:15.975Z"
     },
     "20260702-agent-assisted-sglang-development.md": {
       "body_sha256": "d1576c44d76171624f281714d4520c8381a56733b334ac17b50c7949d67799ca",
@@ -1661,13 +1658,12 @@
       "body_sha256": "12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a1189ce614",
       "canonical_url": "https://blog.palantir.com/ai-sovereignty-is-your-alpha-how-to-avoid-transferring-your-alpha-to-a-hosted-model-provider-774a1b35bf98",
       "compiled_at": "2026-07-30T14:31:16+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "20260727-palantir-ai-sovereignty-alpha-playbook.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留合同、ZDR 例外、allow-list 与运营连续性小节定位，保留厂商偏差标记，可由 Palantir 官方博客恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-palantir-ai-sovereignty-alpha-playbook.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T07:35:50.664Z"
     },
     "20260727-vectoral-token-relay-market.md": {
       "body_sha256": "0025688ac7cfb899eb45552a0a3b00721c1d1a7d794fcc6752efb7138202abe0",
@@ -1806,13 +1802,12 @@
       "body_sha256": "a827259db31f61fa10d79b631d52fae4b5a6ad763981f1061e96c37fa652c1a0",
       "canonical_url": "https://blog.palantir.com/connecting-agents-to-decisions-277dee8ddb40",
       "compiled_at": "2026-07-30T20:28:46+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "20260730-palantir-ontology-connecting-agents-to-decisions.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留 Data/Logic/Action/Security 架构与运营示例定位，保留厂商偏差标记，可由 Palantir 官方博客恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-ontology-connecting-agents-to-decisions.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T07:36:20.201Z"
     },
     "20260730-palantir-operational-responsibility.md": {
       "body_sha256": "267f1e8de9ce4c3673a2cf456cf25872ea5ecfed3033fe2a2e7b882c67a0a4ec",
@@ -4242,13 +4237,12 @@
       "body_sha256": "52475b0a2381b633745f1fc0f0b1bc616fd660fe464df88939e21cf2198aeb62",
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/",
       "compiled_at": "2026-07-09T13:16:36+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "Building a general-purpose accessibility agent—and what we learned in the process.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留 agent 设计、token 效率、局限与人工评估定位，可由 GitHub 官方博客恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Building a general-purpose accessibility agent—and what we learned in the process.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T07:36:20.201Z"
     },
     "Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School.md": {
       "body_sha256": "32b353e584790d7d935ef6b9b5d7e5568d10dabdec50dba7833c8caf2fda2fbd",
@@ -4552,13 +4546,12 @@
       "body_sha256": "07e55d8ce79beb7f37ec644e4dc421a5409480201a7d5391827c3f84c8f63618",
       "canonical_url": "https://claude.com/blog/running-an-ai-native-engineering-org",
       "compiled_at": "2026-07-09T13:16:41+08:00",
-      "indexed_at": "2026-08-25T15:29:10+08:00",
       "raw_file": "Running an AI-native engineering org.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留组织机制、视频时间戳与官方博客定位，可由 Claude 官方页面恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Running an AI-native engineering org.md",
-      "updated_at": "2026-08-25T15:30:11+08:00"
+      "updated_at": "2026-12-01T07:37:15.975Z"
     },
     "Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook.md": {
       "body_sha256": "ccc745eda37cac0411fd7a14afcfeba114af09d3a568248b78d3a6cd326af786",
@@ -4572,13 +4565,12 @@
       "body_sha256": "00c35386ad05450df51db0a7d91e5d1076a418c336ed5557463be4b2a135a26a",
       "canonical_url": "https://paulgraham.com/taste.html",
       "compiled_at": "2026-07-09T13:16:42+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "Taste for Makers.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留文章核心设计原则与原文段落定位，可由 Paul Graham 官方文章恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Taste for Makers.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T07:36:48.789Z"
     },
     "The Always-On Economy AI and the Next 5-7 Years.md": {
       "body_sha256": "a7a47d10c6778cf0bbd8f5c9906f8fc951402e48f43e6fe6001284286de1ba2e",
@@ -4781,6 +4773,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T06:07:32.414Z",
+  "updated_at": "2026-12-01T07:37:15.975Z",
   "version": 1
 }

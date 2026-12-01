@@ -2,10 +2,9 @@
 type: source-summary
 title: "Connecting Agents to Decisions"
 canonical_url: "https://blog.palantir.com/connecting-agents-to-decisions-277dee8ddb40"
-raw_state: index
-original_raw_file: "20260730-palantir-ontology-connecting-agents-to-decisions.md"
-original_body_sha256: "a827259db31f61fa10d79b631d52fae4b5a6ad763981f1061e96c37fa652c1a0"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[20260730-palantir-ontology-connecting-agents-to-decisions]]"
 source_locator: "Palantir 官方博客：## Data、## Logic、## Action、## Security、## An Operational Example、## Onward with the Ontology、## Real-World Examples。"
 created: 2026-07-30
 updated: 2026-11-28
@@ -48,3 +47,7 @@ Onyx示例以模拟探索、scenario暂存、人工审查、commit与多系统�
 - [[Forward-Deployed-Engineer]]、[[Deployment-Product-Flywheel]]
 - [[Organization-as-Agent-Harness]]、[[Reverse-Information-Paradox]]、[[Alpha-Transfer]]
 - [[Validation-Pipeline]]、[[Operational-Responsibility]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`a827259db31f61fa10d79b631d52fae4b5a6ad763981f1061e96c37fa652c1a0`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

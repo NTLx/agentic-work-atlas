@@ -2,10 +2,9 @@
 type: source-summary
 title: "Anthropic Economic Index report: Cadences"
 canonical_url: "https://www.anthropic.com/research/economic-index-june-2026-report"
-raw_state: index
-original_raw_file: "20260626-anthropic-economic-index-june-2026-report.md"
-original_body_sha256: "8058fa61279bdeb19279056a577cbb2ffd863c46f88be62bfb162582828c10cc"
-indexed_at: "2026-08-25T15:29:10+08:00"
+raw_state: full
+source_raw:
+  - "[[20260626-anthropic-economic-index-june-2026-report]]"
 source_locator: "Anthropic Economic Index 原文：§ Cadences（Figure 1.1–1.4）、§ Artifacts（Figure 2.1–2.6）、§ Perceptions（约 9,700 名受访者；Figure 3.1–3.9）。"
 created: 2026-06-30
 updated: 2026-11-29
@@ -55,3 +54,7 @@ claim_type: mixed
 - [[AI-Autonomy]]
 - [[AI-Perception-Survey]]
 - [[Labor-Market-Impact]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `baf850ec05d0beca99132855f5b2928455cb0090^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`8058fa61279bdeb19279056a577cbb2ffd863c46f88be62bfb162582828c10cc`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

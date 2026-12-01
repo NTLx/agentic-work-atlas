@@ -2,10 +2,9 @@
 type: source-summary
 title: "Building a general-purpose accessibility agent—and what we learned in the process"
 canonical_url: "https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/"
-raw_state: index
-original_raw_file: "Building a general-purpose accessibility agent—and what we learned in the process.md"
-original_body_sha256: "52475b0a2381b633745f1fc0f0b1bc616fd660fe464df88939e21cf2198aeb62"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[Building a general-purpose accessibility agent—and what we learned in the process]]"
 source_locator: "GitHub 官方博客：## Mindset、## Past efforts、## Efficient token consumption、## Acknowledging limitations、## Learning in the open；关键指标在对应小节正文。"
 created: 2026-05-24
 updated: 2026-11-29
@@ -61,3 +60,7 @@ tags:
 - Accessibility-High-Risk-Patterns
 - WCAG
 - Social-Model-of-Disability
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`52475b0a2381b633745f1fc0f0b1bc616fd660fe464df88939e21cf2198aeb62`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

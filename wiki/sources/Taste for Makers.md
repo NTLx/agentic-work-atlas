@@ -2,10 +2,9 @@
 type: source-summary
 title: "Taste for Makers"
 canonical_url: "https://paulgraham.com/taste.html"
-raw_state: index
-original_raw_file: "Taste for Makers.md"
-original_body_sha256: "00c35386ad05450df51db0a7d91e5d1076a418c336ed5557463be4b2a135a26a"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[Taste for Makers]]"
 source_locator: "Paul Graham 官方单页文章：正文以 Good design is simple、timeless、solves the right problem、suggestive、hard、looks easy 等加粗段落展开。"
 created: 2026-05-24
 updated: 2026-11-28
@@ -59,3 +58,7 @@ claim_type: mixed
 - [[Refusal]]
 - [[Decision-Quality]]
 - [[AI-Era-Taste-and-Judgment]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`00c35386ad05450df51db0a7d91e5d1076a418c336ed5557463be4b2a135a26a`）。历史未恢复说明保留为当时状态；本次不改变编译判断。
