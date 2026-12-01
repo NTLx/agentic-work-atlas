@@ -6,7 +6,7 @@ aliases:
   - Agentic Verification
 definition: "Agent 执行或参与验证循环：根据任务合同获取证据、运行适用的检查并判断结果、处理失败；包括确定性检查与模型评审，验证能力不等于正确性或执行授权。"
 created: 2026-06-12
-updated: 2026-11-28
+updated: 2026-12-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -15,6 +15,7 @@ tags:
   - claude-code
 related_entities:
   - "[[Claude-Code-CLI]]"
+  - "[[Agent-PR-Review]]"
   - "[[Agent-Loops]]"
   - "[[Auto-Mode]]"
   - "[[Validation-Pipeline]]"
@@ -22,6 +23,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Software-Development-Autonomy-Levels]]"
 source_raw:
+  - "[[20261116-claude-code-team-verification]]"
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
   - "[[20260608-reflecting-on-year-of-claude-code]]"
   - "[[20260620-l8-principal-agentic-workflow]]"
@@ -56,6 +58,23 @@ source_raw:
 - Desktop development skill: Claude 启动本地 desktop app → 用 computer use 点击测试 UX → 测试 edge cases → 修复并重新检查
 - 验证循环示例: iOS simulator / Android simulator / desktop computer use
 - 早期 Claude Code 实践描述了 self-testing；本轮未核当前产品普及率或版本起点。
+
+## Claude Code 团队：真实运行、分层测试与受保护验证（2026-11）
+
+[[20261116-claude-code-team-verification]]（Addy Osmani，claude.dev，2026-11-16）总结三类互补测试：E2E 验证用户旅程和真实运行结果；Property tests 用生成输入寻找 round-trip、invariant、idempotency、equivalence 的反例；Differential tests 对旧/新系统施加相同输入并比较，需规范化无关差异及记录批准的行为变化。
+
+- **运行验证**：作者建议在仓库内建立 `verify` skill，固化启动、驱动、观察真实应用的步骤；以 CDP、模拟器、computer use 或 API harness 操作真实环境。Skill 需快速、可靠并经过压力测试。单元测试通过不代表用户旅程完整。
+- **有界修复**：团队让 Agent 运行检查并修复，连续三轮仍失败即交由人类；验证循环不是无限重试至绿色。
+- **Owner 与 diff 驱动**：代码所有者维护检查；39 项 reliability checklist 按 diff 触发，单次通常运行匹配的 3–10 项。例子是 session/message schema 改动时检查旧 transcript 的 `--resume` 兼容性。39 是团队当时规模，不是通用配额。
+- **验证器独立性**：`REVIEW.md` 从 base/default branch 读取，不能被当前 PR 静默改写；Review 绑定具体 commit，评审中继续 push 会使旧结果失效。先运行本地廉价检查，再消耗共享 PR/CI 资源。
+- **门禁渐进**：commit gate 支持 off / observe / enforce；Observe 先统计误报，再启用阻断。来源描述同一 session 被阻止两次后允许下一次提交的防死锁例外，因此它不是不可绕过的安全边界。
+- **评审器校准**：以历史事故/回滚重建当时仓库和 bug answer key，并加入稳定合并变更作为控制；调参集与固定测试集分离。分别测 raw findings、post-verification 和 final review 的 recall，避免后续流程丢弃已发现的 bug；将 finding validity 与 Important / Nit / Pre-existing 重要性分开。
+- **经验晋升**：至少在两个 PR 出现且可由 diff 识别的 review/revert 模式才成为候选；三个 Agent 尝试证伪，最终由人通过 PR 批准。Flaky test 不应靠跳过、sleep 或盲目重试掩盖；来源所述“找不到根因便删除测试”需谨慎，不能成为自动删测授权。
+
+**判断（综合）**：Agent Verification 的闭环包含真实执行、异质测试、受保护 Oracle、版本绑定、有限修复、评审器校准和规则治理；增加 Reviewer 数量不是验证独立性的替代品。
+
+- **证据**：[[20261116-claude-code-team-verification]]（“Not all tests are created equal”至“Turn misses into rules”）。文章报告 Claude Code 团队约 90% 代码由 Claude 编写并审查；结构化文件生成内部测试的最高约 10 points 增益不是通用 coding success 增益。
+- **边界**：39 项清单、3–10 项触发、三轮升级、90% 代码比例及规则提炼流程均为团队自述，未披露长期误报/漏报率、独立审计或成本对照。E2E、Property、Differential 各自仍依赖正确 Oracle；属性定义错误或旧系统已有缺陷都会污染结论。
 
 ## 保护 Oracle：验证基线不能被同一变更者静默改写（09-20 编译新增）
 

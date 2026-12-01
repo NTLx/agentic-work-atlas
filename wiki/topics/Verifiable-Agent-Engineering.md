@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261116-claude-code-team-verification]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261112-openrouter-self-correcting-localization]]"
   - "[[20261110-openrouter-structured-output-llm]]"
@@ -128,6 +129,30 @@ source_raw:
 - **判断（综合）**：将验收条件前置，并区分可执行检查、实际外部效果、重要决定及未覆盖风险。先审查关键命令及其结果，再读完成摘要；明确检查能证明什么、不能证明什么。Agent 可承担大量执行和审计，但最终责任不能因生成与自检成功而自动移交。
   - **证据**：[[20261103-addy-osmani-critical-thinking]]（Verification as a habit；Actually paying attention to what's generated；Quality in, quality out）。作者以事务边界/默认值的隐蔽变化、实现与测试共享错误前提说明机械放行的风险；建议前置定义完成、抽样解释、列出决策与假设，并按风险聚焦审查。
   - **边界**：600 行 PR 是示意例而非已报告事故。独立上下文、自我批评和测验不等于独立验证；关键结果仍须与真实状态、反例和必要的专业验收比较。不得以人工逐行审查取代适当的可执行门禁。
+
+## Claude Code：真实运行、独立 Oracle 与 Reviewer 校准（2026-11）
+
+[[20261116-claude-code-team-verification]] 将 Agent 验证具体化为三种互补测试和一套可治理流程：
+
+| 测试 | 主要证据 | 典型边界 |
+|---|---|---|
+| E2E | 真实用户旅程、步骤、截图与 Trace | 只覆盖编码的路径；测试环境和完成条件仍可能错误 |
+| Property-based | 生成输入寻找 round-trip、invariant、idempotency、equivalence 的反例 | property 本身可能写错；生成输入不自动代表真实分布 |
+| Differential | 新旧实现同输入比较 | 旧系统不是绝对正确 Oracle；需规范化无关差异并登记批准变更 |
+
+### 验证闭环的工程约束
+
+- **运行真实变更**：项目级 `verify` skill 固化启动、操作和观察应用的路径；单元测试通过不能代替真实用户旅程。
+- **有限修复和升级**：Claude Code 团队在三轮修复后仍失败即交人类，避免无限循环和虚假绿色。
+- **差异触发可靠性检查**：39 项 checklist 按 diff trigger 选出相关的 3–10 项，代码 owner 维护并说明检查原因。
+- **保护评审基线**：`REVIEW.md` 从 base/default branch 读取，PR 不可静默改写自己的评审规则；Review 绑定 commit，变更后旧证据失效。
+- **校准 Reviewer 而非堆叠 Reviewer**：用历史事故/回滚及稳定合并控制样本评估，分开记录 raw、post-verification、final recall；tuning 与固定测试集分离。
+- **把漏检沉淀为规则**：重复且 diff 可识别的模式先经过反例挑战，再由人审批；规则和测试定期清理。
+
+**综合判断**：验证不是“CI 绿灯”或更多模型裁判，而是 `intent → protected oracle → actual execution → version-bound evidence → calibrated review → accountable release`。其中验证器的权限独立性、commit 新鲜度、误报/漏报和停止条件，必须与被测代码一样被治理。
+
+- **证据**：[[20261116-claude-code-team-verification]]（E2E / Property / Differential、Reliability checks、Changes can't modify their own checks、Test your checks on what actually matters）。
+- **边界**：文章为 Addy Osmani 对 Claude Code 团队实践的总结；90% 代码比例、39 项清单、3–10 项触发和三轮升级均未提供独立效果评估。测试类型互补但不互相证明；基线和 property 仍需独立检查。
 
 ## PDF 表格抽取：结构合法不等于业务数据完整（2026-10）
 

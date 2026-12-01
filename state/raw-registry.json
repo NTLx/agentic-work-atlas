@@ -4141,6 +4141,17 @@
       "summary_path": "wiki/sources/20261115-lenny-meta-muse-mona-sarantakos.md",
       "updated_at": "2026-11-16T09:03:55+08:00"
     },
+    "20261116-claude-code-team-verification.md": {
+      "body_sha256": "fae8478766bf8b9f8375766f02863f6ae6708fa26a48ab8bd85f638a5dd49e5f",
+      "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+      "compiled_at": "2026-12-01T21:06:30+08:00",
+      "indexed_at": "2026-12-01T13:06:27Z",
+      "raw_file": "20261116-claude-code-team-verification.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261116-claude-code-team-verification.md",
+      "updated_at": "2026-12-01T21:06:47+08:00"
+    },
     "20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md": {
       "body_sha256": "6206736e857b30fce30e3c3ac86c0f722b7ee78243247da23b5e3b4cbfb051c2",
       "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/scaling_linear_s_gtm_to_100m_arr_cristina_cordova_coo",
@@ -4835,6 +4846,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T17:43:03+08:00",
+  "updated_at": "2026-12-01T21:06:47+08:00",
   "version": 1
 }

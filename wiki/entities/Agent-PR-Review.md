@@ -6,7 +6,7 @@ aliases:
   - Agent Pull Request Review
 definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - Agentic-Engineering
   - code-review
@@ -21,6 +21,7 @@ related_entities:
   - "[[Stacked-PRs]]"
   - "[[Policy-as-Code-for-Agent-Governance]]"
 source_raw:
+  - "[[20261116-claude-code-team-verification]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
   - "[[20261020-tessl-verifying-intent-not-code]]"
   - "[[Agent pull requests are everywhere. Here's how to review them.]]"
@@ -60,6 +61,19 @@ GitHub指南的10分钟检查及超过5个无关文件时建议拆分为作者�
 [[20261020-tessl-verifying-intent-not-code]]历史编译强调事前验收合同及PR附证据；4倍PR、自查1000评论提炼20条为作者经验/建议，不是本轮独立实验。[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]与Geoffrey Litt关于理解及参与的历史编译提供解释和理解测验视角，不将Quiz等同安全测试或真实维护者接受。上述两篇本轮仅回读实体中已有综合，不重新核销。
 
 [[The PR you would have opened yourself]]（Hugging Face，2026-04-16）提供transformers→mlx-lm porting的技能及外部非Agent测试harness。原实现是参照，不是全部绝对真值；PR附生成示例、dtype、逐层数值与测试manifest，由贡献者接受后才开PR。harness并非CI门禁，定性判据仍需专家判断；不保证完全独立、确定性或语义正确。作者明确当时未测试Codex、VLM与thinking结构等限制，详见来源页。
+
+## Commit-bound Review、受保护规则与评审器校准（2026-11）
+
+[[20261116-claude-code-team-verification]] 对既有 PR 审查原则增加了更具体的执行边界：
+
+- **评审规则不能由被审 PR 静默修改**：Claude Code 团队的 Code Review 从 base/default branch 读取 `REVIEW.md`，而不是从 PR 中的修改版本读取。
+- **Review 必须绑定 commit**：评审期间继续 push 会使原评审针对过期 commit，需对新提交重新验证；先跑本地 tests/build/lint，再申请共享 Review/CI。
+- **少量相关检查优于全量 checklist**：39 项可靠性规则各自声明 diff trigger，通常只执行命中的 3–10 项；规则由代码 owner 维护并说明检查原因。
+- **一个主 Reviewer 逐轮改进**：用 `REVIEW.md` 校准关注点，并继承前轮与历史失败上下文；不把简单叠加昂贵 Reviewer 当成默认提质方法。
+- **评审质量需有对照评估**：历史事故/回滚案例恢复当时仓库，以 bug answer key 评分；稳定合并变更用于控制误报，tuning set 与 fixed test set 分离。分别测原始发现、验证后发现和最终报告的 recall，并区分 finding 是否正确与其 Important / Nit / Pre-existing 优先级。
+- **从评论到规则需经挑战和审批**：重复出现在至少两个 PR 且能从 diff 识别的模式才进入候选；三个 Agent 尝试证伪，最后由人通过 PR 批准。
+
+**边界**：Observe → Enforce 有助于发现误报，但来源描述两次阻断后允许下一次提交的防死锁例外，不能将该 gate 当作绝对安全边界。规则必须有 owner、适用范围和清理机制；回滚、历史事故和稳定控制样本均可能带有选择偏差。
 
 ## 机制化与实际状态
 
