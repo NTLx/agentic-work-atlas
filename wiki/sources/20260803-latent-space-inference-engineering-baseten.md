@@ -2,10 +2,9 @@
 type: source-summary
 title: "Inference Engineering (Latent Space / Baseten)"
 canonical_url: "https://www.latent.space/p/inference-eng"
-raw_state: index
-original_raw_file: "20260803-latent-space-inference-engineering-baseten.md"
-original_body_sha256: "9a6e1845aca2270f5f89a8b61a38da5c3d4ea4efe58990e96805eadf739f2"
-indexed_at: "2026-08-25T01:40:22+08:00"
+raw_state: full
+source_raw:
+  - "[[20260803-latent-space-inference-engineering-baseten]]"
 source_locator: "Latent Space Inference Engineering（2026-08-03）：00:00:00 / 00:03:18 / 00:28:22 / 00:32:15 分别定位 200K-token KV-cache routing、speculative decoding、quantization 与推理加速；另涵盖 production-ready serving。"
 created: 2026-08-13
 updated: 2026-11-29
@@ -56,3 +55,7 @@ claim_type: mixed
 - [[AI-Deployment-Invisible-Costs]]
 - [[Continual-Learning]]
 - [[Agent-Verification]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `0d81f5906a12ebb42b53cdb44e5b3eae8b7c098c^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`9a6e1845aca2270f5f89a8b61a38da5c3d4ea4efe58919790e96805eadf739f2`）。历史未恢复说明保留为当时状态；本次不改变编译判断。此前 Source Summary 的哈希字段存在漏字符（`9a6e1845aca2270f5f89a8b61a38da5c3d4ea4efe58990e96805eadf739f2`），已依据实际正文和 Registry 校正溯源。

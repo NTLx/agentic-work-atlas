@@ -3,10 +3,9 @@ type: source-summary
 title: "Negotiating Ontological Boundaries in User-Authored Personal Sensing Systems"
 canonical_url: "https://machinelearning.apple.com/research/ontological-boundary-negotiation"
 evidence_url: "https://arxiv.org/abs/2608.24058v1"
-raw_state: index
-original_raw_file: "raw/20260825-apple-ontological-boundary-negotiation.md"
-original_body_sha256: "971246650e127128c5092149473dbbef4319dae2895830f9ab26fc236a67c64d"
-indexed_at: "2026-10-21T12:37:56+08:00"
+raw_state: full
+source_raw:
+  - "[[20260825-apple-ontological-boundary-negotiation]]"
 created: "2026-10-21"
 updated: "2026-11-29"
 tags:
@@ -77,3 +76,7 @@ claim_type: mixed
 ## 关联概念
 
 - [[AI-Era-Designer-Role]] — 邻近主题但研究对象不同；本文关注个人传感系统中用户作者权与现实边界协商，不作为该 Topic 的直接证据更新。
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `239f2fcff3c976905657564de18b11ce522ad95c^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`971246650e127128c5092149473dbbef4319dae2895830f9ab26fc236a67c64d`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

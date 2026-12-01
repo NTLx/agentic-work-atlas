@@ -2,10 +2,9 @@
 type: source-summary
 title: "LLM-as-a-Judge in Healthcare: A Scoping Analysis of Applications, Methods, and Human Alignment"
 canonical_url: "https://arxiv.org/abs/2605.25273v1"
-raw_state: index
-original_raw_file: "20260626-llm-as-judge-healthcare.md"
-original_body_sha256: "134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561"
-indexed_at: "2026-08-25T01:40:22+08:00"
+raw_state: full
+source_raw:
+  - "[[20260626-llm-as-judge-healthcare]]"
 source_locator: "arXiv 2605.25273v1：PRISMA 流程 541→287→169→134；三组森林图覆盖 13+10+13 项研究；核心统计为 agreement 0.66–0.96、Cohen’s κ 0.59–0.88，并讨论五类失败模式。"
 created: 2026-06-26
 updated: 2026-11-28
@@ -63,3 +62,7 @@ claim_type: mixed
 - [[Agent-Verification]]
 - [[Context-Engineering]]
 - [[Automated-Criteria]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `0d81f5906a12ebb42b53cdb44e5b3eae8b7c098c^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

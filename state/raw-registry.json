@@ -1241,13 +1241,12 @@
       "body_sha256": "134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561",
       "canonical_url": "https://arxiv.org/abs/2605.25273v1",
       "compiled_at": "2026-07-09T13:16:32+08:00",
-      "indexed_at": "2026-08-25T01:40:22+08:00",
       "raw_file": "20260626-llm-as-judge-healthcare.md",
-      "raw_state": "index",
-      "retention_note": "Compiled scoping review; PRISMA counts, forest plots, statistics, and failure modes are located in the source summary.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260626-llm-as-judge-healthcare.md",
-      "updated_at": "2026-08-25T01:41:07+08:00"
+      "updated_at": "2026-12-01T07:47:10.327Z"
     },
     "20260629-selective-prediction-clinical-calibration.md": {
       "body_sha256": "50c8c5ca9096d8e6448e68f639a832d33bafb7f1401c95bc7067fb8933682756",
@@ -1540,13 +1539,12 @@
       "body_sha256": "b3c4746b818d30c62bf53547f996d00234c58113d8806d65440d820fa9830b26",
       "canonical_url": "https://turntrout.com/why-i-left-google-deepmind",
       "compiled_at": "2026-07-16T11:42:00+08:00",
-      "indexed_at": "2026-08-25T01:40:22+08:00",
       "raw_file": "20260715-why-i-left-google-deepmind.md",
-      "raw_state": "index",
-      "retention_note": "Compiled first-person account; source summary retains the event chain and section anchors.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260715-why-i-left-google-deepmind.md",
-      "updated_at": "2026-08-25T01:41:08+08:00"
+      "updated_at": "2026-12-01T07:47:10.327Z"
     },
     "20260717-openai-scorecard-ai-age.md": {
       "body_sha256": "ebae118be77caea5e15d716c12b9fbb5b3b16b165dbd9d90b28dbaf4abecf691",
@@ -1911,13 +1909,12 @@
       "body_sha256": "9a6e1845aca2270f5f89a8b61a38da5c3d4ea4efe58919790e96805eadf739f2",
       "canonical_url": "https://www.latent.space/p/inference-eng",
       "compiled_at": "2026-08-13T10:54:31+08:00",
-      "indexed_at": "2026-08-25T01:40:22+08:00",
       "raw_file": "20260803-latent-space-inference-engineering-baseten.md",
-      "raw_state": "index",
-      "retention_note": "Compiled public transcript; source summary retains timestamps for the core inference mechanisms.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260803-latent-space-inference-engineering-baseten.md",
-      "updated_at": "2026-08-25T01:41:07+08:00"
+      "updated_at": "2026-12-01T07:48:07.742Z"
     },
     "20260804-agent-development-lifecycle-adlc.md": {
       "body_sha256": "799c3cac3c5389b77f094135c4be0049996c148aa44958d8572d1abac84ceed3",
@@ -2024,13 +2021,12 @@
       "body_sha256": "6be6670bab466d6f60ebed5c50334cafd44687d0cbaea4c10dda14f371518bf2",
       "canonical_url": "https://www.lennysnewsletter.com/p/the-playbook-for-building-high-talent",
       "compiled_at": "2026-08-13T10:45:19+08:00",
-      "indexed_at": "2026-08-25T01:40:22+08:00",
       "raw_file": "20260810-the-playbook-for-building-high-talent.md",
-      "raw_state": "index",
-      "retention_note": "Compiled public interview transcript; source summary retains the main mechanisms and topic anchors.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260810-the-playbook-for-building-high-talent.md",
-      "updated_at": "2026-08-25T01:41:08+08:00"
+      "updated_at": "2026-12-01T07:48:07.742Z"
     },
     "20260811-databricks-genie-grounding-governance.md": {
       "body_sha256": "49d95968528df95b9219fc795d1720a0cc3845d7f4b17f65052952827b2233b0",
@@ -2318,12 +2314,12 @@
       "body_sha256": "971246650e127128c5092149473dbbef4319dae2895830f9ab26fc236a67c64d",
       "canonical_url": "https://machinelearning.apple.com/research/ontological-boundary-negotiation",
       "compiled_at": "2026-10-21T12:37:52+08:00",
-      "indexed_at": "2026-10-21T12:37:56+08:00",
       "raw_file": "20260825-apple-ontological-boundary-negotiation.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-apple-ontological-boundary-negotiation.md",
-      "updated_at": "2026-10-21T12:38:00+08:00"
+      "updated_at": "2026-12-01T07:48:44.480Z"
     },
     "20260825-dwarkesh-dylan-patel-3.md": {
       "body_sha256": "9e2f973cf7b5f014ec5f31cfbdf09c9630e9278b8657b9e9dbe2615c3983bdaa",
@@ -2340,12 +2336,12 @@
       "body_sha256": "75fd37e8492249c6cfd792f376022bc9c4d07b4faf2c1f50803be5f0b49466a6",
       "canonical_url": "https://emergecapital.vc/enterprise-ai-adoption-are-forward-deployed-engineers-the-whole-solution/",
       "compiled_at": "2026-08-26T09:39:36+08:00",
-      "indexed_at": "2026-08-26T14:00:00+08:00",
       "raw_file": "20260825-emerge-enterprise-ai-adoption.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-emerge-enterprise-ai-adoption.md",
-      "updated_at": "2026-08-26T16:51:15+08:00"
+      "updated_at": "2026-12-01T07:48:44.480Z"
     },
     "20260825-enterprise-ai-workflow-redesign.md": {
       "body_sha256": "52f7cdd6dc8667bf912cfe9407b0e517da3dbca91091ad481c5f00fc225d5f22",
@@ -4768,6 +4764,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T07:40:25.927Z",
+  "updated_at": "2026-12-01T07:48:44.480Z",
   "version": 1
 }

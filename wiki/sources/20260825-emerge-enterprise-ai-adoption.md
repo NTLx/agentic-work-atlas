@@ -2,10 +2,9 @@
 type: source-summary
 title: "Enterprise AI adoption: are 'forward deployed engineers' the whole solution?"
 canonical_url: "https://emergecapital.vc/enterprise-ai-adoption-are-forward-deployed-engineers-the-whole-solution/"
-raw_state: index
-original_raw_file: "20260825-emerge-enterprise-ai-adoption.md"
-original_body_sha256: "75fd37e8492249c6cfd792f376022bc9c4d07b4faf2c1f50803be5f0b49466a6"
-indexed_at: "2026-08-26T14:00:00+08:00"
+raw_state: full
+source_raw:
+  - "[[20260825-emerge-enterprise-ai-adoption]]"
 created: 2026-08-26
 updated: 2026-11-28
 tags:
@@ -44,3 +43,7 @@ claim_type: mixed
 
 - [[AI-Adoption-Barbell]]、[[Agent-Adoption-Curve]]、[[AI-Ready-Organization]]
 - [[Forward-Deployed-Engineer]]、[[Standard-AI-Product-Adoption]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `35af0ae3955ef0cb798f30a0956d450b1629e882^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`75fd37e8492249c6cfd792f376022bc9c4d07b4faf2c1f50803be5f0b49466a6`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

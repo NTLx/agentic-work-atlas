@@ -2,10 +2,9 @@
 type: source-summary
 title: "Why I Left Google DeepMind"
 canonical_url: "https://turntrout.com/why-i-left-google-deepmind"
-raw_state: index
-original_raw_file: "20260715-why-i-left-google-deepmind.md"
-original_body_sha256: "b3c4746b818d30c62bf53547f996d00234c58113d8806d65440d820fa9830b26"
-indexed_at: "2026-08-25T01:40:22+08:00"
+raw_state: full
+source_raw:
+  - "[[20260715-why-i-left-google-deepmind]]"
 source_locator: "章节锚点：The Pentagon tries to intimidate Anthropic、The Framework I created、Google quietly signs the deal、Reflections；核心证据围绕 Google/Pentagon 合同、Anthropic 红线与承诺代价。"
 created: 2026-07-16
 updated: 2026-11-30
@@ -45,3 +44,7 @@ claim_type: mixed
 - [Reuters 2026-04-28报道](https://www.reuters.com/technology/google-signs-classified-ai-deal-with-pentagon-information-reports-2026-04-28/) L172–188：转述The Information所见协议中用途措辞、调整安全过滤的要求与不赋予Google否决权的条文；同时记录Google支持政府项目的立场及Pentagon称不欲无人工介入的武器或国内大规模监控。并非Reuters独立取得合同全文；措辞效力、实际架构与合规情况仍未知。Turner附录的本地隔离部署是其猜测，不当作已核架构。
 - [Google 2018原则原发布](https://blog.google/innovation-and-ai/products/ai-principles/) L214–247及其2025-02-04更新提示，与[当前原则](https://ai.google/principles/) L169–171对照：风险收益衡量及人类控制并非2025年才首次提出；应区分不同版本文字、具体禁止项、运行治理及实际执行，不直接从原则改版推导合同法律责任。以上新增一手方案、公司材料及报道待按Schema晋升，不作法律意见。
 - 综合裁决：在高风险AI治理中区分原则、合同义务、审查权、升级权、执行阻断权、透明度与整改回执；有监督机构不代表其能约束最终决定。依据当前文章主要主张完成语义审查；仍保持low/mixed、原index/hash，不声称独立证明私人交流、所有法律争议或复现历史版本。
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `0d81f5906a12ebb42b53cdb44e5b3eae8b7c098c^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`b3c4746b818d30c62bf53547f996d00234c58113d8806d65440d820fa9830b26`）。历史未恢复说明保留为当时状态；本次不改变编译判断。
