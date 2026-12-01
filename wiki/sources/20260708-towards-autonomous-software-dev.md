@@ -2,10 +2,9 @@
 type: source-summary
 title: "Towards Autonomous Software Development (Position Paper, 完整版)"
 canonical_url: "https://rdi.berkeley.edu/assets/position-auto-sd.pdf"
-raw_state: index
-original_raw_file: "20260708-towards-autonomous-software-dev.pdf"
-original_body_sha256: "d046c88d7eeb5f22b145e6bbca0df31e68b64d4f9a035d66a9df6ce1c43a7a31"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260708-towards-autonomous-software-dev]]"
 created: 2026-07-28
 updated: 2026-11-29
 tags:
@@ -51,3 +50,7 @@ claim_type: mixed
 - [[Task-Horizon]]
 - [[Shared-Memory-Contamination]]
 - [[Context-Engineering]]
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260708-towards-autonomous-software-dev.pdf`，Git `1960ec68c4c1c72ffab9ea5af0ce945ba97971b3`）原字节 SHA-256 已核对一致：`d046c88d7eeb5f22b145e6bbca0df31e68b64d4f9a035d66a9df6ce1c43a7a31`。从全部 38 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `814b2e332d6ec64105d5caf7dcbb400c7c1b9e1eba4a4e6ae1620a5eab4aa695`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

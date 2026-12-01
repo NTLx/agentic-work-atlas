@@ -2,10 +2,9 @@
 type: source-summary
 title: "Empty Shelves or Lost Keys? Recall Is the Bottleneck for Parametric Factuality"
 canonical_url: "https://arxiv.org/abs/2602.14080"
-raw_state: index
-original_raw_file: "20260215-recall-bottleneck-parametric-factuality.pdf"
-original_body_sha256: "b3543f6761395d0d65270c5e70f6534e0800b5ba58e9e250c4b91cd4dcb87fd9"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260215-recall-bottleneck-parametric-factuality]]"
 created: 2026-08-13
 updated: 2026-11-29
 tags:
@@ -64,3 +63,7 @@ claim_type: mixed
 - [[Over-Inference]]
 - [[Latent-Knowledge-Demand]]
 - [[Model-Introspection]]
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260215-recall-bottleneck-parametric-factuality.pdf`，Git `63e3eab47743353b90b4420faf7edb517573689b`）原字节 SHA-256 已核对一致：`b3543f6761395d0d65270c5e70f6534e0800b5ba58e9e250c4b91cd4dcb87fd9`。从全部 65 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `647fa20cc7cca261a0c0d8ca80612375d92edc58d14054b48cf68e66d9a8b336`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

@@ -4,10 +4,9 @@ title: "Agent-Environment Alignment via Automated Interface Generation (ALIGN)"
 source_raw:
   - "[[20260801-openbmb-align-tweet.md]]"
 canonical_url: "https://arxiv.org/abs/2505.21055"
-raw_state: index
-original_raw_file: "20260801-align-agent-environment-interface.pdf"
-original_body_sha256: "33fd5fb97d3b0fa3083139bddf0a43a8c459f77c902efc94701ee78bd906ddd5"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260801-align-agent-environment-interface]]"
 created: 2026-08-01
 updated: 2026-11-28
 tags:
@@ -112,3 +111,7 @@ claim_type: extracted
 5. **泛化证据**：5 agent × 4 benchmark 全正收益；接口 plug-and-play 跨架构和 backbone；连续无效动作平均 -65%。
 6. **方法论冲击**：基准 leaderboard 可能系统性高估/低估真实能力；ACI 不必人工设计；harness 内部还有独立可优化层。
 7. **下一步**：多模态环境、生成成本 trade-off、闭环（让 agent 也能调用接口生成）、企业级 agent 评估标准重构。
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260801-align-agent-environment-interface.pdf`，Git `d47680d97cbfc3063ee8e62b743541aee77cffdb`）原字节 SHA-256 已核对一致：`33fd5fb97d3b0fa3083139bddf0a43a8c459f77c902efc94701ee78bd906ddd5`。从全部 58 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `7237087707ed234d87f36ad62961b3964e28e2f7413a172cf6781801b8f3d93c`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

@@ -2,10 +2,9 @@
 type: source-summary
 title: "Scientific computing in the age of agentic AI: an exploratory field report（完整版）"
 canonical_url: "https://openai.com/index/scientific-computing-agentic-ai/"
-raw_state: index
-original_raw_file: "20260728-openai-scientific-computing-field-report.pdf"
-original_body_sha256: "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260728-openai-scientific-computing-field-report]]"
 created: 2026-07-29
 updated: 2026-11-30
 tags:
@@ -89,3 +88,7 @@ claim_type: mixed
 - [[Grindability-vs-Verifiability]] — 科学域边界修正：可验证性决定自主上限
 - [[Captain-Mindset]] — 研究者角色转型第三例
 - [[20260728-openai-scientific-computing-agentic-ai]] — 摘要版（命题索引）
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260728-openai-scientific-computing-field-report.pdf`，Git `90e18336e38acd7ed2cd3647a5ff70990201efdb`）原字节 SHA-256 已核对一致：`195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127`。从全部 55 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `176da23d6873d9b2e977d3321094aaef465b16e0a05ec5c71073987ad5058cd9`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

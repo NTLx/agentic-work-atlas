@@ -124,16 +124,16 @@
       "summary_path": "wiki/sources/20260201-how-ai-impacts-skill-formation.md",
       "updated_at": "2026-09-19T21:12:00+08:00"
     },
-    "20260215-recall-bottleneck-parametric-factuality.pdf": {
-      "body_sha256": "b3543f6761395d0d65270c5e70f6534e0800b5ba58e9e250c4b91cd4dcb87fd9",
+    "20260215-recall-bottleneck-parametric-factuality.md": {
+      "body_sha256": "647fa20cc7cca261a0c0d8ca80612375d92edc58d14054b48cf68e66d9a8b336",
       "canonical_url": "https://arxiv.org/abs/2602.14080",
       "compiled_at": "2026-08-13T10:54:31+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260215-recall-bottleneck-parametric-factuality.pdf",
-      "raw_state": "index",
+      "raw_file": "20260215-recall-bottleneck-parametric-factuality.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260215-recall-bottleneck-parametric-factuality.pdf SHA-256 b3543f6761395d0d65270c5e70f6534e0800b5ba58e9e250c4b91cd4dcb87fd9，Git 63e3eab47743353b90b4420faf7edb517573689b；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260215-recall-bottleneck-parametric-factuality.md",
-      "updated_at": "2026-08-25T01:13:07+08:00"
+      "updated_at": "2026-12-01T08:51:30.500Z"
     },
     "20260218-forge-formal-policy-enforcement.md": {
       "body_sha256": "d84e058a5678c4e704d89daecfb371b8805b8589403b6e5d2c8701a5d9a20ab7",
@@ -1418,16 +1418,16 @@
       "summary_path": "wiki/sources/20260708-openai-swe-bench-pro-audit.md",
       "updated_at": "2026-09-20T09:48:00+08:00"
     },
-    "20260708-towards-autonomous-software-dev.pdf": {
-      "body_sha256": "d046c88d7eeb5f22b145e6bbca0df31e68b64d4f9a035d66a9df6ce1c43a7a31",
+    "20260708-towards-autonomous-software-dev.md": {
+      "body_sha256": "814b2e332d6ec64105d5caf7dcbb400c7c1b9e1eba4a4e6ae1620a5eab4aa695",
       "canonical_url": "https://rdi.berkeley.edu/assets/position-auto-sd.pdf",
       "compiled_at": "2026-07-28T15:04:12+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260708-towards-autonomous-software-dev.pdf",
-      "raw_state": "index",
+      "raw_file": "20260708-towards-autonomous-software-dev.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260708-towards-autonomous-software-dev.pdf SHA-256 d046c88d7eeb5f22b145e6bbca0df31e68b64d4f9a035d66a9df6ce1c43a7a31，Git 1960ec68c4c1c72ffab9ea5af0ce945ba97971b3；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-towards-autonomous-software-dev.md",
-      "updated_at": "2026-08-25T01:13:08+08:00"
+      "updated_at": "2026-12-01T08:51:30.500Z"
     },
     "20260708-vercel-agent.md": {
       "body_sha256": "bc547bf83a09149a8e9f66d9fc49f16cd938f76b6ab7526f25320527c29abffc",
@@ -1701,16 +1701,16 @@
       "summary_path": "wiki/sources/20260728-openai-scientific-computing-agentic-ai.md",
       "updated_at": "2026-07-29T17:20:00+08:00"
     },
-    "20260728-openai-scientific-computing-field-report.pdf": {
-      "body_sha256": "195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127",
+    "20260728-openai-scientific-computing-field-report.md": {
+      "body_sha256": "176da23d6873d9b2e977d3321094aaef465b16e0a05ec5c71073987ad5058cd9",
       "canonical_url": "https://openai.com/index/scientific-computing-agentic-ai/",
       "compiled_at": "2026-07-29T17:20:00+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260728-openai-scientific-computing-field-report.pdf",
-      "raw_state": "index",
+      "raw_file": "20260728-openai-scientific-computing-field-report.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260728-openai-scientific-computing-field-report.pdf SHA-256 195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127，Git 90e18336e38acd7ed2cd3647a5ff70990201efdb；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-openai-scientific-computing-field-report.md",
-      "updated_at": "2026-08-25T01:13:09+08:00"
+      "updated_at": "2026-12-01T08:51:30.500Z"
     },
     "20260728-openrouter-evaluate-llm-provider-performance.md": {
       "body_sha256": "f7d5ae97ee0a0b5be3c67940e600b03905ac3b74609c12501e6b529de3bd2beb",
@@ -1853,16 +1853,16 @@
       "summary_path": "wiki/sources/20260731-tragedy-cognitive-commons-ai-expertise.md",
       "updated_at": "2026-08-13T10:54:31+08:00"
     },
-    "20260801-align-agent-environment-interface.pdf": {
-      "body_sha256": "33fd5fb97d3b0fa3083139bddf0a43a8c459f77c902efc94701ee78bd906ddd5",
+    "20260801-align-agent-environment-interface.md": {
+      "body_sha256": "7237087707ed234d87f36ad62961b3964e28e2f7413a172cf6781801b8f3d93c",
       "canonical_url": "https://arxiv.org/abs/2505.21055",
       "compiled_at": "2026-08-01T17:47:48+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260801-align-agent-environment-interface.pdf",
-      "raw_state": "index",
+      "raw_file": "20260801-align-agent-environment-interface.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260801-align-agent-environment-interface.pdf SHA-256 33fd5fb97d3b0fa3083139bddf0a43a8c459f77c902efc94701ee78bd906ddd5，Git d47680d97cbfc3063ee8e62b743541aee77cffdb；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260801-align-agent-environment-interface.md",
-      "updated_at": "2026-08-25T01:13:09+08:00"
+      "updated_at": "2026-12-01T08:51:30.500Z"
     },
     "20260801-lean-kernel-soundness-bug-postmortem.md": {
       "body_sha256": "a94bac4e8b1a937906d0767f35a1ec15ec0a23b68a4b013dc633c34cc99bc3aa",
@@ -4213,23 +4213,15 @@
       "updated_at": "2026-12-01T08:34:40+08:00"
     },
     "2608.19880-envharness-agent-learning.md": {
-      "body_sha256": "bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4",
-      "compiled_at": "2026-08-22T14:01:13+08:00",
-      "raw_file": "2608.19880-envharness-agent-learning.md",
-      "status": "compiled",
-      "summary_path": "wiki/sources/2608.19880-envharness-agent-learning.md",
-      "updated_at": "2026-08-22T14:01:13+08:00"
-    },
-    "2608.19880-envharness-agent-learning.pdf": {
-      "body_sha256": "3859eed3337e0324ef94f38ca21f69cc6daa15b5a78497680370959223d51fd4",
+      "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
       "canonical_url": "https://arxiv.org/abs/2608.19880",
       "compiled_at": "2026-08-22T13:49:21+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "2608.19880-envharness-agent-learning.pdf",
-      "raw_state": "index",
+      "raw_file": "2608.19880-envharness-agent-learning.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 2608.19880-envharness-agent-learning.pdf SHA-256 3859eed3337e0324ef94f38ca21f69cc6daa15b5a78497680370959223d51fd4，Git f245d6c021fa8759ddbdb20fa3c3454ca669ff1d；图形、布局与图像内文字不保证完整。同源旧编译笔记 SHA-256 bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4，Git 1f343a48dc1566a893603ed0978d1a1be2b4dc89；合并重复记录。",
       "status": "compiled",
       "summary_path": "wiki/sources/2608.19880-envharness-agent-learning.md",
-      "updated_at": "2026-08-25T01:13:10+08:00"
+      "updated_at": "2026-12-01T08:51:30.500Z"
     },
     "A Day in the Life of a Palantir Forward Deployed Software Engineer.md": {
       "body_sha256": "47cb0f98cecadfd5bd8a45206286ba805a4a89026bb5a0d7962ef9ad3c689515",
@@ -4828,6 +4820,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T16:19:06+08:00",
+  "updated_at": "2026-12-01T08:51:30.500Z",
   "version": 1
 }
