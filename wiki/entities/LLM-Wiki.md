@@ -6,7 +6,7 @@ aliases:
   - LLM 知识库
 definition: "用 LLM 将文档集合编译为结构化 Wiki 的知识管理范式——三层架构（Raw → Wiki → Schema），LLM 持久维护知识体，人类负责策展与提问"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - knowledge-management
   - AI
@@ -22,6 +22,7 @@ related_entities:
   - "[[GBrain]]"
   - "[[Progressive-Disclosure]]"
 source_raw:
+  - "[[20261106-anthropic-components-of-agent-memory]]"
   - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
   - "[[20260413-llm-wiki]]"
   - "[[深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”]]"
@@ -39,6 +40,14 @@ source_raw:
 - **人与 LLM 的分工**：LLM 做信息的填充和重排（像 interns 填充细节），人做顶层分类、设计决策和最终理解
 - **与 RAG 的关系**：检索增强生成与持久知识编译是可组合的设计维度，见 [[RAG-vs-LLM-Wiki]]。
 - **"Outsource thinking, not understanding"**：Karpathy 引用的一条推文——LLM Wiki 帮你思考，但不能替代你的理解
+
+## Anthropic：Wiki 与原始搜索的组合收益及适用边界（2026-11）
+
+[[20261106-anthropic-components-of-agent-memory]] 的 Figure 10 在 Stainless 约 35 万文件、4.2 亿 tokens、25 问的实验中，Opus 5 经 2→128 次 Dreaming 会话逐步建设 Wiki。Wiki-only 满足评分标准比例由 13%→48%，search-only 为 53%，Wiki+search 由 54%→61%；组合相对纯搜索报告每问节省约 20K tokens。
+
+- **判断（综合）**：Wiki 更像预计算的语义/导航层，保留可回溯的原始搜索作为证据路径。对跨文档综合、判断或计算任务，预编译可能带来额外收益；单文档直接查找不必先编译。应按任务类型测真实效用、来源回溯、延迟、查询成本与维护成本，而不是只看图规模。
+- **证据**：[[20261106-anthropic-components-of-agent-memory]]（Figures 9–12、14–15）。并购问题中报告相关项目 73%→87%；另有 LAB task 无明显增益，以及 115 KB 原资料生成 203 KB Wiki 的反例。并行写入共享合同摘要页造成覆盖与保真问题；改为每合同单独页面/单 Agent 并保留条款后，简报评分事实 41/57→57/57。
+- **边界**：单厂商、有限题集、未独立复跑；128M dreaming tokens 与每问约 20K tokens 属不同成本阶段。未比较图数据库/GraphRAG 与 Markdown，图链接数量不证明质量。合同实验联合改变分工与信息保真，不能单独归因。现有 Wiki 仍须通过自身 Knowledge Utility Eval 验证，不直接修改 Schema 或调度器。
 
 ## 前提与局限性
 

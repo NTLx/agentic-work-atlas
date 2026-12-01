@@ -8,7 +8,7 @@ aliases:
   - 记忆系统
 definition: "管理LLM跨任务记忆的存储、检索、更新、授权与生命周期的工程架构；目标包括时效、正确性、可扩展性与安全。"
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - "[[Personal-AI-Assistant]]"
   - "[[Structured-Agent-Memory]]"
 source_raw:
+  - "[[20261106-anthropic-components-of-agent-memory]]"
   - "[[20260604-openai-dreaming-memory]]"
   - "[[Agent Memory _ The 5-Layer Playbook.pdf]]"
 ---
@@ -35,6 +36,14 @@ source_raw:
 
 > [!definition] 定义
 > 管理LLM跨任务状态的存储、检索、更新、授权和生命周期的工程架构。OpenAI 2026-06发布将staleness、correctness、scalability作为设计挑战，不能认为这些问题已被解决。任务效用、隐私与安全恢复亦须独立验收。
+
+## Anthropic 的四级记忆与跨层 Dreaming（2026-11）
+
+[[20261106-anthropic-components-of-agent-memory]] Figure 1 依抽象与加载方式区分 transcript（可检索事件记录）、memory notes（经验笔记）、representations（如 Wiki）、injected context（启动预载）。Dreaming 是跨层纠错、提炼、晋升与降层过程，非第五种并列存储；不包括模型参数学习、单会话学习或 compaction。
+
+- **判断（综合）**：把记忆写入理解为对未来价值的假设。待检猜测不等于稳定规则；先以真实反馈校验，保留范围与证据；可直接读取的权威动态状态优先留指针。预载层少而可撤回，按需检索原始记录。内容选择可由强模型灵活判断，授权、冲突、并发写入和验收仍由治理合同约束。
+- **证据**：[[20261106-anthropic-components-of-agent-memory]] Figures 3–8、13–15。CL-Bench 单一数据库任务中 Opus 5 平均 reward .564→.828，Sonnet 4.6 .330→.364，后者加读记忆及检验假设指令达 .641；只记失败限制降低部分较强模型收益。Pokémon 两个不同模型单次运行记忆量与进度差异仅作 salience 例证。离线回查日志纠正 Mt. Moon 笔记后示例运行到达下一城市，未纠正及无记忆运行未到达。
+- **边界**：受任务、模型与反馈设计影响，非普遍效果；transcript 可能含错误推断、过时观测与恶意内容，须区分观察与推断并校验实际状态。Claude Code MEMORY.md 首 200 行或 25 KB 是文章所述产品实例，非通用约束。后台整理有计算代价及延迟，按访问、风险和时效设维护优先级；尚无独立最优频率证据。
 
 ## 核心设计维度
 

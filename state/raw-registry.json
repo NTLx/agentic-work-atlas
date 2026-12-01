@@ -3965,6 +3965,17 @@
       "summary_path": "wiki/sources/20261103-addy-osmani-critical-thinking.md",
       "updated_at": "2026-12-01T09:40:46+08:00"
     },
+    "20261106-anthropic-components-of-agent-memory.md": {
+      "body_sha256": "65b86454b47b47d98be10b253fe84b1e188f2daa2f4d3c9e411ec7f1f1d3f5fc",
+      "canonical_url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "compiled_at": "2026-12-01T12:53:56+08:00",
+      "indexed_at": "2026-12-01T04:53:25Z",
+      "raw_file": "20261106-anthropic-components-of-agent-memory.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261106-anthropic-components-of-agent-memory.md",
+      "updated_at": "2026-12-01T12:54:12+08:00"
+    },
     "20261106-latentspace-fabian-theis-controlling-biology.md": {
       "body_sha256": "3279065151a08fbfb68af7e351c2cabf3f96c5804c5bd07415d0e43c8456c85e",
       "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/controlling_biology_-_fabian_theis_helmholtz_munich_1",
@@ -4773,6 +4784,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T09:40:46+08:00",
+  "updated_at": "2026-12-01T12:54:12+08:00",
   "version": 1
 }
