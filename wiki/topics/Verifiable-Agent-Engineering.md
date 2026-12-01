@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261110-openrouter-structured-output-llm]]"
   - "[[20261103-addy-osmani-critical-thinking]]"
   - "[[20261029-openrouter-pdf-table-extraction]]"
   - "[[20261125-oneill-weekend-machine-mathematics]]"
@@ -107,6 +108,12 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## 结构化输出：类型契约不等于结果验收（2026-11）
+
+- **综合判断**：模型输出须分层检验 endpoint 的实际能力、正常终止、语法、schema、值的业务语义、来源覆盖、动作授权及外部实际结果。严格 schema 与单工具参数容器是可选择的数据接口；后者不必执行工具。固定规则用代码，固定标签可选经校准的分类器；任何 fallback 维持同一业务验收门。
+  - **证据**：[[20261110-openrouter-structured-output-llm]]（Steps 1–5、Which is more reliable）：九模型各 24 条客服消息的 schema 测试合格 209/216，7 个失败来自单一 endpoint；另一不支持 schema 的模型在修复后 24/24 可解析、仅 19/24 合乎 schema。原文的小样本决策模型对照为选型线索。
+  - **边界**：可解析或 API 200 并不证明正确，Response Healing 不能恢复截断的信息；概率分类需基于真实分布和错误代价校准，工具调用不自动授予动作权限。与 [[20261029-openrouter-pdf-table-extraction]] 的内容覆盖问题互补，同厂商证据非独立复现。
 
 ## Agent 验收：绿色检查不是完整责任（2026-11）
 

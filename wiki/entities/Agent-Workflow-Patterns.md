@@ -5,7 +5,7 @@ aliases:
   - Agent Workflow Patterns
 definition: "构建Agentic系统的可组合控制流模式；按任务选择固定流程、动态委派及自主执行，不是必须逐级升级的成熟度阶梯。"
 created: 2026-04-10
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - AI-Agent
   - architecture
@@ -15,12 +15,21 @@ related_entities:
   - '[[Coding-Agents]]'
   - '[[ACI-Agent-Computer-Interface]]'
 source_raw:
+  - "[[20261108-n8n-turbodocx-contract-workflow]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
   - '[[building-effective-agents-complete]]'
   - '[[20260902-google-ai-agents-challenge-patterns]]'
 ---
 
 # Agent Workflow Patterns（Agent 工作流模式）
+
+## 确定性文档流程与异步授权（2026-11）
+
+[[20261108-n8n-turbodocx-contract-workflow]] 描述合同模板、周期队列、Slack 审批、签署回调与 SharePoint 归档的组合；LLM 仅作为可变内容起草的可选扩展，不是已验证的自主 Agent。
+
+- **综合判断**：稳定业务规则与法律条款留在确定性模板和程序；AI 仅处理获授权的不确定内容。将审批绑定合同对象、内容版本、签署人、审批人和有效期；签署完成由事件恢复任务，外部回执与归档状态独立验收。
+- **证据**：原文 What you'll build、Steps 1–7、Why this works。单签署人教程，非生产级验证。
+- **边界**：队列状态过滤不保证原子认领；人工点击不自动证明版本及身份授权；签署、归档、状态更新的跨服务失败需要幂等和对账。没有实测其安全性、并发和补偿能力。
 
 ## Always-on 的事件循环是一种组合型工作流，而不是持续运行的模型（2026-11）
 

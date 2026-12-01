@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-11-30
+updated: 2026-12-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20261110-wiz-cyber-model-arena-benchmark]]"
   - "[[20261029-figma-fluent-editing-model]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
   - "[[20261027-ai2-novelty-bench]]"
@@ -36,6 +37,12 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Agent 系统评测：任务分布、评分语义与运行配置（2026-11）
+
+- **综合判断**：定义可比较的完整被测系统（模型、Harness、工具、权限、初始状态、预算、尝试次数、评分器和版本），使任务分布与目标决策匹配。固定 Harness 比模型和按生产配对比较系统是不同研究问题。确定性评分须验证真值覆盖与误判；隔离外部答案来源不能排除训练数据污染。
+  - **证据**：[[20261110-wiz-cyber-model-arena-benchmark]]（v3.9，Make the tasks match the job、Pair the harness with the model、Limitations）：26 模型、4 Harness、59 Agent 组合、327 任务；四类等权而样本数不等，22 个模型跨两个 Harness 的 pass@1 平均绝对差为 5.1pp。
+  - **边界**：厂商自报、未独立复跑；宏平均不能代表企业真实风险率，精确匹配可能漏掉语义正确答案，未公开完整置信区间。重试与单位成功成本须记录分母，不能交换掉权限与安全门槛。见 [[Agent-Harness]]、[[Agent-Security]]。
 
 ## Figma：主观任务的质量分解与专家校准（2026-10）
 

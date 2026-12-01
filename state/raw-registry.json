@@ -3990,6 +3990,17 @@
       "summary_path": "wiki/sources/20261108-lenny-tulsee-doshi-frontier-model-pm.md",
       "updated_at": "2026-11-09T13:21:11+08:00"
     },
+    "20261108-n8n-turbodocx-contract-workflow.md": {
+      "body_sha256": "1440f710280a4ab36b2f22484fd156b066db717f7fb38065f0486467ab6bdb00",
+      "canonical_url": "https://blog.n8n.io/spotlight-turbodocx/",
+      "compiled_at": "2026-12-01T16:03:02+08:00",
+      "indexed_at": "2026-12-01T08:02:59Z",
+      "raw_file": "20261108-n8n-turbodocx-contract-workflow.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261108-n8n-turbodocx-contract-workflow.md",
+      "updated_at": "2026-12-01T16:03:07+08:00"
+    },
     "20261109-latentspace-handshake-frontier-labs-data.md": {
       "body_sha256": "1dd4575b2735cd63d1ed805f49e020d43876cd10daada5383c7fb63df5af8391",
       "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/what_frontier_labs_buy_a_data_deep_dive_with_handshake_ai_garrett_lord_team",
@@ -4024,6 +4035,28 @@
       "status": "compiled",
       "summary_path": "wiki/sources/20261110-martinfowler-long-horizon-agents-durable-execution.md",
       "updated_at": "2026-11-28T16:35:57+08:00"
+    },
+    "20261110-openrouter-structured-output-llm.md": {
+      "body_sha256": "98b3711a19d08d9d02aa6ee4d02b7a73de349e36d5bb69c7be044edf6ebec87d",
+      "canonical_url": "https://openrouter.ai/blog/tutorials/structured-output-llm/",
+      "compiled_at": "2026-12-01T16:04:09+08:00",
+      "indexed_at": "2026-12-01T08:04:07Z",
+      "raw_file": "20261110-openrouter-structured-output-llm.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261110-openrouter-structured-output-llm.md",
+      "updated_at": "2026-12-01T16:04:16+08:00"
+    },
+    "20261110-wiz-cyber-model-arena-benchmark.md": {
+      "body_sha256": "64d64a327573baadfe9493d9d71662b0844b49666ba0c1e05aff22ba0c1a7bc7",
+      "canonical_url": "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark",
+      "compiled_at": "2026-12-01T16:03:14+08:00",
+      "indexed_at": "2026-12-01T08:03:12Z",
+      "raw_file": "20261110-wiz-cyber-model-arena-benchmark.md",
+      "raw_state": "index",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261110-wiz-cyber-model-arena-benchmark.md",
+      "updated_at": "2026-12-01T16:03:20+08:00"
     },
     "20261113-anthropic-building-always-on-agents.md": {
       "body_sha256": "7333a0811230bddb01b46029f1e8b741221dafedec874486d5ad4503fe13b3ba",
@@ -4762,6 +4795,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T07:53:25.153Z",
+  "updated_at": "2026-12-01T16:04:16+08:00",
   "version": 1
 }
