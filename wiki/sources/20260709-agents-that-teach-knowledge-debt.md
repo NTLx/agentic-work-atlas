@@ -2,10 +2,9 @@
 type: source-summary
 title: "Agents That Teach: Towards Designing Incidental Learning Back into AI-Assisted Software Development"
 canonical_url: "https://arxiv.org/html/2607.06101v1"
-raw_state: index
-original_raw_file: "20260709-agents-that-teach-knowledge-debt.md"
-original_body_sha256: "d07d4ff33138b33f030cce80ecaf0efd4e8a4aad815d14cb6e02581450387cff"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[20260709-agents-that-teach-knowledge-debt]]"
 source_locator: "arXiv HTML 原文：§2 Related Work、§3 Designing Incidental Learning into Developer-Agent Interactions、§4 SHIELD（§4.1 Architecture、§4.2 Implementation）、§5 Conclusion and Future Work。"
 created: 2026-07-09
 updated: 2026-11-29
@@ -68,3 +67,7 @@ claim_type: mixed
 - [[Context-Advantage]]
 - [[Agentic-Engineering]]
 - [[Cognitive-Offloading]]
+
+## 原文恢复（2026-12-01）
+
+从历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9` 的父提交恢复既有 Raw 文件；正文 SHA-256 与历史 Registry 完全一致：`d07d4ff33138b33f030cce80ecaf0efd4e8a4aad815d14cb6e02581450387cff`。此前关于未恢复旧 Raw 的记录为当时状态。本次仅恢复原有证据副本，不改变编译结论与证据等级。

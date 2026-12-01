@@ -2,10 +2,9 @@
 type: source-summary
 title: "Patterns and problems in multiagent systems（Anthropic Frontier Red Team）"
 canonical_url: "https://www.anthropic.com/research/multiagent-systems"
-raw_state: index
-original_raw_file: "20260814-anthropic-multiagent-systems.md"
-original_body_sha256: "aa73cc916b22083b9a224d851e92304d8b9f43f5908a33f686661f3bba49a9de"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[20260814-anthropic-multiagent-systems]]"
 source_locator: "Anthropic Frontier Red Team 原文：## Measuring coordination、## Failures from conformity、## Epistemic failures、## Incompatible goals、## Conclusion。"
 created: 2026-08-14
 updated: 2026-11-28
@@ -61,3 +60,7 @@ claim_type: mixed
 - [[Agent-Harness]]
 - [[Agent-Cognitive-Loafing]]
 - [[Coordination-Cost-Three-Layer-Decomposition]]
+
+## 原文恢复（2026-12-01）
+
+从历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9` 的父提交恢复既有 Raw 文件；正文 SHA-256 与历史 Registry 完全一致：`aa73cc916b22083b9a224d851e92304d8b9f43f5908a33f686661f3bba49a9de`。此前关于未恢复旧 Raw 的记录为当时状态。本次仅恢复原有证据副本，不改变编译结论与证据等级。

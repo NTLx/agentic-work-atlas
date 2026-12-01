@@ -1447,13 +1447,12 @@
       "body_sha256": "d07d4ff33138b33f030cce80ecaf0efd4e8a4aad815d14cb6e02581450387cff",
       "canonical_url": "https://arxiv.org/html/2607.06101v1",
       "compiled_at": "2026-07-09T13:16:35+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "20260709-agents-that-teach-knowledge-debt.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留论文章节、SHIELD 架构与局限，可由 arXiv 版本化 HTML 恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260709-agents-that-teach-knowledge-debt.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T06:07:32.414Z"
     },
     "20260709-github-durable-owner.md": {
       "body_sha256": "d7b52945b5406bb85e9876e2131796be08f1d42d0961f7b703b22c0dc9cabdb4",
@@ -1597,13 +1596,12 @@
       "body_sha256": "afa7f4e8ce14ca419667bde38e3b88d1a33dc827fdb46a93bda081708be22bad",
       "canonical_url": "https://rdi.berkeley.edu/blog/auto-software-dev/",
       "compiled_at": "2026-07-28T14:42:32+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "20260726-berkeley-auto-software-dev.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留自治分级、level-skipping、意图保存与预测章节定位，可由 Berkeley RDI 官方页面恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260726-berkeley-auto-software-dev.md",
-      "updated_at": "2026-08-25T15:36:09+08:00"
+      "updated_at": "2026-12-01T06:07:32.414Z"
     },
     "20260727-acquabench-success-provenance.md": {
       "body_sha256": "547584990146c3c37613232fbe5de42c3e64c8cf57a82056cdc748f74cef31d4",
@@ -2106,13 +2104,12 @@
       "body_sha256": "aa73cc916b22083b9a224d851e92304d8b9f43f5908a33f686661f3bba49a9de",
       "canonical_url": "https://www.anthropic.com/research/multiagent-systems",
       "compiled_at": "2026-08-14T10:55:46+08:00",
-      "indexed_at": "2026-08-25T15:34:33+08:00",
       "raw_file": "20260814-anthropic-multiagent-systems.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留协调、从众、认知失败与目标冲突实验定位，可由 Anthropic 官方研究页恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260814-anthropic-multiagent-systems.md",
-      "updated_at": "2026-08-25T15:36:08+08:00"
+      "updated_at": "2026-12-01T06:07:32.414Z"
     },
     "20260814-i-remain-a-skeptic.md": {
       "body_sha256": "67da0c29c5265adfc94222b839e28da6494becdcd40732529840802b53e4abda",
@@ -4784,6 +4781,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T12:54:12+08:00",
+  "updated_at": "2026-12-01T06:07:32.414Z",
   "version": 1
 }

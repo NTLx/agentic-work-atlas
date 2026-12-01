@@ -2,10 +2,9 @@
 type: source-summary
 title: "When Coding Stops Being the Bottleneck: Towards Autonomous Software Development"
 canonical_url: "https://rdi.berkeley.edu/blog/auto-software-dev/"
-raw_state: index
-original_raw_file: "20260726-berkeley-auto-software-dev.md"
-original_body_sha256: "afa7f4e8ce14ca419667bde38e3b88d1a33dc827fdb46a93bda081708be22bad"
-indexed_at: "2026-08-25T15:34:33+08:00"
+raw_state: full
+source_raw:
+  - "[[20260726-berkeley-auto-software-dev]]"
 source_locator: "Berkeley RDI 原文：## A Shared Vocabulary for Software Autonomy、## Autonomy Has More Than One Dimension、## The Unifying Problem: Preserving Human Intent、## The Mispractice Already Emerging: Level-Skipping、## Six Structural Shifts、## Ten Predictions About the Future of Software Development。"
 created: 2026-07-28
 updated: 2026-11-29
@@ -47,3 +46,7 @@ claim_type: mixed
 - [[AI-Autonomy]]
 - [[Knowledge-Compilation]]
 - [[Task-Horizon]]
+
+## 原文恢复（2026-12-01）
+
+从历史 Git 提交 `8d175cf80497f2f8d42c56d180e4e93ee0141cd9` 的父提交恢复既有 Raw 文件；正文 SHA-256 与历史 Registry 完全一致：`afa7f4e8ce14ca419667bde38e3b88d1a33dc827fdb46a93bda081708be22bad`。此前关于未恢复旧 Raw 的记录为当时状态。本次仅恢复原有证据副本，不改变编译结论与证据等级。
