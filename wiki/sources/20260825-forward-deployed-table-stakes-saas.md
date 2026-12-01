@@ -2,10 +2,9 @@
 type: source-summary
 title: "2026：FDE 成为 SaaS 的准入门槛"
 canonical_url: "https://magneticgrowth.substack.com/p/2026-the-year-of-the-forward-deployed"
-raw_state: index
-original_raw_file: "20260825-forward-deployed-table-stakes-saas.md"
-original_body_sha256: "993a429da92237c0c5c423e37e177f5470f8ac479dbcf8fcdd4f5d0eaa724489"
-indexed_at: "2026-08-26T13:40:00+08:00"
+raw_state: full
+source_raw:
+  - "[[20260825-forward-deployed-table-stakes-saas]]"
 created: 2026-08-25
 updated: 2026-11-30
 tags:
@@ -38,3 +37,7 @@ claim_type: mixed
 [[Forward-Deployed-AI-Enablement]]、[[Forward-Deployed-Engineer]]、[[Agent-First-Process-Redesign]]、[[AI-Deployment-Valley-of-Death]]、[[Integration-Wall]]：FDE是一种部署模式而非必然岗位。对标准化场景先比较现有产品与内部交付；高不确定、高集成成本场景再评估嵌入式团队。以真实业务效果、交付成本、复用率、移交、权限和持续维护为独立验收对象。跨客户知识回流需去标识、许可、适用范围及回归；不能用客户机密训练共享技能。原文重点是现场发现/构建/移交，未证明产品反馈飞轮已形成。
 
 保留历史index/hash，不声称恢复历史字节；medium→low/mixed，新增官方材料待晋升。
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `bfa520633c9f97f65929638495515a70033ad343^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`993a429da92237c0c5c423e37e177f5470f8ac479dbcf8fcdd4f5d0eaa724489`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

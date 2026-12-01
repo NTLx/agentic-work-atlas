@@ -2,10 +2,9 @@
 type: source-summary
 title: "OpenAI's Head of Design: This is the best time in history to be a designer"
 canonical_url: "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the"
-raw_state: index
-original_raw_file: "20260816-openai-head-of-design-best-time.md"
-original_body_sha256: "f6afe82e099a317acab5bf6dfc9b0b0b0222ad91d4df7bb49fd9059d3e932bc0"
-indexed_at: "2026-08-25T08:44:41+08:00"
+raw_state: full
+source_raw:
+  - "[[20260816-openai-head-of-design-best-time]]"
 source_locator: "Lenny’s Podcast Ian Silber 访谈：Preview / Transcript 中定位工程师 10–100× 产出、设计反馈与对齐环节的时间约束、user understanding / novelty / point of view、Just do less 与 systems thinking。"
 created: "2026-08-17"
 updated: "2026-11-29"
@@ -54,3 +53,7 @@ claim_type: mixed
 - [[Ian-Silber]]、[[Lenny-Rachitsky]]、[[OpenAI-Design-Team]]
 - [[Just-Do-Less]]、[[Capability-Overhang]]、[[Systems-Thinking]]
 - [[Harness-Engineering]]、[[Build-First-Business-Ontology]]、[[Model-Manager]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `55b5339c40c8274caf15467463792ba1348d2c78^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`f6afe82e099a317acab5bf6dfc9b0b0b0222ad91d4df7bb49fd9059d3e932bc0`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

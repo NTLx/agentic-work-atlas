@@ -569,13 +569,12 @@
       "body_sha256": "fcd29ba145e7913fa786a84ff1e93b78396fb669db68ded44363e305a5c76718",
       "canonical_url": "https://techcrunch.com/2026/05/27/tech-ceos-are-apparently-suffering-from-ai-psychosis/",
       "compiled_at": "2026-07-09T13:16:23+08:00",
-      "indexed_at": "2026-08-25T08:44:41+08:00",
       "raw_file": "20260529-ceo-ai-psychosis-equity-podcast.md",
-      "raw_state": "index",
-      "retention_note": "Compiled public article and podcast transcript; source summary retains the timestamp and cited-case anchors.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260529-ceo-ai-psychosis-equity-podcast.md",
-      "updated_at": "2026-08-25T08:45:44+08:00"
+      "updated_at": "2026-12-01T07:39:03.308Z"
     },
     "20260529-gemini-co-leads-origins.md": {
       "body_sha256": "00bfefeceac9f18af1a719fb920da28b53127c07bb8851620a832ba93c398157",
@@ -2087,13 +2086,12 @@
       "body_sha256": "235471ab11d87225717950b8100eec455028ad7c36673493f11c0c64781e1f4e",
       "canonical_url": "https://danluu.com/pl-tokens/",
       "compiled_at": "2026-08-13T10:54:32+08:00",
-      "indexed_at": "2026-08-25T08:44:41+08:00",
       "raw_file": "20260813-pl-tokens-token-efficiency.md",
-      "raw_state": "index",
-      "retention_note": "Compiled public experiment; source summary retains task, holdout, appendix, and limitation anchors.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260813-pl-tokens-token-efficiency.md",
-      "updated_at": "2026-08-25T08:45:44+08:00"
+      "updated_at": "2026-12-01T07:39:03.308Z"
     },
     "20260814-anthropic-multiagent-systems.md": {
       "body_sha256": "aa73cc916b22083b9a224d851e92304d8b9f43f5908a33f686661f3bba49a9de",
@@ -2153,13 +2151,12 @@
       "body_sha256": "f6afe82e099a317acab5bf6dfc9b0b0b0222ad91d4df7bb49fd9059d3e932bc0",
       "canonical_url": "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the",
       "compiled_at": "2026-08-17T10:29:07+08:00",
-      "indexed_at": "2026-08-25T08:44:41+08:00",
       "raw_file": "20260816-openai-head-of-design-best-time.md",
-      "raw_state": "index",
-      "retention_note": "Compiled public interview; source summary retains the design and systems-thinking evidence anchors.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260816-openai-head-of-design-best-time.md",
-      "updated_at": "2026-08-25T08:45:43+08:00"
+      "updated_at": "2026-12-01T07:40:25.927Z"
     },
     "20260819-anthropic-claude-tag-oncall.md": {
       "body_sha256": "62ac34ea3fe586f9fdd19d038b66bb0ec9ae089c6a9c02f900437d5cef57980a",
@@ -2280,13 +2277,12 @@
       "body_sha256": "9ffa568ab04fe8bcbfc9dd93d83f819062bf61fe7375b2cc4a7d3e42951a9ce9",
       "canonical_url": "https://anil.recoil.org/notes/rumour-is-the-exploit",
       "compiled_at": "2026-08-29T21:23:43+08:00",
-      "indexed_at": "2026-08-29T21:47:12+08:00",
       "raw_file": "20260822-just-a-rumour-of-a-bug.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；Source Summary 保留关键证据与定位，可由作者公开文章恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260822-just-a-rumour-of-a-bug.md",
-      "updated_at": "2026-08-29T21:47:42+08:00"
+      "updated_at": "2026-12-01T07:39:31.540Z"
     },
     "20260822-the-ai-native-sdlc-playbook.md": {
       "body_sha256": "594fbb8e7340156ba2a87fdadabca99de2a583a617196e3163de0b64dfac0e6f",
@@ -2355,23 +2351,23 @@
       "body_sha256": "52f7cdd6dc8667bf912cfe9407b0e517da3dbca91091ad481c5f00fc225d5f22",
       "canonical_url": "https://www.institutepm.com/knowledge-hub/enterprise-ai-workflow-redesign",
       "compiled_at": "2026-08-26T13:35:09+08:00",
-      "indexed_at": "2026-08-26T13:40:00+08:00",
       "raw_file": "20260825-enterprise-ai-workflow-redesign.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-enterprise-ai-workflow-redesign.md",
-      "updated_at": "2026-08-26T13:40:00+08:00"
+      "updated_at": "2026-12-01T07:39:58.685Z"
     },
     "20260825-forward-deployed-table-stakes-saas.md": {
       "body_sha256": "993a429da92237c0c5c423e37e177f5470f8ac479dbcf8fcdd4f5d0eaa724489",
       "canonical_url": "https://magneticgrowth.substack.com/p/2026-the-year-of-the-forward-deployed",
       "compiled_at": "2026-08-26T13:35:09+08:00",
-      "indexed_at": "2026-08-26T13:40:00+08:00",
       "raw_file": "20260825-forward-deployed-table-stakes-saas.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-forward-deployed-table-stakes-saas.md",
-      "updated_at": "2026-08-26T13:40:00+08:00"
+      "updated_at": "2026-12-01T07:39:58.685Z"
     },
     "20260825-openrouter-choose-best-ai-model.md": {
       "body_sha256": "f08e905b9e932f3d9e561aa724e1283f85a9c03c54e2f2323cac16d7069d214c",
@@ -2437,13 +2433,12 @@
       "body_sha256": "9dad1d5b885e8bbb040ea0106628a9a5a35f66c468b3fbe2de34c3245c80d7ed",
       "canonical_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
       "compiled_at": "2026-08-29T21:25:37+08:00",
-      "indexed_at": "2026-08-29T21:47:12+08:00",
       "raw_file": "20260828-automated-researchers-alignment-failures.md",
-      "raw_state": "index",
-      "retention_note": "已完成编译；Source Summary 保留研究循环、实验与监控证据定位，可由 Anthropic 官方文章恢复原文。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260828-automated-researchers-alignment-failures.md",
-      "updated_at": "2026-08-29T21:47:42+08:00"
+      "updated_at": "2026-12-01T07:39:31.540Z"
     },
     "20260828-uber-software-factory.md": {
       "body_sha256": "079e77e2ca68ba8c702f889d869222cedd82976843e5d5c47bd59be45719ab12",
@@ -4773,6 +4768,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T07:37:15.975Z",
+  "updated_at": "2026-12-01T07:40:25.927Z",
   "version": 1
 }

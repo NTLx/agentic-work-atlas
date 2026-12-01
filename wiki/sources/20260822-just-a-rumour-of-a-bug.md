@@ -2,10 +2,9 @@
 type: source-summary
 title: "Just a rumour of a bug is enough to find a security exploit these days"
 canonical_url: "https://anil.recoil.org/notes/rumour-is-the-exploit"
-raw_state: index
-original_raw_file: "20260822-just-a-rumour-of-a-bug.md"
-original_body_sha256: "9ffa568ab04fe8bcbfc9dd93d83f819062bf61fe7375b2cc4a7d3e42951a9ce9"
-indexed_at: "2026-08-29T21:47:12+08:00"
+raw_state: full
+source_raw:
+  - "[[20260822-just-a-rumour-of-a-bug]]"
 source_locator: "正文 1.1 节（cohttp PR 后约十分钟出现探测、Agent 不到一分钟构造 exploit）；1.2 节（87%/7% 漏洞利用基准与 M-Trends）；3.2–3.3 节（连续发布与协议层 virtual patch）。"
 created: 2026-08-29
 updated: 2026-11-28
@@ -145,3 +144,7 @@ claim_type: mixed
 - [[Security-Hardening-Phase]]
 - [[Coding-Agent-Security-Audit]]
 - [[Verifiable-Agent-Engineering]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `a8cfc3b6c57dc039f4997507b0cea942981779d9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`9ffa568ab04fe8bcbfc9dd93d83f819062bf61fe7375b2cc4a7d3e42951a9ce9`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

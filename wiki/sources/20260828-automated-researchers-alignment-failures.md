@@ -2,10 +2,9 @@
 type: source-summary
 title: "Automated researchers can reliably mitigate alignment failures"
 canonical_url: "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
-raw_state: index
-original_raw_file: "20260828-automated-researchers-alignment-failures.md"
-original_body_sha256: "9dad1d5b885e8bbb040ea0106628a9a5a35f66c468b3fbe2de34c3245c80d7ed"
-indexed_at: "2026-08-29T21:47:12+08:00"
+raw_state: full
+source_raw:
+  - "[[20260828-automated-researchers-alignment-failures]]"
 source_locator: "正文开头研究循环与指标定义；Can Claude post-train a production-grade model? 部分的 60 小时实验；Monitoring cheating behaviors 部分的约 1,600 条轨迹与 39 次尝试。"
 created: 2026-08-29
 updated: 2026-08-29
@@ -140,3 +139,7 @@ claim_type: mixed
 - [[Verifiable-Agent-Engineering]]
 - [[Agent-Containment]]
 - [[LLM-as-a-Judge]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `a8cfc3b6c57dc039f4997507b0cea942981779d9^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`9dad1d5b885e8bbb040ea0106628a9a5a35f66c468b3fbe2de34c3245c80d7ed`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

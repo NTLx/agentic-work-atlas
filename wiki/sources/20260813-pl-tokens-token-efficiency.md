@@ -2,10 +2,9 @@
 type: source-summary
 title: "How do programming languages impact token efficiency and correctness?"
 canonical_url: "https://danluu.com/pl-tokens/"
-raw_state: index
-original_raw_file: "20260813-pl-tokens-token-efficiency.md"
-original_body_sha256: "235471ab11d87225717950b8100eec455028ad7c36673493f11c0c64781e1f4e"
-indexed_at: "2026-08-25T08:44:41+08:00"
+raw_state: full
+source_raw:
+  - "[[20260813-pl-tokens-token-efficiency]]"
 source_locator: "Dan Luu 的 programming-language token eval：Zstd、Pandoc、What does it all mean? 及 Appendix（medium / ultra、Guards of Atlantis、eval limitations）；核心结论是不能由两个任务推出语言类别的强优劣。"
 created: 2026-08-13
 updated: 2026-11-29
@@ -54,3 +53,7 @@ claim_type: mixed
 - [[Minimal-Pair-Evaluation]]
 - [[Agentic-Workflow-Token-Efficiency]]
 - [[Token-Supply-Chain]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `55b5339c40c8274caf15467463792ba1348d2c78^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`235471ab11d87225717950b8100eec455028ad7c36673493f11c0c64781e1f4e`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

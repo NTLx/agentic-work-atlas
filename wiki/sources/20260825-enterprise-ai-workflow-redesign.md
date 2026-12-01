@@ -2,10 +2,9 @@
 type: source-summary
 title: "Enterprise AI Workflow Redesign：部署后的流程重构作为独立学科"
 canonical_url: "https://www.institutepm.com/knowledge-hub/enterprise-ai-workflow-redesign"
-raw_state: index
-original_raw_file: "20260825-enterprise-ai-workflow-redesign.md"
-original_body_sha256: "52f7cdd6dc8667bf912cfe9407b0e517da3dbca91091ad481c5f00fc225d5f22"
-indexed_at: "2026-08-26T13:40:00+08:00"
+raw_state: full
+source_raw:
+  - "[[20260825-enterprise-ai-workflow-redesign]]"
 created: 2026-08-25
 updated: 2026-11-29
 tags:
@@ -52,3 +51,7 @@ Institute of AI PM（AI PM培训机构）2026-07-27指南区分技术部署、�
 - [[Agent-First-Process-Redesign]]、[[Human-Governor-Agent-Operator]]
 - [[AI-Deployment-Valley-of-Death]]、[[AI-Deployment-Invisible-Costs]]
 - [[20260601-stanford-enterprise-ai-playbook]] — 相邻调查，不合并分母
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `bfa520633c9f97f65929638495515a70033ad343^` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`52f7cdd6dc8667bf912cfe9407b0e517da3dbca91091ad481c5f00fc225d5f22`）。历史未恢复说明保留为当时状态；本次不改变编译判断。
