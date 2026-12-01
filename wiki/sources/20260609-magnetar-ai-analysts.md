@@ -32,3 +32,7 @@ claim_type: mixed
 ## 回核边界（2026-11-29）
 
 Bloomberg可读摘要与Hedgeweek L43–55同一报道链，非两个独立信源；未获Bloomberg付费全文或基金内部信息。BNP后续名录独立提供计划线索，不证明产品正式存在或业绩。原Raw中的评论不是独立实证，保留原题/Raw定位，不把计划写成执行事实。
+
+## 原文边界校正（2026-12-01）
+
+旧 Raw `a2153b1e3857358cb5bd9292a6882d3429d581ee` 正文 SHA-256 `dee97046881c84bf7efadd3e636096ea18513642ee2c57657d843c893d0380aa`。本次仅分离既有剪藏中追加的 Wiki 分析或关联段落，未重抓网页、补写缺失正文或改变已核验研究判断；当前正文 SHA-256 `80f42acce58432a1751afae3476ed8819e8e77befbeb757dbe24e80d4175f4f4`。Bloomberg 仅有摘要，另含历史 Hedgeweek 与 Startup Fortune 文本；文件实际存在不等于 Bloomberg 全文留存。旧编译文字仍可从 Git 恢复。

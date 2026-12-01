@@ -91,12 +91,14 @@
       "updated_at": "2026-07-09T13:16:35+08:00"
     },
     "20260127-claude-coding-notes.md": {
-      "body_sha256": "543ec5810a31ac6322d50371502f757abdb261928302d49d2014f3e66b369b4d",
+      "body_sha256": "d81150a08e641c62631e7f2c672314d1a8ba75d038c57aebde06277417ce0694",
       "compiled_at": "2026-07-09T13:16:19+08:00",
       "raw_file": "20260127-claude-coding-notes.md",
+      "raw_state": "full",
+      "retention_note": "显式原文边界校正；旧正文 SHA-256 543ec5810a31ac6322d50371502f757abdb261928302d49d2014f3e66b369b4d，Git a2153b1e3857358cb5bd9292a6882d3429d581ee。仅去除追加的关联段落，未重新核验原帖完整性。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260127-claude-coding-notes.md",
-      "updated_at": "2026-07-09T13:16:19+08:00"
+      "updated_at": "2026-12-01T09:06:42.249Z"
     },
     "202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison.md": {
       "body_sha256": "50c9463e18195e48acfb2e88e149fce3ead1dcf626857fffce8820f7befb02b5",
@@ -830,12 +832,14 @@
       "updated_at": "2026-09-19T17:44:00+08:00"
     },
     "20260609-magnetar-ai-analysts.md": {
-      "body_sha256": "dee97046881c84bf7efadd3e636096ea18513642ee2c57657d843c893d0380aa",
+      "body_sha256": "80f42acce58432a1751afae3476ed8819e8e77befbeb757dbe24e80d4175f4f4",
       "compiled_at": "2026-07-09T13:16:27+08:00",
       "raw_file": "20260609-magnetar-ai-analysts.md",
+      "raw_state": "full",
+      "retention_note": "显式原文边界校正；旧正文 SHA-256 dee97046881c84bf7efadd3e636096ea18513642ee2c57657d843c893d0380aa，Git a2153b1e3857358cb5bd9292a6882d3429d581ee。历史多源部分剪藏，Bloomberg 全文未取得；非全文恢复。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260609-magnetar-ai-analysts.md",
-      "updated_at": "2026-07-09T13:16:27+08:00"
+      "updated_at": "2026-12-01T09:06:42.249Z"
     },
     "20260609-whats-new-in-claude-managed-agents.md": {
       "body_sha256": "ab1d7581a98f9d014a3195ef02100f531796a277999653ae681b88cf9d286c58",
@@ -4823,6 +4827,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T09:04:30.783Z",
+  "updated_at": "2026-12-01T09:06:42.249Z",
   "version": 1
 }

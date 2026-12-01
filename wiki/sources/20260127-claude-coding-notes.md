@@ -52,3 +52,15 @@ tags:
 - [[Agentic-Engineering]]
 - [[Claude-Code-CLI]]
 - [[Agentic-Engineering-Patterns]]
+
+## 原文边界校正（2026-12-01）
+
+旧 Raw `a2153b1e3857358cb5bd9292a6882d3429d581ee` 正文 SHA-256 `543ec5810a31ac6322d50371502f757abdb261928302d49d2014f3e66b369b4d`。本次仅分离既有剪藏中追加的 Wiki 分析或关联段落，未重抓网页、补写缺失正文或改变已核验研究判断；当前正文 SHA-256 `d81150a08e641c62631e7f2c672314d1a8ba75d038c57aebde06277417ce0694`。原帖文本保持不变，旧关联链接保留于下方；未重新确认 X 原帖完整性。
+## 关联概念
+
+- [[Andrej-Karpathy]]
+- [[Claude-Code-CLI]]
+- [[Vibe-Coding]]
+- [[Software-2.0]]
+- [[Agentic-Engineering]]
+- [[AI-Psychosis]]

@@ -1,4 +1,6 @@
 ---
+type: raw
+capture_scope: "Existing historical capture of the author's post; appended Wiki links removed. Capture not reverified against X."
 title: "Claude Coding Notes (2026-01)"
 source: "https://x.com/karpathy/status/2015883857489522876"
 author:
@@ -43,12 +45,3 @@ Questions. A few of the questions on my mind:
 \- How much of society is bottlenecked by digital knowledge work?
 
 TLDR Where does this leave us? LLM agent capabilities (Claude & Codex especially) have crossed some kind of threshold of coherence around December 2025 and caused a phase shift in software engineering and closely related. The intelligence part suddenly feels quite a bit ahead of all the rest of it - integrations (tools, knowledge), the necessity for new organizational workflows, processes, diffusion more generally. 2026 is going to be a high energy year as the industry metabolizes the new capability.
-
-## 关联概念
-
-- [[Andrej-Karpathy]]
-- [[Claude-Code-CLI]]
-- [[Vibe-Coding]]
-- [[Software-2.0]]
-- [[Agentic-Engineering]]
-- [[AI-Psychosis]]
