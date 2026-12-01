@@ -21,7 +21,7 @@ source_raw:
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
   - '[[20260526-obsidian-claude-code-brain]]'
   - '[[20260707-intelligence-is-free-data-systems-for-of-by-agents]]'
-  - '[[Agent Memory _ The 5-Layer Playbook.pdf]]'
+  - '[[Agent Memory _ The 5-Layer Playbook]]'
 ---
 
 # Multi-Layer Memory
@@ -61,7 +61,7 @@ source_raw:
 
 **判断**：两套“五层”不是互相竞争的命名，而是两个正交坐标系——本页原有模型主要描述存储与时间尺度；PDF 模型主要描述认知职能与更新语义。工程上可以先按职能定义读写契约，再按项目、权限和风险把它们映射到不同存储层。
 
-- **证据**：[[Agent Memory _ The 5-Layer Playbook.pdf]] 第 1–8 页；完整质疑与外部核验见 [[Agent Memory _ The 5-Layer Playbook]]。
+- **证据**：[[Agent Memory _ The 5-Layer Playbook]] 第 1–8 页；完整质疑与外部核验见 [[Agent Memory _ The 5-Layer Playbook]]。
 - **边界**：该五层模型来自独立二手 playbook，不是已验证的唯一标准；其中 forgetting 更适合被实现为跨层生命周期控制器，而不是第五个同类数据库。
 
 ## 记忆自主迭代循环（原案例，非本库运行规则）

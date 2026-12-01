@@ -63,3 +63,7 @@ claim_type: mixed
 - [[Augmentation-Trap]]
 - [[Tacit-Knowledge-Lock-In]]
 - [[Cognitive-Offloading]]
+
+## Raw 格式迁移（2026-12-01）
+
+原 PDF（`20260731-tragedy-cognitive-commons-ai-expertise.pdf`，Git `e0b970641e95939a8250341dae3390643e4c044a`）字节 SHA-256：`22624688f04a9759f9b7bb846b2e7f64ccc3687786541bbe3992eecf5ba51b6d`。全部 54 个物理页的可提取文本已迁移至同 stem Markdown，正文 SHA-256：`8a0be10ee95c6e6b65d9e64ffa3544f14dc08f2028745a7583bf4ee3f0398606`。页定位保留；图像内文字、仅图形编码的数据及公式/表格空间布局须回查历史 PDF。本次仅迁移格式，不改变既有研究判断。

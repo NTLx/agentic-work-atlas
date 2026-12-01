@@ -2,7 +2,7 @@
 type: source-summary
 title: "Agent Memory Architecture：The 5-Layer Playbook"
 source_raw:
-  - "[[Agent Memory _ The 5-Layer Playbook.pdf]]"
+  - "[[Agent Memory _ The 5-Layer Playbook]]"
 raw_state: full
 created: 2026-09-16
 updated: 2026-11-29
@@ -107,3 +107,7 @@ VPS原PDF通过只读pdf_extract成功获取13页文字（39746字符），未�
 - [[Shared-Memory-Contamination]]
 - [[Agentic-Memory-Dosage]]
 - [[Skill-Internalization]]
+
+## Raw 格式迁移（2026-12-01）
+
+原 PDF（`Agent Memory _ The 5-Layer Playbook.pdf`，Git `e0b970641e95939a8250341dae3390643e4c044a`）字节 SHA-256：`1ca8859f84d04b349d6bb65eacaf0d01213434a579258c88d70c5f99df155c02`。全部 13 个物理页的可提取文本已迁移至同 stem Markdown，正文 SHA-256：`0a7488a379c80587071ee88e906108955a0ecf04760d44be1518e92d97f259e1`。页定位保留；图像内文字、仅图形编码的数据及公式/表格空间布局须回查历史 PDF。本次仅迁移格式，不改变既有研究判断。

@@ -29,7 +29,7 @@ related_entities:
 source_raw:
   - "[[20261106-anthropic-components-of-agent-memory]]"
   - "[[20260604-openai-dreaming-memory]]"
-  - "[[Agent Memory _ The 5-Layer Playbook.pdf]]"
+  - "[[Agent Memory _ The 5-Layer Playbook]]"
 ---
 
 # Memory Architecture（记忆架构）
@@ -65,7 +65,7 @@ source_raw:
 
 ## 从“存得下”到“能维护”
 
-《[[Agent Memory _ The 5-Layer Playbook.pdf]]》按working/episodic/semantic/procedural/forgetting组织记忆。此前编译定位第2–8页，其中第4页晋升、第5–6页过期/替代/冲突、第7–8页agent loop；遗忘可作为横切生命周期控制，而非独立存储层。本轮仅回看已有Source Summary，未重开原PDF。独立汇编的TTL、晋升次数与效果数字不是通用默认值。高风险任务按风险、法规和保留策略确定验证与删除范围，不一律保留更久。
+《[[Agent Memory _ The 5-Layer Playbook]]》按working/episodic/semantic/procedural/forgetting组织记忆。此前编译定位第2–8页，其中第4页晋升、第5–6页过期/替代/冲突、第7–8页agent loop；遗忘可作为横切生命周期控制，而非独立存储层。本轮仅回看已有Source Summary，未重开原PDF。独立汇编的TTL、晋升次数与效果数字不是通用默认值。高风险任务按风险、法规和保留策略确定验证与删除范围，不一律保留更久。
 
 ## 关键数据点
 
