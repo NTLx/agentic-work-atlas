@@ -5,6 +5,9 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import pytest
+import yaml
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -136,6 +139,68 @@ source_raw:
     issues = wiki_lint.check_frontmatter_and_dates([path])
 
     assert not issues
+
+
+class StrictFrontmatterLoader(yaml.SafeLoader):
+    """Check explicit duplicate mapping keys before YAML merge expansion."""
+
+    def construct_mapping(self, node, deep=False):
+        if isinstance(node, yaml.MappingNode):
+            seen = set()
+            for key_node, _ in node.value:
+                if key_node.tag == "tag:yaml.org,2002:merge":
+                    continue
+                key = self.construct_object(key_node, deep=deep)
+                try:
+                    hash(key)
+                except TypeError:
+                    continue
+                if key in seen:
+                    raise yaml.constructor.ConstructorError(
+                        "while constructing a mapping",
+                        node.start_mark,
+                        f"duplicate mapping key: {key!r}",
+                        key_node.start_mark,
+                    )
+                seen.add(key)
+        return super().construct_mapping(node, deep=deep)
+
+
+def test_duplicate_frontmatter_mapping_keys_are_rejected():
+    for frontmatter in (
+        'source_raw: ["[[first]]"]\nsource_raw: ["[[second]]"]\n',
+        "metadata:\n  value: first\n  value: second\n",
+    ):
+        with pytest.raises(yaml.YAMLError, match="duplicate mapping key"):
+            yaml.load(frontmatter, Loader=StrictFrontmatterLoader)
+
+
+def test_frontmatter_yaml_merge_override_remains_valid():
+    data = yaml.load(
+        "defaults: &defaults\n  value: base\nmetadata:\n  <<: *defaults\n  value: explicit\n",
+        Loader=StrictFrontmatterLoader,
+    )
+    assert data["metadata"]["value"] == "explicit"
+
+
+def test_repository_frontmatter_has_no_duplicate_mapping_keys():
+    # PyYAML's default loader silently accepts duplicates, but Quartz rejects
+    # them. Validate actual repository frontmatter in the existing CI gate.
+    wiki_lint = load_wiki_lint()
+    errors = []
+    for path in wiki_lint.markdown_files():
+        if path.suffix.lower() != ".md":
+            continue
+        frontmatter, _ = wiki_lint.frontmatter(
+            path.read_text(encoding="utf-8", errors="replace")
+        )
+        if frontmatter is None:
+            continue
+        try:
+            yaml.load(frontmatter, Loader=StrictFrontmatterLoader)
+        except yaml.YAMLError as exc:
+            errors.append(f"{path.relative_to(ROOT)}: {exc}")
+    assert not errors, "\n".join(errors)
 
 
 def test_recent_research_summary_allows_zero_to_five_rows(tmp_path):
