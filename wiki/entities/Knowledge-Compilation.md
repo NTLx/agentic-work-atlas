@@ -5,7 +5,7 @@ aliases:
   - Knowledge Compilation
 definition: "LLM Wiki 的核心操作，将原始知识源通过 LLM 转化为结构化 Wiki，旨在支持知识的持久治理与可验证复用"
 created: 2026-04-13
-updated: 2026-11-28
+updated: 2026-12-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -50,9 +50,9 @@ Karpathy 关于 [[Shortification-of-Learning|学习短视频化]] 的提醒让�
 
 ## 编译流程（Ingest）
 
-编译是 Raw → Wiki 的知识转化动作。具体执行流程、单次修改范围与运行约束，统一以 `schema/compile-workflow.md` 为准；lint 门禁以 `schema/lint-workflow.md` 与 `tools/wiki-lint.py` 为准。本文档只说明概念定位，不复制运行规则。
+编译是 Raw → Wiki 的知识转化动作。具体编译规则以 `schema/compile.md`、`schema/knowledge.md` 为准；验收以 `schema/audit.md` 与 `tools/wiki-lint.py` 为准。本文档只说明概念定位，不复制运行规则。
 
-核心定位：compile 创建/更新 source summary 与少量已有稳定页面，必要时补充 typed relations 与重要综合判断；新研究问题交给 `explore`，不在 compile 中扩张。
+核心定位：compile 创建或更新 source summary，按实际知识增量增强已有稳定页面，不预设结论、关联或页面数量；未解问题交给 Research，避免没有独立复用价值的新节点。
 
 ## 编译产物类型
 
@@ -78,7 +78,7 @@ Karpathy 关于 [[Shortification-of-Learning|学习短视频化]] 的提醒让�
 
 ### 质量门禁
 
-确定性 lint 与语义证据审计是不同的质量门；执行和产物以 `schema/lint-workflow.md` 为准。Lint 通过不证明论断正确，也不保证旧错误已退役。
+确定性 lint 与语义证据审计是不同的质量门；执行和产物以 `schema/audit.md` 为准。Lint 通过不证明论断正确，也不保证旧错误已退役。
 
 ### 版本控制
 
@@ -101,7 +101,7 @@ Karpathy 推荐的方式：
 - 确保 quality 和 relevance
 - 建立个人理解
 
-### 批量快速编译
+### 批量组织收录
 
 适用于：
 
@@ -125,9 +125,9 @@ Query → Answer → File back to Wiki → Compounding
 
 ---
 
-## 三步编译法（进阶）
+## 三步编译法（历史方法示例）
 
-> 饼干哥哥在 Karpathy 方案基础上的改进，增加了"质疑"和"对标"两步
+> 饼干哥哥在 Karpathy 方案基础上的改进，增加了"质疑"和"对标"两步。以下保留其方法思路及历史例子，不作为当前仓库强制流程。现行规范要求充分理解、提炼、质疑、关联、综合；原始材料完整保留，不因提炼而删减 Raw。
 
 ### 核心流程
 
@@ -137,9 +137,8 @@ Query → Answer → File back to Wiki → Compounding
 
 ### 第一步：浓缩 (Condense)
 
-- **原则**：用剃刀法则——删掉这条信息会影响理解吗？不会就删
-- **输出**：核心结论（不超过 3 条）+ 支撑每条结论的关键证据
-- **格式**：每条结论一行，证据缩进在下方
+- **原则**：从原文中识别具有独立价值的判断、证据和边界；不把浓缩后的内容当作原文替代品。
+- **输出**：有独立价值的结论及其证据，不限定数量或固定表达形式。历史方法的三条结论上限不适用于当前深度编译。
 
 ### 第二步：质疑 (Question) — 关键差异
 
@@ -205,7 +204,7 @@ Query → Answer → File back to Wiki → Compounding
 
 - Karpathy 原 Gist 的约100来源/数百页面是设计经验示例，不是容量基准；本库已采用 search-first，规模能力应实测。
 - 一次编译后，后续查询无需重复承担该 source 的完整理解与结构化成本（Query 自身的搜索、上下文读取与推理成本仍在）
-- 三步编译法（浓缩 → 质疑 → 对标）的具体运行约束以 `schema/three-step-method.md` 为准
+- 三步编译法是历史方法示例；当前操作以 `schema/compile.md` 为准，不要求固定步骤、结论条数或新增概念数。
 
 ## 前提与局限性
 
