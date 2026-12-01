@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-01
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261201-latentspace-viren-jain-connectomics]]"
   - "[[20261106-latentspace-fabian-theis-controlling-biology]]"
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
   - "[[20260608-paving-the-way-for-agents-in-biology]]"
@@ -39,6 +40,14 @@ source_raw:
 ---
 
 # Scientific Discovery AI（科学发现 AI）
+
+## Connectomics：同一对象的结构、活动与行为配对，才能检验机制模型（2026-12）
+
+[[20261201-latentspace-viren-jain-connectomics]]（53:59–1:00:35）描述幼体斑马鱼先记录活动与行为、再重建同一条鱼连接组的实验设计。ZAPBench 先建立活动预测 baseline；即使结构模型仅达到相近预测水平，也可能因能提出回路扰动假说而具科学价值。由于重建破坏原样本，后续需在其他鱼的同源回路验证。
+
+- **判断（综合）**：科学 AI 应分别验收结构证据、同对象动态观测、预测、干预响应与真实表型；跨模态数据尽量保留个体、条件、时空和测量来源，按留出对象及真实扰动检验泛化。图谱约束理论空间，不自动给出唯一因果机制。与本页 Virtual Cell 的多尺度扰动模型互补。
+- **证据**：[[20261201-latentspace-viren-jain-connectomics]]；[ZAPBench 官方摘要](https://research.google/pubs/zapbench-a-benchmark-for-whole-brain-activity-prediction-in-zebrafish-2/)（2025，逾 70,000 神经元活动记录，结构映射当时仍在进行）；[Google 2026-09-03 公告](https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/) 记载同鱼活动/结构初步资源 Fish Fire&Wire。
+- **边界**：访谈自述同体样本为单鱼，非跨个体充分验证；钙荧光是活动代理，预测准确不等于干预有效。未复跑数据或核验干预结果，不将研究路线写成已完成脑模拟或临床应用。
 
 ## Virtual Cell：问题从细胞状态预测转向多尺度干预和可控性（2026-11）
 

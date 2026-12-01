@@ -4134,6 +4134,15 @@
       "summary_path": "wiki/sources/20261130-openai-the-future-of-the-firm.md",
       "updated_at": "2026-11-30T12:05:52+08:00"
     },
+    "20261201-latentspace-viren-jain-connectomics.md": {
+      "body_sha256": "f312efdce52ea6a0dae6b02dd994d75e441d3b09b9d4fa82f38ec8f818b2abbf",
+      "compiled_at": "2026-12-01T08:34:40+08:00",
+      "raw_file": "20261201-latentspace-viren-jain-connectomics.md",
+      "raw_state": "full",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261201-latentspace-viren-jain-connectomics.md",
+      "updated_at": "2026-12-01T08:34:40+08:00"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "body_sha256": "bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4",
       "compiled_at": "2026-08-22T14:01:13+08:00",
@@ -4753,6 +4762,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-11-30T17:33:37+08:00",
+  "updated_at": "2026-12-01T08:34:40+08:00",
   "version": 1
 }

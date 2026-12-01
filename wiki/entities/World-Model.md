@@ -6,7 +6,7 @@ aliases:
   - 世界模型
 definition: "对环境或其部分状态、观测及行动条件下变化的可计算表示或预测模型；广义用法涵盖渲染、仿真和规划，须按输出合同和真实验证区分。"
 created: 2026-05-18
-updated: 2026-11-29
+updated: 2026-12-01
 tags:
   - AI
   - AGI
@@ -21,6 +21,7 @@ related_entities:
   - "[[Unified-Model-Strategy]]"
   - "[[Model-Distillation]]"
 source_raw:
+  - "[[20261201-latentspace-viren-jain-connectomics]]"
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
   - "[[20260529-gemini-co-leads-origins]]"
   - "[[20260623-qwen-agentworld-language-world-models]]"
@@ -56,6 +57,12 @@ source_raw:
 - AgentWorldBench 2170轮次样本，真实历史及参考观测供judge评分，五维归一至0–100。Table5基础35B 47.73→56.39，397B 54.74→58.71；非完整任务成功率或自由rollout保真率，部分既有模型在GUI/MCP得分更高，未证统计显著。作者明确对确定内容要求匹配、运行元数据允许合理差异。
 - §6.1受控Sim RL：Tool Decathlon普通仿真32.4→31.5，加入控制+3.7分、MCPMark+12.3；WideSearch受控虚构世界35B F1 Item 34.02→50.31、Row 13.72→24.21；Fig9前60步受控Sim与live Search训练Item 50.3 vs45.6。控制指令有意改变信息分布和行为反馈，不是通用仿真优势或无真实数据需求。
 - §6.2同一35B学生经单轮LWM RL warm-up后直接评多轮任务：Terminal-Bench2.0 33.25→39.55、SWE Verified 64.47→67.86、BFCL v4 avg 62.29→71.25；作者报告7基准改善，评测scaffold、重复次数及SWE Pro修订口径不同，非在线学习、因果理解或一般AGI证明。未复跑/核完整数据。
+
+### Connectomics：结构约束与反事实有效性分离（2026-12）
+
+- **判断（综合）**：结构图谱、动态观测、预测模型、真实干预分别承担不同验证职责。结构图谱可限制候选动力学和帮助提出可检验反事实，即便不提升常规预测分数仍可能有研究用途；但不能从同一分布的预测质量推出机制正确。需按独立干预与下游真实结果检验。
+- **证据**：[[20261201-latentspace-viren-jain-connectomics]]（2:58–5:32、25:10–29:50、53:59–1:00:35、1:05:09–1:06:13）；[ZAPBench](https://research.google/pubs/zapbench-a-benchmark-for-whole-brain-activity-prediction-in-zebrafish-2/) 官方摘要明确任务为活动预测，而非完整脑模拟。
+- **边界**：连接组缺少部分分子、动力学和可塑性信息；果蝇连线导入游戏模型不构成已验证的生物仿真。模型结构的解释价值、跨个体迁移及真实干预有效性均需实测；不据此推断人格或意识可复制。数字 Agent 环境的类比不等同于神经生物学机制。
 
 ### 可执行环境模型及物理/科学验证（第85轮）
 
