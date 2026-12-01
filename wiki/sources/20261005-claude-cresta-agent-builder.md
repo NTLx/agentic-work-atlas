@@ -2,10 +2,9 @@
 type: source-summary
 title: "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK"
 canonical_url: "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk"
-raw_state: index
-original_raw_file: "20261005-claude-cresta-agent-builder.md"
-original_body_sha256: "56f0eeef882abc414a549fda914f161ceac20f6036b0e08b4df70d4f0f38bf61"
-indexed_at: "2026-10-21T12:36:09+08:00"
+raw_state: full
+source_raw:
+  - "[[20261005-claude-cresta-agent-builder]]"
 created: 2026-10-21
 updated: 2026-11-29
 tags:
@@ -59,3 +58,7 @@ claim_type: mixed
 - [[Agent-Harness]]
 - [[Agent-Verification]]
 - [[Harness-Engineering]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `27815b2dc8e9531665b8d73f2fb013bcc708ad85` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`56f0eeef882abc414a549fda914f161ceac20f6036b0e08b4df70d4f0f38bf61`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

@@ -989,13 +989,12 @@
       "body_sha256": "6f5d0b2ee7b4d02c5f76e90d20a9c95e740541d217990d2455e7d88d5fdd2fc1",
       "canonical_url": "https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers",
       "compiled_at": "2026-07-09T13:16:29+08:00",
-      "indexed_at": "2026-08-25T01:30:48+08:00",
       "raw_file": "20260615-normaltech-ai-hasnt-replaced-software-engineers.md",
-      "raw_state": "index",
-      "retention_note": "Stable source summary preserves the DED model and evidence locators; canonical article remains publicly recoverable.",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260615-normaltech-ai-hasnt-replaced-software-engineers.md",
-      "updated_at": "2026-08-25T01:31:00+08:00"
+      "updated_at": "2026-12-01T07:52:58.124Z"
     },
     "20260615-satyanadella-frontier-ecosystem.md": {
       "body_sha256": "23a1328b8aa6a58b14dffeab1784416e0db20e08314a9b0c05deaec46b18191a",
@@ -3254,35 +3253,34 @@
       "body_sha256": "56f0eeef882abc414a549fda914f161ceac20f6036b0e08b4df70d4f0f38bf61",
       "canonical_url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
       "compiled_at": "2026-10-21T12:36:06+08:00",
-      "indexed_at": "2026-10-21T12:36:09+08:00",
       "raw_file": "20261005-claude-cresta-agent-builder.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20261005-claude-cresta-agent-builder.md",
-      "updated_at": "2026-10-21T12:36:14+08:00"
+      "updated_at": "2026-12-01T07:52:58.124Z"
     },
     "20261005-databricks-genie-ontology-product-development.md": {
       "body_sha256": "8f112a1e40e1241f21118e131f16ace15c4758f05773dd22293a26118efc6761",
       "canonical_url": "https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks",
       "compiled_at": "2026-10-21T12:39:58+08:00",
-      "indexed_at": "2026-10-21T12:40:02+08:00",
       "raw_file": "20261005-databricks-genie-ontology-product-development.md",
-      "raw_state": "index",
-      "retention_note": "已编译；Databricks 官方 canonical 页面可恢复，摘要保留原文哈希与证据定位。",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20261005-databricks-genie-ontology-product-development.md",
-      "updated_at": "2026-10-21T12:40:08+08:00"
+      "updated_at": "2026-12-01T07:53:25.153Z"
     },
     "20261005-openai-eu-text-provenance.md": {
       "body_sha256": "0435ba9ea4ca5a80d6979e0d3dd3908f634f070857eba04e9f797d8e75a48ee2",
       "canonical_url": "https://openai.com/index/eu-text-provenance/",
       "compiled_at": "2026-10-21T12:42:54+08:00",
-      "indexed_at": "2026-10-21T12:43:24+08:00",
       "raw_file": "20261005-openai-eu-text-provenance.md",
-      "raw_state": "index",
+      "raw_state": "full",
+      "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20261005-openai-eu-text-provenance.md",
-      "updated_at": "2026-10-21T12:43:28+08:00"
+      "updated_at": "2026-12-01T07:53:25.153Z"
     },
     "20261007-google-patent-lawyer-skill-formation.md": {
       "body_sha256": "32456454c51be3aad77e11540954878cfa844a1cf03d99251f2ee073d9aa2ea9",
@@ -4764,6 +4762,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T07:48:44.480Z",
+  "updated_at": "2026-12-01T07:53:25.153Z",
   "version": 1
 }

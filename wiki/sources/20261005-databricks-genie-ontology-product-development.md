@@ -2,10 +2,9 @@
 type: source-summary
 title: "How Genie Ontology powers product development at Databricks"
 canonical_url: "https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks"
-raw_state: index
-original_raw_file: "raw/20261005-databricks-genie-ontology-product-development.md"
-original_body_sha256: "8f112a1e40e1241f21118e131f16ace15c4758f05773dd22293a26118efc6761"
-indexed_at: "2026-10-21T12:40:02+08:00"
+raw_state: full
+source_raw:
+  - "[[20261005-databricks-genie-ontology-product-development]]"
 created: 2026-10-21
 updated: 2026-11-28
 tags:
@@ -48,3 +47,7 @@ source_locator:
 - [[Enterprise-Ontology-Application]]、[[Ontology]]、[[Agentic-Analytics]]
 - [[20260901-databricks-genie-ontology-data-stack]]、[[Company-Brain]]
 - [[Validation-Pipeline]]、[[Decision-Quality]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `27815b2dc8e9531665b8d73f2fb013bcc708ad85` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`8f112a1e40e1241f21118e131f16ace15c4758f05773dd22293a26118efc6761`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

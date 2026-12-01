@@ -2,10 +2,9 @@
 type: source-summary
 title: "Why AI hasn't replaced software engineers, and won't"
 canonical_url: "https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"
-raw_state: index
-original_raw_file: "20260615-normaltech-ai-hasnt-replaced-software-engineers.md"
-original_body_sha256: "6f5d0b2ee7b4d02c5f76e90d20a9c95e740541d217990d2455e7d88d5fdd2fc1"
-indexed_at: "2026-08-25T01:30:48+08:00"
+raw_state: full
+source_raw:
+  - "[[20260615-normaltech-ai-hasnt-replaced-software-engineers]]"
 created: 2026-06-15
 updated: 2026-11-29
 tags:
@@ -51,3 +50,7 @@ Arvind Narayanan、Sayash Kapoor于2026-06-11发表的评论提出decide-execute
 - [[Essential-Complexity]]
 - [[Jevons-Paradox-for-Knowledge-Work]]
 - [[Decision-Quality]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `8205aacf439c78b2df21bd2e2926cf89ab9c6892` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`6f5d0b2ee7b4d02c5f76e90d20a9c95e740541d217990d2455e7d88d5fdd2fc1`）。历史未恢复说明保留为当时状态；本次不改变编译判断。

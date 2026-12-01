@@ -2,10 +2,9 @@
 type: source-summary
 title: "Our approach to EU text provenance rules"
 canonical_url: "https://openai.com/index/eu-text-provenance/"
-raw_state: index
-original_raw_file: "raw/20261005-openai-eu-text-provenance.md"
-original_body_sha256: "0435ba9ea4ca5a80d6979e0d3dd3908f634f070857eba04e9f797d8e75a48ee2"
-indexed_at: 2026-10-21T12:43:24+08:00
+raw_state: full
+source_raw:
+  - "[[20261005-openai-eu-text-provenance]]"
 created: 2026-10-21
 updated: 2026-11-29
 tags:
@@ -74,3 +73,7 @@ source_locator:
 - [[SynthID-Text]]
 - [[C2PA-Content-Credentials]]
 - [[20260816-anthropic-claude-text-watermark]]
+
+## 原文恢复（2026-12-01）
+
+由历史 Git 提交 `27815b2dc8e9531665b8d73f2fb013bcc708ad85` 恢复既有 Raw；正文 SHA-256 与原 Registry 一致（`0435ba9ea4ca5a80d6979e0d3dd3908f634f070857eba04e9f797d8e75a48ee2`）。历史未恢复说明保留为当时状态；本次不改变编译判断。
