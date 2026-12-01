@@ -22,7 +22,7 @@ Agentic Work Atlas（智能体时代工作图谱，LLM WiKi）是研究 AI 与 A
 ## 架构
 
 ```
-raw/                  原始文本语料（含本地私有副本）
+raw/                  原始文本语料（统一公开 Git 管理）
 wiki/
   sources/            深度来源解读
   entities/           可复用概念
@@ -34,10 +34,10 @@ schema/               核心知识规则
 state/                必要版本化状态（Registry / Utility Eval）
 index.md              浏览入口与统计
 docs/                 工程协议及本地行动记录
-Git                   公开许可内容的版本、审计与恢复
+Git                   全库版本、审计与恢复
 ```
 
-Markdown + Git 是知识维护基础；Obsidian Flavored Markdown、Wikilink、properties、反向链接及图谱是核心知识体验。Quartz 将同一 Wiki 构建为 Web 视图，不另维护知识副本或关系数据库。Raw、Schema、工具、运行状态和私有日志不发布到 Quartz。公开 Git 远端与 Web 排除是不同边界，未经确认可再分发的原文仅本地保存，不推送。
+Markdown + Git 是知识维护基础；Obsidian Flavored Markdown、Wikilink、properties、反向链接及图谱是核心知识体验。Quartz 将同一 Wiki 构建为 Web 视图，不另维护知识副本或关系数据库。Raw、Schema、工具、运行状态和私有日志不发布到 Quartz。正式收录的原文统一保存在 raw/ 并纳入公开 Git；不另设私有目录。仅收录允许公开保存的材料，不能公开全文的来源保留合法的证据索引并注明缺口。
 
 知识、运行规则、状态各有唯一归属。外部 n8n 队列/Event 是运行权威，本仓库不重复建账。派生报告不是事实源。
 
@@ -60,6 +60,6 @@ Markdown + Git 是知识维护基础；Obsidian Flavored Markdown、Wikilink、p
 
 ## 完成门
 
-有实际变更时：核对来源、去重、证据与链接 → Registry 登记/状态校验 → 计数变化才同步 index → wiki-lint 无 Blocking → 审查 diff → 显式提交本轮许可公开的路径并推送 → 核实结果。无增量不制造空提交；缺失材料或能力则明确阻塞。私有原文不得进公开 Git；历史兼容与实际工具命令见 [tooling](docs/tooling.md)。
+有实际变更时：核对来源、去重、证据与链接 → Registry 登记/状态校验 → 计数变化才同步 index → wiki-lint 无 Blocking → 审查 diff → 显式提交本轮许可公开的路径并推送 → 核实结果。无增量不制造空提交；缺失材料或能力则明确阻塞。历史兼容与实际工具命令见 [tooling](docs/tooling.md)。
 
 默认中文，原文与专名保留原语言。Python 工具使用项目 uv 环境。AGENTS.md / CLAUDE.md / GEMINI.md 继续指向本文件。

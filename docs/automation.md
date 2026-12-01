@@ -115,4 +115,4 @@ Hourly `wiki_compile` 逐项回报 `work_id`、canonical/promotion/correlation �
 
 ## 原文留存与公开边界
 
-自动晋升不授予原文再分发权。Hourly 执行深度编译时，原文在 Raw 层长期保存；不可公开的副本按 `schema/compile.md` 和 `docs/tooling.md` 留在本地，公开提交只包含许可内容及合规的来源索引。不得以原文可恢复为由删除私有副本。私有捕获/登记、lint 或 push 未实际完成时按真实 `source_gap` / `blocked` 结算，不伪造完成回执。
+Hourly 按 `schema/compile.md` 深度编译并将可公开的完整原文统一保存至 raw/，随 Git 提交长期留存，不主动转为 index。自动晋升不授予原文再分发权；无法合法公开或获取全文时，注明证据缺口并按真实 `source_gap` / `blocked` 结算。登记、lint 或 push 未完成不得伪造完成回执。

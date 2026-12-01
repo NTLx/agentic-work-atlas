@@ -6,7 +6,7 @@
 
 现有 tools/compile_registry.py 是兼容 Registry 实现。新可公开 Raw 使用 Markdown，历史 PDF 仍可读。顶层 raw 文件用 ensure 登记 pending，完成同 stem Source Summary 后 mark-compiled；检查 registry status。hash 只表示实际捕获的 Markdown 正文（工具排除 frontmatter）或历史 PDF 字节，不能声称是网页 HTML 哈希。
 
-公开 GitHub 与 Quartz 是不同发布边界。对无明确再分发授权的材料，保存在 raw/private/（Git 忽略、Quartz raw 排除）。私有副本与公开索引通过同 stem/Registry 对应；仅公开合法的 Source Summary。现有 index 字段表示公开工作树无顶层 Raw，不等于本地无原文。登记可使用现有工具的 index 兼容路径：先将完整捕获持久化到 raw/private/。若现有 Registry 接口需要顶层 Raw，仅在本轮专属且无冲突的路径建立临时副本，核验两份正文及哈希一致后登记、编译，设置公开记录为 index，记录实际正文哈希、canonical_url、indexed_at、summary_path 与可安全公开的 archive_uri/retention_note；删除仅临时顶层副本前再次核验私有原文。必须保证 private 原文没有进入 Git staging/history；不可公开内容也不能经摘要、元数据、日志泄露。若接口不能安全完成上述登记，不强行修改 Registry 或提交，不声称编译完成。历史 index/removed 保留兼容；不再以压缩为目的调用 set-raw-state。恢复旧来源先 Git 历史，再合法获取；未核验不得标为全文。私有副本需要独立备份，Git 不为其提供恢复。
+原文统一保存于 raw/ 并随公开 Git 版本化，不设置私有语料目录。Quartz 仍排除 Raw。Registry 的 full 表示顶层原文实际存在，index 仅用于历史索引或无法合法取得/公开全文的例外；removed 保留历史退役记录。不得因编译完成或 canonical URL 可访问而主动降级为 index。恢复历史来源先检查 Git 历史、核对真实正文与历史哈希，再合法获取缺失材料；若恢复了不同版本或原登记只对应摘录，必须重新核实证据并更新实际正文哈希，不伪称历史原文完全一致。恢复时同步 Source Summary 的 raw_state、source_raw、Registry 与 index.md，并运行 lint。未恢复的索引保留，不用占位文件伪造全文。
 
 PDF 提取使用 uv run python tools/pdf-extract.py，按 --help 获取实际参数；保留页定位、表格、公式及提取缺口。新来源不将 PDF 二进制作为默认 Raw；现有 PDF 保留到经验证转换迁移完成。
 
@@ -25,11 +25,11 @@ PDF 提取使用 uv run python tools/pdf-extract.py，按 --help 获取实际参
 
 ## Git
 
-操作完成后检查工作树和 diff，显式暂存本轮路径，禁止 git add -A；不提交 private Raw、临时产物、无关改动或空 commit。使用 compile/clip/explore/output/fix/refactor/docs 等既有 type 与明确 scope，标题表达变更，复杂变更正文说明来源/影响；单行 Repo Ops 接口允许有信息量的单行标题，必要详情放本轮合法记录。推送已授权、适合公开的内容，回读实际 commit 和结果。push 失败报告，不伪造成功。
+操作完成后检查工作树和 diff，显式暂存本轮路径，禁止 git add -A；不提交无公开权限的材料、临时产物、无关改动或空 commit。使用 compile/clip/explore/output/fix/refactor/docs 等既有 type 与明确 scope，标题表达变更，复杂变更正文说明来源/影响；单行 Repo Ops 接口允许有信息量的单行标题，必要详情放本轮合法记录。推送已授权、适合公开的内容，回读实际 commit 和结果。push 失败报告，不伪造成功。
 
 ## Obsidian / Quartz
 
-Obsidian 知识语法见 schema/knowledge.md。当前 quartz.config.ts 使用 ObsidianFlavoredMarkdown、shortest 链接解析、搜索索引与 RemoveDrafts；quartz.layout.ts 保留 Explorer、Search、Graph、Backlinks、TOC、主题切换。不要为了维护改动改变 UI 配置。raw/、schema/、docs/、state/、工具、Research 日志等不属于网站发布面。对新增目录检查 ignorePatterns；在可运行 Quartz 的环境使用 npm run build 和实际页面复核链接/Backlinks/Graph，构建成功不能证明无私有数据泄露，另检查输出范围。
+Obsidian 知识语法见 schema/knowledge.md。当前 quartz.config.ts 使用 ObsidianFlavoredMarkdown、shortest 链接解析、搜索索引与 RemoveDrafts；quartz.layout.ts 保留 Explorer、Search、Graph、Backlinks、TOC、主题切换。不要为了维护改动改变 UI 配置。raw/、schema/、docs/、state/、工具、Research 日志等不属于网站发布面。对新增目录检查 ignorePatterns；在可运行 Quartz 的环境使用 npm run build 和实际页面复核链接/Backlinks/Graph，构建成功不能证明排除目录未被发布，另检查输出范围。
 
 ## 联网与排障
 

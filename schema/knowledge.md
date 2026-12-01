@@ -39,7 +39,7 @@ Source Summary 保留 type: source-summary、title、created、updated、tags、
 - 使用有语义的自然链接和相关页面关系；Obsidian / Quartz 从出链派生反向链接，不为制造双向关系机械复制 A→B 与 B→A。
 - 保持 related_entities；已有可选 relations 仅限 Entity → Entity，predicate 为 is_a、part_of、depends_on、enables、contradicts、supersedes。仅在方向有实质推理价值时使用，不强制扩张。
 - 合理使用 YAML properties、tags、Callout（如 `> [!note]`）、Markdown 表格、代码块、公式等。复杂嵌入、块链接和插件专属语法先确认 Quartz 支持；不依赖仅 Obsidian 插件可运行的内容。金额等非公式美元符号用代码或转义处理。
-- Source Summary 是公开知识页的证据导航，Raw 不属于 Web 发布面；不得使用 transclusion 将私有 Raw、Research 日志、Schema 或运行状态引入公开页面。
+- Source Summary 是公开知识页的证据导航，Raw 不属于 Web 发布面；不得使用 transclusion 将 Raw、Research 日志、Schema 或运行状态引入公开页面。
 - 检查 Wikilink、别名、YAML、渲染及公开范围。图谱、搜索、目录、反向链接由当前 Quartz 配置生成，不创建第二份图谱事实源。
 
 确定性校验见 [[audit]]。示例（现有命名、字段、类型兼容）：
@@ -62,4 +62,4 @@ source_raw:
 ---
 ```
 
-Source Summary 使用 `type: source-summary`、同 stem 文件名、`canonical_url`、`raw_state` 及来源定位。`full` 的 summary 使用单条 `source_raw: ["[[原文文件名]]"]`；`index`（含私有全文的公开索引）移除失效的 `source_raw`，必须记录 `original_raw_file`、`original_body_sha256`（与 Registry 一致）、`indexed_at` 与 canonical URL；`removed` 保留退役原因，不再作为独立证据。稳定页的 `source_raw` 使用不含路径的来源文件名短链接，`full` 对应 Raw，`index` 对应同名 Source Summary；不得继续引用 removed 来源作为 Evidence。Raw frontmatter 使用 `type: raw`、`source`、可知的 `author` / `published`、`created` 与 tags。作者存在验证 Entity 才使用真实链接，否则纯文本。Raw 保留格式与捕获范围见 [[compile]]。
+Source Summary 使用 `type: source-summary`、同 stem 文件名、`canonical_url`、`raw_state` 及来源定位。`full` 的 summary 使用单条 `source_raw: ["[[原文文件名]]"]`；`index`（缺少可保存的原文全文的历史或例外来源）移除失效的 `source_raw`，必须记录 `original_raw_file`、`original_body_sha256`（与 Registry 一致）、`indexed_at` 与 canonical URL；`removed` 保留退役原因，不再作为独立证据。稳定页的 `source_raw` 使用不含路径的来源文件名短链接，`full` 对应 Raw，`index` 对应同名 Source Summary；不得继续引用 removed 来源作为 Evidence。Raw frontmatter 使用 `type: raw`、`source`、可知的 `author` / `published`、`created` 与 tags。作者存在验证 Entity 才使用真实链接，否则纯文本。Raw 保留格式与捕获范围见 [[compile]]。
