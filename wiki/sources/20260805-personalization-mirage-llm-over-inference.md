@@ -2,10 +2,9 @@
 type: source-summary
 title: "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads"
 canonical_url: "https://arxiv.org/abs/2608.04570"
-raw_state: index
-original_raw_file: "20260805-personalization-mirage-llm-over-inference.pdf"
-original_body_sha256: "980d7f9e629ed34ff0f2c5e37800d6dfaaedeccccb3744659451f5239ed2532b"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[20260805-personalization-mirage-llm-over-inference]]"
 created: 2026-08-07
 updated: 2026-11-29
 tags:
@@ -62,3 +61,7 @@ claim_type: mixed
 - [[Context-Rot]]
 - [[Context-Engineering]]
 - [[LLM-as-a-Judge]]
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`20260805-personalization-mirage-llm-over-inference.pdf`，Git `b5e96011c67856479bcd1158f38616e7e794ba6a`）原字节 SHA-256 已核对一致：`980d7f9e629ed34ff0f2c5e37800d6dfaaedeccccb3744659451f5239ed2532b`。从全部 16 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `84d8b9a97a7d1a3d5e85a2c05773c4399d9f98180b1dc7a8702b5ecdb3c6c9d9`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。

@@ -408,16 +408,16 @@
       "summary_path": "wiki/sources/20260428-census-youre-not-hired-ai-early-career.md",
       "updated_at": "2026-09-19T22:51:00+08:00"
     },
-    "202605-code-cleanliness-coding-agents-minimal-pair.pdf": {
-      "body_sha256": "ff5d78e7ccbf58ca32a4b06e3a8792e40d2872a373c334b84dadc288a6b0b24a",
+    "202605-code-cleanliness-coding-agents-minimal-pair.md": {
+      "body_sha256": "b0019ed6cbe30fbb7e04a93ee9900ff25042aaa3fe5f3474f98b28914931a679",
       "canonical_url": "https://arxiv.org/abs/2605.20049",
       "compiled_at": "2026-07-09T13:16:44+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "202605-code-cleanliness-coding-agents-minimal-pair.pdf",
-      "raw_state": "index",
+      "raw_file": "202605-code-cleanliness-coding-agents-minimal-pair.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 202605-code-cleanliness-coding-agents-minimal-pair.pdf SHA-256 ff5d78e7ccbf58ca32a4b06e3a8792e40d2872a373c334b84dadc288a6b0b24a，Git 7a41580fd3bb7e835ec219d2062ef7e3442f80ec；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/202605-code-cleanliness-coding-agents-minimal-pair.md",
-      "updated_at": "2026-08-25T01:13:08+08:00"
+      "updated_at": "2026-12-01T08:12:39.298Z"
     },
     "20260502-ghost-in-context-policy-carriage-integrity.md": {
       "body_sha256": "ac7f2348c7c0aa898a2f4355c50d2bf799730c5067f09bcc049097fbe593e506",
@@ -1956,16 +1956,16 @@
       "summary_path": "wiki/sources/20260805-how-we-use-ai-cloudflare-os.md",
       "updated_at": "2026-08-06T16:36:38+08:00"
     },
-    "20260805-personalization-mirage-llm-over-inference.pdf": {
-      "body_sha256": "980d7f9e629ed34ff0f2c5e37800d6dfaaedeccccb3744659451f5239ed2532b",
+    "20260805-personalization-mirage-llm-over-inference.md": {
+      "body_sha256": "84d8b9a97a7d1a3d5e85a2c05773c4399d9f98180b1dc7a8702b5ecdb3c6c9d9",
       "canonical_url": "https://arxiv.org/abs/2608.04570",
       "compiled_at": "2026-08-07T09:18:03+08:00",
-      "indexed_at": "2026-08-25T01:10:28+08:00",
-      "raw_file": "20260805-personalization-mirage-llm-over-inference.pdf",
-      "raw_state": "index",
+      "raw_file": "20260805-personalization-mirage-llm-over-inference.md",
+      "raw_state": "full",
+      "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260805-personalization-mirage-llm-over-inference.pdf SHA-256 980d7f9e629ed34ff0f2c5e37800d6dfaaedeccccb3744659451f5239ed2532b，Git b5e96011c67856479bcd1158f38616e7e794ba6a；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260805-personalization-mirage-llm-over-inference.md",
-      "updated_at": "2026-08-25T01:13:09+08:00"
+      "updated_at": "2026-12-01T08:12:39.298Z"
     },
     "20260806-openai-chatgpt-work-adoption.md": {
       "body_sha256": "60e913e43e087cb827d2b96241ae71a1686252c3de1c2a39b99fcf0f43925906",
@@ -4795,6 +4795,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T08:09:53.734Z",
+  "updated_at": "2026-12-01T08:12:39.298Z",
   "version": 1
 }

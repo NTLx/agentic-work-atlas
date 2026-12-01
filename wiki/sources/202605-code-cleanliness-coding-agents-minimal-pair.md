@@ -2,10 +2,9 @@
 type: source-summary
 title: "Does Code Cleanliness Affect Coding Agents? A Controlled Minimal-Pair Study"
 canonical_url: "https://arxiv.org/abs/2605.20049"
-raw_state: index
-original_raw_file: "202605-code-cleanliness-coding-agents-minimal-pair.pdf"
-original_body_sha256: "ff5d78e7ccbf58ca32a4b06e3a8792e40d2872a373c334b84dadc288a6b0b24a"
-indexed_at: "2026-08-25T01:10:28+08:00"
+raw_state: full
+source_raw:
+  - "[[202605-code-cleanliness-coding-agents-minimal-pair]]"
 created: 2026-07-08
 updated: 2026-11-28
 tags:
@@ -52,3 +51,7 @@ claim_type: mixed
 - [[Agentic-Workflow-Token-Efficiency]]
 - [[Agent-Harness]]
 - [[Goodharts-Law]]
+
+## 原文恢复（2026-12-01）
+
+历史 PDF（`202605-code-cleanliness-coding-agents-minimal-pair.pdf`，Git `7a41580fd3bb7e835ec219d2062ef7e3442f80ec`）原字节 SHA-256 已核对一致：`ff5d78e7ccbf58ca32a4b06e3a8792e40d2872a373c334b84dadc288a6b0b24a`。从全部 14 个物理页的 PDF 文本层生成同 stem Markdown，保留原提取文本和页定位；当前 Raw 正文 SHA-256 为 `b0019ed6cbe30fbb7e04a93ee9900ff25042aaa3fe5f3474f98b28914931a679`。图像内文字、仅图形表达的数据、公式与表格的空间布局不保证由文本层完整复现，核对视觉证据时仍使用该历史 PDF。此前索引说明是当时状态；本次不改变既有编译判断。
