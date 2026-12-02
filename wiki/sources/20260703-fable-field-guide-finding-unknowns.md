@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "A Field Guide to Fable: Finding Your Unknowns"
-source_raw:
-  - "[[20260703-fable-field-guide-finding-unknowns]]"
 created: 2026-07-03
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - human-skill
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/trq212/status/2073100352921215386"
 ---
 
 # A Field Guide to Fable: Finding Your Unknowns

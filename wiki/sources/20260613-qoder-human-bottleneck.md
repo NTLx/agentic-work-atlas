@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Qoder 工程实践：当瓶颈从模型转移到人"
-source_raw:
-  - "[[20260613-qoder-human-bottleneck]]"
 created: 2026-06-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - coding-agent
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/eqXwBatW2CzcAPXO9m3T3w"
 ---
 
 # Qoder 工程实践：当瓶颈从模型转移到人

@@ -3,8 +3,7 @@ type: source-summary
 title: "Our approach to EU text provenance rules"
 canonical_url: "https://openai.com/index/eu-text-provenance/"
 raw_state: full
-source_raw:
-  - "[[20261005-openai-eu-text-provenance]]"
+raw_storage: r2
 created: 2026-10-21
 updated: 2026-11-29
 tags:

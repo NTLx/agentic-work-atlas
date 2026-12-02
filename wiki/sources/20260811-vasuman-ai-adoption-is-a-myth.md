@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI Adoption is a Myth — vas (Varick Agents CEO)"
-source_raw:
-  - "[[20260811-vasuman-ai-adoption-is-a-myth]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - ai-adoption
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/vasuman/status/2085806422072418632"
 ---
 
 # AI Adoption is a Myth — vas (Varick Agents CEO)

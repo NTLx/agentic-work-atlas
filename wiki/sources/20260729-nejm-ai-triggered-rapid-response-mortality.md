@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Implementation of an AI-Triggered Rapid Response — Association with Mortality"
-source_raw:
-  - "[[20260729-nejm-ai-triggered-rapid-response-mortality]]"
 created: 2026-07-30
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - organizational-change
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://ai.nejm.org/doi/10.1056/AIoa2500973"
 ---
 
 # Implementation of an AI-Triggered Rapid Response — Association with Mortality

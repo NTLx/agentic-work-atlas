@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "OpenAI LifeSciBench: 750 任务生命科学 Benchmark"
-source_raw:
-  - "[[20260617-openai-lifescibench]]"
 created: 2026-06-18
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - evaluation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/introducing-life-sci-bench/"
 ---
 
 # OpenAI LifeSciBench: 750 任务生命科学 Benchmark

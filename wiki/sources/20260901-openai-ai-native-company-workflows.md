@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How AI-native companies turn workflows into operating capability"
-source_raw:
-  - "[[20260901-openai-ai-native-company-workflows]]"
 canonical_url: "https://openai.com/index/ai-native-company-workflows/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-02
 updated: 2026-11-28
 tags:

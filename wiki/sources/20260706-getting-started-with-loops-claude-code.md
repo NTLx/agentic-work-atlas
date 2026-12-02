@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Getting Started with Loops — Claude Code 官方循环分类法"
-source_raw:
-  - "[[20260706-getting-started-with-loops-claude-code]]"
 created: 2026-07-08
 updated: 2026-07-08
 tags:
@@ -12,6 +10,9 @@ tags:
   - claude-code
 evidence_level: high
 claim_type: extracted
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/ClaudeDevs/status/2074208949205881033"
 ---
 
 # Getting Started with Loops — Claude Code 官方循环分类法

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agentic coding and persistent returns to expertise"
-source_raw:
-  - "[[20260617-anthropic-claude-code-expertise]]"
 created: 2026-06-17
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - labor-market
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/research/claude-code-expertise"
 ---
 
 # Agentic coding and persistent returns to expertise

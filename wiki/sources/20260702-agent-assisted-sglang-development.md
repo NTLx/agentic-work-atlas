@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agent-Assisted SGLang Development: An Initial Exploration"
-source_raw:
-  - "[[20260702-agent-assisted-sglang-development]]"
 created: 2026-07-03
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - skill-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.lmsys.org/blog/2026-07-02-agent-assisted-sglang-development"
 ---
 
 # Agent-Assisted SGLang Development: An Initial Exploration

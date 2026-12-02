@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "How I run multiple `$10K` MRR companies on a `$20`/month tech stack"
-source_raw:
-  - "[[How I run multiple USD10K MRR companies on a USD20month tech stack]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - indie-developer
   - bootstrap
+raw_state: full
+raw_storage: r2
+canonical_url: "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-on-a-20month-tech-stack"
 ---
 
 # How I run multiple `$10K` MRR companies on a `$20`/month tech stack

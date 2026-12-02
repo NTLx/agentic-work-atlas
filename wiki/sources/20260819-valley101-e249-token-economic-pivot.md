@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Token 经济转点：OpenClaw、Hermes 到本地自研的 Agent 进化之路（硅谷101 E249）"
-source_raw:
-  - "[[20260819-valley101-e249-token-economic-pivot]]"
 created: 2026-08-21
 updated: 2026-08-21
 tags:
@@ -11,6 +9,9 @@ tags:
   - agent-infra
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://bidclub.ai/e/valley101-2026-08-19-e249-token"
 ---
 
 # Token 经济转点：OpenClaw、Hermes 到本地自研的 Agent 进化之路（硅谷101 E249）

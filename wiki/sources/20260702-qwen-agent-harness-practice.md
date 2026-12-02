@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "千问 C 端 Agent Harness 思考与实践"
-source_raw:
-  - "[[20260702-qwen-agent-harness-practice]]"
 created: 2026-07-03
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - agent-harness
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/l70iUM0bIpG9EdV9Px7QPQ"
 ---
 
 # 千问 C 端 Agent Harness 思考与实践

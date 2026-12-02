@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Coding Agent 下半场：从个人提效到组织级研发体系"
-source_raw:
-  - "[[20260613-coding-agent-organizational-engineering]]"
 created: 2026-06-13
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - agent-harness
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/LA1AFSjb5ffTHDA2xkv0wQ"
 ---
 
 # Coding Agent 下半场：从个人提效到组织级研发体系

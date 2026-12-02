@@ -1,13 +1,14 @@
 ---
 type: source-summary
 title: "Code designs Harness 还是 Model drives Harnesses？"
-source_raw:
-  - "[[20260613-NLAH-natural-language-agent-harnesses]]"
 created: 2026-06-13
 updated: 2026-11-28
 tags:
   - source-summary
   - agent-harness
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/JjKW338_aN2SuLjh518_hA"
 ---
 
 # Code designs Harness 还是 Model drives Harnesses？

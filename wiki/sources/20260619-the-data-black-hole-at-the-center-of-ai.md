@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The data black hole at the center of AI"
-source_raw:
-  - "[[20260619-the-data-black-hole-at-the-center-of-ai]]"
 created: 2026-06-20
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - economy
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.dwarkesh.com/p/the-sample-efficiency-black-hole-2"
 ---
 
 # The data black hole at the center of AI

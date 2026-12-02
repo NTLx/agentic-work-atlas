@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Agentic coding is straining CI"
-source_raw:
-  - "[[20260914-anthropic-test-impact-analysis-ci]]"
 canonical_url: "https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-28
 tags:

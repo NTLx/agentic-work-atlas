@@ -3,8 +3,7 @@ type: source-summary
 title: "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK"
 canonical_url: "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk"
 raw_state: full
-source_raw:
-  - "[[20261005-claude-cresta-agent-builder]]"
+raw_storage: r2
 created: 2026-10-21
 updated: 2026-11-29
 tags:

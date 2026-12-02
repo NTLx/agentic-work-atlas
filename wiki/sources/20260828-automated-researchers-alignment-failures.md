@@ -3,8 +3,7 @@ type: source-summary
 title: "Automated researchers can reliably mitigate alignment failures"
 canonical_url: "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures"
 raw_state: full
-source_raw:
-  - "[[20260828-automated-researchers-alignment-failures]]"
+raw_storage: r2
 source_locator: "正文开头研究循环与指标定义；Can Claude post-train a production-grade model? 部分的 60 小时实验；Monitoring cheating behaviors 部分的约 1,600 条轨迹与 39 次尝试。"
 created: 2026-08-29
 updated: 2026-08-29

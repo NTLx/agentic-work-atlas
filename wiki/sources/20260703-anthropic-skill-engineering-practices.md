@@ -1,12 +1,11 @@
 ---
 type: source-summary
 title: "Lessons from building Claude Code: How we use skills"
-source_raw:
-  - "[[20260703-anthropic-skill-engineering-practices]]"
 created: 2026-07-03
 updated: 2026-11-28
 canonical_url: "https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills"
 raw_state: full
+raw_storage: r2
 tags:
   - source-summary
   - skill-engineering

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How to ground Genie Agents in both structured data and documents without losing governance"
-source_raw:
-  - "[[20260811-databricks-genie-grounding-governance]]"
 created: 2026-08-13
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - identity
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.databricks.com/blog/how-ground-genie-agents-both-structured-data-and-documents-without-losing-governance"
 ---
 
 # How to ground Genie Agents in both structured data and documents without losing governance

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "质量是「收敛」出来的：Qwen3.7-Max 仅凭调研文档全自动交付双端应用实验"
-source_raw:
-  - "[[20260610-qwen-constraint-driven-engineering-experiment]]"
 created: 2026-06-10
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/bYEZL9LM3daNP9tZReqNwg"
 ---
 
 # 质量是「收敛」出来的：Qwen3.7-Max 仅凭调研文档全自动交付双端应用实验

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building Reliable Agentic AI Systems (PRINCE)"
-source_raw:
-  - "[[20260617-bayer-prince-agentic-rag]]"
 created: 2026-06-17
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - context-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/articles/reliable-llm-bayer.html"
 ---
 
 # Building Reliable Agentic AI Systems (PRINCE)

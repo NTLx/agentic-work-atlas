@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Turn one giant AI-generated pull request to a reviewable stack"
-source_raw:
-  - "[[20260804-stacked-prs-giant-ai-generated]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agent-generated-prs
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/engineering/turn-one-giant-ai-generated-pull-request-to-a-reviewable-stack/"
 ---
 
 # Turn one giant AI-generated pull request to a reviewable stack

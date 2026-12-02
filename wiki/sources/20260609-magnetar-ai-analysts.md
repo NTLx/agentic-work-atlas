@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Magnetar Capital 计划以 AI Agent 承担股票研究职能"
-source_raw:
-  - "[[20260609-magnetar-ai-analysts]]"
 created: 2026-06-21
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - knowledge-work
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.bloomberg.com/news/articles/2026-06-09/magnetar-plans-fund-that-replaces-human-analysts-with-ai-bots"
 ---
 
 # Magnetar Capital 计划以AI Agent承担股票研究职能

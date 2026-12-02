@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Is a Low-Cost Model Good Enough for Code Review?"
-source_raw:
-  - "[[20260915-intelligent-artifact-code-review-model-routing]]"
 canonical_url: "https://intelligentartifact.com/posts/gpt-5-6-luna-vs-gpt-6-astra-code-review/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-29
 tags:

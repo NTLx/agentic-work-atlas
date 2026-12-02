@@ -3,8 +3,7 @@ type: source-summary
 title: "Enterprise AI Workflow Redesign：部署后的流程重构作为独立学科"
 canonical_url: "https://www.institutepm.com/knowledge-hub/enterprise-ai-workflow-redesign"
 raw_state: full
-source_raw:
-  - "[[20260825-enterprise-ai-workflow-redesign]]"
+raw_storage: r2
 created: 2026-08-25
 updated: 2026-11-29
 tags:

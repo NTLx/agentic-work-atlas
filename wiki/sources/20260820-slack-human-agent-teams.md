@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Turning conversation into knowledge: how Slack builds human-agent teams"
-source_raw:
-  - "[[20260820-slack-human-agent-teams]]"
 created: 2026-08-20
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - knowledge-management
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams"
 ---
 
 # Turning conversation into knowledge: how Slack builds human-agent teams
