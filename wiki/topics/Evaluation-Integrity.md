@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-01
+updated: 2026-12-02
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261110-wiz-cyber-model-arena-benchmark]]"
   - "[[20261029-figma-fluent-editing-model]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
@@ -42,7 +43,9 @@ source_raw:
 
 - **综合判断**：定义可比较的完整被测系统（模型、Harness、工具、权限、初始状态、预算、尝试次数、评分器和版本），使任务分布与目标决策匹配。固定 Harness 比模型和按生产配对比较系统是不同研究问题。确定性评分须验证真值覆盖与误判；隔离外部答案来源不能排除训练数据污染。
   - **证据**：[[20261110-wiz-cyber-model-arena-benchmark]]（v3.9，Make the tasks match the job、Pair the harness with the model、Limitations）：26 模型、4 Harness、59 Agent 组合、327 任务；四类等权而样本数不等，22 个模型跨两个 Harness 的 pass@1 平均绝对差为 5.1pp。
-  - **边界**：厂商自报、未独立复跑；宏平均不能代表企业真实风险率，精确匹配可能漏掉语义正确答案，未公开完整置信区间。重试与单位成功成本须记录分母，不能交换掉权限与安全门槛。见 [[Agent-Harness]]、[[Agent-Security]]。
+  - **一手交叉实验证据**：[[20260507-zhang-harness-aware-agent-evaluation]]（arXiv v1，§4.2 Table 2、Appendix B/E）固定 SWE-bench Verified 分层抽样 100 题，3 模型 × 3 Harness，每格两次运行、50 步、每步 120 秒超时。按 9 个均值格子分别计算固定模型下的 Harness 方差、固定 Harness 下的模型方差，跨条件平均为 18.48 与 2.37 pp²（百分点平方），前次编译依据公开表格复算比值 7.796875，3 个模型对 × 3 个 Harness 对中有 6 次严格排名反转。这是条件方差之比，不是成功率倍数、独立 ANOVA 主效应之比或普适常数。H1 估计上下文上限 200k，H2/H3 为 32k；固定步数不等于固定 token、成本或延迟。作者的轨迹解释认为 H2 减少控制噪声、H3 增强验证与恢复；成组配置变更不能证明单组件因果作用，未独立复跑。同一实验的年度报告 [[20261025-state-of-ai-report-2026]] 不算第二份独立证据。
+  - **应用**：固定 Harness 比模型、比较完整部署系统、识别控制器组件收益，须分别设计实验。报告任务抽样、模型/Harness 版本与配对、预算、评分器和重试规则，并同时检查排名稳定性、单位成功成本与安全不变量；需要归因时采用交叉实验及单层消融，而非只比较两次总分。详见 [[Agent-Harness]] 与 [[Verifiable-Agent-Engineering]]。
+  - **Wiz 评测边界**：厂商自报、未独立复跑；宏平均不能代表企业真实风险率，精确匹配可能漏掉语义正确答案，未公开完整置信区间。重试与单位成功成本须记录分母，不能交换掉权限与安全门槛。见 [[Agent-Harness]]、[[Agent-Security]]。
 
 ## Figma：主观任务的质量分解与专家校准（2026-10）
 
