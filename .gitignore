@@ -43,6 +43,10 @@ public/
 # 环境变量文件
 .env
 .env.local
+.env.*
+!.env.example
+# Private raw staging must normally live outside the checkout.
+.raw-private/
 
 # Playwright MCP 缓存
 .playwright-mcp/

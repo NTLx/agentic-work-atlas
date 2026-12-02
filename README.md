@@ -22,7 +22,8 @@ Agentic Work Atlas（智能体时代工作图谱，LLM WiKi）是研究 AI 与 A
 ## 架构
 
 ```
-raw/                  原始文本语料（统一公开 Git 管理）
+raw/                  允许公开的原始文本语料（Git）
+R2: llm-wiki-raw       允许私有留存的原始文本语料（外置，不公开）
 wiki/
   sources/            深度来源解读
   entities/           可复用概念
@@ -37,7 +38,7 @@ docs/                 工程协议及本地行动记录
 Git                   全库版本、审计与恢复
 ```
 
-Markdown + Git 是知识维护基础；Obsidian Flavored Markdown、Wikilink、properties、反向链接及图谱是核心知识体验。Quartz 将同一 Wiki 构建为 Web 视图，不另维护知识副本或关系数据库。Raw、Schema、工具、运行状态和私有日志不发布到 Quartz。正式收录的原文统一保存在 raw/ 并纳入公开 Git；不另设私有目录。仅收录允许公开保存的材料，不能公开全文的来源保留合法的证据索引并注明缺口。
+Markdown + Git 是知识维护基础；Obsidian Flavored Markdown、Wikilink、properties、反向链接及图谱是核心知识体验。Quartz 将同一 Wiki 构建为 Web 视图，不另维护知识副本或关系数据库。Raw、Schema、工具、运行状态和私有日志不发布到 Quartz。正式收录的原文按授权选择 Git raw/ 或私有 R2（llm-wiki-raw）；同一 Registry 记录来源身份、完整性与存储位置。只有允许公开的全文才进入 Git；允许私有留存但不宜公开的全文进入 R2，凭据与临时原文不进入仓库。两者均不可保存时保留合法来源索引并注明缺口。所有 Agent 按 [原文存储操作协议](docs/tooling.md#原文及-registry) 执行，不依赖特定 Agent 的会话记忆。
 
 知识、运行规则、状态各有唯一归属。外部 n8n 队列/Event 是运行权威，本仓库不重复建账。派生报告不是事实源。
 

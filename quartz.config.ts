@@ -27,6 +27,8 @@ const config: QuartzConfig = {
       ".DS_Store",
       "._*",
       ".gitignore",
+      ".env*",
+      ".raw-private",
 
       // 开发配置文件
       "package.json",

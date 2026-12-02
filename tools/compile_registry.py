@@ -13,6 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 VALID_STATUS = {"pending", "compiled", "skipped"}
 VALID_RAW_STATE = {"full", "index", "removed"}
+R2_BUCKET = "llm-wiki-raw"
 CANDIDATE_SEVERITY = {
     "body-changed": "blocking",
     "missing-summary": "blocking",
@@ -33,7 +34,11 @@ def is_binary_raw(raw_path: Path) -> bool:
 
 
 def raw_body_text(raw_path: Path) -> str:
-    text = raw_path.read_text(encoding="utf-8", errors="replace")
+    return body_text(raw_path.read_text(encoding="utf-8", errors="replace"))
+
+
+def body_text(text: str) -> str:
+    """Use the existing Markdown body hash convention."""
     lines = text.splitlines(keepends=True)
     if not lines or lines[0].rstrip("\r\n") != "---":
         return text
@@ -65,7 +70,7 @@ def expected_summary_path(raw_file: str) -> str:
 
 
 def is_sha256_digest(value: str) -> bool:
-    return len(value) == 64 and all(char in "0123456789abcdef" for char in value)
+    return isinstance(value, str) and len(value) == 64 and all(char in "0123456789abcdef" for char in value)
 
 
 def is_http_url(value: str) -> bool:
@@ -93,6 +98,126 @@ def raw_state(entry: dict) -> str:
     return entry.get("raw_state", "full")
 
 
+def raw_storage(entry: dict) -> str:
+    return entry.get("raw_storage", "git")
+
+
+def r2_object_key(raw_file: str, object_sha256: str) -> str:
+    if (
+        not isinstance(raw_file, str)
+        or Path(raw_file).name != raw_file
+        or "\\" in raw_file
+        or any(ord(c) < 32 or ord(c) == 127 for c in raw_file)
+        or Path(raw_file).suffix != ".md"
+        or not isinstance(object_sha256, str)
+        or not is_sha256_digest(object_sha256)
+    ):
+        raise ValueError("invalid R2 raw identity")
+    stem = Path(raw_file).stem
+    if stem in {"", ".", ".."}:
+        raise ValueError("invalid R2 raw stem")
+    try:
+        published = datetime.strptime(stem[:8], "%Y%m%d")
+        if len(stem) < 9 or stem[8] != "-":
+            raise ValueError
+        prefix = published.strftime("%Y/%m")
+    except ValueError:
+        prefix = "undated"
+    return f"raw/{prefix}/{stem}/{object_sha256}.md"
+
+
+def validate_r2_entry(raw_file: str, entry: dict) -> None:
+    digest = entry.get("object_sha256")
+    if (
+        raw_state(entry) != "full"
+        or entry.get("status") != "compiled"
+        or not isinstance(digest, str)
+        or not is_sha256_digest(digest)
+        or not isinstance(entry.get("body_sha256"), str)
+        or not is_sha256_digest(entry["body_sha256"])
+        or entry.get("raw_object_key") != r2_object_key(raw_file, digest)
+        or type(entry.get("object_size")) is not int
+        or entry["object_size"] <= 0
+        or entry.get("summary_path") != expected_summary_path(raw_file)
+        or not isinstance(entry.get("canonical_url"), str)
+        or not is_http_url(entry["canonical_url"])
+        or not isinstance(entry.get("archived_at"), str)
+        or not is_iso_timestamp(entry["archived_at"])
+        or datetime.fromisoformat(entry["archived_at"]).tzinfo is None
+    ):
+        raise ValueError(f"invalid R2 raw record: {raw_file}")
+
+
+def note_metadata(text: str) -> dict:
+    lines = text.splitlines()
+    if not lines or lines[0] != "---":
+        raise ValueError("frontmatter missing")
+    try:
+        end = lines.index("---", 1)
+        metadata = yaml.safe_load("\n".join(lines[1:end]))
+    except (ValueError, yaml.YAMLError) as exc:
+        raise ValueError("invalid frontmatter") from exc
+    if not isinstance(metadata, dict):
+        raise ValueError("frontmatter must be a mapping")
+    return metadata
+
+
+def check_r2_summary(root: Path, raw_file: str, canonical_url: str) -> None:
+    summary = root / expected_summary_path(raw_file)
+    meta = note_metadata(summary.read_text(encoding="utf-8"))
+    if (
+        meta.get("type") != "source-summary"
+        or meta.get("raw_state") != "full"
+        or meta.get("raw_storage") != "r2"
+        or meta.get("canonical_url") != canonical_url
+        or "source_raw" in meta
+        or any(key in meta for key in ("original_raw_file", "original_body_sha256", "indexed_at"))
+    ):
+        raise ValueError(f"R2 summary metadata mismatch: {raw_file}")
+
+
+def r2_compiled_entry(raw_file: str, content: bytes, canonical_url: str, now: str) -> dict:
+    """Describe verified, complete-as-captured UTF-8 Markdown; never upload here."""
+    text = content.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
+    meta = note_metadata(text)
+    body = body_text(text)
+    if meta.get("type") != "raw" or meta.get("source") != canonical_url or not body.strip():
+        raise ValueError("R2 raw must contain a source-matched Raw frontmatter and body")
+    digest = hashlib.sha256(content).hexdigest()
+    entry = {
+        "raw_file": raw_file, "status": "compiled", "raw_state": "full",
+        "raw_storage": "r2", "raw_object_key": r2_object_key(raw_file, digest),
+        "object_sha256": digest, "object_size": len(content),
+        "body_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+        "canonical_url": canonical_url, "summary_path": expected_summary_path(raw_file),
+        "archived_at": now, "compiled_at": now, "updated_at": now,
+    }
+    validate_r2_entry(raw_file, entry)
+    return entry
+
+
+def register_r2_compiled(root: Path, registry: dict, entry: dict) -> dict:
+    """Call only after authenticated GET verified the exact uploaded bytes."""
+    raw_file = entry["raw_file"]
+    validate_r2_entry(raw_file, entry)
+    if raw_path_for(root, raw_file).exists() or raw_path_for(root, Path(raw_file).with_suffix(".pdf").name).exists():
+        raise ValueError("R2 Raw must not exist in public raw/")
+    check_r2_summary(root, raw_file, entry["canonical_url"])
+    existing = registry["items"].get(raw_file)
+    if existing:
+        if raw_storage(existing) == "r2":
+            if all(existing.get(key) == entry.get(key) for key in (
+                "raw_object_key", "object_sha256", "object_size", "body_sha256", "canonical_url"
+            )):
+                return existing
+            raise ValueError("existing R2 version differs; use a new versioned source stem")
+        if raw_state(existing) != "index" or existing.get("canonical_url") != entry["canonical_url"]:
+            raise ValueError("existing source is not a matching historical index")
+    registry["items"][raw_file] = entry
+    registry["updated_at"] = entry["updated_at"]
+    return entry
+
+
 def has_blocking_findings(candidates: list[dict], anomalies: list[dict]) -> bool:
     return bool(anomalies) or any(item.get("severity") == "blocking" for item in candidates)
 
@@ -117,6 +242,10 @@ def _validate_registry(registry: dict, path: Path) -> None:
         state = raw_state(entry)
         if state not in VALID_RAW_STATE:
             raise ValueError(f"invalid registry file: {path}")
+        if raw_storage(entry) not in ("git", "r2"):
+            raise ValueError(f"invalid raw storage: {raw_file}")
+        if raw_storage(entry) == "r2":
+            validate_r2_entry(raw_file, entry)
         if state == "index":
             if status != "compiled":
                 raise ValueError(f"invalid registry file: {path}")
@@ -159,6 +288,8 @@ def save_registry(root: Path, registry: dict) -> None:
 
 
 def mark_compiled(registry: dict, raw_file: str, summary_path: str, body_sha256: str, now: str) -> dict:
+    if raw_storage(registry["items"].get(raw_file, {})) == "r2":
+        raise ValueError("cannot overwrite an R2 source via the Git raw workflow")
     entry = {
         "raw_file": raw_file,
         "status": "compiled",
@@ -174,6 +305,8 @@ def mark_compiled(registry: dict, raw_file: str, summary_path: str, body_sha256:
 
 
 def mark_skipped(registry: dict, raw_file: str, reason_code: str, note: str, body_sha256: str, now: str) -> dict:
+    if raw_storage(registry["items"].get(raw_file, {})) == "r2":
+        raise ValueError("cannot overwrite an R2 source via the Git raw workflow")
     entry = {
         "raw_file": raw_file,
         "status": "skipped",
@@ -199,7 +332,7 @@ def ensure_entry(registry: dict, raw_file: str, body_sha256: str, now: str) -> d
             "updated_at": now,
         }
         registry["items"][raw_file] = entry
-    elif raw_state(entry) != "full":
+    elif raw_state(entry) != "full" or raw_storage(entry) == "r2":
         raise ValueError(f"raw lifecycle record already exists: {raw_file}={raw_state(entry)}")
     elif entry.get("status") == "pending":
         entry["body_sha256"] = body_sha256
@@ -236,6 +369,8 @@ def set_raw_state(
     if entry is None:
         raise ValueError(f"raw registry entry not found: {raw_file}")
 
+    if raw_storage(entry) == "r2":
+        raise ValueError("R2 retention changes require explicit archive maintenance")
     entry["raw_state"] = state
     if canonical_url is not None:
         entry["canonical_url"] = canonical_url
@@ -288,7 +423,7 @@ def bootstrap_registry(root: Path = ROOT, now: str | None = None) -> dict:
             }
     if existing:
         for raw_file, entry in existing.get("items", {}).items():
-            if raw_state(entry) in {"index", "removed"}:
+            if raw_state(entry) in {"index", "removed"} or raw_storage(entry) == "r2":
                 registry["items"][raw_file] = dict(entry)
     registry["updated_at"] = stamp
     return registry
@@ -315,7 +450,7 @@ def reconcile_registry(
                 "updated_at": stamp,
             }
             continue
-        if raw_state(entry) != "full":
+        if raw_state(entry) != "full" or raw_storage(entry) == "r2":
             anomalies.append(
                 {
                     "raw_file": raw_file,
@@ -345,7 +480,14 @@ def reconcile_registry(
         if raw_file not in raw_paths:
             entry = registry["items"][raw_file]
             state = raw_state(entry)
-            if state == "index":
+            if raw_storage(entry) == "r2":
+                try:
+                    check_r2_summary(root, raw_file, entry["canonical_url"])
+                except (ValueError, OSError):
+                    anomalies.append({"raw_file": raw_file, "reason": "r2-summary-mismatch"})
+                if raw_path_for(root, Path(raw_file).with_suffix(".pdf").name).exists():
+                    anomalies.append({"raw_file": raw_file, "reason": "r2-public-raw-conflict"})
+            elif state == "index":
                 summary_path = root / entry.get("summary_path", "")
                 if not entry.get("summary_path") or not summary_path.exists():
                     candidates.append(make_candidate(raw_file, "missing-summary"))
@@ -370,6 +512,7 @@ def render_status(registry: dict, recompile_candidates: list[dict], anomalies: l
         "=" * 60,
         f"pending={counts.get('pending', 0)} compiled={counts.get('compiled', 0)} skipped={counts.get('skipped', 0)}",
         f"raw_state=full:{raw_state_counts['full']} index:{raw_state_counts['index']} removed:{raw_state_counts['removed']}",
+        f"r2_full={sum(raw_storage(entry) == 'r2' for entry in registry.get('items', {}).values())} (offline metadata only)",
     ]
     if recompile_candidates:
         lines.append("recompile-candidates:")
