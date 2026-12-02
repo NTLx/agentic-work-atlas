@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Introducing EVMbench"
-source_raw:
-  - "[[20260218-openai-evmbench]]"
 canonical_url: "https://openai.com/index/introducing-evmbench/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "OpenAI overview: 117 vulnerabilities / 40 audits / detect-patch-exploit"
   - "paper code/data section and exploit-mode harness: deterministic transaction replay and on-chain verification"

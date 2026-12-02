@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Human-AI Teaming Through the Lens of Calibration"
-source_raw:
-  - "[[20260609-human-ai-teaming-calibration]]"
 canonical_url: "https://arxiv.org/abs/2606.10906"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "rejector calibration burden under delegation"
   - "human hidden-feature / unobservable-information excess-risk condition"
