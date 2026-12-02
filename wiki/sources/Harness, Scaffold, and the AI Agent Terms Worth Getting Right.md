@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Harness, Scaffold, and the AI Agent Terms Worth Getting Right"
-source_raw:
-  - "[[Harness, Scaffold, and the AI Agent Terms Worth Getting Right]]"
 created: 2026-05-27
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - architecture
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/agent-glossary"
 ---
 
 # Harness, Scaffold, and the AI Agent Terms Worth Getting Right

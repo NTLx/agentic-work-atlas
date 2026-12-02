@@ -1,12 +1,13 @@
 ---
 type: source-summary
 title: "The Anatomy of an Agent Harness"
-source_raw:
-  - "[[The Anatomy of an Agent Harness]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/akshay_pachaar/status/2041146899319971922"
 ---
 
 # The Anatomy of an Agent Harness

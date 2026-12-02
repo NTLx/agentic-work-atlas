@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How LangChain Built an Agent-First Data Stack"
-source_raw:
-  - "[[20260727-langchain-agent-data-stack]]"
 created: 2026-07-29
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - organization
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/agent-data-stack"
 ---
 
 # How LangChain Built an Agent-First Data Stack

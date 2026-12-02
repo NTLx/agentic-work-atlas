@@ -1,13 +1,14 @@
 ---
 type: source-summary
 title: "\"OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support\""
-source_raw:
-  - "[[OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
 evidence_level: low
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper"
 ---
 
 # OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support

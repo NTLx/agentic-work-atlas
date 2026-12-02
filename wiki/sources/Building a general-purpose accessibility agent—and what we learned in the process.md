@@ -3,8 +3,7 @@ type: source-summary
 title: "Building a general-purpose accessibility agent—and what we learned in the process"
 canonical_url: "https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/"
 raw_state: full
-source_raw:
-  - "[[Building a general-purpose accessibility agent—and what we learned in the process]]"
+raw_storage: r2
 source_locator: "GitHub 官方博客：## Mindset、## Past efforts、## Efficient token consumption、## Acknowledging limitations、## Learning in the open；关键指标在对应小节正文。"
 created: 2026-05-24
 updated: 2026-11-29

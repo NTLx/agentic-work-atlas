@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Return of the Deployment Company"
-source_raw:
-  - "[[The Return of the Deployment Company]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - FDE
   - AI-deployment
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://medium.com/@caffein.chen/the-return-of-the-deployment-company-b1e41c615ed1"
 ---
 
 # The Return of the Deployment Company

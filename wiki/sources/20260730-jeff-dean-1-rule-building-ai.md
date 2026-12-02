@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Jeff Dean: The 1% Rule for Building in AI"
-source_raw:
-  - "[[20260730-jeff-dean-1-rule-building-ai]]"
 canonical_url: "https://www.ycrootaccess.com/p/jeff-dean-the-1-rule-for-building"
 raw_state: full
+raw_storage: r2
 created: 2026-08-31
 updated: 2026-11-29
 tags:

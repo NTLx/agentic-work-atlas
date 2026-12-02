@@ -1,13 +1,14 @@
 ---
 type: source-summary
 title: "Paving the way for agents in biology"
-source_raw:
-  - "[[20260608-paving-the-way-for-agents-in-biology.md]]"
 created: 2026-06-10
 updated: 2026-11-28
 tags:
   - source-summary
   - deterministic-retrieval
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/research/agents-in-biology"
 ---
 
 # Paving the way for agents in biology

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Improving token efficiency in GitHub Agentic Workflows"
-source_raw:
-  - "[[Improving token efficiency in GitHub Agentic Workflows]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - token-efficiency
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/"
 ---
 
 # Improving token efficiency in GitHub Agentic Workflows

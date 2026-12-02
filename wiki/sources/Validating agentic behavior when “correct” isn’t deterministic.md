@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Validating agentic behavior when 'correct' isn’t deterministic"
-source_raw:
-  - "[[Validating agentic behavior when “correct” isn’t deterministic]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/ai-and-ml/generative-ai/validating-agentic-behavior-when-correct-isnt-deterministic/"
 ---
 
 # Validating agentic behavior when 'correct' isn’t deterministic

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How to Evaluate LLM Provider Performance Across Latency, Throughput, and Uptime"
-source_raw:
-  - "[[20260728-openrouter-evaluate-llm-provider-performance]]"
 created: 2026-07-29
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - evaluation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openrouter.ai/blog/insights/evaluate-llm-provider-performance/"
 ---
 
 # How to Evaluate LLM Provider Performance Across Latency, Throughput, and Uptime

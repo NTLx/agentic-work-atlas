@@ -500,12 +500,19 @@
       "updated_at": "2026-12-02T16:36:56+08:00"
     },
     "20260419-agent-harness-engineering.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "bc71eb446133ad0680ad5f9e2ea16ca0b7c7be2067c6d325de50131f05c3d0e5",
+      "canonical_url": "https://addyosmani.com/blog/agent-harness-engineering/",
       "compiled_at": "2026-07-09T13:16:21+08:00",
+      "object_sha256": "81eaa484d6ac58cac06c9e9b063eb8c7acedd2d1f1cf5979297758a593ef34aa",
+      "object_size": 20125,
       "raw_file": "20260419-agent-harness-engineering.md",
+      "raw_object_key": "raw/2026/04/20260419-agent-harness-engineering/81eaa484d6ac58cac06c9e9b063eb8c7acedd2d1f1cf5979297758a593ef34aa.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260419-agent-harness-engineering.md",
-      "updated_at": "2026-07-09T13:16:21+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260420-aj-bench-agent-as-judge.md": {
       "body_sha256": "9fec243ea48646b1272d06d701442bbeba05da17cc564bc1c76e7f3cde3d1087",
@@ -745,12 +752,22 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260518-zero-trust-for-ai-agents.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "b71bdda59e6a98b3a466344cca251bb102f272e88df1efac84a6051dd78cb836",
+      "canonical_url": "https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a1611a04085d7cd3dadc924_Claude-eBook-Zero-Trust-for-AI-Agents-05182026.pdf",
       "compiled_at": "2026-07-09T13:16:22+08:00",
+      "legacy_object_sha256": "35a22a983864fbfc8153e0ba302355086ff51ee162a6603820466ef6a4ffebc0",
+      "legacy_object_size": 95559,
+      "legacy_type_added": true,
+      "object_sha256": "4f7830e18dbad21cec606bc5c30c0ac86cf0026a93a8f4b8f3d384b830ec9ec7",
+      "object_size": 95569,
       "raw_file": "20260518-zero-trust-for-ai-agents.md",
+      "raw_object_key": "raw/2026/05/20260518-zero-trust-for-ai-agents/4f7830e18dbad21cec606bc5c30c0ac86cf0026a93a8f4b8f3d384b830ec9ec7.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260518-zero-trust-for-ai-agents.md",
-      "updated_at": "2026-07-09T13:16:22+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260520-hbhc-cryptographic-revocation.md": {
       "body_sha256": "aa77b5607fd165cf3a6571d43cfbdca4d405ecc3e714b9433df97dd3fe023e34",
@@ -1201,12 +1218,19 @@
       "updated_at": "2026-07-09T13:16:26+08:00"
     },
     "20260608-paving-the-way-for-agents-in-biology.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "0350efa30fe40bce89d637922f4738b48bb80f5bd16c49b1aebcf0fe632c35cc",
+      "canonical_url": "https://www.anthropic.com/research/agents-in-biology",
       "compiled_at": "2026-07-09T13:16:27+08:00",
+      "object_sha256": "0d676e6741878ba2f870839d346553a694ca397b925eb910a3a9f20d29b9d811",
+      "object_size": 19137,
       "raw_file": "20260608-paving-the-way-for-agents-in-biology.md",
+      "raw_object_key": "raw/2026/06/20260608-paving-the-way-for-agents-in-biology/0d676e6741878ba2f870839d346553a694ca397b925eb910a3a9f20d29b9d811.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260608-paving-the-way-for-agents-in-biology.md",
-      "updated_at": "2026-07-09T13:16:27+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260608-reflecting-on-year-of-claude-code.md": {
       "archived_at": "2026-12-02T15:24:13+08:00",
@@ -2428,12 +2452,22 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260718-ai-mania-eviscerating-decision-making.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "d5802ce1fc5712f3f13f5c79489eb17f7fdd3026d546c55926cad385acced74b",
+      "canonical_url": "https://ludic.mataroa.blog/blog/ai-mania-is-eviscerating-global-decision-making/",
       "compiled_at": "2026-07-27T10:54:01+08:00",
+      "legacy_object_sha256": "df144ce000a5bd39b3fa64ceb9f58f4968235537f618d973f4f185826cce9aa1",
+      "legacy_object_size": 18077,
+      "legacy_type_added": true,
+      "object_sha256": "6a26c793e07ac10de22a5b36abd0f11dd72b887519092fc30bac0c58d9051ba4",
+      "object_size": 18087,
       "raw_file": "20260718-ai-mania-eviscerating-decision-making.md",
+      "raw_object_key": "raw/2026/07/20260718-ai-mania-eviscerating-decision-making/6a26c793e07ac10de22a5b36abd0f11dd72b887519092fc30bac0c58d9051ba4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260718-ai-mania-eviscerating-decision-making.md",
-      "updated_at": "2026-07-27T10:54:01+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260718-bytebytego-mcp-vs-a2a-vs-acp.md": {
       "archived_at": "2026-12-02T16:35:17+08:00",
@@ -2459,15 +2493,23 @@
       "updated_at": "2026-07-27T12:04:17+08:00"
     },
     "20260726-berkeley-auto-software-dev.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "afa7f4e8ce14ca419667bde38e3b88d1a33dc827fdb46a93bda081708be22bad",
       "canonical_url": "https://rdi.berkeley.edu/blog/auto-software-dev/",
       "compiled_at": "2026-07-28T14:42:32+08:00",
+      "legacy_object_sha256": "229df0c3ec60d71fa47ab35917caf39520d2e804d63f9b7c6f1a6752c2a21078",
+      "legacy_object_size": 25211,
+      "legacy_type_added": true,
+      "object_sha256": "5cf4cdbeb666fd2876e9b10d89aee90ed496d4ad68e0fc999e5334001b167281",
+      "object_size": 25221,
       "raw_file": "20260726-berkeley-auto-software-dev.md",
+      "raw_object_key": "raw/2026/07/20260726-berkeley-auto-software-dev/5cf4cdbeb666fd2876e9b10d89aee90ed496d4ad68e0fc999e5334001b167281.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260726-berkeley-auto-software-dev.md",
-      "updated_at": "2026-12-01T06:07:32.414Z"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260727-acquabench-success-provenance.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -2508,12 +2550,22 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260727-langchain-agent-data-stack.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "c62de7a9cd7b3b017490ee367416383c3475a8ace5bb56767c9707f6dcee94b5",
+      "canonical_url": "https://www.langchain.com/blog/agent-data-stack",
       "compiled_at": "2026-07-29T15:30:56+08:00",
+      "legacy_object_sha256": "331d4ea5d74f5cc376814640a29d02426b14320d010fd312cebaed772ba600be",
+      "legacy_object_size": 18461,
+      "legacy_type_added": true,
+      "object_sha256": "84ce6180fd7455549db0f5b144f7ab49e812b71841238531aecdcc5d562bc4c8",
+      "object_size": 18471,
       "raw_file": "20260727-langchain-agent-data-stack.md",
+      "raw_object_key": "raw/2026/07/20260727-langchain-agent-data-stack/84ce6180fd7455549db0f5b144f7ab49e812b71841238531aecdcc5d562bc4c8.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-langchain-agent-data-stack.md",
-      "updated_at": "2026-07-29T15:30:56+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260727-langchain-own-your-intelligence.md": {
       "body_sha256": "3372c6f641b5fd571a653064c726da597d88ad3d14c1898d0a9ba626290e0afa",
@@ -2587,12 +2639,22 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260728-fowler-orchestrator-tax.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "4b62d4f3b22e19c329f1530f94e56dc3157827ec11ff5ae1247ac07abb37f51c",
+      "canonical_url": "https://martinfowler.com/articles/orchestrator-tax.html",
       "compiled_at": "2026-07-29T15:30:57+08:00",
+      "legacy_object_sha256": "599f4a4ea93afe23a326b0d7489b3bdfefa39fb1341f9fa61f8e2b964f86a05f",
+      "legacy_object_size": 18203,
+      "legacy_type_added": true,
+      "object_sha256": "bf4364cb23cf447aa57163e70bec6cf032662fda35cb39bcfc4b9ff09b9d95b3",
+      "object_size": 18213,
       "raw_file": "20260728-fowler-orchestrator-tax.md",
+      "raw_object_key": "raw/2026/07/20260728-fowler-orchestrator-tax/bf4364cb23cf447aa57163e70bec6cf032662fda35cb39bcfc4b9ff09b9d95b3.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-fowler-orchestrator-tax.md",
-      "updated_at": "2026-07-29T15:30:57+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260728-openai-scientific-computing-agentic-ai.md": {
       "body_sha256": "b54fe10f5f991249e94ade417f2b0ec4418dada275c43a8482fc09d88e20eb90",
@@ -2619,12 +2681,22 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260728-openrouter-evaluate-llm-provider-performance.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "f7d5ae97ee0a0b5be3c67940e600b03905ac3b74609c12501e6b529de3bd2beb",
+      "canonical_url": "https://openrouter.ai/blog/insights/evaluate-llm-provider-performance/",
       "compiled_at": "2026-07-29T09:17:08+08:00",
+      "legacy_object_sha256": "ac9cb0576d34e9c523e56bf5c1a5d0eac2eecda1344c1b5146ae8929b354c40b",
+      "legacy_object_size": 20872,
+      "legacy_type_added": true,
+      "object_sha256": "b20c9e36de33e29bb695a0767797ad1c9cec18871e9f8814fa3e0141bc05f46b",
+      "object_size": 20882,
       "raw_file": "20260728-openrouter-evaluate-llm-provider-performance.md",
+      "raw_object_key": "raw/2026/07/20260728-openrouter-evaluate-llm-provider-performance/b20c9e36de33e29bb695a0767797ad1c9cec18871e9f8814fa3e0141bc05f46b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-openrouter-evaluate-llm-provider-performance.md",
-      "updated_at": "2026-07-29T09:17:08+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260729-memsecbench-memory-lifecycle.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -2672,13 +2744,22 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260730-jeff-dean-1-rule-building-ai.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "8df7076b58acec070efc750101a01485a372701b87707940973bcdddf4e76f0e",
+      "canonical_url": "https://www.ycrootaccess.com/p/jeff-dean-the-1-rule-for-building",
       "compiled_at": "2026-08-31T15:24:55+08:00",
+      "legacy_object_sha256": "6c3b08053c557bc31d4b0252f90c0cc7de21a85b8414e986bbd11042e321f394",
+      "legacy_object_size": 51087,
+      "legacy_type_added": true,
+      "object_sha256": "feb0b6a6edbaa6c29d0f8f69876a2d479834b14d8fc9ec874f6577738d091c53",
+      "object_size": 51097,
       "raw_file": "20260730-jeff-dean-1-rule-building-ai.md",
+      "raw_object_key": "raw/2026/07/20260730-jeff-dean-1-rule-building-ai/feb0b6a6edbaa6c29d0f8f69876a2d479834b14d8fc9ec874f6577738d091c53.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-jeff-dean-1-rule-building-ai.md",
-      "updated_at": "2026-08-31T15:24:55+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260730-lenny-anthropic-first-technical-pm-dianne-penn.md": {
       "body_sha256": "ef9ff77c30b3a1785ca41ebd63664225417c932f763adeab8186271ff198faf1",
@@ -3101,15 +3182,23 @@
       "updated_at": "2026-10-12T17:14:26+08:00"
     },
     "20260810-the-playbook-for-building-high-talent.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "6be6670bab466d6f60ebed5c50334cafd44687d0cbaea4c10dda14f371518bf2",
       "canonical_url": "https://www.lennysnewsletter.com/p/the-playbook-for-building-high-talent",
       "compiled_at": "2026-08-13T10:45:19+08:00",
+      "legacy_object_sha256": "823bd5e5716e2b5c81ab459335f5e9e0b21dbafe09ea6640db71ea6561e1d4aa",
+      "legacy_object_size": 89215,
+      "legacy_type_added": true,
+      "object_sha256": "3bd431d2651685a6f92ea3e897bce7eb2d40ceb06b86328db2428001e731f039",
+      "object_size": 89225,
       "raw_file": "20260810-the-playbook-for-building-high-talent.md",
+      "raw_object_key": "raw/2026/08/20260810-the-playbook-for-building-high-talent/3bd431d2651685a6f92ea3e897bce7eb2d40ceb06b86328db2428001e731f039.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260810-the-playbook-for-building-high-talent.md",
-      "updated_at": "2026-12-01T07:48:07.742Z"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260811-databricks-genie-grounding-governance.md": {
       "archived_at": "2026-12-02T15:42:18+08:00",
@@ -3418,12 +3507,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260820-bytebytego-graphrag.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "600110977ecdd0781756230a27f64472408ffe1743332029eee67af0bb22f20e",
+      "canonical_url": "https://blog.bytebytego.com/p/graphrag-how-ai-answers-questions",
       "compiled_at": "2026-08-20T13:31:27+08:00",
+      "object_sha256": "9fb8e9d4255c7bcac8d976fae258147fe6b9649973d5e2aa7c4862e72129a009",
+      "object_size": 19107,
       "raw_file": "20260820-bytebytego-graphrag.md",
+      "raw_object_key": "raw/2026/08/20260820-bytebytego-graphrag/9fb8e9d4255c7bcac8d976fae258147fe6b9649973d5e2aa7c4862e72129a009.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-bytebytego-graphrag.md",
-      "updated_at": "2026-08-20T13:31:27+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260820-joel-lewenstein-crafting-last-mile-delight.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -4494,15 +4590,23 @@
       "updated_at": "2026-10-08T10:22:21+08:00"
     },
     "20260923-latentspace-eric-biosecurity.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "486d62f2e2bd8e52c5fb27a6d3a168cd812f997c4e07ea99e332f126356d3bbb",
       "canonical_url": "https://www.latent.space/p/bio-security-is-an-ai-arms-race-eric",
       "compiled_at": "2026-09-24T08:59:24+08:00",
+      "legacy_object_sha256": "1752c72692b338288c7e6eed58b0e1e34e5f065a6e2817ab84fb2cb278abab57",
+      "legacy_object_size": 82400,
+      "legacy_type_added": true,
+      "object_sha256": "6d6ed0023bcea1060a5b6df34458d1ae261571fa8cc0b88f3254c59bc7f93926",
+      "object_size": 82410,
       "raw_file": "20260923-latentspace-eric-biosecurity.md",
+      "raw_object_key": "raw/2026/09/20260923-latentspace-eric-biosecurity/6d6ed0023bcea1060a5b6df34458d1ae261571fa8cc0b88f3254c59bc7f93926.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "用户提供完整 transcript；自动化流程无法稳定从 canonical URL 恢复全文，因此按 Schema 保留 full Raw。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260923-latentspace-eric-biosecurity.md",
-      "updated_at": "2026-09-24T08:59:24+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260924-claude-opus-5-5-context-cost.md": {
       "body_sha256": "c1b2657689fdc0b1cdaff1cc56ae7bc49a66429a402069ace4c737da5d9d4939",
@@ -5940,15 +6044,23 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Building a general-purpose accessibility agent—and what we learned in the process.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "52475b0a2381b633745f1fc0f0b1bc616fd660fe464df88939e21cf2198aeb62",
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "legacy_object_sha256": "bf78aa74e8d02aab7b07e211544ecb59250376828128a10013d44a20e8ff59f8",
+      "legacy_object_size": 26966,
+      "legacy_type_added": true,
+      "object_sha256": "ad02cfdf51f7a9b7278a081a859bdbe079957f7c152c02e1b0405ce891bcbc1a",
+      "object_size": 26976,
       "raw_file": "Building a general-purpose accessibility agent—and what we learned in the process.md",
+      "raw_object_key": "raw/undated/Building a general-purpose accessibility agent—and what we learned in the process/ad02cfdf51f7a9b7278a081a859bdbe079957f7c152c02e1b0405ce891bcbc1a.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Building a general-purpose accessibility agent—and what we learned in the process.md",
-      "updated_at": "2026-12-01T07:36:20.201Z"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -5992,12 +6104,22 @@
       "updated_at": "2026-07-09T13:16:37+08:00"
     },
     "Coding agents in the social sciences.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "7b97e5308212a9605267fb531410a8c0f746233768cbc90d6ecf8903f2e73949",
+      "canonical_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "legacy_object_sha256": "c6e53fbea6ffaa4a8c41717035cfda1c773ff90ad354e742d065b30c3fc9b43b",
+      "legacy_object_size": 19540,
+      "legacy_type_added": true,
+      "object_sha256": "a80fd0314ce9528b64a7a7b7dc04efa1160f494ab43ccca4001224e83dd69570",
+      "object_size": 19550,
       "raw_file": "Coding agents in the social sciences.md",
+      "raw_object_key": "raw/undated/Coding agents in the social sciences/a80fd0314ce9528b64a7a7b7dc04efa1160f494ab43ccca4001224e83dd69570.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Coding agents in the social sciences.md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -6114,12 +6236,22 @@
       "updated_at": "2026-07-09T13:16:38+08:00"
     },
     "Harness, Scaffold, and the AI Agent Terms Worth Getting Right.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "6bee45af6e8de2400b21d00b80861b0c895f87856dd4b6783b688b11b5c243f5",
+      "canonical_url": "https://huggingface.co/blog/agent-glossary",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "legacy_object_sha256": "9f40161a12a3eaa66689200309918c396dc116fcac2d6053be315f087ad59be7",
+      "legacy_object_size": 17351,
+      "legacy_type_added": true,
+      "object_sha256": "c769eedf47c336c78e1e2858e5730da97cca4628af3e98820e671cfd9dff6478",
+      "object_size": 17361,
       "raw_file": "Harness, Scaffold, and the AI Agent Terms Worth Getting Right.md",
+      "raw_object_key": "raw/undated/Harness, Scaffold, and the AI Agent Terms Worth Getting Right/c769eedf47c336c78e1e2858e5730da97cca4628af3e98820e671cfd9dff6478.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Harness, Scaffold, and the AI Agent Terms Worth Getting Right.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code).md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -6175,12 +6307,22 @@
       "updated_at": "2026-07-09T13:16:39+08:00"
     },
     "How we contain Claude across products.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "1e66d922dad4ebecde287bcd4fe6292b135a8d0a45df5b0f1e1dcca9d85b6852",
+      "canonical_url": "https://www.anthropic.com/engineering/how-we-contain-claude",
       "compiled_at": "2026-07-09T13:16:39+08:00",
+      "legacy_object_sha256": "4a19ea55153c28d69f270303610a440de3267756850f281da31b10f86c7e796f",
+      "legacy_object_size": 30674,
+      "legacy_type_added": true,
+      "object_sha256": "d40914f376c834137bdd307274549c245e0cd0ed91a5c80fa86b779e5342511e",
+      "object_size": 30684,
       "raw_file": "How we contain Claude across products.md",
+      "raw_object_key": "raw/undated/How we contain Claude across products/d40914f376c834137bdd307274549c245e0cd0ed91a5c80fa86b779e5342511e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/How we contain Claude across products.md",
-      "updated_at": "2026-07-09T13:16:39+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "I Am Retiring from Tech to Live Offline.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -6214,12 +6356,22 @@
       "updated_at": "2026-07-09T13:16:39+08:00"
     },
     "Improving token efficiency in GitHub Agentic Workflows.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "c8fe57fb92c84363ab62b175fb3ea111f1bdfc177e8112f5a19b48248859a792",
+      "canonical_url": "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
       "compiled_at": "2026-07-09T13:16:39+08:00",
+      "legacy_object_sha256": "2b3d2691eb318e7fd454e216f8abb9f3ca1b2d9f8c13fcb32988d35faf3fbe39",
+      "legacy_object_size": 17930,
+      "legacy_type_added": true,
+      "object_sha256": "730cdc6210a1233b20b9d2c0cc96e980ea6c1ff715976b57329791e2a9f47948",
+      "object_size": 17940,
       "raw_file": "Improving token efficiency in GitHub Agentic Workflows.md",
+      "raw_object_key": "raw/undated/Improving token efficiency in GitHub Agentic Workflows/730cdc6210a1233b20b9d2c0cc96e980ea6c1ff715976b57329791e2a9f47948.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Improving token efficiency in GitHub Agentic Workflows.md",
-      "updated_at": "2026-07-09T13:16:39+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Inside PG AI Factory and the Push to Operationalize AI at Scale.md": {
       "archived_at": "2026-12-02T15:37:06+08:00",
@@ -6237,12 +6389,22 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "Knowledge Work Is Dying—Here’s What Comes Next.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "34f4ebbe5f276558e847027807e43583314e24ad443df705017074662b22b50e",
+      "canonical_url": "https://every.to/thesis/knowledge-work-is-dying-here-s-what-comes-next",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "8c17e69336ddeec67e1375a9610453d67a9849d10335de3718b365c7ed895e9f",
+      "legacy_object_size": 22732,
+      "legacy_type_added": true,
+      "object_sha256": "7b74e5a066f1ba21ca4d9126128277b6029840dbd1df544360943b8ee5749644",
+      "object_size": 22742,
       "raw_file": "Knowledge Work Is Dying—Here’s What Comes Next.md",
+      "raw_object_key": "raw/undated/Knowledge Work Is Dying—Here’s What Comes Next/7b74e5a066f1ba21ca4d9126128277b6029840dbd1df544360943b8ee5749644.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Knowledge Work Is Dying—Here’s What Comes Next.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Learning on the Shop floor.md": {
       "body_sha256": "d274d03ef64623a7442c2694af326424e635ea4652610e5f5537dfd6d35c66ad",
@@ -6307,12 +6469,22 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "d6f785820cc9eef5b5b02b2053c95cf5ea19c607708d20a1b87373bd16b63033",
+      "canonical_url": "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "legacy_object_sha256": "a944b0882b3ec3d7ad1e8cf310e9ebd02e28e72e9f6fa700c6d30e09b1a62bb2",
+      "legacy_object_size": 23028,
+      "legacy_type_added": true,
+      "object_sha256": "e2b4b5076df007c4ed5f2ab955eab8fcd8a598115ebe14bf869cfa6c0633887e",
+      "object_size": 23038,
       "raw_file": "OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support.md",
+      "raw_object_key": "raw/undated/OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support/e2b4b5076df007c4ed5f2ab955eab8fcd8a598115ebe14bf869cfa6c0633887e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support.md",
-      "updated_at": "2026-07-09T13:16:41+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Open and closed models are on different exponentials.md": {
       "body_sha256": "9df4ac04a3042cde6fb296fb20681bcc3c7be7a43b4942fe711e931729182908",
@@ -6338,12 +6510,22 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "fc58b640fa43a6441fea687103fd86f1503e98d34dec565f0bce3c7a5aa4c86d",
+      "canonical_url": "https://mp.weixin.qq.com/s/c759Xx2BjjJmsG_KwqmpUA",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "legacy_object_sha256": "71bdcacff01bfa776e44845d72de5bc62eedf094dadff39da932e15d55858dfb",
+      "legacy_object_size": 51662,
+      "legacy_type_added": true,
+      "object_sha256": "af8caf0970257e2d44d56ea60cb2ed292344fba80eec71775425ec6e3ae661dd",
+      "object_size": 51672,
       "raw_file": "OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践.md",
+      "raw_object_key": "raw/undated/OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践/af8caf0970257e2d44d56ea60cb2ed292344fba80eec71775425ec6e3ae661dd.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践.md",
-      "updated_at": "2026-07-09T13:16:41+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup.md": {
       "body_sha256": "81f11fc2cbf6d467e50c61edf85ef035edd3fec212a50410f9877a0eba3b5547",
@@ -6354,15 +6536,23 @@
       "updated_at": "2026-07-09T13:16:41+08:00"
     },
     "Running an AI-native engineering org.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "07e55d8ce79beb7f37ec644e4dc421a5409480201a7d5391827c3f84c8f63618",
       "canonical_url": "https://claude.com/blog/running-an-ai-native-engineering-org",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "legacy_object_sha256": "f26d7e5086e15c33af381e29d05e11d0e18ddff77b57af2ebc8681279531c9a6",
+      "legacy_object_size": 43333,
+      "legacy_type_added": true,
+      "object_sha256": "68e32779c2fd30fc771d43a9fd3aa94ec63cbaee6be82de48ca7033b9a80d3cf",
+      "object_size": 43343,
       "raw_file": "Running an AI-native engineering org.md",
+      "raw_object_key": "raw/undated/Running an AI-native engineering org/68e32779c2fd30fc771d43a9fd3aa94ec63cbaee6be82de48ca7033b9a80d3cf.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Running an AI-native engineering org.md",
-      "updated_at": "2026-12-01T07:37:15.975Z"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook.md": {
       "archived_at": "2026-12-02T15:24:13+08:00",
@@ -6380,15 +6570,23 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "Taste for Makers.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "00c35386ad05450df51db0a7d91e5d1076a418c336ed5557463be4b2a135a26a",
       "canonical_url": "https://paulgraham.com/taste.html",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "legacy_object_sha256": "1e1160b0a5cc05a28f970e61ac4d67c7c24aa2064a6b4af346093bff8cb5f6b7",
+      "legacy_object_size": 26194,
+      "legacy_type_added": true,
+      "object_sha256": "269cc1937e9c99dd6b398cf1e06aa38f92a802dc602189743ae5aea517e99392",
+      "object_size": 26204,
       "raw_file": "Taste for Makers.md",
+      "raw_object_key": "raw/undated/Taste for Makers/269cc1937e9c99dd6b398cf1e06aa38f92a802dc602189743ae5aea517e99392.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/Taste for Makers.md",
-      "updated_at": "2026-12-01T07:36:48.789Z"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Always-On Economy AI and the Next 5-7 Years.md": {
       "body_sha256": "a7a47d10c6778cf0bbd8f5c9906f8fc951402e48f43e6fe6001284286de1ba2e",
@@ -6399,12 +6597,22 @@
       "updated_at": "2026-07-09T13:16:42+08:00"
     },
     "The Anatomy of an Agent Harness.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "bc70f6ba6c125635b78d040dce3aec0064205d85290368e16332f7c976f940c1",
+      "canonical_url": "https://x.com/akshay_pachaar/status/2041146899319971922",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "legacy_object_sha256": "640e9d074dee0f1adc8d0529d78f84f61284abdbe405ed0f90137beba4e41452",
+      "legacy_object_size": 19714,
+      "legacy_type_added": true,
+      "object_sha256": "98d456087a23d89d00a65859c3b0e309fbac4b77f06b81919cc364a4d2c414c1",
+      "object_size": 19724,
       "raw_file": "The Anatomy of an Agent Harness.md",
+      "raw_object_key": "raw/undated/The Anatomy of an Agent Harness/98d456087a23d89d00a65859c3b0e309fbac4b77f06b81919cc364a4d2c414c1.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Anatomy of an Agent Harness.md",
-      "updated_at": "2026-07-09T13:16:42+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace.md": {
       "archived_at": "2026-12-02T15:24:13+08:00",
@@ -6430,20 +6638,40 @@
       "updated_at": "2026-07-09T13:16:42+08:00"
     },
     "The PR you would have opened yourself.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "51763509a18732d02165538d5fbee3396fde45295f9e1fa5c99a1a493d247ba4",
+      "canonical_url": "https://huggingface.co/blog/transformers-to-mlx",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "7391927a0423a37f13790eb86b1a705cc9f3bfb43525414f921370ab3b6d2e28",
+      "legacy_object_size": 18077,
+      "legacy_type_added": true,
+      "object_sha256": "fd42fceee9141cc488578e12c26dd032ff45adf3bc3abb3c22d77d8d59aa7af7",
+      "object_size": 18087,
       "raw_file": "The PR you would have opened yourself.md",
+      "raw_object_key": "raw/undated/The PR you would have opened yourself/fd42fceee9141cc488578e12c26dd032ff45adf3bc3abb3c22d77d8d59aa7af7.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The PR you would have opened yourself.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Return of the Deployment Company.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "f2f3c64b79445d5e9622d6e32429c710c3fe2520ffbe688e3c86bb5d09218e39",
+      "canonical_url": "https://medium.com/@caffein.chen/the-return-of-the-deployment-company-b1e41c615ed1",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "43b303e6dd69d6e2835adbd9b958f6468144218eb0f54cccd4f1dfdd7447f77c",
+      "legacy_object_size": 49596,
+      "legacy_type_added": true,
+      "object_sha256": "41ff40009eb53ec59f37e47b493402fc8377522084240fd0b1f648dfbf8ae327",
+      "object_size": 49606,
       "raw_file": "The Return of the Deployment Company.md",
+      "raw_object_key": "raw/undated/The Return of the Deployment Company/41ff40009eb53ec59f37e47b493402fc8377522084240fd0b1f648dfbf8ae327.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Return of the Deployment Company.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI.md": {
       "body_sha256": "ffe4aaeb8067aa19d0b38df19954ad214750b8bbb2697e0d409876a75c9901d7",
@@ -6493,20 +6721,40 @@
       "updated_at": "2026-07-09T13:16:43+08:00"
     },
     "Using LLMs to secure source code.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "c2e1c1b945afb88465ff8f52cac52aace8567096837a85eb92cca83d363a26ab",
+      "canonical_url": "https://claude.com/blog/using-llms-to-secure-source-code",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "3984b058ded9e9b20ac35531d5155ccf0739fda7f3ecdacd5f8a9d5f0bae52b8",
+      "legacy_object_size": 31225,
+      "legacy_type_added": true,
+      "object_sha256": "32d635885a1c38783ba2ba9c162d781d9805bc9ef7e6592157fe82d3c1730d6d",
+      "object_size": 31235,
       "raw_file": "Using LLMs to secure source code.md",
+      "raw_object_key": "raw/undated/Using LLMs to secure source code/32d635885a1c38783ba2ba9c162d781d9805bc9ef7e6592157fe82d3c1730d6d.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Using LLMs to secure source code.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Validating agentic behavior when “correct” isn’t deterministic.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "99292ed6bbfca9d886da4912313f7228ed29b0d5f6cffef055ff729947d266d3",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/validating-agentic-behavior-when-correct-isnt-deterministic/",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "fbe7ae8b33aab4a7da1fa628fb6ef8269fe1202ce6b04d7cd48657950406fb3c",
+      "legacy_object_size": 22341,
+      "legacy_type_added": true,
+      "object_sha256": "de8320af18694b2362ba60af28a8da8d8a2b9df3aa0e0e37679068eebc5aed59",
+      "object_size": 22351,
       "raw_file": "Validating agentic behavior when “correct” isn’t deterministic.md",
+      "raw_object_key": "raw/undated/Validating agentic behavior when “correct” isn’t deterministic/de8320af18694b2362ba60af28a8da8d8a2b9df3aa0e0e37679068eebc5aed59.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Validating agentic behavior when “correct” isn’t deterministic.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "What Is Code?.md": {
       "body_sha256": "670552ea6b003b0ba5dc955662a6022c0fd94dd7fe66beb7b7c05c5ad9321646",
@@ -6602,30 +6850,60 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     },
     "当我们谈论 FDE 时，我们在谈论什么？.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "d3176eb15629cfbfa15c74e86f7a9c3392d49c19cccc6c5f3f71066469deb5c7",
+      "canonical_url": "https://mp.weixin.qq.com/s/oqJ8yueAL7FL1uVIy8BRNg",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "e64d5285baf3b9b767a3644edfc7305c1913759c5c5f08195b2d18056e435c84",
+      "legacy_object_size": 36806,
+      "legacy_type_added": true,
+      "object_sha256": "8c8a7623b5e9d02e93865ff6d1ae756f026f2b91e6c8b94c9ed17915b222526f",
+      "object_size": 36816,
       "raw_file": "当我们谈论 FDE 时，我们在谈论什么？.md",
+      "raw_object_key": "raw/undated/当我们谈论 FDE 时，我们在谈论什么？/8c8a7623b5e9d02e93865ff6d1ae756f026f2b91e6c8b94c9ed17915b222526f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/当我们谈论 FDE 时，我们在谈论什么？.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "3d2ba0dccd35d5e227df1447650c4812eb3442740683da46d3045eaf5f1cf2db",
+      "canonical_url": "https://mp.weixin.qq.com/s/48XpgAMHeaKYj26PrJK-hw",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "a0cf6107cb19c4ced0d5de54079cc1f9f7153dc19078ae99d2d662f14780486d",
+      "legacy_object_size": 53239,
+      "legacy_type_added": true,
+      "object_sha256": "26edd7395e6ef9a3dd2a0da93193c608d03bb65ebdda40a7c1f33da6251da337",
+      "object_size": 53249,
       "raw_file": "深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”.md",
+      "raw_object_key": "raw/undated/深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”/26edd7395e6ef9a3dd2a0da93193c608d03bb65ebdda40a7c1f33da6251da337.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践.md": {
+      "archived_at": "2026-12-02T16:39:22+08:00",
       "body_sha256": "6a5d9745d2afcb9d7cc319b4185659336d058b74a8473b370b58234ef8ff7a9f",
+      "canonical_url": "https://tech.meituan.com/2026/05/07/agent-ai-coding.html",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "6f72794d0b995a778c848d9af579e3a2aaeb817edd002be35abe6302b292d467",
+      "legacy_object_size": 20082,
+      "legacy_type_added": true,
+      "object_sha256": "2d184a7ea8d164e00ccdaabba9f670db69ce75bfa4087ebc6175fe0ada6c5f00",
+      "object_size": 20092,
       "raw_file": "用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践.md",
+      "raw_object_key": "raw/undated/用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践/2d184a7ea8d164e00ccdaabba9f670db69ce75bfa4087ebc6175fe0ada6c5f00.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T16:36:56+08:00",
+  "updated_at": "2026-12-02T16:39:22+08:00",
   "version": 1
 }

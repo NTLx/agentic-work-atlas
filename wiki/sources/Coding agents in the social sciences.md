@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Coding Agents in the Social Sciences"
-source_raw:
-  - "[[Coding agents in the social sciences]]"
 created: 2026-05-28
 updated: 2026-11-30
 tags:
@@ -12,6 +10,9 @@ tags:
   - ai-adoption
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/research/coding-agents-social-sciences"
 ---
 
 # Coding Agents in the Social Sciences

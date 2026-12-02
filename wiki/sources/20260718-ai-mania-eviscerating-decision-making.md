@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI Mania Is Eviscerating Global Decision-Making"
-source_raw:
-  - "[[20260718-ai-mania-eviscerating-decision-making]]"
 created: 2026-07-27
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - ai-governance
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://ludic.mataroa.blog/blog/ai-mania-is-eviscerating-global-decision-making/"
 ---
 
 # AI Mania Is Eviscerating Global Decision-Making

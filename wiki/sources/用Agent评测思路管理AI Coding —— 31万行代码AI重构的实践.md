@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践"
-source_raw:
-  - "[[用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://tech.meituan.com/2026/05/07/agent-ai-coding.html"
 ---
 
 # 用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践

@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "The PR you would have opened yourself"
-source_raw:
-  - "[[The PR you would have opened yourself]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - open-source
   - coding-agent
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/transformers-to-mlx"
 ---
 
 # The PR you would have opened yourself

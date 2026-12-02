@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Zero Trust for AI Agents"
-source_raw:
-  - "[[20260518-zero-trust-for-ai-agents]]"
 created: 2026-05-28
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agent-security
   - zero-trust
   - enterprise
+raw_state: full
+raw_storage: r2
+canonical_url: "https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a1611a04085d7cd3dadc924_Claude-eBook-Zero-Trust-for-AI-Agents-05182026.pdf"
 ---
 
 # Zero Trust for AI Agents

@@ -3,8 +3,7 @@ type: source-summary
 title: "The playbook for building high talent density teams | Adam Ward, Head of Talent at Cursor"
 canonical_url: "https://www.lennysnewsletter.com/p/the-playbook-for-building-high-talent"
 raw_state: full
-source_raw:
-  - "[[20260810-the-playbook-for-building-high-talent]]"
+raw_storage: r2
 source_locator: "Lenny’s Podcast（2026-08-09）：funnel of doom、scoping → mapping → relentless pursuit、work sample / onsite、FDE、IC taste / judgment 等主题锚点；完整 transcript 由文章及其 podcast 链接恢复。"
 created: 2026-08-13
 updated: 2026-11-30

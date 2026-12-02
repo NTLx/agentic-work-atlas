@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Knowledge Work Is Dying—Here’s What Comes Next"
-source_raw:
-  - "[[Knowledge Work Is Dying—Here’s What Comes Next]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://every.to/thesis/knowledge-work-is-dying-here-s-what-comes-next"
 ---
 
 # Knowledge Work Is Dying—Here’s What Comes Next

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "当我们谈论 FDE 时，我们在谈论什么？"
-source_raw:
-  - "[[当我们谈论 FDE 时，我们在谈论什么？]]"
 created: 2026-05-22
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-deployment
   - platform
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/oqJ8yueAL7FL1uVIy8BRNg"
 ---
 
 # 当我们谈论 FDE 时，我们在谈论什么？

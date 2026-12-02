@@ -1,12 +1,13 @@
 ---
 type: source-summary
 title: "深度解析LLM Wiki / Obsidian-Wiki / GBrain：Agent时代知识的“自组织”与“自进化”"
-source_raw:
-  - "[[深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/48XpgAMHeaKYj26PrJK-hw"
 ---
 
 # 深度解析LLM Wiki / Obsidian-Wiki / GBrain：Agent时代知识的“自组织”与“自进化”

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Bio-security is an AI Arms Race - Eric Nguyen (CEO, Radical Numerics)"
-source_raw:
-  - "[[20260923-latentspace-eric-biosecurity]]"
 canonical_url: "https://www.latent.space/p/bio-security-is-an-ai-arms-race-eric"
 raw_state: full
+raw_storage: r2
 created: 2026-09-24
 updated: 2026-11-29
 tags:

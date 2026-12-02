@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Using LLMs to Secure Source Code"
-source_raw:
-  - "[[Using LLMs to secure source code]]"
 created: 2026-05-28
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/using-llms-to-secure-source-code"
 ---
 
 # Using LLMs to Secure Source Code

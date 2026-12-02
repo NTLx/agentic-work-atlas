@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Agent Harness Engineering"
-source_raw:
-  - "[[20260419-agent-harness-engineering.md]]"
 created: 2026-06-10
 updated: 2026-11-28
 tags:
   - source-summary
   - agent-harness
   - agentic-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://addyosmani.com/blog/agent-harness-engineering/"
 ---
 
 # Agent Harness Engineering

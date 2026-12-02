@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "GraphRAG: How AI Answers Questions Hidden Across Many Documents"
-source_raw:
-  - "[[20260820-bytebytego-graphrag.md]]"
 created: 2026-08-20
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - retrieval
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/graphrag-how-ai-answers-questions"
 ---
 
 # GraphRAG: How AI Answers Questions Hidden Across Many Documents

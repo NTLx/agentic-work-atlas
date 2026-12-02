@@ -3,8 +3,7 @@ type: source-summary
 title: "Running an AI-native engineering org"
 canonical_url: "https://claude.com/blog/running-an-ai-native-engineering-org"
 raw_state: full
-source_raw:
-  - "[[Running an AI-native engineering org]]"
+raw_storage: r2
 source_locator: "Claude 官方博客与配套视频：bottleneck shift（00:04:55–00:05:59）、JIT planning（00:08:28–00:11:30）、verification 与 human review（00:11:30–00:15:40）、结果指标（00:24:05–00:25:51）。"
 created: 2026-06-05
 updated: 2026-11-28

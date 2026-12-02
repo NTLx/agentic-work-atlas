@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践"
-source_raw:
-  - "[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/c759Xx2BjjJmsG_KwqmpUA"
 ---
 
 # OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践

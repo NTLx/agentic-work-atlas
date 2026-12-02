@@ -3,8 +3,7 @@ type: source-summary
 title: "Taste for Makers"
 canonical_url: "https://paulgraham.com/taste.html"
 raw_state: full
-source_raw:
-  - "[[Taste for Makers]]"
+raw_storage: r2
 source_locator: "Paul Graham 官方单页文章：正文以 Good design is simple、timeless、solves the right problem、suggestive、hard、looks easy 等加粗段落展开。"
 created: 2026-05-24
 updated: 2026-11-28

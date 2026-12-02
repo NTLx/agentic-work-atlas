@@ -3,8 +3,7 @@ type: source-summary
 title: "When Coding Stops Being the Bottleneck: Towards Autonomous Software Development"
 canonical_url: "https://rdi.berkeley.edu/blog/auto-software-dev/"
 raw_state: full
-source_raw:
-  - "[[20260726-berkeley-auto-software-dev]]"
+raw_storage: r2
 source_locator: "Berkeley RDI 原文：## A Shared Vocabulary for Software Autonomy、## Autonomy Has More Than One Dimension、## The Unifying Problem: Preserving Human Intent、## The Mispractice Already Emerging: Level-Skipping、## Six Structural Shifts、## Ten Predictions About the Future of Software Development。"
 created: 2026-07-28
 updated: 2026-11-29
