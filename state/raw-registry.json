@@ -195,12 +195,18 @@
     },
     "202602-tau3-task-fixes.md": {
       "body_sha256": "1afaa4edb740520b4b53eb9d15ec5a0ccbd7516e10f14873c5d7ae698451d474",
+      "canonical_url": "https://taubench.com/blog/tau3-task-fixes.html",
       "compiled_at": "2026-09-20T09:48:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "6b03103a80521c895bf6a8ab53251fa2dab5824caf2761e65700faaf23ccce3c",
+      "legacy_object_size": 1873,
       "raw_file": "202602-tau3-task-fixes.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/202602-tau3-task-fixes.md",
-      "updated_at": "2026-09-20T09:48:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260201-how-ai-impacts-skill-formation.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -340,12 +346,18 @@
     },
     "20260321-acrfence-semantic-rollback.md": {
       "body_sha256": "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1",
+      "canonical_url": "https://arxiv.org/abs/2603.20625",
       "compiled_at": "2026-09-19T16:39:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "08991ab38806aeca6adfb3d95d6f2bf09d8172f9f117090aeb2b6ad5c2ae0277",
+      "legacy_object_size": 1461,
       "raw_file": "20260321-acrfence-semantic-rollback.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260321-acrfence-semantic-rollback.md",
-      "updated_at": "2026-09-19T16:39:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260321-oap-pre-action-authorization.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -364,12 +376,18 @@
     },
     "20260324-atlanta-fed-firm-data-on-ai.md": {
       "body_sha256": "bb9c69b48988bba428787384b1002a9c7567765297ecdbb8e1dae76c7513c7e6",
+      "canonical_url": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai",
       "compiled_at": "2026-09-19T21:12:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "f02a0c3eeba9452f766a26bfdb3ff75c9ddd2b509636fd363ceafaa178dc2109",
+      "legacy_object_size": 1690,
       "raw_file": "20260324-atlanta-fed-firm-data-on-ai.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260324-atlanta-fed-firm-data-on-ai.md",
-      "updated_at": "2026-09-19T21:12:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260327-azure-sre-agent-audit-mitigation-metrics.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -406,21 +424,33 @@
     },
     "20260331-elt-bench-verified.md": {
       "body_sha256": "27ad0356cc18bb9ac52a7aa6ac5ae34607351023dd32faae3b9162d7c1f8768b",
+      "canonical_url": "https://arxiv.org/abs/2603.29399",
       "compiled_at": "2026-09-20T10:20:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "0d6834c02900687bee4f1c1c5c54949466e86592e7bdc2838e24b65dc6b06ef2",
+      "legacy_object_size": 2882,
       "raw_file": "20260331-elt-bench-verified.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260331-elt-bench-verified.md",
-      "updated_at": "2026-09-20T10:20:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md": {
       "body_sha256": "638fcb407772879ca1e3ee2ce345ab2a7b23c4ee26c87ae031a6dba318e3c41c",
+      "canonical_url": "https://arxiv.org/abs/2604.07650",
       "compiled_at": "2026-09-19T15:53:41+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "4064d7dc011a7cdf31bfba0cb7d23911dcc115f81e8f77478621df9e248ca527",
+      "legacy_object_size": 1603,
       "raw_file": "20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md",
-      "updated_at": "2026-09-19T15:53:41+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260409-ai-capability-gap-ai-psychosis.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -592,12 +622,18 @@
     },
     "20260420-aj-bench-agent-as-judge.md": {
       "body_sha256": "9fec243ea48646b1272d06d701442bbeba05da17cc564bc1c76e7f3cde3d1087",
+      "canonical_url": "https://arxiv.org/abs/2604.18240",
       "compiled_at": "2026-09-19T15:53:41+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "8e802fa0a444712e1a1d1dd937b7544098d5ace40480e6b75cd6d6e0931e32c1",
+      "legacy_object_size": 1471,
       "raw_file": "20260420-aj-bench-agent-as-judge.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260420-aj-bench-agent-as-judge.md",
-      "updated_at": "2026-09-19T15:53:41+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260420-build-first-business-ontology.md": {
       "archived_at": "2026-12-02T15:24:13+08:00",
@@ -857,12 +893,18 @@
     },
     "20260520-hbhc-cryptographic-revocation.md": {
       "body_sha256": "aa77b5607fd165cf3a6571d43cfbdca4d405ecc3e714b9433df97dd3fe023e34",
+      "canonical_url": "https://arxiv.org/abs/2605.20704",
       "compiled_at": "2026-09-19T16:39:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "04a33d462c50c6d74d08e98818ff09345e21b910d3195ca5a53d98fd5d2e18fe",
+      "legacy_object_size": 1399,
       "raw_file": "20260520-hbhc-cryptographic-revocation.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260520-hbhc-cryptographic-revocation.md",
-      "updated_at": "2026-09-19T16:39:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260526-obsidian-claude-code-brain.md": {
       "archived_at": "2026-12-02T15:37:06+08:00",
@@ -1314,11 +1356,18 @@
     },
     "20260605-how-anthropic-uses-claude-gtm-engineering.md": {
       "body_sha256": "36d7bf755bec9b0b3a80156c10be293c112a3fa6e8bd08deb1e87fb200f00810",
+      "canonical_url": "https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering",
       "compiled_at": "2026-07-09T13:16:26+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "67c0714686165a8d6e993ee46af43b107dcb13d74b8c388d9e7c8486547b746d",
+      "legacy_object_size": 1208,
       "raw_file": "20260605-how-anthropic-uses-claude-gtm-engineering.md",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260605-how-anthropic-uses-claude-gtm-engineering.md",
-      "updated_at": "2026-07-09T13:16:26+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260606-fei-fei-world-model-taxonomy.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -1397,11 +1446,18 @@
     },
     "20260608-connector-observability-directory.md": {
       "body_sha256": "9211f8c1f370c43e359f17f0b301791155177e960fab9c4561b4656b3875f1dc",
+      "canonical_url": "https://claude.com/blog/observability-for-developers-building-connectors",
       "compiled_at": "2026-07-09T13:16:26+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "2465e047874008e9f06ef7d970cf8f86cc53b956cab837b343d85874041b666f",
+      "legacy_object_size": 1007,
       "raw_file": "20260608-connector-observability-directory.md",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260608-connector-observability-directory.md",
-      "updated_at": "2026-07-09T13:16:26+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260608-paving-the-way-for-agents-in-biology.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -4913,12 +4969,18 @@
     },
     "20260920-google-iam-access-change-propagation.md": {
       "body_sha256": "8b7f893eb5e30c8aa9fa21d74c7500e7a3c78affb1357193135bbd453f125e59",
+      "canonical_url": "https://docs.cloud.google.com/iam/docs/access-change-propagation",
       "compiled_at": "2026-09-20T14:12:00+08:00",
+      "indexed_at": "2026-12-02T17:45:57+08:00",
+      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
+      "legacy_object_sha256": "da4737dcd00eb4c898e575b44ecb232b600e2081d98e4bdebd8938f5de3791a4",
+      "legacy_object_size": 1467,
       "raw_file": "20260920-google-iam-access-change-propagation.md",
-      "raw_state": "full",
+      "raw_state": "index",
+      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260920-google-iam-access-change-propagation.md",
-      "updated_at": "2026-09-20T14:12:00+08:00"
+      "updated_at": "2026-12-02T17:45:57+08:00"
     },
     "20260920-lenny-peter-sellis-product-advice.md": {
       "body_sha256": "cedc0c2572cd173316f84383e91c0b6fb7282d23f2612f53358a02f4b5d03710",
@@ -7599,6 +7661,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T17:36:06+08:00",
+  "updated_at": "2026-12-02T17:45:57+08:00",
   "version": 1
 }

@@ -1,22 +1,23 @@
 ---
 type: source-summary
 title: "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation"
-source_raw:
-  - "[[20260420-aj-bench-agent-as-judge]]"
 canonical_url: "https://arxiv.org/abs/2604.18240"
-raw_state: full
+raw_state: index
 source_locator:
   - "benchmark overview: 155 tasks / 516 trajectories across Search, DS, GUI"
   - "three capabilities: information acquisition, state verification, process verification"
   - "official repository aggregate comparison with LLM-as-a-Judge"
 created: 2026-09-19
-updated: 2026-09-19
+updated: 2026-12-02
 tags:
   - source-summary
   - verification
   - agent-evaluation
 evidence_level: high
 claim_type: mixed
+original_raw_file: "20260420-aj-bench-agent-as-judge.md"
+original_body_sha256: "9fec243ea48646b1272d06d701442bbeba05da17cc564bc1c76e7f3cde3d1087"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
@@ -50,3 +51,25 @@ claim_type: mixed
 - [[LLM-as-a-Judge]]
 - [[Agent-Observability]]
 - [[Agent-Verification]]
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
+
+> Canonical source: https://arxiv.org/abs/2604.18240
+> Project: https://aj-bench.github.io/
+> Venue: Findings of ACL 2026.
+
+#### Source locator
+
+- Benchmark scope: Search, Data Systems, GUI.
+- Dataset size: 155 tasks and 516 annotated trajectories.
+- Judge capabilities: information acquisition, state verification, process verification.
+- Evaluation: F1 alignment to ground-truth annotations.
+- Official repository reports Agent-as-a-Judge gains up to 13.41 percentage points overall F1 over LLM-as-a-Judge baselines.
+
+#### Evidence boundary
+
+AJ-Bench tests whether a judge can actively acquire environment evidence and verify state/process. It does not isolate verifier-family independence, and its labels remain benchmark-provided ground truth rather than an independent study of reference integrity.

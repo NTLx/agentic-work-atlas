@@ -1,22 +1,23 @@
 ---
 type: source-summary
 title: "Access change propagation in Google Cloud IAM"
-source_raw:
-  - "[[20260920-google-iam-access-change-propagation]]"
 canonical_url: "https://docs.cloud.google.com/iam/docs/access-change-propagation"
-raw_state: full
+raw_state: index
 source_locator:
   - "eventual-consistency boundary for access changes"
   - "policy change typically ≈2 min, potentially 7+ min"
   - "group membership changes can take minutes to hours or longer"
 created: 2026-09-20
-updated: 2026-11-28
+updated: 2026-12-02
 tags:
   - source-summary
   - agent-security
   - verification
 evidence_level: high
 claim_type: extracted
+original_raw_file: "20260920-google-iam-access-change-propagation.md"
+original_body_sha256: "8b7f893eb5e30c8aa9fa21d74c7500e7a3c78affb1357193135bbd453f125e59"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # Access change propagation in Google Cloud IAM
@@ -50,3 +51,23 @@ claim_type: extracted
 - [[Long-Lived-Credential-Risk]]
 - [[Distinct-Principal-Identity]]
 - [[Agent-Observability]]
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### Access change propagation in Google Cloud IAM
+
+> Canonical source: https://docs.cloud.google.com/iam/docs/access-change-propagation
+> Accessed: 2026-09-20.
+
+#### Source locator
+
+- IAM access changes are eventually consistent; recent grants or revocations might not be effective everywhere immediately.
+- Direct allow/deny policy changes typically propagate in about 2 minutes and can take 7 minutes or longer.
+- Group membership changes typically take several minutes and can take hours or longer; nested-group changes can also take hours or longer.
+- Removing a principal from a group generally propagates more slowly than adding one.
+
+#### Evidence boundary
+
+These are platform propagation estimates, not Agent-specific revoke measurements and not hard upper bounds. They measure when authorization state becomes effective across IAM, not whether already-sent requests, existing connections, queued work or committed external effects have stopped or been reversed.

@@ -1,16 +1,19 @@
 ---
 type: source-summary
 title: "How one Anthropic seller rebuilt his team's workflows with Claude Code"
-source_raw:
-  - "[[20260605-how-anthropic-uses-claude-gtm-engineering]]"
 created: 2026-06-13
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - source-summary
   - automation
   - mcp
 evidence_level: medium
 claim_type: mixed
+raw_state: index
+canonical_url: "https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering"
+original_raw_file: "20260605-how-anthropic-uses-claude-gtm-engineering.md"
+original_body_sha256: "36d7bf755bec9b0b3a80156c10be293c112a3fa6e8bd08deb1e87fb200f00810"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # How one Anthropic seller rebuilt his team's workflows with Claude Code
@@ -31,3 +34,18 @@ claim_type: mixed
 ## 回核边界（2026-11-29）
 
 官网L21–45、53–105；原Raw为短摘要，未改Raw。补核草稿人工复核、协作贡献、小时与使用率口径；未访问内部代码、销售日志、权限配置或工时数据，未独立测量实际效益。
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### How one Anthropic seller rebuilt his team's workflows with Claude Code
+
+Before joining Anthropic in 2024, Jared Sires had never written a line of code. As a GTM product manager, he used Claude Code to automate his inbox and sales workflows.
+
+**Key Tools Built:**
+*   **CLAFTS (Claude Drafts):** An application inside Gmail that uses the Claude API to draft replies to customer emails, matching Jared's voice and referencing latest documentation.
+*   **Daily Brief & Daily Recap:** Skills that read his calendar, research meeting participants via web search, and draft follow-up emails from transcripts.
+*   **Sales Plugin:** A package of 20+ skills and MCP connectors (Salesforce, Gong, BigQuery) used by 80% of Anthropic's sales organization.
+
+Jared's role has shifted to "GTM Architect," where he designs products and works with senior engineers to implement them. He emphasizes that the technical barrier is dissolving, allowing non-technical staff to build strategic tools.

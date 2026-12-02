@@ -1,22 +1,23 @@
 ---
 type: source-summary
 title: "Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for AI Agent Swarms"
-source_raw:
-  - "[[20260520-hbhc-cryptographic-revocation]]"
 canonical_url: "https://arxiv.org/abs/2605.20704"
-raw_state: full
+raw_state: index
 source_locator:
   - "deterministic zombie-window bound and local heartbeat verification"
   - "90x OAuth comparison / 0.26 ms auth / 18,000+ verifications per second"
   - "49-agent four-level cascading revocation and zero tested post-revocation tool calls"
 created: 2026-09-19
-updated: 2026-11-28
+updated: 2026-12-02
 tags:
   - source-summary
   - agent-security
   - verification
 evidence_level: medium
 claim_type: mixed
+original_raw_file: "20260520-hbhc-cryptographic-revocation.md"
+original_body_sha256: "aa77b5607fd165cf3a6571d43cfbdca4d405ecc3e714b9433df97dd3fe023e34"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for AI Agent Swarms
@@ -50,3 +51,23 @@ claim_type: mixed
 - [[Distinct-Principal-Identity]]
 - [[Long-Lived-Credential-Risk]]
 - [[Least-Agency]]
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for AI Agent Swarms
+
+> Canonical source: https://arxiv.org/abs/2605.20704
+
+#### Source locator
+
+- Credential validity is bound to recent parent heartbeat proofs.
+- Deterministic bound: W_z <= W_max + Delta_h + epsilon, under bounded clock skew and secure parent-key assumptions.
+- Protocol evaluation reports 90x zombie-window reduction over OAuth 2.0, 0.26 ms full authentication, and 18,000+ verifications/s.
+- LLM-backed swarm evaluation reports 0.71% tool-call overhead and zero post-revocation tool calls in the tested prompt-injection condition.
+- Cascading revocation evaluated across a 49-agent, four-level hierarchy.
+
+#### Evidence boundary
+
+HBHC bounds future credential use; it does not undo effects that were already accepted before credential expiry. Its guarantee depends on bounded clock skew, key protection, verifier enforcement and the tested hierarchy assumptions.

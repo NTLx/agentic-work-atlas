@@ -1,16 +1,19 @@
 ---
 type: source-summary
 title: "Observability for developers building connectors"
-source_raw:
-  - "[[20260608-connector-observability-directory]]"
 created: 2026-06-13
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - source-summary
   - mcp
   - observability
 evidence_level: high
 claim_type: extracted
+raw_state: index
+canonical_url: "https://claude.com/blog/observability-for-developers-building-connectors"
+original_raw_file: "20260608-connector-observability-directory.md"
+original_body_sha256: "9211f8c1f370c43e359f17f0b301791155177e960fab9c4561b4656b3875f1dc"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # Observability for developers building connectors
@@ -30,3 +33,20 @@ claim_type: extracted
 ## 回核边界（2026-11-29）
 
 全文回读本地Raw摘编，核官网L21–49，补齐公开beta、权限、已发布目录连接器及示意图限制。未登录或实测仪表板、目录审核、账户现时访问资格或连接器规模；保持历史发布口径。
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### Observability for developers building connectors
+
+Developers can now monitor their connectors' performance across Claude products and submit connectors to the directory in-app.
+
+**Monitor, debug, and improve connectors**
+Published connectors in the directory now have a dashboard showing:
+*   **Adoption metrics:** Active users, total tool calls, and directory rank.
+*   **Health signals:** Error rates and latency with per-tool breakdowns.
+*   **Usage breakdown:** Engagement across Claude, Claude Code, and Cowork.
+
+**Joining the directory**
+Connectors are built on the Model Context Protocol (MCP). There are over 300 third-party connectors in the directory. Developers can now submit their MCP servers directly within the Claude interface under Organization settings.

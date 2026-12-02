@@ -1,22 +1,23 @@
 ---
 type: source-summary
 title: "Firm Data on AI"
-source_raw:
-  - "[[20260324-atlanta-fed-firm-data-on-ai]]"
 canonical_url: "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai"
-raw_state: full
+raw_state: index
 source_locator:
   - "near-6,000 four-country executive survey"
   - "retrospective reported employment attribution vs future expectation"
   - "0.00% retrospective pooled / -0.68% expected pooled"
 created: 2026-09-19
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - source-summary
   - labor-economics
   - ai-adoption
 evidence_level: medium
 claim_type: mixed
+original_raw_file: "20260324-atlanta-fed-firm-data-on-ai.md"
+original_body_sha256: "bb9c69b48988bba428787384b1002a9c7567765297ecdbb8e1dae76c7513c7e6"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # Firm Data on AI
@@ -56,3 +57,26 @@ Table 4：过去三年/未来三年累计就业归因或预期（%），合并0.
 ## 关联概念
 
 - [[Labor-Market-Impact]]
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### Firm Data on AI
+
+> Canonical source: https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research/publication/working-paper/2026/03/24/03-firm-data-on-ai.pdf
+
+#### Source locator
+
+- Survey window: November 2025 through January 2026.
+- Nearly 6,000 executives across the United States, United Kingdom, Germany and Australia.
+- US SBU, UK DMP and German BOP-F estimates are employment-weighted; Australian BOSS is unweighted; pooled results use response-count weighting.
+- Firms report AI's effect over the prior three years and their expected effect over the next three years.
+- Five-category answers are mapped to numerical values 0, +/-2.5 and +/-7.5.
+- Table 4 pooled employment impact:
+  - retrospective reported attribution: 0.00%;
+  - expected next-three-year impact: -0.68%.
+
+#### Evidence boundary
+
+The retrospective figure is a survey attribution converted from categorical responses, not an administrative before/after headcount estimate. Future values are expectations. Different country surveys have different frames and weights. The data do not provide a shared occupation, early-career or training-outcome panel.

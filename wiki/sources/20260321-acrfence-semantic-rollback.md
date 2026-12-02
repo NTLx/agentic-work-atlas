@@ -1,22 +1,23 @@
 ---
 type: source-summary
 title: "ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore"
-source_raw:
-  - "[[20260321-acrfence-semantic-rollback]]"
 canonical_url: "https://arxiv.org/abs/2603.20625"
-raw_state: full
+raw_state: index
 source_locator:
   - "Action Replay: 10/10 duplicate commits after checkpoint restore vs 0/10 no-checkpoint"
   - "Authority Resurrection: stateless token reuse 2/2; stateful validation rejects tested reuses"
   - "ACRFence replay-or-fork design; mitigation itself not yet evaluated"
 created: 2026-09-19
-updated: 2026-11-29
+updated: 2026-12-02
 tags:
   - source-summary
   - agent-security
   - verification
 evidence_level: medium
 claim_type: mixed
+original_raw_file: "20260321-acrfence-semantic-rollback.md"
+original_body_sha256: "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1"
+indexed_at: "2026-12-02T17:45:57+08:00"
 ---
 
 # ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore
@@ -54,3 +55,23 @@ claim_type: mixed
 - [[Agent-Containment]]
 - [[Long-Lived-Credential-Risk]]
 - [[Verifiable-Agent-Engineering]]
+
+## 历史证据摘记（非原文）
+
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+
+### ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore
+
+> Canonical source: https://arxiv.org/abs/2603.20625
+
+#### Source locator
+
+- Two attack classes: Action Replay and Authority Resurrection.
+- 10/10 checkpoint-restore trials produced duplicate commits; no-checkpoint baseline produced 0/10.
+- Stateless single-use-token reuse succeeded 2/2; stateful validation rejected all tested reuse attempts.
+- Root cause: local checkpoint restore cannot undo external effects already committed to another service.
+- Proposed ACRFence records irreversible effects and applies replay-or-fork semantics at the tool boundary.
+
+#### Evidence boundary
+
+The paper experimentally validates the attacks, but explicitly states that the proposed ACRFence implementation itself was not yet evaluated. Its analyzer LLM introduces additional classification/evasion risks. The result supports an output-commit boundary, not a claim that ACRFence has already solved production rollback.
