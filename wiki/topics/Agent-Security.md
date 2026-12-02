@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-11-30
+updated: 2026-12-02
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,8 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261118-openai-inside-codex-sandbox]]"
+  - "[[20261118-openai-managing-frontier-ai-risk]]"
   - "[[20261029-openai-updated-model-spec]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
   - "[[20261027-verge-anthropic-ipo-safety-governance]]"
@@ -57,6 +59,14 @@ source_raw:
 ---
 
 # Agent Security（Agent 安全）
+
+## 阶段性安全证据与外部强制停止（2026-11）
+
+[[20261118-openai-managing-frontier-ai-risk]] 将研究、内部使用、外部部署的风险论证与实际权限、规模及对齐证据绑定；四类防护为模型对齐、安全隔离、阻断性保护和监控响应。厂商描述的阶段性评估和评审不是独立认证。权限/工具/主体/环境发生实质变化时，旧证据不能直接支持新权限；需重新验证组合控制。监控未报警也不能证明无危险行为。
+
+Control Room 自报从收到 halt 指令到停止进一步模型输出不超过 35 秒，研究任务在控制面不可用时也停止输出。外部推理层的执行约束不依赖模型自愿遵守；但这一时间范围不是外部请求取消、子进程终止、凭据撤销或已发生副作用回滚的 SLA。实际停止验收应覆盖新授权阻断、在途动作与真实终态、撤销、补偿/恢复和重新批准，并以故障测试验证，不依赖执行者自述。以风险约束 fail-closed 与可用性权衡。
+
+[[20261118-openai-inside-codex-sandbox]] 则从实际命令执行说明权限配置、harness 批准和 OS 强制是不同责任。独立 MCP 进程/远端工具、凭据、网络代理和宿主再次执行需要分别验证，不将统一 profile 视作所有工具的权限证明。详见 [[Agent-Containment]]。
 
 ## 行为规范、上下文证据与执行授权分层（2026-10-29）
 

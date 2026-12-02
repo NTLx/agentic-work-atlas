@@ -8,7 +8,7 @@ aliases:
   - Blast Radius Control
 definition: "通过执行环境、资源授权、身份凭据与网络边界约束Agent实际可达能力并限制潜在损害；环境控制与模型行为防御互补，隔离保证依赖完整实现及验证。"
 created: 2026-05-27
-updated: 2026-11-28
+updated: 2026-12-02
 tags:
   - agent-security
   - architecture
@@ -30,6 +30,8 @@ related_entities:
   - "[[Rogue-AI-Agent]]"
   - "[[Long-Lived-Credential-Risk]]"
 source_raw:
+  - "[[20261118-openai-inside-codex-sandbox]]"
+  - "[[20261118-openai-managing-frontier-ai-risk]]"
   - "[[How we contain Claude across products]]"
   - "[[20260518-zero-trust-for-ai-agents]]"
   - "[[Using LLMs to secure source code]]"
@@ -65,6 +67,14 @@ source_raw:
 [[20261027-latent-space-anthropic-brain-hands]]（编译定位1:03:28–1:07:50）描述durable harness/state、临时执行sandbox、独立credential vault及受控egress代理。模型看到placeholder，凭据由代理按授权使用；训练环境与生产环境的实际授权和结果必须区分（06:26–07:31；1:08:50–1:10:55）。本轮仅回读编译相关段落，未恢复访谈全文。
 
 按实际威胁选择逻辑隔离：推理/状态、执行、身份凭据、网络出口。不同职责不必对应四个独立服务；凭据代理本身也需最小权限、请求绑定、撤销、审计与故障隔离。短期token及代理不是无条件防泄漏保证。
+
+## Codex：声明式权限与实际执行边界（2026-11）
+
+[[20261118-openai-inside-codex-sandbox]] 描述统一 permission profile 与 OS-specific enforcement 的分离，harness 才能裁决命令权限。工作区默认的广泛读取与宿主再执行可能留下风险；域名策略依赖代理与真实出口约束同时有效。stdio MCP Server 启动并不自动继承命令沙箱，须独立验证该 Server 的进程、凭据、工具、远端资源和副作用。
+
+macOS Seatbelt、Linux bubblewrap/seccomp 与 Windows 兼容设备上的 MXC 是文章所述实现，Windows 正处于迁移阶段。不同平台的本地资源访问、路径和动态匹配规则存在差异，Linux/MXC deny glob 启动时展开也不保证新文件动态覆盖。统一 API 不等价于统一隔离证明。按实际版本、正常任务、拒绝路径、独立工具入口和异常状态验收；不要用配置声明或 Git diff 代替效果证据。未运行实机安全测试。
+
+[[20261118-openai-managing-frontier-ai-risk]] 的四层防护和生命周期分阶段准入表明，限制资源访问与对齐、动作阻断、监控响应是不同控制层。Control Room 的外部推理停止为任务内退出提供独立约束，但模型输出停止不自动撤销外部效果。详见 [[Agent-Security]]。
 
 ## 刹车、遗漏与恢复
 

@@ -4152,6 +4152,36 @@
       "summary_path": "wiki/sources/20261116-claude-code-team-verification.md",
       "updated_at": "2026-12-01T21:06:47+08:00"
     },
+    "20261118-openai-inside-codex-sandbox.md": {
+      "archived_at": "2026-12-02T14:16:08+08:00",
+      "body_sha256": "b6489f573e622c7acd8c73aafa54f68e7fbfb8b20e8d03eafc69b09867c89bef",
+      "canonical_url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "compiled_at": "2026-12-02T14:16:08+08:00",
+      "object_sha256": "4ef09aa00cde8f1eb515d77d2dce3f540dca388a45fd4b81b7b222078fddc241",
+      "object_size": 40208,
+      "raw_file": "20261118-openai-inside-codex-sandbox.md",
+      "raw_object_key": "raw/2026/11/20261118-openai-inside-codex-sandbox/4ef09aa00cde8f1eb515d77d2dce3f540dca388a45fd4b81b7b222078fddc241.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261118-openai-inside-codex-sandbox.md",
+      "updated_at": "2026-12-02T14:16:08+08:00"
+    },
+    "20261118-openai-managing-frontier-ai-risk.md": {
+      "archived_at": "2026-12-02T14:16:08+08:00",
+      "body_sha256": "118fd6d353fce5a7ea929afe6ab0d9e0663a2825dd44c0f9f773f36815acbd8b",
+      "canonical_url": "https://openai.com/index/managing-frontier-ai-risk/",
+      "compiled_at": "2026-12-02T14:16:08+08:00",
+      "object_sha256": "2ae00a0a4476010a40959d51ee6c552b4117a04f2fbb99d371053de3624c4b0f",
+      "object_size": 22413,
+      "raw_file": "20261118-openai-managing-frontier-ai-risk.md",
+      "raw_object_key": "raw/2026/11/20261118-openai-managing-frontier-ai-risk/2ae00a0a4476010a40959d51ee6c552b4117a04f2fbb99d371053de3624c4b0f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261118-openai-managing-frontier-ai-risk.md",
+      "updated_at": "2026-12-02T14:16:08+08:00"
+    },
     "20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md": {
       "body_sha256": "6206736e857b30fce30e3c3ac86c0f722b7ee78243247da23b5e3b4cbfb051c2",
       "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/scaling_linear_s_gtm_to_100m_arr_cristina_cordova_coo",
@@ -4861,6 +4891,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T11:56:47+08:00",
+  "updated_at": "2026-12-02T14:16:08+08:00",
   "version": 1
 }
