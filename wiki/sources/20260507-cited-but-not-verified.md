@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents"
-source_raw:
-  - "[[20260507-cited-but-not-verified]]"
 canonical_url: "https://arxiv.org/abs/2605.06635"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "three citation dimensions: Link Works / Relevant Content / Fact Check"
   - "14-model benchmark with human-calibrated rubric evaluators"

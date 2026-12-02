@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents"
-source_raw:
-  - "[[20260621-governance-decay-constraintrot]]"
 canonical_url: "https://arxiv.org/abs/2606.22528"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "1,323 episodes across seven model families"
   - "0% full-context vs 30% post-compaction violation; 38% when constraint omitted"

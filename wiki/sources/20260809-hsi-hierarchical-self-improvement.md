@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses"
-source_raw:
-  - "[[20260809-hsi-hierarchical-self-improvement]]"
 canonical_url: "https://arxiv.org/abs/2608.08466"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "task harness → evolver strategy → frozen outer anchor"
   - "scope-isolated write permissions and thinking-on/off confound control"

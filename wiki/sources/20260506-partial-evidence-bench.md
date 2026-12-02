@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Partial Evidence Bench: Benchmarking Authorization-Limited Evidence in Agentic Systems"
-source_raw:
-  - "[[20260506-partial-evidence-bench]]"
 canonical_url: "https://arxiv.org/abs/2605.05379"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "72 tasks / three scenario families / ACL-partitioned corpora"
   - "complete-answer, authorized-view, completeness and gap-report oracles"

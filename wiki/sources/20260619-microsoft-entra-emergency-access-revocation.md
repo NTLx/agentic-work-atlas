@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Revoke user access in an emergency in Microsoft Entra ID"
-source_raw:
-  - "[[20260619-microsoft-entra-emergency-access-revocation]]"
 canonical_url: "https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "disable account + revoke refresh tokens + disable devices"
   - "existing access token may remain valid until expiry; default ≈1 hour"

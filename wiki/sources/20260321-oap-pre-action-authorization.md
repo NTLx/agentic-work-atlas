@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Before the Tool Call: Deterministic Pre-Action Authorization for Autonomous AI Agents"
-source_raw:
-  - "[[20260321-oap-pre-action-authorization]]"
 canonical_url: "https://arxiv.org/abs/2603.20953"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "synchronous pre-tool-call ALLOW / DENY / ESCALATE authorization with signed decision receipt"
   - "1,151 sessions / 4,437 decisions; restrictive tier 0/879 breaches in author-reported CTF"

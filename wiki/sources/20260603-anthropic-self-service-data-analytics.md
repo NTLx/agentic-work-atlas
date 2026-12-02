@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Anthropic enables self-service data analytics with Claude"
-source_raw:
-  - "[[20260603-anthropic-self-service-data-analytics]]"
 created: 2026-06-05
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - context-engineering
   - enterprise-ai
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude"
 ---
 
 # How Anthropic enables self-service data analytics with Claude

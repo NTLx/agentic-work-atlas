@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Ghost in the Context: Policy-Carriage Integrity in LLM Agents"
-source_raw:
-  - "[[20260502-ghost-in-context-policy-carriage-integrity]]"
 canonical_url: "https://arxiv.org/abs/2605.12535"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "policy-carriage integrity definition: presence / soundness / correct binding before action"
   - "pressure replay across AutoGen/tau3 and OpenHands/SWE-bench traces"

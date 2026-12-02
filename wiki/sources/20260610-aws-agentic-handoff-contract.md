@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "AGENTOPS01-BP02: Design multi-agent handoff procedures with human-in-the-loop escalation"
-source_raw:
-  - "[[20260610-aws-agentic-handoff-contract]]"
 canonical_url: "https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentops01-bp02.html"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "handoff as versioned data contract"
   - "task/completed-work/memory-artifacts/handoff-reason package schema"

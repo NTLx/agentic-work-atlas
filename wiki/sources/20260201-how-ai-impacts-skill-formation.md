@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How AI Impacts Skill Formation"
-source_raw:
-  - "[[20260201-how-ai-impacts-skill-formation]]"
 canonical_url: "https://arxiv.org/abs/2601.20245"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "randomized n=52 / 26 per arm"
   - "AI-assisted coding followed by no-AI comprehension test"

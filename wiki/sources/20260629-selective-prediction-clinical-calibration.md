@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "An Empirical Analysis of Calibration and Selective Prediction in Multimodal Clinical Condition Classification"
-source_raw:
-  - "[[20260629-selective-prediction-clinical-calibration]]"
 canonical_url: "https://proceedings.mlr.press/v333/lopez26a.html"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "PMLR 333 / CHIL 2026 multimodal ICU selective-prediction study"
   - "class-dependent miscalibration and aggregate-metric masking"

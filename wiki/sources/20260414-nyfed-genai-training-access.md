@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Use of Gen AI in the Workplace and the Value of Access to Training"
-source_raw:
-  - "[[20260414-nyfed-genai-training-access]]"
 canonical_url: "https://libertystreeteconomics.newyorkfed.org/2026/04/use-of-gen-ai-in-the-workplace-and-the-value-of-access-to-training/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "2025-11 SCE supplemental survey"
   - "39% workplace AI use / 15.9% employer training availability"

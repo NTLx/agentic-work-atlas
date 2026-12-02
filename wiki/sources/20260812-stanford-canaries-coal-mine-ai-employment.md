@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Canaries in the Coal Mine?"
-source_raw:
-  - "[[20260812-stanford-canaries-coal-mine-ai-employment]]"
 canonical_url: "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "2021-01 to 2026-06 ADP payroll panel"
   - "3.5–5.0M monthly worker-firm matches"

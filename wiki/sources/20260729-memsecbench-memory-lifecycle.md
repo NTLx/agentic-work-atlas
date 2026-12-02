@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair"
-source_raw:
-  - "[[20260729-memsecbench-memory-lifecycle]]"
 canonical_url: "https://arxiv.org/abs/2607.27080"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "310 cases / 48 contexts / 24 stack configurations"
   - "Write–Execute–Forget lifecycle and seven checkpoint adjudication"

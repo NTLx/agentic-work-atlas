@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Success Is Not Self-Explanatory: Auditing Success Provenance in Agent Evaluation"
-source_raw:
-  - "[[20260727-acquabench-success-provenance]]"
 canonical_url: "https://arxiv.org/abs/2607.24054"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "success provenance definition and CLEAN/GOLD/SHAM matched intervention"
   - "D0 GOLD-SHAM 19.1–25.9 pp result"

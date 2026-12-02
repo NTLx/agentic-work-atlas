@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "GitHub availability report: May 2026 — account recovery and cache propagation"
-source_raw:
-  - "[[20260611-github-may-2026-recovery-cache-propagation]]"
 canonical_url: "https://github.blog/news-insights/company-news/github-availability-report-may-2026/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "May 26 service-account suspension incident"
   - "12:16 restore → 12:20 exemption → 12:48 cache-flush redeploy → 12:56 full recovery"

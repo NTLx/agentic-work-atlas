@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Prompting Change"
-source_raw:
-  - "[[20260624-prompting-change-denmark-ai-adoption]]"
 canonical_url: "https://www.bankofengland.co.uk/-/media/boe/files/events/2026/s-darougheh-slides.pdf"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "4,468 firms / 746,802 workers linked survey-admin sample"
   - "firm adoption + FTE/hiring/separation + under-30 heterogeneity"

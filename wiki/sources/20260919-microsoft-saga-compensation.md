@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Saga pattern with Dataverse or Dynamics 365"
-source_raw:
-  - "[[20260919-microsoft-saga-compensation]]"
 canonical_url: "https://learn.microsoft.com/en-us/dynamics365/guidance/reference-architectures/saga-pattern-dataverse"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "per-system retry strategy and fatal-error branch"
   - "compensation transactions for systems that already processed earlier steps"

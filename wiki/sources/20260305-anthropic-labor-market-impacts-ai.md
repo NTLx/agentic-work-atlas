@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Labor market impacts of AI"
-source_raw:
-  - "[[20260305-anthropic-labor-market-impacts-ai]]"
 canonical_url: "https://www.anthropic.com/research/labor-market-impacts"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Claude observed-use occupation exposure"
   - "CPS linkage / ages 22–25 new-work flow"

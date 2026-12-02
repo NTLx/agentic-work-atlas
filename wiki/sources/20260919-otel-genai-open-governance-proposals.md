@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "OpenTelemetry GenAI open governance and orchestration proposals — 2026-09-19 snapshot"
-source_raw:
-  - "[[20260919-otel-genai-open-governance-proposals]]"
 canonical_url: "https://github.com/open-telemetry/semantic-conventions-genai/issues/204"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "open PR dashboard snapshot"
   - "authorization #291 / guardrail #427 / handoff #447 / action gate #457"

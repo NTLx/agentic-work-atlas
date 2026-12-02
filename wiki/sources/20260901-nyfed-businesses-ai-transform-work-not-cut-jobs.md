@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Businesses Are Using AI to Transform Work, Not Cut Jobs"
-source_raw:
-  - "[[20260901-nyfed-businesses-ai-transform-work-not-cut-jobs]]"
 canonical_url: "https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "2026-08 regional firm survey"
   - "AI-using firms: hire less / hire more / layoff / retrain margins"

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution"
-source_raw:
-  - "[[20260901-harnessevolve-reference-trajectories]]"
 canonical_url: "https://arxiv.org/abs/2609.00829"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "execution/evaluation/optimization/gating four-module architecture"
   - "reference-trajectory diagnosis plus leakage/bloat quality gate"

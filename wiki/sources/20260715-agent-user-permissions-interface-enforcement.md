@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How Agents Ask for Permission: User Permissions for AI Agents, from Interfaces to Enforcement"
-source_raw:
-  - "[[20260715-agent-user-permissions-interface-enforcement]]"
 canonical_url: "https://arxiv.org/abs/2607.13718"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "21-system permissions survey plus five commercial-agent walkthroughs"
   - "taxonomy: specification → derivation → runtime enforcement"

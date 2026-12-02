@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Role of Human-AI Interaction in Selective Prediction"
-source_raw:
-  - "[[20211213-human-ai-interaction-selective-prediction]]"
 canonical_url: "https://arxiv.org/abs/2112.06751"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "fixed-receiver human experiment"
   - "factorial manipulation: show deferral status / show AI prediction"

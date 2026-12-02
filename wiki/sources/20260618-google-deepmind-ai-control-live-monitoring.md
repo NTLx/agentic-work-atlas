@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Securing the future of AI agents"
-source_raw:
-  - "[[20260618-google-deepmind-ai-control-live-monitoring]]"
 canonical_url: "https://deepmind.google/blog/securing-the-future-of-ai-agents/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "coverage / recall / time-to-response"
   - "asynchronous vs synchronous response by risk"

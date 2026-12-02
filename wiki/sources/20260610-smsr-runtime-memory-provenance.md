@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "SMSR: Certified Defence Against Runtime Memory Poisoning in Persistent LLM Agent Systems"
-source_raw:
-  - "[[20260610-smsr-runtime-memory-provenance]]"
 canonical_url: "https://arxiv.org/abs/2606.12703"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "v1 §III–VI: HMAC-SHA256 provenance, bounded threat model and conditional sampling certificate"
   - "v1 §VII: 15 synthetic scenarios, 3,150 Component-2 trials; unsigned injection 93–100% to observed 0%"

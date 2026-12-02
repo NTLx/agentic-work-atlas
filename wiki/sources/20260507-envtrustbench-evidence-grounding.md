@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "EnvTrustBench: Evaluating LLM Agents' Evidence-Grounding Robustness"
-source_raw:
-  - "[[20260507-envtrustbench-evidence-grounding]]"
 canonical_url: "https://github.com/EnvTrustBench/EnvTrustBench"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "public paper-basics: W0 / E0 / q / Omega framework and five evidence-grounding patterns"
   - "final aggregate matrix: 55 cases / 14 model-scaffold stacks / 3,850 accepted runs"

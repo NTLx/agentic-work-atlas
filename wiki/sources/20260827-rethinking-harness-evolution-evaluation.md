@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Rethinking the Evaluation of Harness Evolution for Agents"
-source_raw:
-  - "[[20260827-rethinking-harness-evolution-evaluation]]"
 canonical_url: "https://arxiv.org/abs/2607.12227"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "matched feedback/inference budget against test-time search baselines"
   - "Terminal-Bench 2.1 pass@1/pass@5 comparisons"

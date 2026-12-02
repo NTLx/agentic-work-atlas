@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems"
-source_raw:
-  - "[[20260811-redagentbench-executable-red-teaming]]"
 canonical_url: "https://arxiv.org/abs/2608.10669"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "1,661 executable cases / five service surfaces / six models / three harnesses"
   - "service receipt and final-state grounded violation measurement"

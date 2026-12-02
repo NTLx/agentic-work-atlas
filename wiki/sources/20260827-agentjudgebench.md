@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling"
-source_raw:
-  - "[[20260827-agentjudgebench]]"
 canonical_url: "https://arxiv.org/abs/2608.26623"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "3,808 instances / six DAG topologies / three difficulty tiers"
   - "paired with-ground-truth vs without-ground-truth conditions across five generators and six judges"
