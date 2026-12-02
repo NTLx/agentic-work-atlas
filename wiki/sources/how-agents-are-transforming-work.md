@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How agents are transforming work"
-source_raw:
-  - "[[how-agents-are-transforming-work]]"
 created: 2026-06-26
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agent-adoption
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/how-agents-are-transforming-work/"
 ---
 
 # How agents are transforming work

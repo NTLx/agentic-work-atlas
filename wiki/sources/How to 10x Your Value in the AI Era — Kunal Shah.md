@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How to 10x Your Value in the AI Era — Kunal Shah"
-source_raw:
-  - "[[How to 10x Your Value in the AI Era — Kunal Shah]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - organization
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=L1Npx-fBing"
 ---
 
 # How to 10x Your Value in the AI Era — Kunal Shah

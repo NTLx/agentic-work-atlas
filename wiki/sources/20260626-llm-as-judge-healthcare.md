@@ -3,8 +3,7 @@ type: source-summary
 title: "LLM-as-a-Judge in Healthcare: A Scoping Analysis of Applications, Methods, and Human Alignment"
 canonical_url: "https://arxiv.org/abs/2605.25273v1"
 raw_state: full
-source_raw:
-  - "[[20260626-llm-as-judge-healthcare]]"
+raw_storage: r2
 source_locator: "arXiv 2605.25273v1：PRISMA 流程 541→287→169→134；三组森林图覆盖 13+10+13 项研究；核心统计为 agreement 0.66–0.96、Cohen’s κ 0.59–0.88，并讨论五类失败模式。"
 created: 2026-06-26
 updated: 2026-11-28

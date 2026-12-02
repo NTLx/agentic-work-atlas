@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Intelligence is Free, Now What? Data Systems for, of, and by Agents"
-source_raw:
-  - "[[20260707-intelligence-is-free-data-systems-for-of-by-agents]]"
 created: 2026-07-08
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - memory
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/"
 ---
 
 # Intelligence is Free, Now What? Data Systems for, of, and by Agents

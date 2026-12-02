@@ -3,8 +3,7 @@ type: source-summary
 title: "Grant Sanderson - AI and the future of math"
 canonical_url: "https://www.dwarkesh.com/p/grant-sanderson-2"
 raw_state: full
-source_raw:
-  - "[[20260701-grant-sanderson-ai-math-future]]"
+raw_storage: r2
 source_locator: "Dwarkesh Patel Podcast 页面：00:11:32（概念突破验证循环）、00:26:12（AI 证明与人类理解）、00:38:08（跨领域连接）、00:53:48（可磨性与现实任务）。"
 created: 2026-07-01
 updated: 2026-11-28

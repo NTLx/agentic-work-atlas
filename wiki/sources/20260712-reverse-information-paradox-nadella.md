@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Reverse Information Paradox"
-source_raw:
-  - "[[20260712-reverse-information-paradox-nadella.md]]"
 created: 2026-07-13
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - knowledge-ownership
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/satyanadella/status/2076323181154230284"
 ---
 
 # The Reverse Information Paradox

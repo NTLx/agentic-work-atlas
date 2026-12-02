@@ -2200,15 +2200,32 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260626-llm-as-judge-healthcare.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561",
       "canonical_url": "https://arxiv.org/abs/2605.25273v1",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "source: arxiv",
+          "source: \"https://arxiv.org/abs/2605.25273v1\"\nlegacy_source: \"arxiv\""
+        ],
+        [
+          "type: paper",
+          "type: raw\nlegacy_type: \"paper\""
+        ]
+      ],
+      "legacy_object_sha256": "8c71b3d6743aa9d5980738edf8d328d484d6e26d6635d1fa114a421826ca6bc3",
+      "legacy_object_size": 153013,
+      "object_sha256": "77f21478699687416f84e62f94e71876ec91e66f45a92895bdcc662d89a4ec87",
+      "object_size": 153086,
       "raw_file": "20260626-llm-as-judge-healthcare.md",
+      "raw_object_key": "raw/2026/06/20260626-llm-as-judge-healthcare/77f21478699687416f84e62f94e71876ec91e66f45a92895bdcc662d89a4ec87.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260626-llm-as-judge-healthcare.md",
-      "updated_at": "2026-12-01T07:47:10.327Z"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "20260629-selective-prediction-clinical-calibration.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -2274,15 +2291,29 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260701-grant-sanderson-ai-math-future.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "47e2b1c5a6bf0dfc0aab8ec82c3e7913a3da7d0d72c3be7676fd72a701c5b24b",
       "canonical_url": "https://www.dwarkesh.com/p/grant-sanderson-2",
       "compiled_at": "2026-07-09T13:16:33+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "source: \"Dwarkesh Patel Podcast\"",
+          "source: \"https://www.dwarkesh.com/p/grant-sanderson-2\"\nlegacy_source: \"Dwarkesh Patel Podcast\""
+        ]
+      ],
+      "legacy_object_sha256": "b087e62c0d7104b9ce8fc83de8b0b986fec168ec614de12c136307abd13b14d9",
+      "legacy_object_size": 104170,
+      "legacy_type_added": true,
+      "object_sha256": "677fafad53b0c789259a6053ba7506d5406955a35dfa20876e144cd90fa05448",
+      "object_size": 104242,
       "raw_file": "20260701-grant-sanderson-ai-math-future.md",
+      "raw_object_key": "raw/2026/07/20260701-grant-sanderson-ai-math-future/677fafad53b0c789259a6053ba7506d5406955a35dfa20876e144cd90fa05448.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260701-grant-sanderson-ai-math-future.md",
-      "updated_at": "2026-12-01T07:37:15.975Z"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "20260702-agent-assisted-sglang-development.md": {
       "archived_at": "2026-12-02T15:42:18+08:00",
@@ -2437,12 +2468,28 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260707-intelligence-is-free-data-systems-for-of-by-agents.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "f7527b1c979e8924a085382b4cf0ae29052677211041137ad5746dcdb3bfd71c",
+      "canonical_url": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
       "compiled_at": "2026-07-09T13:16:34+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "source: \"Berkeley AI Research (BAIR) Blog\"",
+          "source: \"https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/\"\nlegacy_source: \"Berkeley AI Research (BAIR) Blog\""
+        ]
+      ],
+      "legacy_object_sha256": "f756eb4814e3d9f45fe812767aaf2ed438378d80fecda2e2d22ae75df5b40fc7",
+      "legacy_object_size": 8555,
+      "legacy_type_added": true,
+      "object_sha256": "34012517a7119cd5d7ab97c02fca62e472c0abed46f8aaeeb4333ff5c25fc2fc",
+      "object_size": 8655,
       "raw_file": "20260707-intelligence-is-free-data-systems-for-of-by-agents.md",
+      "raw_object_key": "raw/2026/07/20260707-intelligence-is-free-data-systems-for-of-by-agents/34012517a7119cd5d7ab97c02fca62e472c0abed46f8aaeeb4333ff5c25fc2fc.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260707-intelligence-is-free-data-systems-for-of-by-agents.md",
-      "updated_at": "2026-07-09T13:16:34+08:00"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "20260708-agent-loop-bytebytego.md": {
       "archived_at": "2026-12-02T16:52:15+08:00",
@@ -2582,12 +2629,28 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260712-reverse-information-paradox-nadella.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "4477f6c244f938091a2618382e121853e795dd3c397e3cf9f52506c309a9518a",
+      "canonical_url": "https://x.com/satyanadella/status/2076323181154230284",
       "compiled_at": "2026-07-13T11:36:54+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "source: \"X (Twitter)\"",
+          "source: \"https://x.com/satyanadella/status/2076323181154230284\"\nlegacy_source: \"X (Twitter)\""
+        ]
+      ],
+      "legacy_object_sha256": "5b014582e4114b2266389888ed22c0989a20759c14482e09c76ddec29140a6ae",
+      "legacy_object_size": 5563,
+      "legacy_type_added": true,
+      "object_sha256": "e2518f3c48d6d4c21fcd293d56fbd1d18bb49e0d6a4d0d7a59e3823894d9c7b2",
+      "object_size": 5644,
       "raw_file": "20260712-reverse-information-paradox-nadella.md",
+      "raw_object_key": "raw/2026/07/20260712-reverse-information-paradox-nadella/e2518f3c48d6d4c21fcd293d56fbd1d18bb49e0d6a4d0d7a59e3823894d9c7b2.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260712-reverse-information-paradox-nadella.md",
-      "updated_at": "2026-07-13T11:36:54+08:00"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "20260713-agentic-misalignment-summer-2026.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -6716,12 +6779,28 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "How to 10x Your Value in the AI Era — Kunal Shah.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "d80027a0495617b4f197edb81f1df2272ae7869bb6498f2a3297618d9f9a0ac5",
+      "canonical_url": "https://www.youtube.com/watch?v=L1Npx-fBing",
       "compiled_at": "2026-07-09T13:16:39+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "",
+          "source: \"https://www.youtube.com/watch?v=L1Npx-fBing\"\n"
+        ]
+      ],
+      "legacy_object_sha256": "930af9f0765a124da0411e89ba71b347658a769cdd126bfb1857a11621c7cfc8",
+      "legacy_object_size": 23494,
+      "legacy_type_added": true,
+      "object_sha256": "f58586cde51af2dc8e452dfc92e3f2608b87f259eca323659dba040cc371639f",
+      "object_size": 23558,
       "raw_file": "How to 10x Your Value in the AI Era — Kunal Shah.md",
+      "raw_object_key": "raw/undated/How to 10x Your Value in the AI Era — Kunal Shah/f58586cde51af2dc8e452dfc92e3f2608b87f259eca323659dba040cc371639f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/How to 10x Your Value in the AI Era — Kunal Shah.md",
-      "updated_at": "2026-07-09T13:16:39+08:00"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "How we contain Claude across products.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -7380,12 +7459,31 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "how-agents-are-transforming-work.md": {
+      "archived_at": "2026-12-02T17:36:06+08:00",
       "body_sha256": "523edbea5d2cc3cd57f9c55e2a56fe53c933566fe1bc54cd0747a85e71e3c942",
+      "canonical_url": "https://openai.com/index/how-agents-are-transforming-work/",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "legacy_frontmatter_edits": [
+        [
+          "source: \"openai.com\"",
+          "source: \"https://openai.com/index/how-agents-are-transforming-work/\"\nlegacy_source: \"openai.com\""
+        ],
+        [
+          "type: \"blog\"",
+          "type: raw\nlegacy_type: \"blog\""
+        ]
+      ],
+      "legacy_object_sha256": "40f2fee8897abe01649d6f63d70d34ce608ad5e219fdb4f80f473a630803af45",
+      "legacy_object_size": 7808,
+      "object_sha256": "26c2c718593f6f63e15d10895c7142b2c8530dc8f07d0698160bddd6eab72995",
+      "object_size": 7901,
       "raw_file": "how-agents-are-transforming-work.md",
+      "raw_object_key": "raw/undated/how-agents-are-transforming-work/26c2c718593f6f63e15d10895c7142b2c8530dc8f07d0698160bddd6eab72995.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/how-agents-are-transforming-work.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T17:36:06+08:00"
     },
     "the-ai-jobs-transition-framework-for-the-eu.md": {
       "body_sha256": "d28dcd9bc119132a46fb60b84bcf9eb550897754b61fb8930d46a02a0c86c333",
@@ -7501,6 +7599,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T17:12:23+08:00",
+  "updated_at": "2026-12-02T17:36:06+08:00",
   "version": 1
 }
