@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Tailscale on the Hugging Face AI-Agent Intrusion"
-source_raw:
-  - "[[20260801-tailscale-hugging-face-ai-agent-intrusion]]"
 created: 2026-08-01
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - infrastructure
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://tailscale.com/blog/hugging-face-intrusion"
 ---
 
 # Tailscale on the Hugging Face AI-Agent Intrusion（厂商反思）

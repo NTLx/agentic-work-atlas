@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "OpenAI Dreaming V3：ChatGPT 记忆从'功能'到'系统'的演化"
-source_raw:
-  - "[[20260604-openai-dreaming-memory]]"
 created: 2026-06-06
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - context-engineering
   - openai
   - personal-ai-assistant
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/chatgpt-memory-dreaming/"
 ---
 
 # OpenAI Dreaming V3：ChatGPT 记忆从"功能"到"系统"的演化

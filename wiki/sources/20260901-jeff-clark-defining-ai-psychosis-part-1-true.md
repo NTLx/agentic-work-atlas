@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "定义 AI Psychosis（第一部分：真正的 AI Psychosis）"
-source_raw:
-  - "[[20260901-jeff-clark-defining-ai-psychosis-part-1-true]]"
 canonical_url: "https://jeffs.blog/p/defining-ai-psychosis-part-1-true"
 raw_state: full
+raw_storage: r2
 created: "2026-09-10"
 updated: "2026-11-30"
 tags:

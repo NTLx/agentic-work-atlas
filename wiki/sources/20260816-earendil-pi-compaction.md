@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Compaction Works in Pi"
-source_raw:
-  - "[[20260816-earendil-pi-compaction]]"
 created: 2026-08-16
 updated: 2026-11-29
 tags:
@@ -15,6 +13,9 @@ claim_type: extracted
 authors:
   - "Earendil Engineering"
 venue: "Earendil Engineering Blog, 2026-08"
+raw_state: full
+raw_storage: r2
+canonical_url: "https://earendil.com/posts/compaction-in-pi/"
 ---
 
 # How Compaction Works in Pi

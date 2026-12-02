@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Martin Fowler fragments on AI, laziness, TDD and restraint"
-source_raw:
-  - "[[20260414-martin-fowler-fragments]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - AI
   - Software-Engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.martinfowler.com/fragments/2026-04-14.html"
 ---
 
 # Martin Fowler fragments on AI, laziness, TDD and restraint

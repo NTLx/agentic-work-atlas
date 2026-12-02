@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Claude Code Guide for Startups（Anthropic 官方）"
-source_raw:
-  - "[[20260822-claude-code-guide-for-startups]]"
 created: 2026-08-22
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - anthropic-official
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/claude-code-guide-for-startups"
 ---
 
 # The Claude Code Guide for Startups

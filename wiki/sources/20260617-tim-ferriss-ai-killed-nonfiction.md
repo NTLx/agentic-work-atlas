@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Has AI Already Killed How-To Nonfiction? Sales Trends, My Personal Data, and What It Might Mean for the Future"
-source_raw:
-  - "[[20260617-tim-ferriss-ai-killed-nonfiction]]"
 created: 2026-06-17
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - knowledge-work
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://tim.blog/2026/06/12/has-ai-already-killed-nonfiction/"
 ---
 
 # Has AI Already Killed How-To Nonfiction? Sales Trends, My Personal Data, and What It Might Mean for the Future

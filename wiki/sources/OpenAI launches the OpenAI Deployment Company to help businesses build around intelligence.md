@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence"
-source_raw:
-  - "[[OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise
   - deployment
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/openai-launches-the-deployment-company/"
 ---
 
 # OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence

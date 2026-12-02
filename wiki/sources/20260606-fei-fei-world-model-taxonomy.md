@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "A Functional Taxonomy of World Models"
-source_raw:
-  - "[[20260606-fei-fei-world-model-taxonomy]]"
 created: 2026-06-06
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - simulation
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/drfeifei/status/2062247238143996275"
 ---
 
 # A Functional Taxonomy of World Models

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Hoard things you know how to do"
-source_raw:
-  - "[[20260410-hoard-things-you-know]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -13,6 +11,9 @@ tags:
   - agentic-engineering
   - coding-agents
   - knowledge-management
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/"
 ---
 
 # Hoard things you know how to do

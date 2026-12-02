@@ -3,8 +3,7 @@ type: source-summary
 title: "How Genie Ontology powers product development at Databricks"
 canonical_url: "https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks"
 raw_state: full
-source_raw:
-  - "[[20261005-databricks-genie-ontology-product-development]]"
+raw_storage: r2
 created: 2026-10-21
 updated: 2026-11-28
 tags:

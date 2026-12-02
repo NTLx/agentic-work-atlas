@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agent Engineering: A New Discipline"
-source_raw:
-  - "[[20260617-langchain-agent-engineering-new-discipline]]"
 created: 2026-06-17
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - agent-harness
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/agent-engineering-a-new-discipline"
 ---
 
 # Agent Engineering: A New Discipline

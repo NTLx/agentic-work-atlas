@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Thousand Token Wood: shipping a multi-agent economy on a 3B model"
-source_raw:
-  - "[[20260606-thousand-token-wood]]"
 created: 2026-06-06
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - small-models
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/build-small-hackathon/thousand-token-wood-sim"
 ---
 
 # Thousand Token Wood: shipping a multi-agent economy on a 3B model

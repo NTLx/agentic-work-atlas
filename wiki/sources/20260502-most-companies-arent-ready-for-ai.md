@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Most Companies Aren't Anywhere Near Ready for AI"
-source_raw:
-  - "[[20260502-most-companies-arent-ready-for-ai]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - enterprise
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://danielmiessler.com/blog/most-companies-arent-ready-for-ai"
 ---
 
 # Most Companies Aren't Anywhere Near Ready for AI

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "I Am Retiring from Tech to Live Offline"
-source_raw:
-  - "[[I Am Retiring from Tech to Live Offline]]"
 created: 2026-06-01
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - ai-refusal
   - offline-life
   - human-agency
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openpath.quest/2026/i-am-retiring-from-tech-to-live-offline/"
 ---
 
 # I Am Retiring from Tech to Live Offline

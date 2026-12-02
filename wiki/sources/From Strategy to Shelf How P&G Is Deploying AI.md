@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "From Strategy to Shelf: How P&G Is Deploying AI"
-source_raw:
-  - "[[From Strategy to Shelf How P&G Is Deploying AI]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-AI
   - AI-collaboration
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://knowledge.wharton.upenn.edu/article/from-strategy-to-shelf-how-pg-is-deploying-ai/"
 ---
 
 # From Strategy to Shelf: How P&G Is Deploying AI

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How to Design AI Evaluations You Can Actually Trust"
-source_raw:
-  - "[[20260901-google-ai-evaluations-trust]]"
 canonical_url: "https://dev.to/googleai/how-to-design-ai-evaluations-you-can-actually-trust-41c3"
 raw_state: full
+raw_storage: r2
 created: 2026-09-02
 updated: 2026-11-28
 tags:

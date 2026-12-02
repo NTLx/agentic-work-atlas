@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Claude Coding Notes (2026-01)"
-source_raw:
-  - "[[20260127-claude-coding-notes]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - ai-coding
   - claude-code
   - software-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/karpathy/status/2015883857489522876"
 ---
 
 # Claude Coding Notes (2026-01)

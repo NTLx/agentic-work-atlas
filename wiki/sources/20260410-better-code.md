@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "20260410-better-code"
-source_raw:
-  - "[[20260410-better-code]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - coding-agents
   - agentic-engineering
   - technical-debt
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/better-code/"
 ---
 
 # 20260410-better-code

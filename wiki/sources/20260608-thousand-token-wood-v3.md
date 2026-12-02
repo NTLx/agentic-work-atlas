@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The crash that vanished: control and emergence in a five-model economy"
-source_raw:
-  - "[[20260608-thousand-token-wood-v3]]"
 created: 2026-06-12
 updated: 2026-11-30
 evidence_level: low
@@ -13,6 +11,9 @@ tags:
   - emergence
   - market-design
   - small-models
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/build-small-hackathon/thousand-token-wood-sim-v3"
 ---
 
 # The crash that vanished: control and emergence in a five-model economy

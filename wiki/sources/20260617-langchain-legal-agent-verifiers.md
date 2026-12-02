@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Designing Efficient Verifiers for Legal Agents"
-source_raw:
-  - "[[20260617-langchain-legal-agent-verifiers]]"
 created: 2026-06-17
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - evaluation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/designing-efficient-verifiers-for-legal-agents"
 ---
 
 # Designing Efficient Verifiers for Legal Agents

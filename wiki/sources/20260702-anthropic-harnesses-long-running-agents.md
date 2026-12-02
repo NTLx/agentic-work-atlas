@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Effective Harnesses for Long-Running Agents (Anthropic)"
-source_raw:
-  - "[[20260702-anthropic-harnesses-long-running-agents]]"
 created: 2026-07-05
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - AI-Agent
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
 ---
 
 # Effective Harnesses for Long-Running Agents (Anthropic)

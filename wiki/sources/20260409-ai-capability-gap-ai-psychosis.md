@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI 能力鸿沟与 AI Psychosis"
-source_raw:
-  - "[[20260409-ai-capability-gap-ai-psychosis]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - agentic-ai
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/karpathy/status/2042334451611693415"
 ---
 
 # AI 能力鸿沟与 AI Psychosis

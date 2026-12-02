@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Cursor Developer Habits Report — Spring 2026"
-source_raw:
-  - "[[20260530-cursor-developer-habits-report]]"
 created: 2026-05-30
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
   - developer-productivity
   - coding-agents
+raw_state: full
+raw_storage: r2
+canonical_url: "https://cursor.com/cn/insights"
 ---
 
 # The Cursor Developer Habits Report — Spring 2026

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Unlocking dependable responses with Gemini Enterprise Agent Platform's Agentic RAG"
-source_raw:
-  - "[[20260606-google-agentic-rag]]"
 created: 2026-06-06
 updated: 2026-11-29
 evidence_level: medium
@@ -11,6 +9,9 @@ tags:
   - source-summary
   - context-engineering
   - verification
+raw_state: full
+raw_storage: r2
+canonical_url: "https://research.google/blog/unlocking-dependable-responses-with-gemini-enterprise-agent-platforms-agentic-rag/"
 ---
 
 # Unlocking dependable responses with Gemini Enterprise Agent Platform's Agentic RAG

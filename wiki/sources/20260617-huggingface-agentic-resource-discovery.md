@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agentic Resource Discovery: Let agents search for tools, skills, and other agents"
-source_raw:
-  - "[[20260617-huggingface-agentic-resource-discovery]]"
 created: 2026-06-17
 updated: 2026-06-17
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/agentic-resource-discovery-launch"
 ---
 
 # Agentic Resource Discovery: Let agents search for tools, skills, and other agents

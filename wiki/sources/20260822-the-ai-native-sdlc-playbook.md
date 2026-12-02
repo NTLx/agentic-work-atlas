@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The AI-Native SDLC Playbook（Anthropic 官方）"
-source_raw:
-  - "[[20260822-the-ai-native-sdlc-playbook]]"
 created: 2026-08-22
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - anthropic-official
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/the-ai-native-sdlc-playbook"
 ---
 
 # The AI-Native SDLC Playbook（Anthropic 官方）

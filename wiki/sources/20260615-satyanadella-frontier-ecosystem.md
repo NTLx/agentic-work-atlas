@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "A frontier without an ecosystem is not stable"
-source_raw:
-  - "[[20260615-satyanadella-frontier-ecosystem]]"
 created: 2026-06-15
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - organization
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/satyanadella/status/2066182223213293753"
 ---
 
 # A frontier without an ecosystem is not stable

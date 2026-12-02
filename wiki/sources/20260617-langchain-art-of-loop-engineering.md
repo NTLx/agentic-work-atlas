@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Art of Loop Engineering"
-source_raw:
-  - "[[20260617-langchain-art-of-loop-engineering]]"
 created: 2026-06-17
 updated: 2026-06-17
 tags:
@@ -12,6 +10,9 @@ tags:
   - verification
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/the-art-of-loop-engineering"
 ---
 
 # The Art of Loop Engineering

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Engineers will do anything to avoid learning from history"
-source_raw:
-  - "[[20260815-engineers-history-reinvention]]"
 created: "2026-08-19"
 updated: "2026-11-28"
 tags:
@@ -12,6 +10,9 @@ tags:
   - reinvention
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://horn.gg/blog/engineers-will-do-anything-to-avoid-learning-from-history/"
 ---
 
 # Engineers will do anything to avoid learning from history — David Horn (2026-08)
