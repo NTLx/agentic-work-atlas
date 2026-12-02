@@ -95,6 +95,10 @@ Hourly 执行经有效 Promotion Manifest 批准的材料。将 canonical/source
 
 ### 可恢复执行的最短路径
 
+当前生产 Acquire（2026-12-02 发布并回读核验 `125469d2-9f71-4c6c-b340-77725c91dc18`）对 `project=agentic-work-atlas, worker=hourly, kind=wiki_compile` 且源契约指纹与范围投影匹配的任务，下发 `thin-client-wiki-compile/v1` 专用执行指导；实际 `lease_until`、原 Claim 身份与 previous_checkpoint 保持不变。未匹配的源契约保留原文，仅追加当前执行补充；不更改旧 policy 表、其他 kind 的投影、选单或租约。以当前任务包和真实 Repo Ops 结果为准。
+
+完成前依现有 `Record work event` 入口记录唯一真实 `knowledge.integration.result` 业务 Event（不是队列生命周期 Event），先核对同 correlation 的既有结果，复用匹配证据、不覆盖旧结果；不存在匹配结果才使用稳定 `event_id=knowledge.integration:<真实 work_id>`。按上文完成门合同记录实际 lineage、result/status、commit/数值 lint 或无写入依据，精确回读后再经 Report 结算；不直接调用底层状态机、不发额外 Discord 报告。若既有结果不明确，只对账，不重放或伪造成功。
+
 - 以本次 Claim 实际 `lease_until` 为截止依据，不以历史 policy 文本的固定分钟数代替。当前生产 Claim 为 30 分钟。保留足够的提交、回读和 Report 时间；遇到可继续推进的步骤，直接推进，不以完成预检作为一次正常执行的结束条件。
 - 先读 README（若 AGENTS.md 为指向 README 的 symlink 且接口拒绝读取，直接使用已确认的 README，不把 symlink 拒绝当作整个项目阻塞）、适用 Schema 和已确认的 Manifest。优先复用 previous_checkpoint 的真实证据；先按 canonical/source URL、Registry、同 stem Source Summary 与 Manifest 指定页面精确查重，再决定是否需要重新获取原文。已登记的原文按 Git/R2 定位读取；不重复全库扫描，不读取历史迁移临时材料。
 - 若已有充分覆盖，实际复核批准范围和成功标准后直接走 `duplicate/no_delta`，不重复写 Raw、不生成空提交。若仍有实质缺口，先做该增量，再按实际变更路径执行完整编译验收。现有 Raw 可直接作为一手依据；历史 index 不能冒充全文。
