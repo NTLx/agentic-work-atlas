@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How we built a software factory to drive Astro's GitHub issue count to zero"
-source_raw:
-  - "[[20260804-astro-software-factory-issue-triage]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - open-source-maintenance
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.cloudflare.com/astro-issue-triage/"
 ---
 
 # How we built a software factory to drive Astro's GitHub issue count to zero

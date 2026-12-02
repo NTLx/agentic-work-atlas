@@ -1,11 +1,10 @@
 ---
 type: source-summary
 title: "Agency and Agents：从 Hugging Face 事件到 Twilight Factory"
-source_raw:
-  - "[[20260831-agency-and-agents]]"
 canonical_url: "https://www.oneusefulthing.org/p/agency-and-agents"
 source_locator: "正文 ## The Hugging Face Incident、## The Twilight Factory，以及 approval、expertise、variance、interestingness 四个段落"
 raw_state: full
+raw_storage: r2
 created: 2026-08-31
 updated: 2026-11-29
 tags:

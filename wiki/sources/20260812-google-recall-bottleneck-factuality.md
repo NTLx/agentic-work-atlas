@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality (Google Research Blog)"
-source_raw:
-  - "[[20260812-google-recall-bottleneck-factuality]]"
 created: 2026-08-13
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - recall
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/"
 ---
 
 # Empty shelves or lost keys? Recall is the bottleneck for parametric factuality（Google Research Blog）

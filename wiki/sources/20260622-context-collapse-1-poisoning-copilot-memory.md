@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Context Collapse, Part 1 - Poisoning Copilot Memory"
-source_raw:
-  - "[[20260622-context-collapse-1-poisoning-copilot-memory]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - prompt-injection
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://enklypesalt.com/posts/context-collapse-part1-poisoning-copilot-memory/"
 ---
 
 # Context Collapse, Part 1 - Poisoning Copilot Memory

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "如何让 Obsidian 成为 Claude Code 的大脑，让你的 Agent 越用越聪明"
-source_raw:
-  - "[[20260526-obsidian-claude-code-brain]]"
 created: 2026-05-29
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - obsidian
   - claude-code
   - skill-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/9Bvxk04qXp4GwFaqbQhQdQ"
 ---
 
 # 如何让 Obsidian 成为 Claude Code 的大脑

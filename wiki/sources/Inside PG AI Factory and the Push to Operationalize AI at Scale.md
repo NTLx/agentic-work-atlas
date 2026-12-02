@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Inside P&G's AI Factory and the Push to Operationalize AI at Scale"
-source_raw:
-  - "[[Inside PG AI Factory and the Push to Operationalize AI at Scale]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-AI
   - AI-factory
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=gExkeMC3vLg"
 ---
 
 # Inside P&G's AI Factory and the Push to Operationalize AI at Scale

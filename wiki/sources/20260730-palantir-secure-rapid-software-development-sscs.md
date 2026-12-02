@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Palantir Enables a Secure, Rapid Software Development Environment (SSCS #1)"
-source_raw:
-  - "[[20260730-palantir-secure-rapid-software-development-sscs]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - software-engineering
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/how-palantir-enables-a-secure-rapid-software-development-environment-2f918b021568"
 ---
 
 # How Palantir Enables a Secure, Rapid Software Development Environment — 威胁模型先行的供应链安全

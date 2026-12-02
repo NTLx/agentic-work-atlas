@@ -3,8 +3,7 @@ type: source-summary
 title: "Just a rumour of a bug is enough to find a security exploit these days"
 canonical_url: "https://anil.recoil.org/notes/rumour-is-the-exploit"
 raw_state: full
-source_raw:
-  - "[[20260822-just-a-rumour-of-a-bug]]"
+raw_storage: r2
 source_locator: "正文 1.1 节（cohttp PR 后约十分钟出现探测、Agent 不到一分钟构造 exploit）；1.2 节（87%/7% 漏洞利用基准与 M-Trends）；3.2–3.3 节（连续发布与协议层 virtual patch）。"
 created: 2026-08-29
 updated: 2026-11-28

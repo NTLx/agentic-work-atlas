@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "开放权重模型如何改变 AI 版图"
-source_raw:
-  - "[[20260617-bytebytego-open-weight-models]]"
 created: 2026-06-22
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/how-open-weight-models-changed-the"
 ---
 
 # 开放权重模型如何改变 AI 版图

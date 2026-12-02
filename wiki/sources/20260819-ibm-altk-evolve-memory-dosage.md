@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Much Memory Does Your Agent Actually Need?"
-source_raw:
-  - "[[20260819-ibm-altk-evolve-memory-dosage]]"
 created: 2026-08-19
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - ibm-research
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/ibm-research/altk-evolve-hmm"
 ---
 
 # How Much Memory Does Your Agent Actually Need?

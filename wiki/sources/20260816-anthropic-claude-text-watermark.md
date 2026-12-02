@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Claude's text watermark works"
-source_raw:
-  - "[[20260816-anthropic-claude-text-watermark]]"
 created: 2026-08-16
 updated: 2026-11-29
 tags:
@@ -16,6 +14,9 @@ claim_type: mixed
 authors:
   - "Anthropic"
 venue: "Anthropic News, 2026-08"
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/news/claude-text-watermark"
 ---
 
 # How Claude's text watermark works

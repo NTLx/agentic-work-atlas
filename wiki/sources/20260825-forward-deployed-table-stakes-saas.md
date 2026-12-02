@@ -3,8 +3,7 @@ type: source-summary
 title: "2026：FDE 成为 SaaS 的准入门槛"
 canonical_url: "https://magneticgrowth.substack.com/p/2026-the-year-of-the-forward-deployed"
 raw_state: full
-source_raw:
-  - "[[20260825-forward-deployed-table-stakes-saas]]"
+raw_storage: r2
 created: 2026-08-25
 updated: 2026-11-30
 tags:

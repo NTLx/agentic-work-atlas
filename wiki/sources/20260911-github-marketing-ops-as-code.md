@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Marketing ops as code: Automating events from planning to follow-up on GitHub"
-source_raw:
-  - "[[20260911-github-marketing-ops-as-code]]"
 canonical_url: "https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/"
 source_locator:
   - "An event is an issue：Issue forms、labels 与 Actions 将活动变成结构化触发系统"
@@ -10,6 +8,7 @@ source_locator:
   - "One label, one event... / After the event, a slash command：DRY_RUN、定时筛选、SKILL.md 与 slash commands"
   - "Built-in guardrails...：测试、代码审查、secret scanning、数据政策，以及晨间筛选 workflow 静默失败五天的案例"
 raw_state: full
+raw_storage: r2
 created: "2026-09-13"
 updated: "2026-11-30"
 tags:

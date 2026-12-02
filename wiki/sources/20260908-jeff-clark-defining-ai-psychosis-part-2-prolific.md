@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "定义 AI Psychosis（第二部分：Prolific AI Psychosis）"
-source_raw:
-  - "[[20260908-jeff-clark-defining-ai-psychosis-part-2-prolific]]"
 canonical_url: "https://jeffs.blog/p/defining-ai-psychosis-part-2-prolific"
 raw_state: full
+raw_storage: r2
 created: "2026-09-10"
 updated: "2026-11-30"
 tags:

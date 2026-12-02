@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Operational Responsibility Is the Only Way to Deliver Software"
-source_raw:
-  - "[[20260730-palantir-operational-responsibility]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - ai-ready-organization
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/operational-responsibility-is-the-only-way-to-deliver-software-8331676a2163"
 ---
 
 # Operational Responsibility Is the Only Way to Deliver Software — Palantir 的生产所有权机制

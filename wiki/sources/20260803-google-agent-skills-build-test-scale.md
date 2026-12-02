@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Behind the scenes: how we build, test, and scale Google Agent Skills"
-source_raw:
-  - "[[20260803-google-agent-skills-build-test-scale]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - eval
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://dev.to/googleai/behind-the-scenes-how-we-build-test-and-scale-google-agent-skills-1am5"
 ---
 
 # Behind the scenes: how we build, test, and scale Google Agent Skills

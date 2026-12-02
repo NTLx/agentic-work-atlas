@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "CEO 回归亲手构建：Paul Graham 与 Guillermo Rauch 论高管与 AI 的关系"
-source_raw:
-  - "[[20260530-ceo-knee-deep-building-ai]]"
 created: 2026-06-01
 updated: 2026-11-29
 evidence_level: medium
@@ -13,6 +11,9 @@ tags:
   - founder-mode
   - vibe-coding
   - coding-agents
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/paulg/status/2060835696298856528"
 ---
 
 # CEO 回归亲手构建：Paul Graham 与 Guillermo Rauch 论高管与 AI 的关系

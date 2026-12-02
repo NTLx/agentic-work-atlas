@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Procter & Gamble Uses AI to Unlock New Insights From Data"
-source_raw:
-  - "[[How Procter & Gamble Uses AI to Unlock New Insights From Data  Thomas H. Davenport and Randy Bean]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-AI
   - AI-factory
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://sloanreview.mit.edu/article/how-procter-gamble-uses-ai-to-unlock-new-insights-from-data/"
 ---
 
 # How Procter & Gamble Uses AI to Unlock New Insights From Data

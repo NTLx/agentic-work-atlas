@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Results from the first Anthropic Public Record"
-source_raw:
-  - "[[20260613-anthropic-public-record]]"
 created: 2026-06-13
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - anthropic
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/news/anthropic-public-record"
 ---
 
 # Results from the first Anthropic Public Record

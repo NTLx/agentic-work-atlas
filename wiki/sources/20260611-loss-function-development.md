@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "/goal + Loss Functions: 用 Loss Function Development 在 30 小时内蒸馏一个产品"
-source_raw:
-  - "[[20260611-loss-function-development]]"
 created: 2026-07-08
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - reward-hacking
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/elvissun/status/2065035615800864954"
 ---
 
 # /goal + Loss Functions: 用 Loss Function Development 在 30 小时内蒸馏一个产品

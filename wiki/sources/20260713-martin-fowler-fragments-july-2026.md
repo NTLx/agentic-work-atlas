@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Martin Fowler Fragments: Harness Engineering, Self-Hosted Models, and Agent Unit of Work"
-source_raw:
-  - "[[20260713-martin-fowler-fragments-july-2026]]"
 created: 2026-07-14
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - harness-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/fragments/2026-07-13.html"
 ---
 
 # Martin Fowler Fragments: Harness Engineering, Self-Hosted Models, and Agent Unit of Work

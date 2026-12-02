@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Context Engineering Inside the Harness: 4 Mechanisms That Beat Context Overflow and Goal Loss on Long-Horizon Tasks"
-source_raw:
-  - "[[20260912-context-engineering-inside-the-harness]]"
 canonical_url: "https://www.marktechpost.com/2026/09/12/context-engineering-inside-the-harness-4-mechanisms-that-beat-context-overflow-and-goal-loss-on-long-horizon-tasks/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-17
 updated: 2026-11-29
 tags:

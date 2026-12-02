@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Claude on call: How Claude Tag serves as Anthropic's first responder for CI/CD failures"
-source_raw:
-  - "[[20260819-anthropic-claude-tag-oncall]]"
 created: 2026-08-19
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - claude-tag
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/ai-ci-cd-on-call"
 ---
 
 # Claude on call: How Claude Tag serves as Anthropic's first responder for CI/CD failures

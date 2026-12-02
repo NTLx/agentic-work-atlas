@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Your contributors are AI-first now. Is your project?"
-source_raw:
-  - "[[20260812-github-ai-first-contributors]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - open-source-maintenance
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/open-source/maintainers/your-contributors-are-ai-first-now-is-your-project/"
 ---
 
 # Your contributors are AI-first now. Is your project?

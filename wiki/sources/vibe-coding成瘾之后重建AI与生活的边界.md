@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "vibe coding 成瘾之后，我正在重建 AI 与生活的边界"
-source_raw:
-  - "[[vibe-coding成瘾之后重建AI与生活的边界]]"
 created: 2026-07-16
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - augmentation-trap
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/7eMVLEJ5333pT_xZtApffQ"
 ---
 
 # vibe coding 成瘾之后，我正在重建 AI 与生活的边界

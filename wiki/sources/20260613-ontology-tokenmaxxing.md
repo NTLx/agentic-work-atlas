@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "本体论 Ontology 泛谈丨如何帮企业应对 Tokenmaxxing 困局"
-source_raw:
-  - "[[20260613-ontology-tokenmaxxing]]"
 created: 2026-06-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - ontology
   - token-efficiency
   - aiops
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/EpWmtyXodvPlB9tAMEZEDQ"
 ---
 
 # 本体论 Ontology 泛谈丨如何帮企业应对 Tokenmaxxing 困局

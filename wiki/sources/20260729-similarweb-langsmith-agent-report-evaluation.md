@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Similarweb Evaluates Agent Reports with LangSmith"
-source_raw:
-  - "[[20260729-similarweb-langsmith-agent-report-evaluation]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - evaluation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/how-similarweb-evaluates-long-form-agent-research-reports-with-langsmith"
 ---
 
 # How Similarweb Evaluates Agent Reports with LangSmith

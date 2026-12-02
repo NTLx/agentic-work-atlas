@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Fragments: July 6, 2026"
-source_raw:
-  - "[[20260706-martin-fowler-fragments]]"
 created: 2026-07-07
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - enterprise-ai
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/fragments/2026-07-06.html"
 ---
 
 # Fragments: July 6, 2026
