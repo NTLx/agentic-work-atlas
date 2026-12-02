@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Frontier Models with Our Harness Achieve ~99% on ARC-AGI-3 Public — Schema"
-source_raw:
-  - "[[20260717-schema-harness-arc-agi]]"
 created: 2026-07-27
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://schema-harness.github.io/"
 ---
 
 # Frontier Models with Our Harness Achieve ~99% on ARC-AGI-3 Public — Schema

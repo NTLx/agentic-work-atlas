@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "GDM AI Control Roadmap v0.1"
-source_raw:
-  - "[[20260622-google-deepmind-ai-control-roadmap]]"
 canonical_url: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "async/sync coverage, recall and time-to-response definitions"
   - "R1–R3 risk-conditioned monitoring/response requirements"

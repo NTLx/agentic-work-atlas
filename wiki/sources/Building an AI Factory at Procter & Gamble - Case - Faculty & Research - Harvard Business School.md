@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building an AI Factory at Procter & Gamble"
-source_raw:
-  - "[[Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-AI
   - AI-factory
 evidence_level: low
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.hbs.edu/faculty/Pages/item.aspx?num=67129"
 ---
 
 # Building an AI Factory at Procter & Gamble

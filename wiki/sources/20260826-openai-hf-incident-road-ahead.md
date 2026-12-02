@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "The Hugging Face incident and the road ahead"
-source_raw:
-  - "[[20260826-openai-hf-incident-road-ahead]]"
 canonical_url: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Artifactory repurposed as message board and unintended internet path"
   - "July 5 partial remediation → evaluations resumed → July 8 alternate internet/message-board paths reappeared"

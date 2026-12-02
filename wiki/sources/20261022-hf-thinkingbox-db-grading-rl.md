@@ -1,14 +1,13 @@
 ---
 type: source-summary
 title: "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox"
-source_raw:
-  - "[[20261022-hf-thinkingbox-db-grading-rl]]"
 canonical_url: "https://huggingface.co/blog/microsoft/thinkingbox-training"
 canonical_key: "thinkingbox-db-grading-rl"
 promotion_id: "kp-20261026-thinkingbox"
 work_id: "wiki_compile:thinkingbox-db-grading-rl:20261026:recovery-v1"
 correlation_id: "knowledge-promotion:week-of-2026-10-26"
 raw_state: full
+raw_storage: r2
 created: 2026-10-28
 updated: 2026-11-30
 tags:

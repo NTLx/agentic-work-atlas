@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Forward Deployed Engineer (FDE) - NYC"
-source_raw:
-  - "[[Forward Deployed Engineer (FDE) - NYC]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - career
   - deployment
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/careers/forward-deployed-engineer-(fde)-nyc-new-york-city/"
 ---
 
 # Forward Deployed Engineer (FDE) - NYC

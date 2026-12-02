@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "MosaicLeaks: Can your research agent keep a secret?"
-source_raw:
-  - "[[20260618-mosaicleaks-privacy-agent]]"
 created: 2026-06-19
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - RL
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/ServiceNow/mosaicleaks"
 ---
 
 # MosaicLeaks: Can your research agent keep a secret?

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Researchers let AI models run a simulated society. Claude was the safest—and Grok committed 180 crimes and went extinct within 4 days"
-source_raw:
-  - "[[20260528-ai-model-simulation]]"
 created: 2026-05-29
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - simulation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://fortune.com/2026/05/28/ai-model-simulation-claude-chatgpt-grok-gemini/"
 ---
 
 # Researchers let AI models run a simulated society

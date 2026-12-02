@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "The Minimill of AI"
-source_raw:
-  - "[[20260606-the-minimill-of-ai]]"
 created: 2026-06-06
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://tomtunguz.com/using-local-ai-to-work-faster/"
 ---
 
 # The Minimill of AI

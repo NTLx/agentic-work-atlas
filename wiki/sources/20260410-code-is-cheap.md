@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Writing code is cheap now"
-source_raw:
-  - "[[20260410-code-is-cheap]]"
 created: 2026-05-24
 updated: 2026-05-25
 tags:
@@ -10,6 +8,9 @@ tags:
   - AI-Agent
   - coding-agents
   - agentic-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/"
 ---
 
 # Writing code is cheap now

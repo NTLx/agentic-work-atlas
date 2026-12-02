@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Introducing a new design for Microsoft 365 Copilot"
-source_raw:
-  - "[[20260528-microsoft-copilot-new-design]]"
 canonical_url: "https://www.microsoft.com/en-us/copilot/blog/2026/05/28/introducing-a-new-design-for-microsoft-365-copilot/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Jon Friedman / Microsoft 365 Chief Design Officer"
   - "output quality + task-aware workspace + in-app agentic interaction"

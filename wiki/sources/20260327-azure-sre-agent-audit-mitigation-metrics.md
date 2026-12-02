@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Azure SRE Agent: governed mitigations, audit events, and incident metrics"
-source_raw:
-  - "[[20260327-azure-sre-agent-audit-mitigation-metrics]]"
 canonical_url: "https://learn.microsoft.com/en-us/azure/sre-agent/audit-agent-actions"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Application Insights customEvents: tool, CLI, incident lifecycle and approval events"
   - "TraceId / CorrelationId / ThreadId / CallId plus IncidentId and incident timestamps"

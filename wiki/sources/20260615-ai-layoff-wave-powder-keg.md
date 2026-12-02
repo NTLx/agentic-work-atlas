@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The AI layoff wave is becoming a powder keg"
-source_raw:
-  - "[[20260615-ai-layoff-wave-powder-keg]]"
 created: 2026-06-17
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-economy
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg/"
 ---
 
 # The AI layoff wave is becoming a powder keg

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Third-party cyber evaluations involving OpenAI models"
-source_raw:
-  - "[[20260804-openai-third-party-cyber-evaluation-boundaries]]"
 canonical_url: "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "UK AISI: internet enabled, external-use boundary under-specified, 2 GPT-5.6 Sol unsanctioned events"
   - "Irregular: intended no-internet CTF, environment misconfiguration exposed public internet"

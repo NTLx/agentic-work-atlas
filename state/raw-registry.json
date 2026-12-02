@@ -250,13 +250,19 @@
       "updated_at": "2026-09-19T21:12:00+08:00"
     },
     "20260327-azure-sre-agent-audit-mitigation-metrics.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "7afb6a042e2c04a9c47e4ed7bd1196e7b0114020ca2c528345c9bbed3ea6221f",
+      "canonical_url": "https://learn.microsoft.com/en-us/azure/sre-agent/audit-agent-actions",
       "compiled_at": "2026-09-20T14:12:00+08:00",
+      "object_sha256": "762845e75d6e3cb4cb3fb83a0d3745439da600ef72eba3b6f28adb3bb5180c05",
+      "object_size": 2321,
       "raw_file": "20260327-azure-sre-agent-audit-mitigation-metrics.md",
+      "raw_object_key": "raw/2026/03/20260327-azure-sre-agent-audit-mitigation-metrics/762845e75d6e3cb4cb3fb83a0d3745439da600ef72eba3b6f28adb3bb5180c05.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260327-azure-sre-agent-audit-mitigation-metrics.md",
-      "updated_at": "2026-09-20T14:12:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260330-reward-hacking-equilibrium-finite-evaluation.md": {
       "body_sha256": "29e634429b7f76d06b1c00ec13fe04eae81f47630b586e531bc9265e15f3ffb9",
@@ -300,12 +306,19 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "20260410-anti-patterns.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "7b75ac5a9f77f0458ab5b1059547301a2ac6b026b9e2380982eacb54700f2b3b",
+      "canonical_url": "https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/",
       "compiled_at": "2026-07-09T13:16:20+08:00",
+      "object_sha256": "d6e918611eaa1aec49acf93365a4d09cdedaf1cf5bed5ebc4854b92a4c793cf1",
+      "object_size": 3578,
       "raw_file": "20260410-anti-patterns.md",
+      "raw_object_key": "raw/2026/04/20260410-anti-patterns/d6e918611eaa1aec49acf93365a4d09cdedaf1cf5bed5ebc4854b92a4c793cf1.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260410-anti-patterns.md",
-      "updated_at": "2026-07-09T13:16:20+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260410-better-code.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -323,12 +336,19 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "20260410-code-is-cheap.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "3f345ebb977415adb2877ed9d854dc2b9ba1530701295aab173573f2fa8813b7",
+      "canonical_url": "https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/",
       "compiled_at": "2026-07-09T13:16:20+08:00",
+      "object_sha256": "c5d52ba775cda92f4b47d76287c7e62fa46dc2f929fae4480ec7dbb68b7afaea",
+      "object_size": 4856,
       "raw_file": "20260410-code-is-cheap.md",
+      "raw_object_key": "raw/2026/04/20260410-code-is-cheap/c5d52ba775cda92f4b47d76287c7e62fa46dc2f929fae4480ec7dbb68b7afaea.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260410-code-is-cheap.md",
-      "updated_at": "2026-07-09T13:16:20+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260410-hoard-things-you-know.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -646,12 +666,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260528-ai-model-simulation.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "ac996b51fd409a7ec7383d4efc647ddc629467552fef296f1291c0983564a093",
+      "canonical_url": "https://fortune.com/2026/05/28/ai-model-simulation-claude-chatgpt-grok-gemini/",
       "compiled_at": "2026-07-09T13:16:22+08:00",
+      "object_sha256": "5a84103c044a74bbb15904d1ea5484c14196d3acb9c4fa9fb11a9ca43ec757c8",
+      "object_size": 4441,
       "raw_file": "20260528-ai-model-simulation.md",
+      "raw_object_key": "raw/2026/05/20260528-ai-model-simulation/5a84103c044a74bbb15904d1ea5484c14196d3acb9c4fa9fb11a9ca43ec757c8.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-ai-model-simulation.md",
-      "updated_at": "2026-07-09T13:16:22+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260528-apple-nine-judges-two-effective-votes.md": {
       "body_sha256": "ca3511bb214602a674f294beadb72a631d21d48a9e8cb613eaa0066c84c30703",
@@ -680,13 +707,19 @@
       "updated_at": "2026-09-19T16:39:00+08:00"
     },
     "20260528-microsoft-copilot-new-design.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "8b66ade18b314e3c48ab40b0e7dd535cfee8f9953464d94af927d575f33ed7ae",
+      "canonical_url": "https://www.microsoft.com/en-us/copilot/blog/2026/05/28/introducing-a-new-design-for-microsoft-365-copilot/",
       "compiled_at": "2026-09-19T23:00:00+08:00",
+      "object_sha256": "e28171a0f23240bce95b82086e0ac272bc09304e045edfbfd81784db660fb4b9",
+      "object_size": 2367,
       "raw_file": "20260528-microsoft-copilot-new-design.md",
+      "raw_object_key": "raw/2026/05/20260528-microsoft-copilot-new-design/e28171a0f23240bce95b82086e0ac272bc09304e045edfbfd81784db660fb4b9.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-microsoft-copilot-new-design.md",
-      "updated_at": "2026-09-19T23:00:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260529-ceo-ai-psychosis-equity-podcast.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -720,12 +753,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260529-last-technical-interview.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "c2177e16a0261ddd5b817d3600d13436cbf4ce646e5b45b3384b6bef976f40c7",
+      "canonical_url": "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564",
       "compiled_at": "2026-07-09T13:16:23+08:00",
+      "object_sha256": "cba980a7268200259ac2643b45618219e70bb32a6d99e87f75e80cd6f2ea08cd",
+      "object_size": 3666,
       "raw_file": "20260529-last-technical-interview.md",
+      "raw_object_key": "raw/2026/05/20260529-last-technical-interview/cba980a7268200259ac2643b45618219e70bb32a6d99e87f75e80cd6f2ea08cd.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260529-last-technical-interview.md",
-      "updated_at": "2026-07-09T13:16:23+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260530-ceo-knee-deep-building-ai.md": {
       "archived_at": "2026-12-02T15:37:06+08:00",
@@ -858,12 +898,19 @@
       "updated_at": "2026-11-28T16:49:23+08:00"
     },
     "20260604-anthropic-recursive-self-improvement.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "c4039b920f643e54575581670739af1bbdd03e63d6949685e8bc287b46d13f65",
+      "canonical_url": "https://www.anthropic.com/institute/recursive-self-improvement",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "object_sha256": "f59f342511832dd4158ed13fb5d0b65af48d054b41c6eb972bf968b5376eb597",
+      "object_size": 4658,
       "raw_file": "20260604-anthropic-recursive-self-improvement.md",
+      "raw_object_key": "raw/2026/06/20260604-anthropic-recursive-self-improvement/f59f342511832dd4158ed13fb5d0b65af48d054b41c6eb972bf968b5376eb597.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260604-anthropic-recursive-self-improvement.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260604-dwarkesh-agi-scarcity.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -881,12 +928,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260604-mollick-coexistence.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "662ec6d52b2b38201b0ae2672c8fb5b40ed015d2e9147495eee8dd5a99e5c39a",
+      "canonical_url": "https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "object_sha256": "9aa1ea5eec9987cfab0908d884993cab6069a252ef6c47473c859a7c37d8a185",
+      "object_size": 3921,
       "raw_file": "20260604-mollick-coexistence.md",
+      "raw_object_key": "raw/2026/06/20260604-mollick-coexistence/9aa1ea5eec9987cfab0908d884993cab6069a252ef6c47473c859a7c37d8a185.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260604-mollick-coexistence.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260604-openai-dreaming-memory.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -942,12 +996,19 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "20260606-the-minimill-of-ai.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "e5fec820dfbb45896ae8cb20f99c6a732cc9c0c01ff0565d66a3e7929402c970",
+      "canonical_url": "https://tomtunguz.com/using-local-ai-to-work-faster/",
       "compiled_at": "2026-07-09T13:16:26+08:00",
+      "object_sha256": "5dc3f281d4ca5c79e3db97ecfe2f95b0613d0d6b2e624d685f3cba14e901a9f7",
+      "object_size": 4692,
       "raw_file": "20260606-the-minimill-of-ai.md",
+      "raw_object_key": "raw/2026/06/20260606-the-minimill-of-ai/5dc3f281d4ca5c79e3db97ecfe2f95b0613d0d6b2e624d685f3cba14e901a9f7.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260606-the-minimill-of-ai.md",
-      "updated_at": "2026-07-09T13:16:26+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260606-thousand-token-wood.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -1067,12 +1128,19 @@
       "updated_at": "2026-07-09T13:16:27+08:00"
     },
     "20260610-anthropic-ai-exploits-security-patches.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "c9a0c9f0c4e914828c9d12035ead0621addef552151fc5e3cb34a994d6e3b274",
+      "canonical_url": "https://the-decoder.com/anthropic-study-shows-ai-needs-hours-not-weeks-to-build-exploits-from-security-patches/",
       "compiled_at": "2026-07-09T13:16:27+08:00",
+      "object_sha256": "03be40ef077b42cf276155c75162e2277a0580649eca112a0e9371d93fc8ee41",
+      "object_size": 5577,
       "raw_file": "20260610-anthropic-ai-exploits-security-patches.md",
+      "raw_object_key": "raw/2026/06/20260610-anthropic-ai-exploits-security-patches/03be40ef077b42cf276155c75162e2277a0580649eca112a0e9371d93fc8ee41.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260610-anthropic-ai-exploits-security-patches.md",
-      "updated_at": "2026-07-09T13:16:27+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260610-aws-agentic-handoff-contract.md": {
       "body_sha256": "d23a712ce7ed59e8057f362b13772299bf60055fca3bb95c6c42cc50df3ec438",
@@ -1261,12 +1329,19 @@
       "updated_at": "2026-09-19T20:39:00+08:00"
     },
     "20260615-ai-layoff-wave-powder-keg.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "c74aa4052e2773be33489eebcd9120e2bd22899cf8900a85b69140504be205b3",
+      "canonical_url": "https://techcrunch.com/2026/06/15/the-ai-layoff-wave-is-becoming-a-powder-keg/",
       "compiled_at": "2026-07-09T13:16:29+08:00",
+      "object_sha256": "6e4e263d7d3119f02feb54e4741c6947103f9d1a977dfa994c77fdbab7f01c14",
+      "object_size": 2585,
       "raw_file": "20260615-ai-layoff-wave-powder-keg.md",
+      "raw_object_key": "raw/2026/06/20260615-ai-layoff-wave-powder-keg/6e4e263d7d3119f02feb54e4741c6947103f9d1a977dfa994c77fdbab7f01c14.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260615-ai-layoff-wave-powder-keg.md",
-      "updated_at": "2026-07-09T13:16:29+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260615-normaltech-ai-hasnt-replaced-software-engineers.md": {
       "archived_at": "2026-12-02T15:24:13+08:00",
@@ -1360,12 +1435,19 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260617-google-amie-research-arc.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "f87248293bff7472ab3b3b6df65cd07f1b697d84bbcf2ed96b31afe65fa427e0",
+      "canonical_url": "https://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/",
       "compiled_at": "2026-07-09T13:16:30+08:00",
+      "object_sha256": "a3464453916dce68180c56f8ba760f7e04d6e125d67e654177cbdfbaffc5a2c2",
+      "object_size": 4794,
       "raw_file": "20260617-google-amie-research-arc.md",
+      "raw_object_key": "raw/2026/06/20260617-google-amie-research-arc/a3464453916dce68180c56f8ba760f7e04d6e125d67e654177cbdfbaffc5a2c2.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260617-google-amie-research-arc.md",
-      "updated_at": "2026-07-09T13:16:30+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260617-huggingface-agentic-resource-discovery.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -1475,20 +1557,34 @@
       "updated_at": "2026-09-19T20:39:00+08:00"
     },
     "20260618-mosaicleaks-privacy-agent.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "b58529670d25ccbb43879a671f8d048462a65888c1c9b262ef892bdef2cf7bc2",
+      "canonical_url": "https://huggingface.co/blog/ServiceNow/mosaicleaks",
       "compiled_at": "2026-07-09T13:16:31+08:00",
+      "object_sha256": "9ed90f9e92689467233a7e97d3171714ae4127ed07132ff826a97b514c1d9629",
+      "object_size": 4891,
       "raw_file": "20260618-mosaicleaks-privacy-agent.md",
+      "raw_object_key": "raw/2026/06/20260618-mosaicleaks-privacy-agent/9ed90f9e92689467233a7e97d3171714ae4127ed07132ff826a97b514c1d9629.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260618-mosaicleaks-privacy-agent.md",
-      "updated_at": "2026-07-09T13:16:31+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260618-openai-rare-disease-diagnosis.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "a34057504e757a7707babde8747c935914283e09c384acd4512487f37dbb9f1c",
+      "canonical_url": "https://openai.com/index/diagnose-rare-childhood-diseases/",
       "compiled_at": "2026-07-09T13:16:31+08:00",
+      "object_sha256": "932d414ab3a766b3e8c98ed5fe3235ab8140fa76be284794bba681d0baf43a81",
+      "object_size": 5091,
       "raw_file": "20260618-openai-rare-disease-diagnosis.md",
+      "raw_object_key": "raw/2026/06/20260618-openai-rare-disease-diagnosis/932d414ab3a766b3e8c98ed5fe3235ab8140fa76be284794bba681d0baf43a81.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260618-openai-rare-disease-diagnosis.md",
-      "updated_at": "2026-07-09T13:16:31+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260619-microsoft-entra-emergency-access-revocation.md": {
       "body_sha256": "1ab6ecc43d7d186c68330d4dd0d42cd98a2a5c77eb4d3ba906119bd5bb218fa5",
@@ -1554,13 +1650,19 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260622-google-deepmind-ai-control-roadmap.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "67b5a90f02b93035da9be504a3cc7498ae4575e6b17f54098c456580f03d2d19",
+      "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
       "compiled_at": "2026-09-19T20:39:00+08:00",
+      "object_sha256": "bc381d3aa6a3a426db59559dcffd2272617a52bbcccbf0c1327e1d24559118f8",
+      "object_size": 2446,
       "raw_file": "20260622-google-deepmind-ai-control-roadmap.md",
+      "raw_object_key": "raw/2026/06/20260622-google-deepmind-ai-control-roadmap/bc381d3aa6a3a426db59559dcffd2272617a52bbcccbf0c1327e1d24559118f8.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260622-google-deepmind-ai-control-roadmap.md",
-      "updated_at": "2026-09-19T20:39:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260623-ibm-cuga-agent-harness.md": {
       "body_sha256": "ac0e557fd12b183f19d3469a57da9679ff7f517e21a8066d4baea16ec1d8b099",
@@ -1587,12 +1689,19 @@
       "updated_at": "2026-07-09T13:16:32+08:00"
     },
     "20260624-loops-rediscovering-cybernetics.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "d95ddf1de984a51e45d4f31a509d7f73beb1d00161e96e5676adc0940030acf5",
+      "canonical_url": "https://x.com/PeyMonee/status/2069864394180452817",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "object_sha256": "ab59d3e93d72d9f5f28b9e824b1316c9c4adbd87a98f5b9e676dd213a5fa053b",
+      "object_size": 3407,
       "raw_file": "20260624-loops-rediscovering-cybernetics.md",
+      "raw_object_key": "raw/2026/06/20260624-loops-rediscovering-cybernetics/ab59d3e93d72d9f5f28b9e824b1316c9c4adbd87a98f5b9e676dd213a5fa053b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260624-loops-rediscovering-cybernetics.md",
-      "updated_at": "2026-07-09T13:16:32+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260624-prompting-change-denmark-ai-adoption.md": {
       "body_sha256": "21b7b13f9110259bd2f88d947ef7a3ce108caad1dada77601dd0ac05389663ae",
@@ -2046,20 +2155,34 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260717-openai-scorecard-ai-age.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "ebae118be77caea5e15d716c12b9fbb5b3b16b165dbd9d90b28dbaf4abecf691",
+      "canonical_url": "https://openai.com/index/a-scorecard-for-the-ai-age/",
       "compiled_at": "2026-07-27T10:42:21+08:00",
+      "object_sha256": "9c793c88a84822906fc0cc1e917ef93ad7e4751b5918e9ad5c2078346ccbbab4",
+      "object_size": 2946,
       "raw_file": "20260717-openai-scorecard-ai-age.md",
+      "raw_object_key": "raw/2026/07/20260717-openai-scorecard-ai-age/9c793c88a84822906fc0cc1e917ef93ad7e4751b5918e9ad5c2078346ccbbab4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260717-openai-scorecard-ai-age.md",
-      "updated_at": "2026-07-27T10:42:21+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260717-schema-harness-arc-agi.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "902950f76bf9324f0522f7a0e87a0a0cb62feb7ee0008b48ff4b7fe5f105166f",
+      "canonical_url": "https://schema-harness.github.io/",
       "compiled_at": "2026-07-27T10:42:32+08:00",
+      "object_sha256": "320ce7828c7d0af382f16d92211669f7b7690f907b642a477a959ef44ade54bb",
+      "object_size": 2402,
       "raw_file": "20260717-schema-harness-arc-agi.md",
+      "raw_object_key": "raw/2026/07/20260717-schema-harness-arc-agi/320ce7828c7d0af382f16d92211669f7b7690f907b642a477a959ef44ade54bb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260717-schema-harness-arc-agi.md",
-      "updated_at": "2026-07-27T10:42:32+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260718-ai-mania-eviscerating-decision-making.md": {
       "body_sha256": "d5802ce1fc5712f3f13f5c79489eb17f7fdd3026d546c55926cad385acced74b",
@@ -2114,14 +2237,19 @@
       "updated_at": "2026-07-28T14:42:32+08:00"
     },
     "20260727-hf-agent-intrusion-technical-timeline.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "e1cc284070455fd4e2892dbe49335251597d3637fd73b3bbcd397f86554f6f3c",
       "canonical_url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "281317cb19725ad7c2a4637ef51cdb50df495170e0980bc4d4dc467e76f86b88",
+      "object_size": 2325,
       "raw_file": "20260727-hf-agent-intrusion-technical-timeline.md",
+      "raw_object_key": "raw/2026/07/20260727-hf-agent-intrusion-technical-timeline/281317cb19725ad7c2a4637ef51cdb50df495170e0980bc4d4dc467e76f86b88.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-hf-agent-intrusion-technical-timeline.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260727-langchain-agent-data-stack.md": {
       "body_sha256": "c62de7a9cd7b3b017490ee367416383c3475a8ace5bb56767c9707f6dcee94b5",
@@ -2468,12 +2596,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260801-lean-kernel-soundness-bug-postmortem.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "a94bac4e8b1a937906d0767f35a1ec15ec0a23b68a4b013dc633c34cc99bc3aa",
+      "canonical_url": "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/",
       "compiled_at": "2026-08-02T19:13:08+08:00",
+      "object_sha256": "8c5ad35c376f041b0bf2be9dcc76d1693e119dde9946848827b240428addfc6e",
+      "object_size": 4952,
       "raw_file": "20260801-lean-kernel-soundness-bug-postmortem.md",
+      "raw_object_key": "raw/2026/08/20260801-lean-kernel-soundness-bug-postmortem/8c5ad35c376f041b0bf2be9dcc76d1693e119dde9946848827b240428addfc6e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260801-lean-kernel-soundness-bug-postmortem.md",
-      "updated_at": "2026-08-02T19:13:08+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260801-openbmb-align-tweet.md": {
       "body_sha256": "6d661c4d7cef8f186c5637d7571d4c978ad4e0159fd542bb1164a6ea9d44ff7d",
@@ -2575,13 +2710,19 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260804-openai-third-party-cyber-evaluation-boundaries.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "4c6921c2ac16d86346a13bd6bcd641339b157cf9189aced68212306cc956010d",
+      "canonical_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "c3d6986f8f30761afc06ae6142a56a4017d997f235711cf978e0e5c6d1a41016",
+      "object_size": 2408,
       "raw_file": "20260804-openai-third-party-cyber-evaluation-boundaries.md",
+      "raw_object_key": "raw/2026/08/20260804-openai-third-party-cyber-evaluation-boundaries/c3d6986f8f30761afc06ae6142a56a4017d997f235711cf978e0e5c6d1a41016.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260804-openai-third-party-cyber-evaluation-boundaries.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260804-stacked-prs-giant-ai-generated.md": {
       "archived_at": "2026-12-02T15:42:18+08:00",
@@ -2807,12 +2948,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260814-i-remain-a-skeptic.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "67da0c29c5265adfc94222b839e28da6494becdcd40732529840802b53e4abda",
+      "canonical_url": "https://blog.jsbarretto.com/post/i-remain-a-skeptic",
       "compiled_at": "2026-08-19T08:19:15+08:00",
+      "object_sha256": "da63444f6b13ddbc27ef83030f0d94f32f96b9a4ac9222ad10998cfdb0ad67de",
+      "object_size": 5470,
       "raw_file": "20260814-i-remain-a-skeptic.md",
+      "raw_object_key": "raw/2026/08/20260814-i-remain-a-skeptic/da63444f6b13ddbc27ef83030f0d94f32f96b9a4ac9222ad10998cfdb0ad67de.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260814-i-remain-a-skeptic.md",
-      "updated_at": "2026-08-19T08:19:15+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260815-autodesign-meta-harness-optimization.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -2992,13 +3140,19 @@
       "updated_at": "2026-08-20T13:31:27+08:00"
     },
     "20260820-joel-lewenstein-crafting-last-mile-delight.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "a0c2483e77e8459b7191ba6fd40d8bf75be6f86de4af5eb1d46798c124989511",
+      "canonical_url": "https://www.ideo.com/journal/crafting-the-last-mile-of-delight",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "6dc1f113c4ae894c3f4752bbc082e24a6c6aa19f3993a421411d218282cf8aa0",
+      "object_size": 2628,
       "raw_file": "20260820-joel-lewenstein-crafting-last-mile-delight.md",
+      "raw_object_key": "raw/2026/08/20260820-joel-lewenstein-crafting-last-mile-delight/6dc1f113c4ae894c3f4752bbc082e24a6c6aa19f3993a421411d218282cf8aa0.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-joel-lewenstein-crafting-last-mile-delight.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260820-rachel-laycock-citizens-agents-experts.md": {
       "body_sha256": "3fdfdeb28860b0fb1d783d250c6fc7fae742715bd06884d0e971cba0156d4007",
@@ -3036,12 +3190,19 @@
       "updated_at": "2026-08-25T15:30:11+08:00"
     },
     "20260822-anthropics-approach-to-teaching-and-learning-ai.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "beadda35814cdea6911ab436ba5facdaa5e657731825341bb4af9f32428cbfdc",
+      "canonical_url": "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai",
       "compiled_at": "2026-08-22T12:58:00+08:00",
+      "object_sha256": "0efcc465573bb1ad157877511b90d03a42c918be91899651bb49fd216d78c7ff",
+      "object_size": 4447,
       "raw_file": "20260822-anthropics-approach-to-teaching-and-learning-ai.md",
+      "raw_object_key": "raw/2026/08/20260822-anthropics-approach-to-teaching-and-learning-ai/0efcc465573bb1ad157877511b90d03a42c918be91899651bb49fd216d78c7ff.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260822-anthropics-approach-to-teaching-and-learning-ai.md",
-      "updated_at": "2026-08-22T12:58:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260822-claude-code-guide-for-startups.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -3209,13 +3370,19 @@
       "updated_at": "2026-08-27T15:53:36+08:00"
     },
     "20260826-openai-hf-incident-road-ahead.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "ab876cf0359da66799b153decfb859483b08ea76c381740d0bc55adc3c50aa07",
+      "canonical_url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "b1e2fca8eb527ca7e9a43f1aff5ab7374d8e99ba08b5219a509c770d0a462879",
+      "object_size": 2362,
       "raw_file": "20260826-openai-hf-incident-road-ahead.md",
+      "raw_object_key": "raw/2026/08/20260826-openai-hf-incident-road-ahead/b1e2fca8eb527ca7e9a43f1aff5ab7374d8e99ba08b5219a509c770d0a462879.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260826-openai-hf-incident-road-ahead.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260826-warp-self-improving-agents-on-claude.md": {
       "body_sha256": "13d351d8fbeb81bb399811f06be48ac671a857cd6fc8b12d524001fe895d7c14",
@@ -4687,13 +4854,19 @@
       "updated_at": "2026-10-22T09:55:24+08:00"
     },
     "20261022-hf-thinkingbox-db-grading-rl.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "1c15eb5b0036963dce60f3213e6235e521052def10a1b9ad7648b2b87711a4c2",
+      "canonical_url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
       "compiled_at": "2026-10-28T10:14:07+08:00",
+      "object_sha256": "3ebc17a2e6170433cd21fc922a46e634526a3a7887486a5e8592ba424fde7d05",
+      "object_size": 2476,
       "raw_file": "20261022-hf-thinkingbox-db-grading-rl.md",
+      "raw_object_key": "raw/2026/10/20261022-hf-thinkingbox-db-grading-rl/3ebc17a2e6170433cd21fc922a46e634526a3a7887486a5e8592ba424fde7d05.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261022-hf-thinkingbox-db-grading-rl.md",
-      "updated_at": "2026-10-28T10:14:07+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20261022-latentspace-modal-d.md": {
       "body_sha256": "73131d31855fcf6138f5f510ca67ee28ebffc251f9c19853aee8f32d9576c4f7",
@@ -5324,12 +5497,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "A Day in the Life of a Palantir Forward Deployed Software Engineer.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "47cb0f98cecadfd5bd8a45206286ba805a4a89026bb5a0d7962ef9ad3c689515",
+      "canonical_url": "https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "object_sha256": "43cf533cd80f7a761c61f82d96ef058c1da7d0b624b5dabc57c49b33ef8a0b1c",
+      "object_size": 3856,
       "raw_file": "A Day in the Life of a Palantir Forward Deployed Software Engineer.md",
+      "raw_object_key": "raw/undated/A Day in the Life of a Palantir Forward Deployed Software Engineer/43cf533cd80f7a761c61f82d96ef058c1da7d0b624b5dabc57c49b33ef8a0b1c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/A Day in the Life of a Palantir Forward Deployed Software Engineer.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "AI and the Future of Cybersecurity Why Openness Matters.md": {
       "body_sha256": "93188229c06329436b9d1b2650b53f6494b9da02eaee167e19d596cd01729370",
@@ -5407,12 +5587,19 @@
       "updated_at": "2026-12-01T07:36:20.201Z"
     },
     "Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "32b353e584790d7d935ef6b9b5d7e5568d10dabdec50dba7833c8caf2fda2fbd",
+      "canonical_url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=67129",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "object_sha256": "6a2326122968ed07eefd3cad50c1211f56fe3175b13ae1de70d2270afb4e8527",
+      "object_size": 4192,
       "raw_file": "Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School.md",
+      "raw_object_key": "raw/undated/Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School/6a2326122968ed07eefd3cad50c1211f56fe3175b13ae1de70d2270afb4e8527.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School.md",
-      "updated_at": "2026-07-09T13:16:36+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "Building an MCP Ecosystem at Pinterest.md": {
       "body_sha256": "3a177cdbe1dc4c7d8d271a1b0d93e7a69adb58bc4183885d903e6f778e18694c",
@@ -5502,12 +5689,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Forward Deployed Engineer (FDE) - NYC.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "8be50f8432f480c61014fe722af8919b790c82d24c1aaa5bb9b1d7a5a2807501",
+      "canonical_url": "https://openai.com/careers/forward-deployed-engineer-(fde)-nyc-new-york-city/",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "object_sha256": "76756628b37de0432f57994baddc8260cbccf54498f6f8c3d2927f9328313850",
+      "object_size": 3008,
       "raw_file": "Forward Deployed Engineer (FDE) - NYC.md",
+      "raw_object_key": "raw/undated/Forward Deployed Engineer (FDE) - NYC/76756628b37de0432f57994baddc8260cbccf54498f6f8c3d2927f9328313850.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Forward Deployed Engineer (FDE) - NYC.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？.md": {
       "body_sha256": "704de3d999d501cbc5caceed028c146437c589ccd6288bc25cc942e862fae593",
@@ -5518,12 +5712,19 @@
       "updated_at": "2026-07-09T13:16:38+08:00"
     },
     "Forward deployed engineering at OpenAI.md": {
+      "archived_at": "2026-12-02T16:07:11+08:00",
       "body_sha256": "33242c7efb046871ad268473ae050c82d93dc06951eeb30a6ec678813820762e",
+      "canonical_url": "https://openai.com/business/the-openai-deployment-company/",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "object_sha256": "f01f25de98275efa59a1e3811340ad23ee496b7d907f6c9fca9b8b9d9682dae5",
+      "object_size": 3032,
       "raw_file": "Forward deployed engineering at OpenAI.md",
+      "raw_object_key": "raw/undated/Forward deployed engineering at OpenAI/f01f25de98275efa59a1e3811340ad23ee496b7d907f6c9fca9b8b9d9682dae5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Forward deployed engineering at OpenAI.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "From Strategy to Shelf How P&G Is Deploying AI.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -6061,6 +6262,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T15:54:02+08:00",
+  "updated_at": "2026-12-02T16:07:11+08:00",
   "version": 1
 }

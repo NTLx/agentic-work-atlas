@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Crafting the last mile of delight"
-source_raw:
-  - "[[20260820-joel-lewenstein-crafting-last-mile-delight]]"
 canonical_url: "https://www.ideo.com/journal/crafting-the-last-mile-of-delight"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Joel Lewenstein direct IDEO interview"
   - "about 30 design/research/content staff; code-first/prototype-first"

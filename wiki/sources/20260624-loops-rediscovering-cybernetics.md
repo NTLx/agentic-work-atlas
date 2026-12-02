@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Loops: AI 编码世界重新发现了控制论"
-source_raw:
-  - "[[20260624-loops-rediscovering-cybernetics]]"
 created: 2026-07-08
 updated: 2026-07-08
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: synthesized
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/PeyMonee/status/2069864394180452817"
 ---
 
 # Loops: AI 编码世界重新发现了控制论

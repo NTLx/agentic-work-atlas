@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Anthropic's Approach to Teaching and Learning AI（Claude Academy 介绍）"
-source_raw:
-  - "[[20260822-anthropics-approach-to-teaching-and-learning-ai]]"
 created: 2026-08-22
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - anthropic-official
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai"
 ---
 
 # Anthropic's Approach to Teaching and Learning AI（Claude Academy 介绍）

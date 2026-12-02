@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Google AMIE: 从诊断推理到疾病管理到全国临床研究"
-source_raw:
-  - "[[20260617-google-amie-research-arc]]"
 created: 2026-06-18
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - medical-AI
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
 ---
 
 # Google AMIE: 从诊断推理到疾病管理到全国临床研究

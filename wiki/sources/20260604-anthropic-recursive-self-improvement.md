@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Anthropic：当 AI 改写 AI 自身（递归自我改进的一手数据）"
-source_raw:
-  - "[[20260604-anthropic-recursive-self-improvement]]"
 created: 2026-06-06
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - ai-deployment
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/institute/recursive-self-improvement"
 ---
 
 # Anthropic：When AI builds itself（AI 参与 AI 研发的证据）

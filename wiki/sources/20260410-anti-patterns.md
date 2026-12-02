@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Anti-patterns: things to avoid"
-source_raw:
-  - "[[20260410-anti-patterns]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -13,6 +11,9 @@ tags:
   - coding-agents
   - agentic-engineering
   - code-review
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/"
 ---
 
 # Anti-patterns: things to avoid

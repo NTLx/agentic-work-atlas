@@ -1,12 +1,13 @@
 ---
 type: source-summary
 title: "Mollick《Co-Existence》：Co-Intelligence 时代结束，与有时比你强的 AI 协商"
-source_raw:
-  - "[[20260604-mollick-coexistence]]"
 created: 2026-06-06
 updated: 2026-11-28
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence"
 ---
 
 # Mollick《Co-Existence》：Co-Intelligence 时代结束，与有时比你强的 AI 协商

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Last Technical Interview"
-source_raw:
-  - "[[20260529-last-technical-interview]]"
 created: 2026-05-31
 updated: 2026-11-29
 evidence_level: low
@@ -12,6 +10,9 @@ tags:
   - hiring
   - software-engineering
   - work-evolution
+raw_state: full
+raw_storage: r2
+canonical_url: "https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564"
 ---
 
 # The Last Technical Interview

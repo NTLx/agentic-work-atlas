@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "A Day in the Life of a Palantir Forward Deployed Software Engineer"
-source_raw:
-  - "[[A Day in the Life of a Palantir Forward Deployed Software Engineer]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - enterprise
   - deployment
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1"
 ---
 
 # A Day in the Life of a Palantir Forward Deployed Software Engineer

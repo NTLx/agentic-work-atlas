@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Forward deployed engineering at OpenAI"
-source_raw:
-  - "[[Forward deployed engineering at OpenAI]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - enterprise
   - deployment
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/business/the-openai-deployment-company/"
 ---
 
 # Forward deployed engineering at OpenAI

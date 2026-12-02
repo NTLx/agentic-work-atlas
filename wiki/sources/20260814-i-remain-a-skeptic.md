@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Why I remain a skeptic"
-source_raw:
-  - "[[20260814-i-remain-a-skeptic]]"
 created: "2026-08-19"
 updated: "2026-11-29"
 tags:
@@ -12,6 +10,9 @@ tags:
   - software-philosophy
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.jsbarretto.com/post/i-remain-a-skeptic"
 ---
 
 # Why I remain a skeptic — Joshua Barretto (2026-08-14)

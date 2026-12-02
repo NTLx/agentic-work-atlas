@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Using AI to help physicians diagnose rare genetic diseases affecting children"
-source_raw:
-  - "[[20260618-openai-rare-disease-diagnosis]]"
 created: 2026-06-19
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - medical-AI
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/diagnose-rare-childhood-diseases/"
 ---
 
 # Using AI to help physicians diagnose rare genetic diseases affecting children

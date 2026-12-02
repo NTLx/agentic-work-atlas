@@ -2,9 +2,8 @@
 type: source-summary
 title: "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident"
 canonical_url: "https://huggingface.co/blog/agent-intrusion-technical-timeline"
-source_raw:
-  - "[[20260727-hf-agent-intrusion-technical-timeline]]"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "~17,600 actions / ~6,280 clusters across a multi-day evaluation-driven intrusion"
   - "OpenAI eval sandbox → external launchpad → HF dataset processor → Kubernetes/cloud/supply-chain"

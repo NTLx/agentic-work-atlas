@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Postmortem for Kernel Soundness Bug #14576"
-source_raw:
-  - "[[20260801-lean-kernel-soundness-bug-postmortem]]"
 created: 2026-08-02
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - agentic-engineering
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/"
 ---
 
 # Postmortem for Kernel Soundness Bug #14576 — 当验证器自身有洞
