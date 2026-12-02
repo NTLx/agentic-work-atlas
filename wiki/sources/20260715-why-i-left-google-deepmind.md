@@ -3,8 +3,7 @@ type: source-summary
 title: "Why I Left Google DeepMind"
 canonical_url: "https://turntrout.com/why-i-left-google-deepmind"
 raw_state: full
-source_raw:
-  - "[[20260715-why-i-left-google-deepmind]]"
+raw_storage: r2
 source_locator: "章节锚点：The Pentagon tries to intimidate Anthropic、The Framework I created、Google quietly signs the deal、Reflections；核心证据围绕 Google/Pentagon 合同、Anthropic 红线与承诺代价。"
 created: 2026-07-16
 updated: 2026-11-30

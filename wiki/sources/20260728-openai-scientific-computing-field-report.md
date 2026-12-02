@@ -3,8 +3,7 @@ type: source-summary
 title: "Scientific computing in the age of agentic AI: an exploratory field report（完整版）"
 canonical_url: "https://openai.com/index/scientific-computing-agentic-ai/"
 raw_state: full
-source_raw:
-  - "[[20260728-openai-scientific-computing-field-report]]"
+raw_storage: r2
 created: 2026-07-29
 updated: 2026-11-30
 tags:

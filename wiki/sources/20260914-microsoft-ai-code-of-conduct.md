@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Humanist AI Code of Conduct"
-source_raw:
-  - "[[20260914-microsoft-ai-code-of-conduct]]"
 canonical_url: "https://microsoft.ai/code-of-conduct/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-28
 tags:

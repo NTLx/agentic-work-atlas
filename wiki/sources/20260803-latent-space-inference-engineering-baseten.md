@@ -3,8 +3,7 @@ type: source-summary
 title: "Inference Engineering (Latent Space / Baseten)"
 canonical_url: "https://www.latent.space/p/inference-eng"
 raw_state: full
-source_raw:
-  - "[[20260803-latent-space-inference-engineering-baseten]]"
+raw_storage: r2
 source_locator: "Latent Space Inference Engineering（2026-08-03）：00:00:00 / 00:03:18 / 00:28:22 / 00:32:15 分别定位 200K-token KV-cache routing、speculative decoding、quantization 与推理加速；另涵盖 production-ready serving。"
 created: 2026-08-13
 updated: 2026-11-29

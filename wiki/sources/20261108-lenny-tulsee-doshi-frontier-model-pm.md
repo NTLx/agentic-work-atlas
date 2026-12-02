@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini)"
-source_raw:
-  - "[[20261108-lenny-tulsee-doshi-frontier-model-pm]]"
 canonical_url: "https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier"
 raw_state: full
+raw_storage: r2
 created: 2026-11-09
 updated: 2026-11-30
 tags:

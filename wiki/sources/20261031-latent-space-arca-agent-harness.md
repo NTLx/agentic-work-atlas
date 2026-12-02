@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Agents Prompt People: Using Agents for Long-Horizon Financial Work"
-source_raw:
-  - "[[20261031-latent-space-arca-agent-harness]]"
 canonical_url: "https://latent.space/p/arca/"
 raw_state: full
+raw_storage: r2
 created: 2026-11-05
 updated: 2026-11-30
 tags:

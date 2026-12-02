@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)"
-source_raw:
-  - "[[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - claude-code
   - product-management
+raw_state: full
+raw_storage: r2
+canonical_url: "https://youtu.be/PplmzlgE0kg"
 ---
 
 # How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Inside the black box of AI: How AI models actually think | Emmanuel Ameisen (Anthropic)"
-source_raw:
-  - "[[20261018-lenny-emmanuel-ameisen-interpretability]]"
 canonical_url: "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on"
 raw_state: full
+raw_storage: r2
 created: 2026-10-18
 updated: 2026-11-29
 tags:

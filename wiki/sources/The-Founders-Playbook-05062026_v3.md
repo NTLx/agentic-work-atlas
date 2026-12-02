@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "The-Founders-Playbook-05062026_v3"
-source_raw:
-  - "[[The-Founders-Playbook-05062026_v3]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/resources"
 ---
 
 # The Founder's Playbook: Building an AI-Native Startup

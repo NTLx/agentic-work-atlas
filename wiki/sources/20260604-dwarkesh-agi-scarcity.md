@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AGI 之后什么仍然稀缺？Imas 与 Trammell 在 Dwarkesh 上的对谈"
-source_raw:
-  - "[[20260604-dwarkesh-agi-scarcity]]"
 created: 2026-06-06
 updated: 2026-11-29
 evidence_level: low
@@ -10,6 +8,9 @@ claim_type: mixed
 tags:
   - source-summary
   - economy
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.dwarkesh.com/p/alex-imas-phil-trammell"
 ---
 
 # AGI 之后什么仍然稀缺？Imas 与 Trammell 在 Dwarkesh 上的对谈

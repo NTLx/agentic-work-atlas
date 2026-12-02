@@ -3,8 +3,7 @@ type: source-summary
 title: "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design"
 canonical_url: "https://arxiv.org/abs/2608.13560"
 raw_state: full
-source_raw:
-  - "[[20260815-autodesign-meta-harness-optimization]]"
+raw_storage: r2
 created: 2026-08-16
 updated: 2026-11-28
 tags:

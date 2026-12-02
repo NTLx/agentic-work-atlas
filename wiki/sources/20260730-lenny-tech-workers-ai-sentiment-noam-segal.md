@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How tech workers actually feel about AI in 2026 | Annual AI sentiment survey"
-source_raw:
-  - "[[20260730-lenny-tech-workers-ai-sentiment-noam-segal]]"
 created: 2026-07-30
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - skill-atrophy
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://podcasts.apple.com/us/podcast/how-tech-workers-actually-feel-about-ai-in-2026-annual/id1627920305?i=1000776463951"
 ---
 
 # How tech workers actually feel about AI in 2026 | Annual AI sentiment survey

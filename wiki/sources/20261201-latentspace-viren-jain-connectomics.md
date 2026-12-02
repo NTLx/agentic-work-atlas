@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research"
-source_raw:
-  - "[[20261201-latentspace-viren-jain-connectomics]]"
 canonical_url: "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research"
 raw_state: full
+raw_storage: r2
 created: 2026-12-01
 updated: 2026-12-01
 tags:

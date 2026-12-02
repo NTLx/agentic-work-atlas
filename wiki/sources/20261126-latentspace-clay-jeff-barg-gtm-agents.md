@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How Clay Builds GTM Agents — Jeff Barg, Head of AI"
-source_raw:
-  - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
 canonical_url: "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai"
 raw_state: full
+raw_storage: r2
 created: 2026-11-27
 updated: 2026-11-30
 tags:

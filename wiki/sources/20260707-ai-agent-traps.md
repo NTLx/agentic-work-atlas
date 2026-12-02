@@ -3,8 +3,7 @@ type: source-summary
 title: "AI Agent Traps"
 canonical_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438"
 raw_state: full
-source_raw:
-  - "[[20260707-ai-agent-traps]]"
+raw_storage: r2
 created: 2026-07-07
 updated: 2026-11-29
 tags:

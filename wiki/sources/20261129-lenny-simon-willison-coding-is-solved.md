@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Coding is solved—now what do we do? | Simon Willison"
-source_raw:
-  - "[[20261129-lenny-simon-willison-coding-is-solved]]"
 canonical_url: "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
 raw_state: full
+raw_storage: r2
 created: 2026-11-30
 updated: 2026-11-30
 tags:

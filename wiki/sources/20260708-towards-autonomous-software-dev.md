@@ -3,8 +3,7 @@ type: source-summary
 title: "Towards Autonomous Software Development (Position Paper, 完整版)"
 canonical_url: "https://rdi.berkeley.edu/assets/position-auto-sd.pdf"
 raw_state: full
-source_raw:
-  - "[[20260708-towards-autonomous-software-dev]]"
+raw_storage: r2
 created: 2026-07-28
 updated: 2026-11-29
 tags:

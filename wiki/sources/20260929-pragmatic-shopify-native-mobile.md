@@ -2,9 +2,8 @@
 type: source-summary
 title: "Why has Shopify dropped React Native?"
 canonical_url: "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile"
-source_raw:
-  - "[[20260929-pragmatic-shopify-native-mobile]]"
 raw_state: full
+raw_storage: r2
 created: 2026-10-12
 updated: 2026-11-29
 tags:

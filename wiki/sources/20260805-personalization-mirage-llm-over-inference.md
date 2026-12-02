@@ -3,8 +3,7 @@ type: source-summary
 title: "The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads"
 canonical_url: "https://arxiv.org/abs/2608.04570"
 raw_state: full
-source_raw:
-  - "[[20260805-personalization-mirage-llm-over-inference]]"
+raw_storage: r2
 created: 2026-08-07
 updated: 2026-11-29
 tags:

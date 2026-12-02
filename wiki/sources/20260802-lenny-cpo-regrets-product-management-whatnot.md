@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "This CPO regrets that product management exists | Tom Verrilli (CPO of Whatnot)"
-source_raw:
-  - "[[20260802-lenny-cpo-regrets-product-management-whatnot]]"
 created: 2026-08-13
 updated: 2026-11-30
 tags:
@@ -11,6 +9,9 @@ tags:
   - product-management
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.lennysnewsletter.com/p/this-cpo-regrets-that-product-management"
 ---
 
 # This CPO regrets that product management exists | Tom Verrilli (CPO of Whatnot)

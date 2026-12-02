@@ -3,8 +3,7 @@ type: source-summary
 title: "Empty Shelves or Lost Keys? Recall Is the Bottleneck for Parametric Factuality"
 canonical_url: "https://arxiv.org/abs/2602.14080"
 raw_state: full
-source_raw:
-  - "[[20260215-recall-bottleneck-parametric-factuality]]"
+raw_storage: r2
 created: 2026-08-13
 updated: 2026-11-29
 tags:

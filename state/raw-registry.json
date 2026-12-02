@@ -127,15 +127,20 @@
       "updated_at": "2026-09-19T21:12:00+08:00"
     },
     "20260215-recall-bottleneck-parametric-factuality.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "647fa20cc7cca261a0c0d8ca80612375d92edc58d14054b48cf68e66d9a8b336",
       "canonical_url": "https://arxiv.org/abs/2602.14080",
       "compiled_at": "2026-08-13T10:54:31+08:00",
+      "object_sha256": "207e15e51ba57c2a894ede9eb5c5903175a60ae02d0b4363052d5caf9563692d",
+      "object_size": 239537,
       "raw_file": "20260215-recall-bottleneck-parametric-factuality.md",
+      "raw_object_key": "raw/2026/02/20260215-recall-bottleneck-parametric-factuality/207e15e51ba57c2a894ede9eb5c5903175a60ae02d0b4363052d5caf9563692d.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260215-recall-bottleneck-parametric-factuality.pdf SHA-256 b3543f6761395d0d65270c5e70f6534e0800b5ba58e9e250c4b91cd4dcb87fd9，Git 63e3eab47743353b90b4420faf7edb517573689b；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260215-recall-bottleneck-parametric-factuality.md",
-      "updated_at": "2026-12-01T08:51:30.500Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260218-forge-formal-policy-enforcement.md": {
       "body_sha256": "d84e058a5678c4e704d89daecfb371b8805b8589403b6e5d2c8701a5d9a20ab7",
@@ -577,15 +582,20 @@
       "updated_at": "2026-09-19T23:00:00+08:00"
     },
     "20260529-ceo-ai-psychosis-equity-podcast.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "fcd29ba145e7913fa786a84ff1e93b78396fb669db68ded44363e305a5c76718",
       "canonical_url": "https://techcrunch.com/2026/05/27/tech-ceos-are-apparently-suffering-from-ai-psychosis/",
       "compiled_at": "2026-07-09T13:16:23+08:00",
+      "object_sha256": "751d940356859ac9d99558b79dd38498bb295afc2124c07d8366cb7d3a2d676d",
+      "object_size": 51965,
       "raw_file": "20260529-ceo-ai-psychosis-equity-podcast.md",
+      "raw_object_key": "raw/2026/05/20260529-ceo-ai-psychosis-equity-podcast/751d940356859ac9d99558b79dd38498bb295afc2124c07d8366cb7d3a2d676d.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260529-ceo-ai-psychosis-equity-podcast.md",
-      "updated_at": "2026-12-01T07:39:03.308Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260529-gemini-co-leads-origins.md": {
       "body_sha256": "00bfefeceac9f18af1a719fb920da28b53127c07bb8851620a832ba93c398157",
@@ -728,12 +738,19 @@
       "updated_at": "2026-07-09T13:16:25+08:00"
     },
     "20260604-dwarkesh-agi-scarcity.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "8940ce5b5a468ad1a4c61733a568289cb278c438de8a57681911d5549d98fd7a",
+      "canonical_url": "https://www.dwarkesh.com/p/alex-imas-phil-trammell",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "object_sha256": "23c6126ddaecb8e17e30f0a6358cbca3c103f0260a36835b18c629951cedf751",
+      "object_size": 5208,
       "raw_file": "20260604-dwarkesh-agi-scarcity.md",
+      "raw_object_key": "raw/2026/06/20260604-dwarkesh-agi-scarcity/23c6126ddaecb8e17e30f0a6358cbca3c103f0260a36835b18c629951cedf751.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260604-dwarkesh-agi-scarcity.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260604-mollick-coexistence.md": {
       "body_sha256": "662ec6d52b2b38201b0ae2672c8fb5b40ed015d2e9147495eee8dd5a99e5c39a",
@@ -1388,15 +1405,20 @@
       "updated_at": "2026-07-09T13:16:34+08:00"
     },
     "20260707-ai-agent-traps.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "98a366536178ac4da2e630b1c751b3ce38503ed2d03a45da0716faa20b557181",
       "canonical_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438",
       "compiled_at": "2026-07-09T13:16:45+08:00",
+      "object_sha256": "b909a06a99becb1ade90498b66b805c4df722ff5869bba6d73285adebe369fc2",
+      "object_size": 97915,
       "raw_file": "20260707-ai-agent-traps.md",
+      "raw_object_key": "raw/2026/07/20260707-ai-agent-traps/b909a06a99becb1ade90498b66b805c4df722ff5869bba6d73285adebe369fc2.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260707-ai-agent-traps.pdf SHA-256 603f0cae8cd8ab944f3e700a169d325120db42239075350d07c8183da71a527c，Git 706c4609f7a900bd6c571ab2c894f9ae1f8755e7；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260707-ai-agent-traps.md",
-      "updated_at": "2026-12-01T08:15:00.979Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260707-intelligence-is-free-data-systems-for-of-by-agents.md": {
       "body_sha256": "f7527b1c979e8924a085382b4cf0ae29052677211041137ad5746dcdb3bfd71c",
@@ -1432,15 +1454,20 @@
       "updated_at": "2026-09-20T09:48:00+08:00"
     },
     "20260708-towards-autonomous-software-dev.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "814b2e332d6ec64105d5caf7dcbb400c7c1b9e1eba4a4e6ae1620a5eab4aa695",
       "canonical_url": "https://rdi.berkeley.edu/assets/position-auto-sd.pdf",
       "compiled_at": "2026-07-28T15:04:12+08:00",
+      "object_sha256": "4f0d043be8c80d4c14229eb5c29acb2df59116e5d014f430ade18ce09fed6fd2",
+      "object_size": 163816,
       "raw_file": "20260708-towards-autonomous-software-dev.md",
+      "raw_object_key": "raw/2026/07/20260708-towards-autonomous-software-dev/4f0d043be8c80d4c14229eb5c29acb2df59116e5d014f430ade18ce09fed6fd2.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260708-towards-autonomous-software-dev.pdf SHA-256 d046c88d7eeb5f22b145e6bbca0df31e68b64d4f9a035d66a9df6ce1c43a7a31，Git 1960ec68c4c1c72ffab9ea5af0ce945ba97971b3；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-towards-autonomous-software-dev.md",
-      "updated_at": "2026-12-01T08:51:30.500Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260708-vercel-agent.md": {
       "body_sha256": "bc547bf83a09149a8e9f66d9fc49f16cd938f76b6ab7526f25320527c29abffc",
@@ -1496,12 +1523,19 @@
       "updated_at": "2026-07-13T11:36:54+08:00"
     },
     "20260713-agentic-misalignment-summer-2026.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "79024d23bd08971584ee8e29258332a1d335c62a24ba10980438b2e538416ba1",
+      "canonical_url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
       "compiled_at": "2026-07-16T11:39:43+08:00",
+      "object_sha256": "63310df66e101076566d32a1f0abb74da3b56a0cac62a49c2afb14ab83199272",
+      "object_size": 87500,
       "raw_file": "20260713-agentic-misalignment-summer-2026.md",
+      "raw_object_key": "raw/2026/07/20260713-agentic-misalignment-summer-2026/63310df66e101076566d32a1f0abb74da3b56a0cac62a49c2afb14ab83199272.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260713-agentic-misalignment-summer-2026.md",
-      "updated_at": "2026-07-16T11:39:43+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260713-martin-fowler-fragments-july-2026.md": {
       "body_sha256": "5673c85658db6e94bee200bde458e8cf58efae7c39c9b81acd711f653c6a26cb",
@@ -1548,15 +1582,20 @@
       "updated_at": "2026-08-25T01:13:10+08:00"
     },
     "20260715-why-i-left-google-deepmind.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "b3c4746b818d30c62bf53547f996d00234c58113d8806d65440d820fa9830b26",
       "canonical_url": "https://turntrout.com/why-i-left-google-deepmind",
       "compiled_at": "2026-07-16T11:42:00+08:00",
+      "object_sha256": "15a8d9d156e5ebfaafd2cfdcfa1e07b06e62e9c298af0e06183571eaf28b4656",
+      "object_size": 94155,
       "raw_file": "20260715-why-i-left-google-deepmind.md",
+      "raw_object_key": "raw/2026/07/20260715-why-i-left-google-deepmind/15a8d9d156e5ebfaafd2cfdcfa1e07b06e62e9c298af0e06183571eaf28b4656.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260715-why-i-left-google-deepmind.md",
-      "updated_at": "2026-12-01T07:47:10.327Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260717-openai-scorecard-ai-age.md": {
       "body_sha256": "ebae118be77caea5e15d716c12b9fbb5b3b16b165dbd9d90b28dbaf4abecf691",
@@ -1715,15 +1754,20 @@
       "updated_at": "2026-07-29T17:20:00+08:00"
     },
     "20260728-openai-scientific-computing-field-report.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "176da23d6873d9b2e977d3321094aaef465b16e0a05ec5c71073987ad5058cd9",
       "canonical_url": "https://openai.com/index/scientific-computing-agentic-ai/",
       "compiled_at": "2026-07-29T17:20:00+08:00",
+      "object_sha256": "ab9e689a5e307ac0ee533daa20239ba903b9b151382ce971149a44fd71dfbffe",
+      "object_size": 165462,
       "raw_file": "20260728-openai-scientific-computing-field-report.md",
+      "raw_object_key": "raw/2026/07/20260728-openai-scientific-computing-field-report/ab9e689a5e307ac0ee533daa20239ba903b9b151382ce971149a44fd71dfbffe.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260728-openai-scientific-computing-field-report.pdf SHA-256 195870578f3cdc21128252d2ab0dcdafeb70f6783c086e8c96f24d035adee127，Git 90e18336e38acd7ed2cd3647a5ff70990201efdb；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-openai-scientific-computing-field-report.md",
-      "updated_at": "2026-12-01T08:51:30.500Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260728-openrouter-evaluate-llm-provider-performance.md": {
       "body_sha256": "f7d5ae97ee0a0b5be3c67940e600b03905ac3b74609c12501e6b529de3bd2beb",
@@ -1792,12 +1836,19 @@
       "updated_at": "2026-08-25T08:45:44+08:00"
     },
     "20260730-lenny-tech-workers-ai-sentiment-noam-segal.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "e5c4f4f0d174692bc3d40f6abbc05a24af6424c42ec7195d3dd9eaf2a4789e47",
+      "canonical_url": "https://podcasts.apple.com/us/podcast/how-tech-workers-actually-feel-about-ai-in-2026-annual/id1627920305?i=1000776463951",
       "compiled_at": "2026-07-30T20:36:10+08:00",
+      "object_sha256": "601891b09a0697714772eb7ea2bd9430a889b86c20d0f380f0d69079fe8b2d03",
+      "object_size": 54400,
       "raw_file": "20260730-lenny-tech-workers-ai-sentiment-noam-segal.md",
+      "raw_object_key": "raw/2026/07/20260730-lenny-tech-workers-ai-sentiment-noam-segal/601891b09a0697714772eb7ea2bd9430a889b86c20d0f380f0d69079fe8b2d03.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-lenny-tech-workers-ai-sentiment-noam-segal.md",
-      "updated_at": "2026-07-30T20:36:10+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260730-palantir-industry-ai-unified-namespace.md": {
       "body_sha256": "7046e6a046971488fb8ee5831cae8e70d63ce671c77443a37bf48081837d3bcf",
@@ -1859,25 +1910,36 @@
       "updated_at": "2026-07-30T20:28:47+08:00"
     },
     "20260731-tragedy-cognitive-commons-ai-expertise.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "8a0be10ee95c6e6b65d9e64ffa3544f14dc08f2028745a7583bf4ee3f0398606",
+      "canonical_url": "https://arxiv.org/abs/2607.29380",
       "compiled_at": "2026-08-13T10:54:31+08:00",
+      "object_sha256": "98bfad25a3b8942f54a7f747789873f660bc01f449031b02e5491390ec206ee7",
+      "object_size": 101217,
       "raw_file": "20260731-tragedy-cognitive-commons-ai-expertise.md",
+      "raw_object_key": "raw/2026/07/20260731-tragedy-cognitive-commons-ai-expertise/98bfad25a3b8942f54a7f747789873f660bc01f449031b02e5491390ec206ee7.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "原 PDF 20260731-tragedy-cognitive-commons-ai-expertise.pdf SHA-256 22624688f04a9759f9b7bb846b2e7f64ccc3687786541bbe3992eecf5ba51b6d，Git e0b970641e95939a8250341dae3390643e4c044a；逐页保留全部可提取文本，视觉布局不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260731-tragedy-cognitive-commons-ai-expertise.md",
-      "updated_at": "2026-12-01T09:04:30.783Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260801-align-agent-environment-interface.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "7237087707ed234d87f36ad62961b3964e28e2f7413a172cf6781801b8f3d93c",
       "canonical_url": "https://arxiv.org/abs/2505.21055",
       "compiled_at": "2026-08-01T17:47:48+08:00",
+      "object_sha256": "3d53dbfc3c3a7d775f803f9f4a226850acf7583b5899a9baf07e0dba9d4349f4",
+      "object_size": 172955,
       "raw_file": "20260801-align-agent-environment-interface.md",
+      "raw_object_key": "raw/2026/08/20260801-align-agent-environment-interface/3d53dbfc3c3a7d775f803f9f4a226850acf7583b5899a9baf07e0dba9d4349f4.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260801-align-agent-environment-interface.pdf SHA-256 33fd5fb97d3b0fa3083139bddf0a43a8c459f77c902efc94701ee78bd906ddd5，Git d47680d97cbfc3063ee8e62b743541aee77cffdb；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260801-align-agent-environment-interface.md",
-      "updated_at": "2026-12-01T08:51:30.500Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260801-lean-kernel-soundness-bug-postmortem.md": {
       "body_sha256": "a94bac4e8b1a937906d0767f35a1ec15ec0a23b68a4b013dc633c34cc99bc3aa",
@@ -1904,12 +1966,19 @@
       "updated_at": "2026-08-01T22:58:18+08:00"
     },
     "20260802-lenny-cpo-regrets-product-management-whatnot.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "f20103251fc40ac609433418cd81aea6a4f09f8afccf8f6c506904d250af2612",
+      "canonical_url": "https://www.lennysnewsletter.com/p/this-cpo-regrets-that-product-management",
       "compiled_at": "2026-08-13T10:45:18+08:00",
+      "object_sha256": "fe819f5ddaa2db0496507a49318016706210ff6b7f1ce363f4ccc41215c380c9",
+      "object_size": 9119,
       "raw_file": "20260802-lenny-cpo-regrets-product-management-whatnot.md",
+      "raw_object_key": "raw/2026/08/20260802-lenny-cpo-regrets-product-management-whatnot/fe819f5ddaa2db0496507a49318016706210ff6b7f1ce363f4ccc41215c380c9.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260802-lenny-cpo-regrets-product-management-whatnot.md",
-      "updated_at": "2026-08-13T10:45:18+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260803-google-agent-skills-build-test-scale.md": {
       "body_sha256": "3e2d627d24315c4cb80a234f24d471406f12789d7fd633dc860a89cd8f7a4da5",
@@ -1920,15 +1989,20 @@
       "updated_at": "2026-08-13T10:54:31+08:00"
     },
     "20260803-latent-space-inference-engineering-baseten.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "9a6e1845aca2270f5f89a8b61a38da5c3d4ea4efe58919790e96805eadf739f2",
       "canonical_url": "https://www.latent.space/p/inference-eng",
       "compiled_at": "2026-08-13T10:54:31+08:00",
+      "object_sha256": "66cb9b1cfeb2f01592ce793b350981a6821cad863a6bdd133d7d72313710cd3e",
+      "object_size": 136236,
       "raw_file": "20260803-latent-space-inference-engineering-baseten.md",
+      "raw_object_key": "raw/2026/08/20260803-latent-space-inference-engineering-baseten/66cb9b1cfeb2f01592ce793b350981a6821cad863a6bdd133d7d72313710cd3e.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260803-latent-space-inference-engineering-baseten.md",
-      "updated_at": "2026-12-01T07:48:07.742Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260804-agent-development-lifecycle-adlc.md": {
       "body_sha256": "799c3cac3c5389b77f094135c4be0049996c148aa44958d8572d1abac84ceed3",
@@ -1972,15 +2046,20 @@
       "updated_at": "2026-08-06T16:36:38+08:00"
     },
     "20260805-personalization-mirage-llm-over-inference.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "84d8b9a97a7d1a3d5e85a2c05773c4399d9f98180b1dc7a8702b5ecdb3c6c9d9",
       "canonical_url": "https://arxiv.org/abs/2608.04570",
       "compiled_at": "2026-08-07T09:18:03+08:00",
+      "object_sha256": "03982297cd238e8663b0951de946efe386aa27b1e206ca602a826a70ebad1f44",
+      "object_size": 77040,
       "raw_file": "20260805-personalization-mirage-llm-over-inference.md",
+      "raw_object_key": "raw/2026/08/20260805-personalization-mirage-llm-over-inference/03982297cd238e8663b0951de946efe386aa27b1e206ca602a826a70ebad1f44.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260805-personalization-mirage-llm-over-inference.pdf SHA-256 980d7f9e629ed34ff0f2c5e37800d6dfaaedeccccb3744659451f5239ed2532b，Git b5e96011c67856479bcd1158f38616e7e794ba6a；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260805-personalization-mirage-llm-over-inference.md",
-      "updated_at": "2026-12-01T08:12:39.298Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260806-openai-chatgpt-work-adoption.md": {
       "body_sha256": "60e913e43e087cb827d2b96241ae71a1686252c3de1c2a39b99fcf0f43925906",
@@ -2123,15 +2202,20 @@
       "updated_at": "2026-08-19T08:19:15+08:00"
     },
     "20260815-autodesign-meta-harness-optimization.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "1180f16affe6ddce7f0873260c7d6b124087aab82932e263509091fdef18e1c8",
       "canonical_url": "https://arxiv.org/abs/2608.13560",
       "compiled_at": "2026-08-16T16:19:49+08:00",
+      "object_sha256": "5c03b7af9d1575abcac8ccb555e2f6ec6d410fd50a44b25a3e35b086e4de9402",
+      "object_size": 103136,
       "raw_file": "20260815-autodesign-meta-harness-optimization.md",
+      "raw_object_key": "raw/2026/08/20260815-autodesign-meta-harness-optimization/5c03b7af9d1575abcac8ccb555e2f6ec6d410fd50a44b25a3e35b086e4de9402.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260815-autodesign-meta-harness-optimization.pdf SHA-256 9e9b8532f29ab9d12756f4dba5cc8d1577feb9b0057ae1ae6f2bcc9f04ce06d8，Git 4050ba5793816aae7f0cf84f736aef6855b517f3；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260815-autodesign-meta-harness-optimization.md",
-      "updated_at": "2026-12-01T08:15:00.979Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260815-engineers-history-reinvention.md": {
       "body_sha256": "51d4b92df12a965b8b3f8289c60ecaacb11a10d9abd0747adc85c31826fec399",
@@ -2158,15 +2242,20 @@
       "updated_at": "2026-08-16T17:11:05+08:00"
     },
     "20260816-openai-head-of-design-best-time.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "f6afe82e099a317acab5bf6dfc9b0b0b0222ad91d4df7bb49fd9059d3e932bc0",
       "canonical_url": "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the",
       "compiled_at": "2026-08-17T10:29:07+08:00",
+      "object_sha256": "d11846505b9b851b35c3e91043308708c4fb7f6497fe82a994a6d2369235fc6a",
+      "object_size": 62351,
       "raw_file": "20260816-openai-head-of-design-best-time.md",
+      "raw_object_key": "raw/2026/08/20260816-openai-head-of-design-best-time/d11846505b9b851b35c3e91043308708c4fb7f6497fe82a994a6d2369235fc6a.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260816-openai-head-of-design-best-time.md",
-      "updated_at": "2026-12-01T07:40:25.927Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260819-anthropic-claude-tag-oncall.md": {
       "body_sha256": "62ac34ea3fe586f9fdd19d038b66bb0ec9ae089c6a9c02f900437d5cef57980a",
@@ -2325,15 +2414,20 @@
       "updated_at": "2026-08-26T11:51:11+08:00"
     },
     "20260825-apple-ontological-boundary-negotiation.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "971246650e127128c5092149473dbbef4319dae2895830f9ab26fc236a67c64d",
       "canonical_url": "https://machinelearning.apple.com/research/ontological-boundary-negotiation",
       "compiled_at": "2026-10-21T12:37:52+08:00",
+      "object_sha256": "bab5322243b5e342358abc779efbfaff46fa77ae9724c12146483d38fa441737",
+      "object_size": 103882,
       "raw_file": "20260825-apple-ontological-boundary-negotiation.md",
+      "raw_object_key": "raw/2026/08/20260825-apple-ontological-boundary-negotiation/bab5322243b5e342358abc779efbfaff46fa77ae9724c12146483d38fa441737.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-apple-ontological-boundary-negotiation.md",
-      "updated_at": "2026-12-01T07:48:44.480Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260825-dwarkesh-dylan-patel-3.md": {
       "body_sha256": "9e2f973cf7b5f014ec5f31cfbdf09c9630e9278b8657b9e9dbe2615c3983bdaa",
@@ -2762,13 +2856,19 @@
       "updated_at": "2026-10-05T00:46:39+08:00"
     },
     "20260914-microsoft-ai-code-of-conduct.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "07b9feba25b261504229ad3529e5b78b189917f98e6fd90df031224fb4f0c44b",
+      "canonical_url": "https://microsoft.ai/code-of-conduct/",
       "compiled_at": "2026-09-18T09:37:31+08:00",
+      "object_sha256": "32aee424f611e83a553643f4ddc94a07d1365f43c769de3a46026a82339e6c69",
+      "object_size": 104198,
       "raw_file": "20260914-microsoft-ai-code-of-conduct.md",
+      "raw_object_key": "raw/2026/09/20260914-microsoft-ai-code-of-conduct/32aee424f611e83a553643f4ddc94a07d1365f43c769de3a46026a82339e6c69.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260914-microsoft-ai-code-of-conduct.md",
-      "updated_at": "2026-09-18T09:37:31+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260915-claude-small-business-workflows.md": {
       "body_sha256": "91093917a4daa2174c6053e274cf79a7f32300aca4c1bec5d2f714027d74f61d",
@@ -3117,13 +3217,19 @@
       "updated_at": "2026-10-12T15:17:05+08:00"
     },
     "20260929-pragmatic-shopify-native-mobile.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "3952c3451cb5d8a56b9b06069dcdb5ecb67590585882317f7932102a15053ca8",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile",
       "compiled_at": "2026-10-12T15:22:30+08:00",
+      "object_sha256": "9a97acfdedeb2e2326fc5716733f423bb9d54089ae2db9f3fa1573e47cebacbe",
+      "object_size": 3354,
       "raw_file": "20260929-pragmatic-shopify-native-mobile.md",
+      "raw_object_key": "raw/2026/09/20260929-pragmatic-shopify-native-mobile/9a97acfdedeb2e2326fc5716733f423bb9d54089ae2db9f3fa1573e47cebacbe.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260929-pragmatic-shopify-native-mobile.md",
-      "updated_at": "2026-10-12T15:22:30+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260930-databricks-agentic-apps-ai-sprawl.md": {
       "body_sha256": "7a65ad52c54f236d6cf554c5eb90b6dbb9d4145ce15dedc49f368507372ef856",
@@ -3589,13 +3695,19 @@
       "updated_at": "2026-11-06T16:57:54+08:00"
     },
     "20261018-lenny-emmanuel-ameisen-interpretability.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "d4f92c92c1043e8b2acae2d48b06595789cd7ba7d11be79738998d141e449dd0",
+      "canonical_url": "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on",
       "compiled_at": "2026-10-18T22:56:06+08:00",
+      "object_sha256": "b6ed9e2046e0a48489c67c3b38311e30e9f458253d903874a4c3136e536a89e6",
+      "object_size": 72815,
       "raw_file": "20261018-lenny-emmanuel-ameisen-interpretability.md",
+      "raw_object_key": "raw/2026/10/20261018-lenny-emmanuel-ameisen-interpretability/b6ed9e2046e0a48489c67c3b38311e30e9f458253d903874a4c3136e536a89e6.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261018-lenny-emmanuel-ameisen-interpretability.md",
-      "updated_at": "2026-10-18T22:56:06+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261019-langchain-numan-eval-first-health-coach.md": {
       "body_sha256": "ed2341f4c234cb0a3b892fe5eb518da367fbc9dae15b7b3181d5414ee51cc8d0",
@@ -3799,13 +3911,19 @@
       "updated_at": "2026-12-01T09:29:07.409Z"
     },
     "20261026-latent-space-minos-ai-scientist-eval.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "3cadd87f8bb0fd07218a52741416ced161f0cc45134a3d13a1f0dd8b8997fe20",
+      "canonical_url": "https://www.youtube.com/watch?v=vhPCo-8K78U",
       "compiled_at": "2026-10-27T09:32:11+08:00",
+      "object_sha256": "5e463c9167e1883de99aaa4bc8ca03a4f64c7ed816a5ae37645138c856b035ef",
+      "object_size": 19928,
       "raw_file": "20261026-latent-space-minos-ai-scientist-eval.md",
+      "raw_object_key": "raw/2026/10/20261026-latent-space-minos-ai-scientist-eval/5e463c9167e1883de99aaa4bc8ca03a4f64c7ed816a5ae37645138c856b035ef.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261026-latent-space-minos-ai-scientist-eval.md",
-      "updated_at": "2026-10-27T09:32:11+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261027-a16z-databricks-future-of-firm.md": {
       "body_sha256": "61385594619b086404b8559104ad8d4fdb0cf34fde688e6e282784218029819e",
@@ -3879,13 +3997,19 @@
       "updated_at": "2026-11-26T12:31:44+08:00"
     },
     "20261028-latent-space-supabase-agents.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "3b020c42185a582020f2fcd9cf53dede2d0ecf0621cea405685a4bd7d83bbb64",
+      "canonical_url": "https://latent.space/p/supabase/",
       "compiled_at": "2026-11-05T16:03:38+08:00",
+      "object_sha256": "4c77c89b720ab2dcf6a8e6eacc997393d118c01e39e0053f806d8bf76dfaefa8",
+      "object_size": 104159,
       "raw_file": "20261028-latent-space-supabase-agents.md",
+      "raw_object_key": "raw/2026/10/20261028-latent-space-supabase-agents/4c77c89b720ab2dcf6a8e6eacc997393d118c01e39e0053f806d8bf76dfaefa8.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261028-latent-space-supabase-agents.md",
-      "updated_at": "2026-11-05T16:03:38+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261029-figma-fluent-editing-model.md": {
       "body_sha256": "953054915826d904d2b139f010470fc881c85cc1d24ebabfe622069b18a3fb83",
@@ -3921,13 +4045,19 @@
       "updated_at": "2026-11-30T17:33:37+08:00"
     },
     "20261031-latent-space-arca-agent-harness.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "fa9079ba338bfb563e59913a2d06f768f74b6114495659896d4ef5c4c52ed7a8",
+      "canonical_url": "https://latent.space/p/arca/",
       "compiled_at": "2026-11-05T16:03:36+08:00",
+      "object_sha256": "a5e8f64ab7189489119af9bfc99711fa17130e2d8a99bea6ae2302bb7a7aab51",
+      "object_size": 33718,
       "raw_file": "20261031-latent-space-arca-agent-harness.md",
+      "raw_object_key": "raw/2026/10/20261031-latent-space-arca-agent-harness/a5e8f64ab7189489119af9bfc99711fa17130e2d8a99bea6ae2302bb7a7aab51.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261031-latent-space-arca-agent-harness.md",
-      "updated_at": "2026-11-05T16:03:36+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261101-lenny-hector-serrano-wispr-flow-growth.md": {
       "body_sha256": "74d1330a6b66a4dfe2668faa91a9e826b999ff0d8ce30f6f1122efd7d2398bb0",
@@ -3996,13 +4126,19 @@
       "updated_at": "2026-11-09T13:34:47+08:00"
     },
     "20261108-lenny-tulsee-doshi-frontier-model-pm.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "54d780f06aa7365274b29fa14703029eba504ae419586952bd3f6002d52a761e",
+      "canonical_url": "https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier",
       "compiled_at": "2026-11-09T13:21:11+08:00",
+      "object_sha256": "b609f1842ed9dde2f79bb2d5bba876bbe01cbc04dbaf18f66c8c9d20674fab22",
+      "object_size": 65079,
       "raw_file": "20261108-lenny-tulsee-doshi-frontier-model-pm.md",
+      "raw_object_key": "raw/2026/11/20261108-lenny-tulsee-doshi-frontier-model-pm/b609f1842ed9dde2f79bb2d5bba876bbe01cbc04dbaf18f66c8c9d20674fab22.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261108-lenny-tulsee-doshi-frontier-model-pm.md",
-      "updated_at": "2026-11-09T13:21:11+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261108-n8n-turbodocx-contract-workflow.md": {
       "body_sha256": "1440f710280a4ab36b2f22484fd156b066db717f7fb38065f0486467ab6bdb00",
@@ -4233,13 +4369,19 @@
       "updated_at": "2026-11-26T12:42:13+08:00"
     },
     "20261126-latentspace-clay-jeff-barg-gtm-agents.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "a2c490e6ee8d9cd4bea35389628196fcc8b0cf750569eb3c11c01c9027c61a3e",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
       "compiled_at": "2026-11-27T08:53:00+08:00",
+      "object_sha256": "f0e8c2794234e47a0e782d1cc1a73a49ee2a18e0b71d21f029375626c0377a70",
+      "object_size": 112706,
       "raw_file": "20261126-latentspace-clay-jeff-barg-gtm-agents.md",
+      "raw_object_key": "raw/2026/11/20261126-latentspace-clay-jeff-barg-gtm-agents/f0e8c2794234e47a0e782d1cc1a73a49ee2a18e0b71d21f029375626c0377a70.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261126-latentspace-clay-jeff-barg-gtm-agents.md",
-      "updated_at": "2026-11-27T08:53:00+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261128-latentspace-g2i-gabe-greenberg-training-data-market.md": {
       "body_sha256": "e0703bfc7a3280e0beed60e27991790117fbe36e15d26b3d1ff49a0b5d4ce3ee",
@@ -4254,13 +4396,19 @@
       "updated_at": "2026-11-28T11:22:40+08:00"
     },
     "20261129-lenny-simon-willison-coding-is-solved.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "d9068c085219b2a42056f64b8794a46cbbc5860cf8bc45e6da513ba18b45dabf",
+      "canonical_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
       "compiled_at": "2026-11-30T10:47:28+08:00",
+      "object_sha256": "9e1b6f54f133bc904b286cf3cc8267d7f805cef7e14772761037cff601cf53bd",
+      "object_size": 80594,
       "raw_file": "20261129-lenny-simon-willison-coding-is-solved.md",
+      "raw_object_key": "raw/2026/11/20261129-lenny-simon-willison-coding-is-solved/9e1b6f54f133bc904b286cf3cc8267d7f805cef7e14772761037cff601cf53bd.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261129-lenny-simon-willison-coding-is-solved.md",
-      "updated_at": "2026-11-30T10:47:28+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261130-openai-the-future-of-the-firm.md": {
       "body_sha256": "926bb2ff0626f1a532591ad4833094fd26e39e509889de7d2fc38cc9d0e12b05",
@@ -4274,24 +4422,35 @@
       "updated_at": "2026-11-30T12:05:52+08:00"
     },
     "20261201-latentspace-viren-jain-connectomics.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "f312efdce52ea6a0dae6b02dd994d75e441d3b09b9d4fa82f38ec8f818b2abbf",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
       "compiled_at": "2026-12-01T08:34:40+08:00",
+      "object_sha256": "e256f8bece8076f0de25231a400d18b33a319ee42b224110716b7b357503d5c9",
+      "object_size": 106973,
       "raw_file": "20261201-latentspace-viren-jain-connectomics.md",
+      "raw_object_key": "raw/2026/12/20261201-latentspace-viren-jain-connectomics/e256f8bece8076f0de25231a400d18b33a319ee42b224110716b7b357503d5c9.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261201-latentspace-viren-jain-connectomics.md",
-      "updated_at": "2026-12-01T08:34:40+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "2608.19880-envharness-agent-learning.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
       "canonical_url": "https://arxiv.org/abs/2608.19880",
       "compiled_at": "2026-08-22T13:49:21+08:00",
+      "object_sha256": "3c65e6cf1f88eab09d9901ff70d2a8c9c95e8fbc8e971201c9fdee73d28dbd7e",
+      "object_size": 120916,
       "raw_file": "2608.19880-envharness-agent-learning.md",
+      "raw_object_key": "raw/undated/2608.19880-envharness-agent-learning/3c65e6cf1f88eab09d9901ff70d2a8c9c95e8fbc8e971201c9fdee73d28dbd7e.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 2608.19880-envharness-agent-learning.pdf SHA-256 3859eed3337e0324ef94f38ca21f69cc6daa15b5a78497680370959223d51fd4，Git f245d6c021fa8759ddbdb20fa3c3454ca669ff1d；图形、布局与图像内文字不保证完整。同源旧编译笔记 SHA-256 bfa9d0e8b761a79148466139d5bab2a8f7703e5565a69afb715317a4ac6fc4b4，Git 1f343a48dc1566a893603ed0978d1a1be2b4dc89；合并重复记录。",
       "status": "compiled",
       "summary_path": "wiki/sources/2608.19880-envharness-agent-learning.md",
-      "updated_at": "2026-12-01T08:51:30.500Z"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "A Day in the Life of a Palantir Forward Deployed Software Engineer.md": {
       "body_sha256": "47cb0f98cecadfd5bd8a45206286ba805a4a89026bb5a0d7962ef9ad3c689515",
@@ -4485,12 +4644,19 @@
       "updated_at": "2026-07-09T13:16:38+08:00"
     },
     "How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code).md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "2dc10702e685d838f14a976c4958ceda0fac68c42dc47339369d3fde2eb3938d",
+      "canonical_url": "https://youtu.be/PplmzlgE0kg",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "object_sha256": "541da166a0bcb5cd27b09317be0406c668fde90159fceda4869aba17b6f28f98",
+      "object_size": 86229,
       "raw_file": "How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code).md",
+      "raw_object_key": "raw/undated/How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)/541da166a0bcb5cd27b09317be0406c668fde90159fceda4869aba17b6f28f98.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code).md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "How I run multiple USD10K MRR companies on a USD20month tech stack.md": {
       "body_sha256": "e91e4176b1fb67199c8bbe143d7ddf60a757a36f21db6c1009fd2ca3290f892e",
@@ -4763,12 +4929,19 @@
       "updated_at": "2026-07-09T13:16:43+08:00"
     },
     "The-Founders-Playbook-05062026_v3.md": {
+      "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "2612b271b55ccef10971cc4d5237d2c727dae05e5635e7d4797c8626a9787c36",
+      "canonical_url": "https://claude.com/resources",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "object_sha256": "d5860b4f7a49ea89f54a01f0bb5fc74eee33c103f2c8c573c8e94aef17d2f0bf",
+      "object_size": 79737,
       "raw_file": "The-Founders-Playbook-05062026_v3.md",
+      "raw_object_key": "raw/undated/The-Founders-Playbook-05062026_v3/d5860b4f7a49ea89f54a01f0bb5fc74eee33c103f2c8c573c8e94aef17d2f0bf.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The-Founders-Playbook-05062026_v3.md",
-      "updated_at": "2026-07-09T13:16:42+08:00"
+      "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "Using Git with coding agents - Agentic Engineering Patterns.md": {
       "body_sha256": "910bb8eb8c46e1294c7d31e5fe9f4f1f2412fb426119c6e81cb74f6e30b13040",
@@ -4891,6 +5064,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T14:16:08+08:00",
+  "updated_at": "2026-12-02T15:13:06+08:00",
   "version": 1
 }

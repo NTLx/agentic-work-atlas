@@ -4,8 +4,7 @@ title: "Negotiating Ontological Boundaries in User-Authored Personal Sensing Sys
 canonical_url: "https://machinelearning.apple.com/research/ontological-boundary-negotiation"
 evidence_url: "https://arxiv.org/abs/2608.24058v1"
 raw_state: full
-source_raw:
-  - "[[20260825-apple-ontological-boundary-negotiation]]"
+raw_storage: r2
 created: "2026-10-21"
 updated: "2026-11-29"
 tags:

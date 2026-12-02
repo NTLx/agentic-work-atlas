@@ -3,8 +3,7 @@ type: source-summary
 title: "OpenAI's Head of Design: This is the best time in history to be a designer"
 canonical_url: "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the"
 raw_state: full
-source_raw:
-  - "[[20260816-openai-head-of-design-best-time]]"
+raw_storage: r2
 source_locator: "Lenny’s Podcast Ian Silber 访谈：Preview / Transcript 中定位工程师 10–100× 产出、设计反馈与对齐环节的时间约束、user understanding / novelty / point of view、Just do less 与 systems thinking。"
 created: "2026-08-17"
 updated: "2026-11-29"

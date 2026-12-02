@@ -3,8 +3,7 @@ type: source-summary
 title: "CEO AI Psychosis + AI 分化 + 反 AI 反弹"
 canonical_url: "https://techcrunch.com/2026/05/27/tech-ceos-are-apparently-suffering-from-ai-psychosis/"
 raw_state: full
-source_raw:
-  - "[[20260529-ceo-ai-psychosis-equity-podcast]]"
+raw_storage: r2
 source_locator: "TechCrunch 文章及 Equity transcript：AI psychosis / AI 与 headcount 章节从 00:27:31 开始；相关节目 https://www.youtube.com/watch?v=-EKoqUbG-is，另定位 2026 layoff data、ClickUp case、Gartner data 与 Aaron Levie tweet。"
 created: 2026-05-30
 updated: 2026-11-28

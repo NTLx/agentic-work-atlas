@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Why Agents Love Supabase"
-source_raw:
-  - "[[20261028-latent-space-supabase-agents]]"
 canonical_url: "https://latent.space/p/supabase/"
 raw_state: full
+raw_storage: r2
 created: 2026-11-05
 updated: 2026-11-30
 tags:

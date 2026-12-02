@@ -3,8 +3,7 @@ type: source-summary
 title: "Agent-Environment Alignment via Automated Interface Generation (ALIGN)"
 canonical_url: "https://arxiv.org/abs/2505.21055"
 raw_state: full
-source_raw:
-  - "[[20260801-align-agent-environment-interface]]"
+raw_storage: r2
 created: 2026-08-01
 updated: 2026-11-28
 tags:

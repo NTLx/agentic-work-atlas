@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "An Eval for AI Scientists That Knows the Answer Key - Ian Quigley, Leash Bio"
-source_raw:
-  - "[[20261026-latent-space-minos-ai-scientist-eval]]"
 canonical_url: "https://www.youtube.com/watch?v=vhPCo-8K78U"
 raw_state: full
+raw_storage: r2
 created: 2026-10-27
 updated: 2026-11-28
 tags:

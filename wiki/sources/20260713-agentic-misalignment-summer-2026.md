@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agentic Misalignment in Summer 2026"
-source_raw:
-  - "[[20260713-agentic-misalignment-summer-2026]]"
 created: 2026-07-16
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - alignment
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
 ---
 
 # Agentic Misalignment in Summer 2026
