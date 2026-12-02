@@ -3,6 +3,7 @@ type: source-summary
 title: "Why Netflix is betting on systems thinkers—not specialists—in the AI era"
 canonical_url: "https://pod.wave.co/podcast/lennys-podcast-product-career-growth-b65486a6-7cff-4966-bbea-2bc239e90aa4/netflix-cpto-on-ai-and-the-future-of-product-and-tech-roles-elizabeth-stone"
 raw_state: index
+raw_storage: r2
 original_raw_file: "20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone.md"
 original_body_sha256: "9c3a04768e79f463147dd6251086350ecca3110490476e2f9aff29e1e89a3ea3"
 indexed_at: "2026-08-25T08:44:41+08:00"
@@ -46,3 +47,5 @@ Elizabeth Stone以Netflix CPTO身份于2026-07-19参加Lenny访谈，官方时�
 - [[Systems-Thinking]]、[[Systems-Thinker-Demand]]、[[Excellence-as-Operating-System]]
 - [[Cross-Disciplinary-Generalist]]、[[AI-Ready-Organization]]、[[Organization-as-Agent-Harness]]
 - [[AI-Era-Career-Skills]]、[[Agent-Verification]]
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical transcript excerpt: timestamp coverage 00:00 through 47:06; official episode 72:07, so not full. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

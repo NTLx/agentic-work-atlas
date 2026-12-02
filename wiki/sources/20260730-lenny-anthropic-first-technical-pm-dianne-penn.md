@@ -3,6 +3,7 @@ type: source-summary
 title: "Anthropic's first technical PM on token maxing, the jagged edge, and living in the future"
 canonical_url: "https://pod.wave.co/podcast/lennys-podcast-product-career-growth-b65486a6-7cff-4966-bbea-2bc239e90aa4/anthropics-first-technical-pm-on-token-maxing-the-jagged-edge-and-living-in-the-future-dianne-penn"
 raw_state: index
+raw_storage: r2
 original_raw_file: "20260730-lenny-anthropic-first-technical-pm-dianne-penn.md"
 original_body_sha256: "ef9ff77c30b3a1785ca41ebd63664225417c932f763adeab8186271ff198faf1"
 indexed_at: "2026-08-25T08:44:41+08:00"
@@ -54,3 +55,5 @@ claim_type: mixed
 - [[Product-Overhang]]
 - [[Mechanical-Sympathy-for-LLMs]]
 - [[Anthropic]]
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical transcript excerpt: timestamp coverage 00:00 through 53:12; official episode approximately 94 minutes, so not full. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

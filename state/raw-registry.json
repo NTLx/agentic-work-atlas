@@ -194,6 +194,7 @@
       "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "202602-tau3-task-fixes.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "1afaa4edb740520b4b53eb9d15ec5a0ccbd7516e10f14873c5d7ae698451d474",
       "canonical_url": "https://taubench.com/blog/tau3-task-fixes.html",
       "compiled_at": "2026-09-20T09:48:00+08:00",
@@ -201,12 +202,16 @@
       "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
       "legacy_object_sha256": "6b03103a80521c895bf6a8ab53251fa2dab5824caf2761e65700faaf23ccce3c",
       "legacy_object_size": 1873,
+      "object_sha256": "0a7c397f59f096ae012819dfba912e61b183a926d83b3218a0370d931d3b8fa6",
+      "object_size": 2761,
       "raw_file": "202602-tau3-task-fixes.md",
+      "raw_object_key": "raw/undated/202602-tau3-task-fixes/0a7c397f59f096ae012819dfba912e61b183a926d83b3218a0370d931d3b8fa6.md",
       "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_storage": "r2",
+      "retention_note": "Historical evidence note, not full source.",
       "status": "compiled",
       "summary_path": "wiki/sources/202602-tau3-task-fixes.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260201-how-ai-impacts-skill-formation.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -382,6 +387,7 @@
       "updated_at": "2026-12-02T16:36:56+08:00"
     },
     "20260324-atlanta-fed-firm-data-on-ai.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "bb9c69b48988bba428787384b1002a9c7567765297ecdbb8e1dae76c7513c7e6",
       "canonical_url": "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai",
       "compiled_at": "2026-09-19T21:12:00+08:00",
@@ -389,12 +395,16 @@
       "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
       "legacy_object_sha256": "f02a0c3eeba9452f766a26bfdb3ff75c9ddd2b509636fd363ceafaa178dc2109",
       "legacy_object_size": 1690,
+      "object_sha256": "e3f668901104f08894ba35dc5c186080609f7a1fc70c87b31c602d3800fc04fe",
+      "object_size": 2605,
       "raw_file": "20260324-atlanta-fed-firm-data-on-ai.md",
+      "raw_object_key": "raw/2026/03/20260324-atlanta-fed-firm-data-on-ai/e3f668901104f08894ba35dc5c186080609f7a1fc70c87b31c602d3800fc04fe.md",
       "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_storage": "r2",
+      "retention_note": "Historical evidence note, not full working paper.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260324-atlanta-fed-firm-data-on-ai.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260327-azure-sre-agent-audit-mitigation-metrics.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -920,6 +930,7 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260520-hbhc-cryptographic-revocation.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "aa77b5607fd165cf3a6571d43cfbdca4d405ecc3e714b9433df97dd3fe023e34",
       "canonical_url": "https://arxiv.org/abs/2605.20704",
       "compiled_at": "2026-09-19T16:39:00+08:00",
@@ -927,12 +938,16 @@
       "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
       "legacy_object_sha256": "04a33d462c50c6d74d08e98818ff09345e21b910d3195ca5a53d98fd5d2e18fe",
       "legacy_object_size": 1399,
+      "object_sha256": "30f858dcedcc8c8bf4706ab4b4f1466981503ea0b4358720ffd2ebaa100c9dc9",
+      "object_size": 2204,
       "raw_file": "20260520-hbhc-cryptographic-revocation.md",
+      "raw_object_key": "raw/2026/05/20260520-hbhc-cryptographic-revocation/30f858dcedcc8c8bf4706ab4b4f1466981503ea0b4358720ffd2ebaa100c9dc9.md",
       "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_storage": "r2",
+      "retention_note": "Historical evidence note, not full paper.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260520-hbhc-cryptographic-revocation.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260526-obsidian-claude-code-brain.md": {
       "archived_at": "2026-12-02T15:37:06+08:00",
@@ -1383,6 +1398,7 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "20260605-how-anthropic-uses-claude-gtm-engineering.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "36d7bf755bec9b0b3a80156c10be293c112a3fa6e8bd08deb1e87fb200f00810",
       "canonical_url": "https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering",
       "compiled_at": "2026-07-09T13:16:26+08:00",
@@ -1390,12 +1406,16 @@
       "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
       "legacy_object_sha256": "67c0714686165a8d6e993ee46af43b107dcb13d74b8c388d9e7c8486547b746d",
       "legacy_object_size": 1208,
+      "object_sha256": "7681afb0ebeb444a8bc35d707d0b7ee4572b6963dba4087d2971f550dea2af8f",
+      "object_size": 1717,
       "raw_file": "20260605-how-anthropic-uses-claude-gtm-engineering.md",
+      "raw_object_key": "raw/2026/06/20260605-how-anthropic-uses-claude-gtm-engineering/7681afb0ebeb444a8bc35d707d0b7ee4572b6963dba4087d2971f550dea2af8f.md",
       "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_storage": "r2",
+      "retention_note": "Historical evidence note, not full article.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260605-how-anthropic-uses-claude-gtm-engineering.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260606-fei-fei-world-model-taxonomy.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -1473,6 +1493,7 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260608-connector-observability-directory.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "9211f8c1f370c43e359f17f0b301791155177e960fab9c4561b4656b3875f1dc",
       "canonical_url": "https://claude.com/blog/observability-for-developers-building-connectors",
       "compiled_at": "2026-07-09T13:16:26+08:00",
@@ -1480,12 +1501,16 @@
       "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
       "legacy_object_sha256": "2465e047874008e9f06ef7d970cf8f86cc53b956cab837b343d85874041b666f",
       "legacy_object_size": 1007,
+      "object_sha256": "b6d1a40aa00cd272262c179dacd5d717603fe0162f43ec1aa9c7469f1b127570",
+      "object_size": 1524,
       "raw_file": "20260608-connector-observability-directory.md",
+      "raw_object_key": "raw/2026/06/20260608-connector-observability-directory/b6d1a40aa00cd272262c179dacd5d717603fe0162f43ec1aa9c7469f1b127570.md",
       "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_storage": "r2",
+      "retention_note": "Historical evidence note, not full article.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260608-connector-observability-directory.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260608-paving-the-way-for-agents-in-biology.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -3283,28 +3308,44 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260730-lenny-anthropic-first-technical-pm-dianne-penn.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "ef9ff77c30b3a1785ca41ebd63664225417c932f763adeab8186271ff198faf1",
       "canonical_url": "https://pod.wave.co/podcast/lennys-podcast-product-career-growth-b65486a6-7cff-4966-bbea-2bc239e90aa4/anthropics-first-technical-pm-on-token-maxing-the-jagged-edge-and-living-in-the-future-dianne-penn",
       "compiled_at": "2026-07-30T20:36:10+08:00",
       "indexed_at": "2026-08-25T08:44:41+08:00",
+      "legacy_git_commit": "5880118aaab8f290e5ccf9c3115d7af3001eb09e",
+      "legacy_object_sha256": "08e706369a1b4cd3d7e714febd363fb27927cb8dd55ed3509f74a911b524e455",
+      "legacy_object_size": 53431,
+      "object_sha256": "8ad650f40a3c9e3645bdae033d4ad509427af6f7f6f51f324ee3e08fa508719a",
+      "object_size": 58370,
       "raw_file": "20260730-lenny-anthropic-first-technical-pm-dianne-penn.md",
+      "raw_object_key": "raw/2026/07/20260730-lenny-anthropic-first-technical-pm-dianne-penn/8ad650f40a3c9e3645bdae033d4ad509427af6f7f6f51f324ee3e08fa508719a.md",
       "raw_state": "index",
-      "retention_note": "Compiled public transcript; source summary retains the eval-driven product and role evidence anchors.",
+      "raw_storage": "r2",
+      "retention_note": "Historical transcript excerpt: timestamp coverage 00:00 through 53:12; official episode approximately 94 minutes, so not full.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-lenny-anthropic-first-technical-pm-dianne-penn.md",
-      "updated_at": "2026-08-25T08:45:44+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "9c3a04768e79f463147dd6251086350ecca3110490476e2f9aff29e1e89a3ea3",
       "canonical_url": "https://pod.wave.co/podcast/lennys-podcast-product-career-growth-b65486a6-7cff-4966-bbea-2bc239e90aa4/netflix-cpto-on-ai-and-the-future-of-product-and-tech-roles-elizabeth-stone",
       "compiled_at": "2026-07-30T20:36:10+08:00",
       "indexed_at": "2026-08-25T08:44:41+08:00",
+      "legacy_git_commit": "5880118aaab8f290e5ccf9c3115d7af3001eb09e",
+      "legacy_object_sha256": "3578d617fd424bd0e7b14db1277aa51da56135e2d101ee2850b2e19f1bd5b0ae",
+      "legacy_object_size": 52935,
+      "object_sha256": "b47f5dc06d8abba9e6b58dca453cadd69a5a800bd62ae68b21cf0e0b07709f9b",
+      "object_size": 57201,
       "raw_file": "20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone.md",
+      "raw_object_key": "raw/2026/07/20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone/b47f5dc06d8abba9e6b58dca453cadd69a5a800bd62ae68b21cf0e0b07709f9b.md",
       "raw_state": "index",
-      "retention_note": "Compiled public transcript; source summary retains the systems-thinking and organization evidence anchors.",
+      "raw_storage": "r2",
+      "retention_note": "Historical transcript excerpt: timestamp coverage 00:00 through 47:06; official episode 72:07, so not full.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone.md",
-      "updated_at": "2026-08-25T08:45:44+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260730-lenny-tech-workers-ai-sentiment-noam-segal.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -4099,16 +4140,24 @@
       "updated_at": "2026-12-02T15:42:18+08:00"
     },
     "20260820-talking-postgres-simon-willison-ai.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "896034bc2cad3bfe9efb38def97c1fae8d11eb827a38a914164d32728858c16f",
       "canonical_url": "https://share.transistor.fm/s/fe88354c/transcript",
       "compiled_at": "2026-08-20T12:11:17+08:00",
       "indexed_at": "2026-08-25T15:29:10+08:00",
+      "legacy_git_commit": "fdd402c5aa7af2a843f9bf6d45c96862614f84f4",
+      "legacy_object_sha256": "fea5c9bcc2429a7eb98481c08cb04b352370da001706d30be0cfa0092d657f5a",
+      "legacy_object_size": 49084,
+      "object_sha256": "f0135cf4ad87aea9aca08f1e8c5e732d292316fb6c1cc1378446163005105324",
+      "object_size": 50482,
       "raw_file": "20260820-talking-postgres-simon-willison-ai.md",
+      "raw_object_key": "raw/2026/08/20260820-talking-postgres-simon-willison-ai/f0135cf4ad87aea9aca08f1e8c5e732d292316fb6c1cc1378446163005105324.md",
       "raw_state": "index",
-      "retention_note": "已完成编译；source summary 保留关键判断与节目时间戳，可由 Transistor transcript 恢复原文。",
+      "raw_storage": "r2",
+      "retention_note": "Historical transcript capture with unverified completeness; not asserted full.",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-talking-postgres-simon-willison-ai.md",
-      "updated_at": "2026-08-25T15:30:11+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20260822-anthropics-approach-to-teaching-and-learning-ai.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -5931,16 +5980,24 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20261024-langchain-company-harness.md": {
+      "archived_at": "2026-12-02T19:45:32+08:00",
       "body_sha256": "8cb83f6987a5415608ae8e34e5ce0178bcdbb5c9ecdd8bfb6239839b2850f444",
       "canonical_url": "https://www.langchain.com/blog/components-building-company-harness",
       "compiled_at": "2026-10-28T10:14:15+08:00",
       "indexed_at": "2026-11-11T14:18:00.656+08:00",
+      "legacy_git_commit": "c9f8495b383e7d5bc941d6e6046e15853e6f5935",
+      "legacy_object_sha256": "4056272f167726213ace06602f433e6a0d1a87f83f6121cf8ba3d035dbbc5dfc",
+      "legacy_object_size": 2458,
+      "object_sha256": "586a704326720748dc5168cdb768ec35b51df897d7d9e42618d05245ee8feab3",
+      "object_size": 3323,
       "raw_file": "20261024-langchain-company-harness.md",
+      "raw_object_key": "raw/2026/10/20261024-langchain-company-harness/586a704326720748dc5168cdb768ec35b51df897d7d9e42618d05245ee8feab3.md",
       "raw_state": "index",
-      "retention_note": "LangChain public original article remains recoverable at canonical URL by section headings; prior Raw was only a 2458-byte bounded evidence excerpt, not the copyrighted full article. body_sha256 is the original bounded Raw excerpt hash, not the source webpage full-text hash. Source summary preserves five-component evidence map, identity cases, caveats and source locators.",
+      "raw_storage": "r2",
+      "retention_note": "Historical bounded evidence clipping, not full article.",
       "status": "compiled",
       "summary_path": "wiki/sources/20261024-langchain-company-harness.md",
-      "updated_at": "2026-11-11T14:18:00.656+08:00"
+      "updated_at": "2026-12-02T19:45:32+08:00"
     },
     "20261025-lenny-86-minute-guide-finding-pmf.md": {
       "body_sha256": "582332e641c71d6df96d36e69e15caf4f9c39cdbc1851bd2d47bf7d1816397d2",
@@ -7782,6 +7839,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T19:41:04+08:00",
+  "updated_at": "2026-12-02T19:45:32+08:00",
   "version": 1
 }

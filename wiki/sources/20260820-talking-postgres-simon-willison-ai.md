@@ -3,6 +3,7 @@ type: source-summary
 title: "Talking Postgres Ep 42 — How AI is changing software development with Simon Willison"
 canonical_url: "https://share.transistor.fm/s/fe88354c/transcript"
 raw_state: index
+raw_storage: r2
 original_raw_file: "20260820-talking-postgres-simon-willison-ai.md"
 original_body_sha256: "896034bc2cad3bfe9efb38def97c1fae8d11eb827a38a914164d32728858c16f"
 indexed_at: "2026-08-25T15:29:10+08:00"
@@ -60,3 +61,5 @@ claim_type: mixed
 - [[Slop-Proxy]]
 - [[Captain-Mindset]]
 - [[Jevons-Paradox-for-Knowledge-Work]]
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical transcript capture with unverified completeness; not asserted full. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

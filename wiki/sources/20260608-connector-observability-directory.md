@@ -10,6 +10,7 @@ tags:
 evidence_level: high
 claim_type: extracted
 raw_state: index
+raw_storage: r2
 canonical_url: "https://claude.com/blog/observability-for-developers-building-connectors"
 original_raw_file: "20260608-connector-observability-directory.md"
 original_body_sha256: "9211f8c1f370c43e359f17f0b301791155177e960fab9c4561b4656b3875f1dc"
@@ -50,3 +51,5 @@ Published connectors in the directory now have a dashboard showing:
 
 **Joining the directory**
 Connectors are built on the Model Context Protocol (MCP). There are over 300 third-party connectors in the directory. Developers can now submit their MCP servers directly within the Claude interface under Organization settings.
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical evidence note, not full article. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

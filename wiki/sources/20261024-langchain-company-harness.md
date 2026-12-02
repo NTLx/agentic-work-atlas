@@ -7,6 +7,7 @@ promotion_id: "kp-20261026-company-harness"
 work_id: "wiki_compile:company-harness-control-plane:20261026:recovery-v1"
 correlation_id: "knowledge-promotion:week-of-2026-10-26"
 raw_state: index
+raw_storage: r2
 original_raw_file: "20261024-langchain-company-harness.md"
 original_body_sha256: "8cb83f6987a5415608ae8e34e5ce0178bcdbb5c9ecdd8bfb6239839b2850f444"
 indexed_at: "2026-11-11T14:18:00.656+08:00"
@@ -115,3 +116,5 @@ LangChain 将三类内部 Agent 的共同基础归纳为五项：工作发生处
 - [[Organization-as-Agent-Harness]]
 - [[Agent-Harness]]
 - [[Agent-Security]]
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical bounded evidence clipping, not full article. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

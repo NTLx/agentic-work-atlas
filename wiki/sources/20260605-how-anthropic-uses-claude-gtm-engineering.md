@@ -10,6 +10,7 @@ tags:
 evidence_level: medium
 claim_type: mixed
 raw_state: index
+raw_storage: r2
 canonical_url: "https://claude.com/blog/how-anthropic-uses-claude-gtm-engineering"
 original_raw_file: "20260605-how-anthropic-uses-claude-gtm-engineering.md"
 original_body_sha256: "36d7bf755bec9b0b3a80156c10be293c112a3fa6e8bd08deb1e87fb200f00810"
@@ -49,3 +50,5 @@ Before joining Anthropic in 2024, Jared Sires had never written a line of code. 
 *   **Sales Plugin:** A package of 20+ skills and MCP connectors (Salesforce, Gong, BigQuery) used by 80% of Anthropic's sales organization.
 
 Jared's role has shifted to "GTM Architect," where he designs products and works with senior engineers to implement them. He emphasizes that the technical barrier is dissolving, allowing non-technical staff to build strategic tools.
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical evidence note, not full article. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

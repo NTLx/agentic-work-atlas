@@ -3,6 +3,7 @@ type: source-summary
 title: "τ³-Bench: Fixing Airline + Retail"
 canonical_url: "https://taubench.com/blog/tau3-task-fixes.html"
 raw_state: index
+raw_storage: r2
 source_locator:
   - "27 airline + 26 retail task fixes"
   - "expected-action / ambiguity / constraint / fallback / loophole repairs"
@@ -83,3 +84,5 @@ benchmark version
 #### Evidence boundary
 
 This is a multi-change benchmark repair: task text, expected actions, constraints, fallback behavior and loopholes can all change model/user behavior as well as scoring. Therefore before/after score changes are not a fixed-trace reference-only causal experiment. Policy, task definition and evaluator remain in the same benchmark-maintainer ecosystem.
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical evidence note, not full source. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

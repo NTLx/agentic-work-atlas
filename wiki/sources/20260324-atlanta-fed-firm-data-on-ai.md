@@ -3,6 +3,7 @@ type: source-summary
 title: "Firm Data on AI"
 canonical_url: "https://www.atlantafed.org/research-and-data/publications/working-papers/2026/03/24/03-firm-data-on-ai"
 raw_state: index
+raw_storage: r2
 source_locator:
   - "near-6,000 four-country executive survey"
   - "retrospective reported employment attribution vs future expectation"
@@ -80,3 +81,5 @@ Table 4：过去三年/未来三年累计就业归因或预期（%），合并0.
 #### Evidence boundary
 
 The retrospective figure is a survey attribution converted from categorical responses, not an administrative before/after headcount estimate. Future values are expectations. Different country surveys have different frames and weights. The data do not provide a shared occupation, early-career or training-outcome panel.
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical evidence note, not full working paper. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。

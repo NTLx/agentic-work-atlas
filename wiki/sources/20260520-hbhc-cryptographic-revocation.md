@@ -3,6 +3,7 @@ type: source-summary
 title: "Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for AI Agent Swarms"
 canonical_url: "https://arxiv.org/abs/2605.20704"
 raw_state: index
+raw_storage: r2
 source_locator:
   - "deterministic zombie-window bound and local heartbeat verification"
   - "90x OAuth comparison / 0.26 ms auth / 18,000+ verifications per second"
@@ -71,3 +72,5 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 #### Evidence boundary
 
 HBHC bounds future credential use; it does not undo effects that were already accepted before credential expiry. Its guarantee depends on bounded clock skew, key protection, verifier enforcement and the tested hierarchy assumptions.
+
+> 历史捕获存档：已从 Git 历史按原对象与正文 SHA-256 恢复至私有 R2。Historical evidence note, not full paper. 原索引状态不变，原文全文仍待恢复；原始字节可由私有对象的历史 frontmatter 与正文重建。
