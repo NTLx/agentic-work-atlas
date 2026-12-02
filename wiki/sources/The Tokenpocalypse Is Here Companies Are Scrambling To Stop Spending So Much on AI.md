@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Tokenpocalypse Is Here: Companies Are Scrambling To Stop Spending So Much on AI"
-source_raw:
-  - "[[The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - economy
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.404media.co/the-tokenpocalypse-is-here-companies-are-scrambling-to-stop-spending-so-much-on-ai/"
 ---
 
 # The Tokenpocalypse Is Here: Companies Are Scrambling To Stop Spending So Much on AI

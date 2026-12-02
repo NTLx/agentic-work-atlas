@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Good Taste the Only Real Moat Left"
-source_raw:
-  - "[[Good Taste the Only Real Moat Left]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - human-value
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://rajnandan.com/posts/taste-in-the-age-of-ai-and-llms/"
 ---
 
 # Good Taste the Only Real Moat Left

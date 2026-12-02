@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统"
-source_raw:
-  - "[[一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -11,6 +9,9 @@ tags:
   - source-summary
   - llm-wiki
   - knowledge-compilation
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/uSNIibUFNVnZg1JSoeqtHg"
 ---
 
 # 一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统

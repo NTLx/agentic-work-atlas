@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "If You Want Taste, You're Gonna Have to Eat"
-source_raw:
-  - "[[If You Want Taste, You're Gonna Have to Eat]]"
 created: 2026-07-06
 updated: 2026-11-30
 tags:
@@ -11,6 +9,9 @@ tags:
   - human-value
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/jxnlco/status/2073819508729684462"
 ---
 
 # If You Want Taste, You're Gonna Have to Eat

@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Using Git with coding agents - Agentic Engineering Patterns"
-source_raw:
-  - "[[Using Git with coding agents - Agentic Engineering Patterns]]"
 created: 2026-05-24
 updated: 2026-05-25
 tags:
   - source-summary
   - agentic-engineering
   - coding-agent
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/using-git-with-coding-agents/"
 ---
 
 # Using Git with coding agents - Agentic Engineering Patterns

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Why DoorDash, Instacart, and Uber Eats Integrated LLMs Into Search Three Different Ways"
-source_raw:
-  - "[[20260728-bytebytego-llm-search-integration-depth]]"
 created: 2026-07-29
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-ai
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/why-doordash-instacart-and-uber-eats"
 ---
 
 # Why DoorDash, Instacart, and Uber Eats Integrated LLMs Into Search Three Different Ways

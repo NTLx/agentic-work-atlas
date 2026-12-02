@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？"
-source_raw:
-  - "[[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？]]"
 created: 2026-05-22
 updated: 2026-11-30
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-deployment
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://baoyu.io/blog/2026-05-15/forward-deployed-engineer"
 ---
 
 # Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？

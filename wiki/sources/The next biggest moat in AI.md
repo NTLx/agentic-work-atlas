@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The next biggest moat in AI"
-source_raw:
-  - "[[The next biggest moat in AI]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -11,6 +9,9 @@ tags:
   - source-summary
   - organization
   - talent
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/JayaGup10/status/2052870394093408558"
 ---
 
 # The next biggest moat in AI

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Management as AI superpower"
-source_raw:
-  - "[[Management as AI superpower]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: medium
@@ -11,6 +9,9 @@ tags:
   - source-summary
   - management
   - delegation
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.oneusefulthing.org/p/management-as-ai-superpower"
 ---
 
 # Management as AI superpower

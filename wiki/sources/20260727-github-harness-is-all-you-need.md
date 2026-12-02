@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The harness is all you need (mostly)"
-source_raw:
-  - "[[20260727-github-harness-is-all-you-need]]"
 created: 2026-07-28
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - agent-harness
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/"
 ---
 
 # The harness is all you need (mostly)

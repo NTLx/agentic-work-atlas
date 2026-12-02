@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Own Your Intelligence: The Key to Lasting AI Advantage"
-source_raw:
-  - "[[20260727-langchain-own-your-intelligence]]"
 created: 2026-07-27
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - evaluation
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.langchain.com/blog/own-your-intelligence"
 ---
 
 # Own Your Intelligence: The Key to Lasting AI Advantage

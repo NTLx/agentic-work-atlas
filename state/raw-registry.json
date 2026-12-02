@@ -1,12 +1,22 @@
 {
   "items": {
     "(14) Jevons Paradox for Knowledge Work.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "a6b800af825830f4a36a0785e1436059b170bb3a591aa80dce550e22365760b7",
+      "canonical_url": "https://www.linkedin.com/pulse/jevons-paradox-knowledge-work-aaron-levie-qalmc/",
       "compiled_at": "2026-07-09T13:16:19+08:00",
+      "legacy_object_sha256": "a02b563e9726c13ae471afe146b0d6cada0a8ac4f9d335bf0e4dd6830ef99ace",
+      "legacy_object_size": 7786,
+      "legacy_type_added": true,
+      "object_sha256": "cc27a36b40f6a4e9583595941f0e482bbe95e6347ad115857427cd73ccf15e87",
+      "object_size": 7796,
       "raw_file": "(14) Jevons Paradox for Knowledge Work.md",
+      "raw_object_key": "raw/undated/(14) Jevons Paradox for Knowledge Work/cc27a36b40f6a4e9583595941f0e482bbe95e6347ad115857427cd73ccf15e87.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/(14) Jevons Paradox for Knowledge Work.md",
-      "updated_at": "2026-07-09T13:16:19+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20211213-human-ai-interaction-selective-prediction.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -960,12 +970,22 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "20260531-thoughts-hmmz.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "5a377e3f749a084344624ddf0f58c2927cd0a4227a10476f82000a8b876a74ed",
+      "canonical_url": "https://thoughts.hmmz.org/2026-05-31.html",
       "compiled_at": "2026-07-09T13:16:23+08:00",
+      "legacy_object_sha256": "c1a9e31d0142bb5be2f46e436a946c06d4663dedca43d072b1c131b0dd156816",
+      "legacy_object_size": 7347,
+      "legacy_type_added": true,
+      "object_sha256": "df68b4358ef252f8ce825e0e2739e1072c30ce9523b35857c6c394e6bb4ff09e",
+      "object_size": 7357,
       "raw_file": "20260531-thoughts-hmmz.md",
+      "raw_object_key": "raw/2026/05/20260531-thoughts-hmmz/df68b4358ef252f8ce825e0e2739e1072c30ce9523b35857c6c394e6bb4ff09e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260531-thoughts-hmmz.md",
-      "updated_at": "2026-07-09T13:16:23+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "202606-finops-x-2026-ai-tokenomics.md": {
       "body_sha256": "25ce8bb47668bf51c7963e72b18e7cdff86611634d841aae4dfe6c451ed0dcc7",
@@ -2527,12 +2547,22 @@
       "updated_at": "2026-12-02T16:36:56+08:00"
     },
     "20260727-github-harness-is-all-you-need.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "a6fdaf3dc2f624da663f5a2734ab5c3c35071e7b02718cb860db5e0523f28bff",
+      "canonical_url": "https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
       "compiled_at": "2026-07-28T14:42:32+08:00",
+      "legacy_object_sha256": "8461b54dae3e4ab8f4e320f251a1eefcd991dc214d7fca1901c18259a4fc2955",
+      "legacy_object_size": 16737,
+      "legacy_type_added": true,
+      "object_sha256": "b449fe13bfc01566d867e0085e6224e38c825278512dbdb0d3c3705115abb719",
+      "object_size": 16747,
       "raw_file": "20260727-github-harness-is-all-you-need.md",
+      "raw_object_key": "raw/2026/07/20260727-github-harness-is-all-you-need/b449fe13bfc01566d867e0085e6224e38c825278512dbdb0d3c3705115abb719.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-github-harness-is-all-you-need.md",
-      "updated_at": "2026-07-28T14:42:32+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260727-hf-agent-intrusion-technical-timeline.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -2568,12 +2598,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260727-langchain-own-your-intelligence.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "3372c6f641b5fd571a653064c726da597d88ad3d14c1898d0a9ba626290e0afa",
+      "canonical_url": "https://www.langchain.com/blog/own-your-intelligence",
       "compiled_at": "2026-07-27T12:29:14+08:00",
+      "legacy_object_sha256": "a57fb68b43d220179d6747c564f3909ea2bad0044a7afdfe3b8f6c7e9296d0ba",
+      "legacy_object_size": 10478,
+      "legacy_type_added": true,
+      "object_sha256": "ad84ef16e94d38dbfbecb65e068c456f1f79b81abc29d0faa636ec48e89aa018",
+      "object_size": 10488,
       "raw_file": "20260727-langchain-own-your-intelligence.md",
+      "raw_object_key": "raw/2026/07/20260727-langchain-own-your-intelligence/ad84ef16e94d38dbfbecb65e068c456f1f79b81abc29d0faa636ec48e89aa018.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-langchain-own-your-intelligence.md",
-      "updated_at": "2026-07-27T12:29:14+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260727-openai-work-at-the-frontier.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -2608,20 +2648,40 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260727-vectoral-token-relay-market.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "0025688ac7cfb899eb45552a0a3b00721c1d1a7d794fcc6752efb7138202abe0",
+      "canonical_url": "https://vectoral.com/blog/token-relay-market",
       "compiled_at": "2026-07-27T12:31:09+08:00",
+      "legacy_object_sha256": "3deefc3691a1dfdf58fbcbf3aeac8cf84c35e5317630bf41b9b0bd4275b659fe",
+      "legacy_object_size": 12309,
+      "legacy_type_added": true,
+      "object_sha256": "0112adb32dddf8250f79d7adf90c16e9ad607feaa496648e16434920f3f42b63",
+      "object_size": 12319,
       "raw_file": "20260727-vectoral-token-relay-market.md",
+      "raw_object_key": "raw/2026/07/20260727-vectoral-token-relay-market/0112adb32dddf8250f79d7adf90c16e9ad607feaa496648e16434920f3f42b63.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-vectoral-token-relay-market.md",
-      "updated_at": "2026-07-27T12:31:09+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260728-bytebytego-llm-search-integration-depth.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "3a0ff26ebfb0799c688e620adec457a4b935793f79aaebc9e8c14845fea23714",
+      "canonical_url": "https://blog.bytebytego.com/p/why-doordash-instacart-and-uber-eats",
       "compiled_at": "2026-07-29T15:30:56+08:00",
+      "legacy_object_sha256": "e2f90bb31e28429aeffa90ff0171282cb158cd28b0914c5872a05466cbc30c66",
+      "legacy_object_size": 16327,
+      "legacy_type_added": true,
+      "object_sha256": "eb9bcaf94811965adaff32881380f4f4b5c42d184a8e5d30ee55d3ba8f79f406",
+      "object_size": 16337,
       "raw_file": "20260728-bytebytego-llm-search-integration-depth.md",
+      "raw_object_key": "raw/2026/07/20260728-bytebytego-llm-search-integration-depth/eb9bcaf94811965adaff32881380f4f4b5c42d184a8e5d30ee55d3ba8f79f406.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-bytebytego-llm-search-integration-depth.md",
-      "updated_at": "2026-07-29T15:30:56+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260728-context-collapse-3-ai-worming-through-word.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -2657,12 +2717,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "20260728-openai-scientific-computing-agentic-ai.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "b54fe10f5f991249e94ade417f2b0ec4418dada275c43a8482fc09d88e20eb90",
+      "canonical_url": "https://openai.com/index/scientific-computing-agentic-ai/",
       "compiled_at": "2026-07-29T17:20:00+08:00",
+      "legacy_object_sha256": "2afea144c87e4d7a52c066aa92002083a4f521d9fb909b169fe3c9a85c9d2a65",
+      "legacy_object_size": 8702,
+      "legacy_type_added": true,
+      "object_sha256": "bcdd2964ef4bf1f081e0e2e6a8da7e22fd8b3a78f5a1ecd0f8c4f48da4507f47",
+      "object_size": 8712,
       "raw_file": "20260728-openai-scientific-computing-agentic-ai.md",
+      "raw_object_key": "raw/2026/07/20260728-openai-scientific-computing-agentic-ai/bcdd2964ef4bf1f081e0e2e6a8da7e22fd8b3a78f5a1ecd0f8c4f48da4507f47.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-openai-scientific-computing-agentic-ai.md",
-      "updated_at": "2026-07-29T17:20:00+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260728-openai-scientific-computing-field-report.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -3537,12 +3607,19 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260820-rachel-laycock-citizens-agents-experts.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "3fdfdeb28860b0fb1d783d250c6fc7fae742715bd06884d0e971cba0156d4007",
+      "canonical_url": "https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html",
       "compiled_at": "2026-08-20T13:36:31+08:00",
+      "object_sha256": "414d185b9171868d023efec8049121152b9a353fa9af5bc0d1c6586a0a220552",
+      "object_size": 8551,
       "raw_file": "20260820-rachel-laycock-citizens-agents-experts.md",
+      "raw_object_key": "raw/2026/08/20260820-rachel-laycock-citizens-agents-experts/414d185b9171868d023efec8049121152b9a353fa9af5bc0d1c6586a0a220552.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-rachel-laycock-citizens-agents-experts.md",
-      "updated_at": "2026-08-20T13:36:31+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "20260820-slack-human-agent-teams.md": {
       "archived_at": "2026-12-02T15:42:18+08:00",
@@ -5980,20 +6057,40 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "AI and the Future of Cybersecurity Why Openness Matters.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "93188229c06329436b9d1b2650b53f6494b9da02eaee167e19d596cd01729370",
+      "canonical_url": "https://huggingface.co/blog/cybersecurity-openness",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "e62ee11b59a59894235873934e3710e07a90a2f8c408e57543121dc4eeeb0355",
+      "legacy_object_size": 8853,
+      "legacy_type_added": true,
+      "object_sha256": "33323fb356edf7bf474d2d748d4ea835956ae11dfda1e40f9a3ec767619ec118",
+      "object_size": 8863,
       "raw_file": "AI and the Future of Cybersecurity Why Openness Matters.md",
+      "raw_object_key": "raw/undated/AI and the Future of Cybersecurity Why Openness Matters/33323fb356edf7bf474d2d748d4ea835956ae11dfda1e40f9a3ec767619ec118.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/AI and the Future of Cybersecurity Why Openness Matters.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "f91e2899c3107673d7ae27745b09913178e66f6d6145f2bd37fb57805e3693ee",
+      "canonical_url": "https://mp.weixin.qq.com/s/kZ4_d6xqyzgrM699d4rIvw",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "6b2338ada08eed5a2a93998132d0cfb852c8f8cc7e51faafda20b73bbdf16945",
+      "legacy_object_size": 16256,
+      "legacy_type_added": true,
+      "object_sha256": "b0be8cb4593222cbdb07604508a34b43f18b9225b6858f6813befb08a13c06ef",
+      "object_size": 16266,
       "raw_file": "AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。.md",
+      "raw_object_key": "raw/undated/AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。/b0be8cb4593222cbdb07604508a34b43f18b9225b6858f6813befb08a13c06ef.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Agent Memory _ The 5-Layer Playbook.md": {
       "body_sha256": "0a7488a379c80587071ee88e906108955a0ecf04760d44be1518e92d97f259e1",
@@ -6006,12 +6103,22 @@
       "updated_at": "2026-12-01T09:04:30.783Z"
     },
     "Agent pull requests are everywhere. Here's how to review them..md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "ae2b7e0c3799c3821135b03b388ca15c6efce5c4cb5835468b36f3e63006dc0b",
+      "canonical_url": "https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "e4cec34ebd8e770cfa1c11c0af265e16566939696dc5624bacb85b7e52d64911",
+      "legacy_object_size": 10957,
+      "legacy_type_added": true,
+      "object_sha256": "c00095e038c3c24ef3fe9d104881f781e7085ab4daae2ec971d97e5fd1e6a0c6",
+      "object_size": 10967,
       "raw_file": "Agent pull requests are everywhere. Here's how to review them..md",
+      "raw_object_key": "raw/undated/Agent pull requests are everywhere. Here's how to review them./c00095e038c3c24ef3fe9d104881f781e7085ab4daae2ec971d97e5fd1e6a0c6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Agent pull requests are everywhere. Here's how to review them..md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Andrej Karpathy: From Vibe Coding to Agentic Engineering.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -6078,12 +6185,22 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "Building an MCP Ecosystem at Pinterest.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "3a177cdbe1dc4c7d8d271a1b0d93e7a69adb58bc4183885d903e6f778e18694c",
+      "canonical_url": "https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "legacy_object_sha256": "297ea3b2159534e0c2e4482862ad16114d095bc49c75941e1a4f61edbec07089",
+      "legacy_object_size": 13741,
+      "legacy_type_added": true,
+      "object_sha256": "a8333991f3c42c71fc15c439a06ff55bd97b55c92843d377940b227e44db7bcb",
+      "object_size": 13751,
       "raw_file": "Building an MCP Ecosystem at Pinterest.md",
+      "raw_object_key": "raw/undated/Building an MCP Ecosystem at Pinterest/a8333991f3c42c71fc15c439a06ff55bd97b55c92843d377940b227e44db7bcb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Building an MCP Ecosystem at Pinterest.md",
-      "updated_at": "2026-07-09T13:16:36+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Building headless automation with Claude Code — Code w Claude.md": {
       "body_sha256": "c32096867b2992db0defc758d46f2328e95c8fc0e4d93150c7839131f3188671",
@@ -6096,12 +6213,22 @@
       "updated_at": "2026-09-20T15:26:00+08:00"
     },
     "Choosing to Stay Human.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "86c16b59473a144155f7bdaeb0dc52f6239b5f26dee492ebb2e849db553bbb6d",
+      "canonical_url": "https://www.oneusefulthing.org/p/choosing-to-stay-human",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "legacy_object_sha256": "526aef1b3c69d56c9d73f4b8a132540491c55947eb7a7c8708af018a5cbf87bc",
+      "legacy_object_size": 12484,
+      "legacy_type_added": true,
+      "object_sha256": "ba313ea8b4c5eb0adee6c8b7b8fce759d44e84aafe34b750f1635efb63bfd658",
+      "object_size": 12494,
       "raw_file": "Choosing to Stay Human.md",
+      "raw_object_key": "raw/undated/Choosing to Stay Human/ba313ea8b4c5eb0adee6c8b7b8fce759d44e84aafe34b750f1635efb63bfd658.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Choosing to Stay Human.md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Coding agents in the social sciences.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6190,12 +6317,22 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "704de3d999d501cbc5caceed028c146437c589ccd6288bc25cc942e862fae593",
+      "canonical_url": "https://baoyu.io/blog/2026-05-15/forward-deployed-engineer",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "legacy_object_sha256": "a30639eab1ad6daafde7289e217f102cb8870ad6630331eb1e7ccf47fb26aacc",
+      "legacy_object_size": 10507,
+      "legacy_type_added": true,
+      "object_sha256": "8e46ccd953cc675580fe345f6f49c54a02ee0f9c45461cd71fb780d318a8501e",
+      "object_size": 10517,
       "raw_file": "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？.md",
+      "raw_object_key": "raw/undated/Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？/8e46ccd953cc675580fe345f6f49c54a02ee0f9c45461cd71fb780d318a8501e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Forward deployed engineering at OpenAI.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -6228,12 +6365,22 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "Good Taste the Only Real Moat Left.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "0455aa22742cfe382fa92b0f8c599b2875ee5708b5ca890149255f653da3ab4c",
+      "canonical_url": "https://rajnandan.com/posts/taste-in-the-age-of-ai-and-llms/",
       "compiled_at": "2026-07-09T13:16:38+08:00",
+      "legacy_object_sha256": "95f372b3683d32e6bc108bb4b0d0620925fea859b3ed6a0ac29fcaa59236d45c",
+      "legacy_object_size": 12611,
+      "legacy_type_added": true,
+      "object_sha256": "6163c4d790eb6bdd7377a711d2657f8b5bac7f7e0fdf0c2786a9bebbcb4a238a",
+      "object_size": 12621,
       "raw_file": "Good Taste the Only Real Moat Left.md",
+      "raw_object_key": "raw/undated/Good Taste the Only Real Moat Left/6163c4d790eb6bdd7377a711d2657f8b5bac7f7e0fdf0c2786a9bebbcb4a238a.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Good Taste the Only Real Moat Left.md",
-      "updated_at": "2026-07-09T13:16:38+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Harness, Scaffold, and the AI Agent Terms Worth Getting Right.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6348,12 +6495,22 @@
       "updated_at": "2026-07-09T13:16:40+08:00"
     },
     "If You Want Taste, You're Gonna Have to Eat.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "b232784bda6c2849e950dff3114e4f879c9966a923bda67f60b1e4765459c0ad",
+      "canonical_url": "https://x.com/jxnlco/status/2073819508729684462",
       "compiled_at": "2026-07-09T13:16:39+08:00",
+      "legacy_object_sha256": "ab9f45d8d0dabaf8b3e1127a485ea4cd23b7ac831f80182d8708cf175b57fdc9",
+      "legacy_object_size": 9982,
+      "legacy_type_added": true,
+      "object_sha256": "408e1d532b256fa36af48d9c4867cd1d682062cb4e6e4a186c86048560d71cbf",
+      "object_size": 9992,
       "raw_file": "If You Want Taste, You're Gonna Have to Eat.md",
+      "raw_object_key": "raw/undated/If You Want Taste, You're Gonna Have to Eat/408e1d532b256fa36af48d9c4867cd1d682062cb4e6e4a186c86048560d71cbf.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/If You Want Taste, You're Gonna Have to Eat.md",
-      "updated_at": "2026-07-09T13:16:39+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Improving token efficiency in GitHub Agentic Workflows.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6415,28 +6572,58 @@
       "updated_at": "2026-07-09T13:16:40+08:00"
     },
     "MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "deaf080388a4e689f23ef947af3f44789f2003fe10dfe15a0b1da556382dd7cd",
+      "canonical_url": "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/machinacheck",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "990768e37f188d2ccf5977f3935ba424e368caa28f48924db8dcc158d9b0d321",
+      "legacy_object_size": 8359,
+      "legacy_type_added": true,
+      "object_sha256": "2213f768bf8efb4fb483b9ade579c174fa88d2dc1c5c05f8e67723b746b25969",
+      "object_size": 8369,
       "raw_file": "MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X.md",
+      "raw_object_key": "raw/undated/MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X/2213f768bf8efb4fb483b9ade579c174fa88d2dc1c5c05f8e67723b746b25969.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Maintainability sensors for coding agents.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "9e51b69bab1784bf462ed33b34b9622d7df66b81503c301ec0528d3ff1b1ecba",
+      "canonical_url": "https://martinfowler.com/articles/sensors-for-coding-agents.html",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "a39ad395334cb52556497ab76794228f6d2130133fa43118f2bc54c8e1728842",
+      "legacy_object_size": 11230,
+      "legacy_type_added": true,
+      "object_sha256": "3b53af38835b3eec329d88111c499ad74be2ff149f6fb10a36af645992905fa3",
+      "object_size": 11240,
       "raw_file": "Maintainability sensors for coding agents.md",
+      "raw_object_key": "raw/undated/Maintainability sensors for coding agents/3b53af38835b3eec329d88111c499ad74be2ff149f6fb10a36af645992905fa3.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Maintainability sensors for coding agents.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Management as AI superpower.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "590eff2e790762539d4c0ac6483e79205391af264e9f4e8afe530ade27bfb947",
+      "canonical_url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "982f4725c6464dbc16bc1f869dcdc9b8a1199c1bbfc2c0469e7c285a7cf23dd6",
+      "legacy_object_size": 14931,
+      "legacy_type_added": true,
+      "object_sha256": "fbd1213764e4988853f6331a29e23baa0fca71a44d35d56714bf09b268a3ef75",
+      "object_size": 14941,
       "raw_file": "Management as AI superpower.md",
+      "raw_object_key": "raw/undated/Management as AI superpower/fbd1213764e4988853f6331a29e23baa0fca71a44d35d56714bf09b268a3ef75.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Management as AI superpower.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -6487,12 +6674,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Open and closed models are on different exponentials.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "9df4ac04a3042cde6fb296fb20681bcc3c7be7a43b4942fe711e931729182908",
+      "canonical_url": "https://www.interconnects.ai/p/open-and-closed-models-are-on-different",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "legacy_object_sha256": "96aa4911e9017d45e45ec7868e2114796f06fa3bd91fd9e1a21ba0e7c750eaca",
+      "legacy_object_size": 8210,
+      "legacy_type_added": true,
+      "object_sha256": "a7799f233acc8219e63f7504dc8213f9ab7a7e4dc5fe13eeaebe8de3a227657f",
+      "object_size": 8220,
       "raw_file": "Open and closed models are on different exponentials.md",
+      "raw_object_key": "raw/undated/Open and closed models are on different exponentials/a7799f233acc8219e63f7504dc8213f9ab7a7e4dc5fe13eeaebe8de3a227657f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Open and closed models are on different exponentials.md",
-      "updated_at": "2026-07-09T13:16:41+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -6528,12 +6725,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "81f11fc2cbf6d467e50c61edf85ef035edd3fec212a50410f9877a0eba3b5547",
+      "canonical_url": "https://x.com/elvissun/article/2025920521871716562",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "legacy_object_sha256": "d4af9395ba2bc53817175c24da9a864419383cd6e972fe9b5733018b319abb48",
+      "legacy_object_size": 13854,
+      "legacy_type_added": true,
+      "object_sha256": "60741aa0d74912b3b73e522c7d619560ec3b6ff1095860ce416f42f85a9e53d5",
+      "object_size": 13864,
       "raw_file": "OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup.md",
+      "raw_object_key": "raw/undated/OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup/60741aa0d74912b3b73e522c7d619560ec3b6ff1095860ce416f42f85a9e53d5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup.md",
-      "updated_at": "2026-07-09T13:16:41+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Running an AI-native engineering org.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6589,12 +6796,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Always-On Economy AI and the Next 5-7 Years.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "a7a47d10c6778cf0bbd8f5c9906f8fc951402e48f43e6fe6001284286de1ba2e",
+      "canonical_url": "https://sequoiacap.com/article/always-on-economy/",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "legacy_object_sha256": "7de305905b4261b5e87f2f8dfacdfb28b7558e41ac0eaaa23805c97324aae85b",
+      "legacy_object_size": 8532,
+      "legacy_type_added": true,
+      "object_sha256": "0d2d28b9bce75be74ceb9ef8d5b70f4822dbb0562d76ed4fe71f8e9e27ea2306",
+      "object_size": 8542,
       "raw_file": "The Always-On Economy AI and the Next 5-7 Years.md",
+      "raw_object_key": "raw/undated/The Always-On Economy AI and the Next 5-7 Years/0d2d28b9bce75be74ceb9ef8d5b70f4822dbb0562d76ed4fe71f8e9e27ea2306.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Always-On Economy AI and the Next 5-7 Years.md",
-      "updated_at": "2026-07-09T13:16:42+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "The Anatomy of an Agent Harness.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6630,12 +6847,22 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "The Knowledge Economy Is Over. Welcome to the Allocation Economy..md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "0ecea33a68f867c5e0bc854fc745c5c642a6bfa9151ba899b9408a83300a6cf3",
+      "canonical_url": "https://every.to/chain-of-thought/the-knowledge-economy-is-over-welcome-to-the-allocation-economy",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "legacy_object_sha256": "d6bbbe4a76c4be88ad3a560da328b67da005271e3e0b9f4360d557e02acd2dfc",
+      "legacy_object_size": 11594,
+      "legacy_type_added": true,
+      "object_sha256": "daeaa6df5d3e4660dd7f9f64ab49c663fdeb5138022b0daad8a843832171134c",
+      "object_size": 11604,
       "raw_file": "The Knowledge Economy Is Over. Welcome to the Allocation Economy..md",
+      "raw_object_key": "raw/undated/The Knowledge Economy Is Over. Welcome to the Allocation Economy./daeaa6df5d3e4660dd7f9f64ab49c663fdeb5138022b0daad8a843832171134c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Knowledge Economy Is Over. Welcome to the Allocation Economy..md",
-      "updated_at": "2026-07-09T13:16:42+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "The PR you would have opened yourself.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6674,28 +6901,58 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "ffe4aaeb8067aa19d0b38df19954ad214750b8bbb2697e0d409876a75c9901d7",
+      "canonical_url": "https://www.404media.co/the-tokenpocalypse-is-here-companies-are-scrambling-to-stop-spending-so-much-on-ai/",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "af736e6521a9909367695cb9b4f98fd57f6ffd6630c45c4b34fe3f1d7c1ca086",
+      "legacy_object_size": 8283,
+      "legacy_type_added": true,
+      "object_sha256": "b6700e2e2916bbcfc2f8897524470e30f509c35a1f2fc0c1e77b36e85e982086",
+      "object_size": 8293,
       "raw_file": "The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI.md",
+      "raw_object_key": "raw/undated/The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI/b6700e2e2916bbcfc2f8897524470e30f509c35a1f2fc0c1e77b36e85e982086.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Tokenpocalypse Is Here Companies Are Scrambling To Stop Spending So Much on AI.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "The layoffs will continue till we learn to use AI.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "378ae2ec48131cc7d1cbcf8859b782167fb486f48e5ceb7328b09e57b828fd70",
+      "canonical_url": "https://x.com/championswimmer/status/2051807284691612099",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "6cea905fc9babf6867b1e9e762c69ef23f77e5974e8b79b69c91d580750ab60b",
+      "legacy_object_size": 13213,
+      "legacy_type_added": true,
+      "object_sha256": "9568f856d80efcbd045258a06fca836857ccc44d52585d3f535e96c1324211af",
+      "object_size": 13223,
       "raw_file": "The layoffs will continue till we learn to use AI.md",
+      "raw_object_key": "raw/undated/The layoffs will continue till we learn to use AI/9568f856d80efcbd045258a06fca836857ccc44d52585d3f535e96c1324211af.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The layoffs will continue till we learn to use AI.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "The next biggest moat in AI.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "5788aa362d81bf120c8a6078ce2368239888d24b35302f33cfe447cb0fd74ead",
+      "canonical_url": "https://x.com/JayaGup10/status/2052870394093408558",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "728571f055a5a72ad4fe818a0964571b6e4ceb7b84f2abb5816fd120e04318dc",
+      "legacy_object_size": 13886,
+      "legacy_type_added": true,
+      "object_sha256": "86d63deb598544cf5aa19c01d55070ee0e6bdbd1e558a2b966301a6f60ed42af",
+      "object_size": 13896,
       "raw_file": "The next biggest moat in AI.md",
+      "raw_object_key": "raw/undated/The next biggest moat in AI/86d63deb598544cf5aa19c01d55070ee0e6bdbd1e558a2b966301a6f60ed42af.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The next biggest moat in AI.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "The-Founders-Playbook-05062026_v3.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -6713,12 +6970,22 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "Using Git with coding agents - Agentic Engineering Patterns.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "910bb8eb8c46e1294c7d31e5fe9f4f1f2412fb426119c6e81cb74f6e30b13040",
+      "canonical_url": "https://simonwillison.net/guides/agentic-engineering-patterns/using-git-with-coding-agents/",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "1ffded613167a1af8095dde3997983208d30e5bedfa08099e3a23d660492aa5c",
+      "legacy_object_size": 10958,
+      "legacy_type_added": true,
+      "object_sha256": "49e310697aaf17f68bb2da90d30683d5f437bba2de25e055d7e66baec49e5c06",
+      "object_size": 10968,
       "raw_file": "Using Git with coding agents - Agentic Engineering Patterns.md",
+      "raw_object_key": "raw/undated/Using Git with coding agents - Agentic Engineering Patterns/49e310697aaf17f68bb2da90d30683d5f437bba2de25e055d7e66baec49e5c06.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Using Git with coding agents - Agentic Engineering Patterns.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "Using LLMs to secure source code.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6757,12 +7024,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "What Is Code?.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "670552ea6b003b0ba5dc955662a6022c0fd94dd7fe66beb7b7c05c5ad9321646",
+      "canonical_url": "https://martinfowler.com/articles/what-is-code.html",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "eac5c527b6e14ab66a48250da7320e4ac0009dbd24ca28ed9bc6c7dd8c54d52d",
+      "legacy_object_size": 16059,
+      "legacy_type_added": true,
+      "object_sha256": "8ab0d48ede3f4d1bbd0a8c5c0a96ab97acc5a8f0d1dc96bdfba2817ab364057f",
+      "object_size": 16069,
       "raw_file": "What Is Code?.md",
+      "raw_object_key": "raw/undated/What Is Code?/8ab0d48ede3f4d1bbd0a8c5c0a96ab97acc5a8f0d1dc96bdfba2817ab364057f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/What Is Code?.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "What is agentic engineering? - Agentic Engineering Patterns.md": {
       "body_sha256": "b924fb9507349110fb00db5a9147390a6e56b909cf12a1d65e2eaf10870b3351",
@@ -6834,20 +7111,40 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "3e51d0d1e05990278b99b7d7c4f162bf080cdfced129866f7b2c55ae832f1c08",
+      "canonical_url": "https://mp.weixin.qq.com/s/uSNIibUFNVnZg1JSoeqtHg",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "bd4bdd004455e86fe3e77779ae654ef393cc0dbe6cfdf8474f87226da9ea671b",
+      "legacy_object_size": 13117,
+      "legacy_type_added": true,
+      "object_sha256": "567b1f61ef2a6dd1f8826de9b55b062bcabf9945fa305b409c8ac36cec6e24f0",
+      "object_size": 13127,
       "raw_file": "一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统.md",
+      "raw_object_key": "raw/undated/一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统/567b1f61ef2a6dd1f8826de9b55b062bcabf9945fa305b409c8ac36cec6e24f0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "工程师抗拒被\"蒸馏\"，企业的Skills从何而来？五大招破局.md": {
+      "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "7d16cfabc3eeff5a7481456342afec1dd6b1e3f8c0de0dfbc5e26657b0128d0c",
+      "canonical_url": "https://mp.weixin.qq.com/s/OAQ-Vn6_ClLijT_b5KTELA",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "legacy_object_sha256": "efd4d62a2e42e760d4eac85ac68b2f9181647567bc79d6d7dc51f9a04593ad75",
+      "legacy_object_size": 9609,
+      "legacy_type_added": true,
+      "object_sha256": "c466178fc5a3d0f5262f010cf840db765aa8bbdc1719345e4235011a22cfd502",
+      "object_size": 9619,
       "raw_file": "工程师抗拒被\"蒸馏\"，企业的Skills从何而来？五大招破局.md",
+      "raw_object_key": "raw/undated/工程师抗拒被\"蒸馏\"，企业的Skills从何而来？五大招破局/c466178fc5a3d0f5262f010cf840db765aa8bbdc1719345e4235011a22cfd502.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/工程师抗拒被\"蒸馏\"，企业的Skills从何而来？五大招破局.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "当我们谈论 FDE 时，我们在谈论什么？.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6904,6 +7201,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T16:39:22+08:00",
+  "updated_at": "2026-12-02T16:42:08+08:00",
   "version": 1
 }

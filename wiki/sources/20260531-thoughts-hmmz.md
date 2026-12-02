@@ -1,13 +1,14 @@
 ---
 type: source-summary
 title: "the solution might be cancelling my AI subscription"
-source_raw:
-  - "[[20260531-thoughts-hmmz]]"
 created: 2026-06-01
 updated: 2026-11-28
 tags:
   - source-summary
   - vibe-coding
+raw_state: full
+raw_storage: r2
+canonical_url: "https://thoughts.hmmz.org/2026-05-31.html"
 ---
 
 # the solution might be cancelling my AI subscription

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building an MCP Ecosystem at Pinterest"
-source_raw:
-  - "[[Building an MCP Ecosystem at Pinterest]]"
 created: 2026-05-24
 updated: 2026-05-25
 tags:
@@ -10,6 +8,9 @@ tags:
   - mcp
   - AI-Agent
   - engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1"
 ---
 
 # Building an MCP Ecosystem at Pinterest

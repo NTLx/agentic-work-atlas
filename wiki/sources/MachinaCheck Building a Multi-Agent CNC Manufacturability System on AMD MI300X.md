@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "MachinaCheck: Building a Multi-Agent CNC Manufacturability System on AMD MI300X"
-source_raw:
-  - "[[MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - multi-agent
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/lablab-ai-amd-developer-hackathon/machinacheck"
 ---
 
 # MachinaCheck: Building a Multi-Agent CNC Manufacturability System on AMD MI300X

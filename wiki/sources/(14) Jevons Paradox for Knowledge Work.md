@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "(14) Jevons Paradox for Knowledge Work"
-source_raw:
-  - "[[(14) Jevons Paradox for Knowledge Work]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - economy
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.linkedin.com/pulse/jevons-paradox-knowledge-work-aaron-levie-qalmc/"
 ---
 
 # Jevons Paradox for Knowledge Work

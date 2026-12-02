@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Knowledge Economy Is Over. Welcome to the Allocation Economy."
-source_raw:
-  - "[[The Knowledge Economy Is Over. Welcome to the Allocation Economy.]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -10,6 +8,9 @@ claim_type: mixed
 tags:
   - source-summary
   - knowledge-work
+raw_state: full
+raw_storage: r2
+canonical_url: "https://every.to/chain-of-thought/the-knowledge-economy-is-over-welcome-to-the-allocation-economy"
 ---
 
 # The Knowledge Economy Is Over. Welcome to the Allocation Economy.

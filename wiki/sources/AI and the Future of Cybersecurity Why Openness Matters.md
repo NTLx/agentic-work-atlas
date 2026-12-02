@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI and the Future of Cybersecurity: Why Openness Matters"
-source_raw:
-  - "[[AI and the Future of Cybersecurity Why Openness Matters]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - cybersecurity
   - open-source
   - AI-Agent
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/cybersecurity-openness"
 ---
 
 # AI and the Future of Cybersecurity: Why Openness Matters

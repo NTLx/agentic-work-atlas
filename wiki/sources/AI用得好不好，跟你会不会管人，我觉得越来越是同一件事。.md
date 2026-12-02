@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI用得好不好，跟你会不会管人，我觉得越来越是同一件事"
-source_raw:
-  - "[[AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。]]"
 created: 2026-06-22
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - capability-tiers
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/kZ4_d6xqyzgrM699d4rIvw"
 ---
 
 # AI用得好不好，跟你会不会管人，我觉得越来越是同一件事

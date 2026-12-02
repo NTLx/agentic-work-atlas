@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Choosing to Stay Human"
-source_raw:
-  - "[[Choosing to Stay Human]]"
 created: 2026-05-27
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - cognitive-work
   - AI-education
   - human-agency
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.oneusefulthing.org/p/choosing-to-stay-human"
 ---
 
 # Choosing to Stay Human

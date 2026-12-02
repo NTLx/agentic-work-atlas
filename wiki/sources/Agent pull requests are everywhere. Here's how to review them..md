@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agent pull requests are everywhere. Here's how to review them."
-source_raw:
-  - "[[Agent pull requests are everywhere. Here's how to review them.]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - AI-Agent
   - code-review
   - agentic-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/"
 ---
 
 # Agent pull requests are everywhere. Here's how to review them.

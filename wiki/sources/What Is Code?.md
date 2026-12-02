@@ -1,13 +1,14 @@
 ---
 type: source-summary
 title: "What Is Code?"
-source_raw:
-  - "[[What Is Code?]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - conceptual-model
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/articles/what-is-code.html"
 ---
 
 # What Is Code?

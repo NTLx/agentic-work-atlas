@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "An Inside Look at the Relay Market Powering Token Resellers and Fraud"
-source_raw:
-  - "[[20260727-vectoral-token-relay-market]]"
 created: 2026-07-27
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - ai-security
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://vectoral.com/blog/token-relay-market"
 ---
 
 # An Inside Look at the Relay Market Powering Token Resellers and Fraud

@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Open and closed models are on different exponentials"
-source_raw:
-  - "[[Open and closed models are on different exponentials]]"
 created: 2026-06-05
 updated: 2026-06-05
 tags:
   - source-summary
   - model-economics
   - coding-agents
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.interconnects.ai/p/open-and-closed-models-are-on-different"
 ---
 
 # Open and closed models are on different exponentials

@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "工程师抗拒被\"蒸馏\"，企业的Skills从何而来？五大招破局"
-source_raw:
-  - '[[工程师抗拒被"蒸馏"，企业的Skills从何而来？五大招破局]]'
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
 claim_type: mixed
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/OAQ-Vn6_ClLijT_b5KTELA"
 ---
 
 # 工程师抗拒被"蒸馏"，企业的Skills从何而来？五大招破局

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Scientific computing in the age of agentic AI（摘要版）"
-source_raw:
-  - "[[20260728-openai-scientific-computing-agentic-ai]]"
 created: 2026-07-29
 updated: 2026-11-29
 canonical_url: "https://openai.com/index/scientific-computing-agentic-ai/"
@@ -12,6 +10,8 @@ tags:
   - verification
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
 ---
 
 # Scientific computing in the age of agentic AI（摘要版）

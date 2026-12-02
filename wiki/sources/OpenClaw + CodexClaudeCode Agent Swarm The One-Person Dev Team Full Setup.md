@@ -1,12 +1,13 @@
 ---
 type: source-summary
 title: "OpenClaw + Codex/ClaudeCode Agent Swarm: The One-Person Dev Team [Full Setup]"
-source_raw:
-  - "[[OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/elvissun/article/2025920521871716562"
 ---
 
 # OpenClaw + Codex/ClaudeCode Agent Swarm: The One-Person Dev Team [Full Setup]

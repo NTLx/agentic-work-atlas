@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The layoffs will continue till we learn to use AI"
-source_raw:
-  - "[[The layoffs will continue till we learn to use AI]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - layoffs
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/championswimmer/status/2051807284691612099"
 ---
 
 # The layoffs will continue till we learn to use AI

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Maintainability sensors for coding agents"
-source_raw:
-  - "[[Maintainability sensors for coding agents]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - verification
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/articles/sensors-for-coding-agents.html"
 ---
 
 # Maintainability sensors for coding agents

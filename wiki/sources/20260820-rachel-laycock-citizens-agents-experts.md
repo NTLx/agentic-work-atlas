@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Citizens Build, Agents Execute, Experts Govern"
-source_raw:
-  - "[[20260820-rachel-laycock-citizens-agents-experts.md]]"
 created: 2026-08-20
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - organization
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html"
 ---
 
 # Citizens Build, Agents Execute, Experts Govern
