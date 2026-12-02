@@ -1,14 +1,13 @@
 ---
 type: source-summary
 title: "How Vercel Agent accesses production safely"
-source_raw:
-  - "[[20261023-vercel-agent-production-safe-access]]"
 canonical_url: "https://vercel.com/blog/how-vercel-agent-accesses-production-safely"
 canonical_key: "vercel-agent-production-safety"
 promotion_id: "kp-20261026-vercel-prod"
 work_id: "wiki_compile:vercel-agent-production-safety:20261026:recovery-v1"
 correlation_id: "knowledge-promotion:week-of-2026-10-26"
 raw_state: full
+raw_storage: r2
 created: 2026-10-28
 updated: 2026-11-29
 tags:

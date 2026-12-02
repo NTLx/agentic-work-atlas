@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Omission Constraints Decay While Commission Constraints Persist in Long-Context LLM Agents"
-source_raw:
-  - "[[20260422-security-recall-divergence]]"
 canonical_url: "https://arxiv.org/abs/2604.20911"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "4,416 trials / 12 models / 8 providers / six conversation depths"
   - "omission vs commission constraint asymmetry under schema/context pressure"

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Establishing Best Practices for Building Rigorous Agentic Benchmarks"
-source_raw:
-  - "[[20250703-agentic-benchmark-checklist]]"
 canonical_url: "https://arxiv.org/abs/2507.02825"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "task validity / outcome validity / benchmark reporting"
   - "semantic equivalence + GT correctness/isolation + Oracle solver"

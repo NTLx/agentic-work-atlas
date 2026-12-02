@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "You're (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators"
-source_raw:
-  - "[[20260428-census-youre-not-hired-ai-early-career]]"
 canonical_url: "https://lehd.ces.census.gov/applications/creat/paper-profile/1415"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "CES-26-27 matched employer-employee administrative data"
   - "ages 22–24 / industry-state AI exposure"

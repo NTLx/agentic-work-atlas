@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Job postings show early signs of AI automation impact"
-source_raw:
-  - "[[20260901-dallasfed-ai-automation-job-postings]]"
 canonical_url: "https://www.dallasfed.org/research/economics/2026/0901"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Anthropic occupation exposure × Lightcast postings"
   - "10pp exposure difference: about -5% postings by end-2023 / -8% by 2025Q1"

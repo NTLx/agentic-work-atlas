@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "A governed business agent, in production at a Swiss services SME"
-source_raw:
-  - "[[20260905-numezis-governed-business-agent-sme]]"
 canonical_url: "https://advisory.numezis.com/en/work/business-agent-platform-sme"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "6-month anonymised Swiss SME production engagement"
   - "client/legal-entity retrieval segregation + tool-specific permissions"

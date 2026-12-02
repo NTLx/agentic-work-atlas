@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Why SWE-bench Verified no longer measures frontier coding capabilities"
-source_raw:
-  - "[[20260223-openai-swe-bench-verified-audit]]"
 canonical_url: "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "138 selected hard tasks / 64 o3 runs"
   - "at least six engineers per task + re-verification"

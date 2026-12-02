@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Are Solved Issues in SWE-bench Really Solved Correctly? An Empirical Study"
-source_raw:
-  - "[[20250319-patchdiff-swe-bench-correctness]]"
 canonical_url: "https://arxiv.org/abs/2503.15223"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "ICSE 2026 / SWE-bench Verified plausible patches"
   - "PatchDiff differential behavioral testing"

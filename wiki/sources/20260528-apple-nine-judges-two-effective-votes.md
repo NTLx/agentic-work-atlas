@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels"
-source_raw:
-  - "[[20260528-apple-nine-judges-two-effective-votes]]"
 canonical_url: "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "9 frontier judges / 7 model families"
   - "Kish effective sample size about 2.18"

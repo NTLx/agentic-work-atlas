@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents"
-source_raw:
-  - "[[20260514-sleeper-memory-poisoning]]"
 canonical_url: "https://arxiv.org/abs/2605.15338"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "persistent-memory attack pipeline: write → retrieve → use"
   - "poisoned memory added up to 99.8% on GPT-5.5 / 95% on Kimi-K2.6"

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "AI in SRE: How Google is Engineering the Future of Reliable Operations"
-source_raw:
-  - "[[20260919-google-sre-ai-operator-handoff]]"
 canonical_url: "https://sre.google/resources/practices-and-processes/ai-engineering-reliable-operations/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "AI Operator escalation outside safe boundary / unresolved RCA"
   - "structured context catalog and full investigation-history handoff"

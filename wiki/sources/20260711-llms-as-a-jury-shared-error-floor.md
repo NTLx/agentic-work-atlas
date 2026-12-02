@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "LLMs as a Jury: Cross-Model Consensus Can Outperform Process Reward Models for LLM Reasoning"
-source_raw:
-  - "[[20260711-llms-as-a-jury-shared-error-floor]]"
 canonical_url: "https://arxiv.org/abs/2607.10139"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "cross-family verifier panel across seven reasoning benchmarks"
   - "task-conditioned empirical shared-error floor"

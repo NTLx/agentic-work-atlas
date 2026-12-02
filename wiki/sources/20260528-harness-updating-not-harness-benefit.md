@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents"
-source_raw:
-  - "[[20260528-harness-updating-not-harness-benefit]]"
 canonical_url: "https://arxiv.org/abs/2605.30621"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "harness-updating vs harness-benefit capability decomposition"
   - "crossed evolver × task-solving-agent evaluation"

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "The design process is dead. Here’s what’s replacing it."
-source_raw:
-  - "[[20260301-jenny-wen-design-process-dead]]"
 canonical_url: "https://www.lennysnewsletter.com/p/the-design-process-is-dead"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Jenny Wen direct interview"
   - "mock/prototype share roughly 60–70% → 30–40% as experiential estimate"

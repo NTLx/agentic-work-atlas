@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "OpenTelemetry GenAI Agent and Framework Semantic Conventions — current main"
-source_raw:
-  - "[[20260919-otel-genai-agent-observability-main]]"
 canonical_url: "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Development-status current main"
   - "create/invoke/workflow/plan/execute-tool plus retrieval/memory observability surface"

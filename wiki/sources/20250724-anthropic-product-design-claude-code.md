@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How Anthropic teams use Claude Code — Product Design"
-source_raw:
-  - "[[20250724-anthropic-product-design-claude-code]]"
 canonical_url: "https://claude.com/blog/how-anthropic-teams-use-claude-code"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Anthropic official internal Product Design case study"
   - "direct code/state changes + interactive prototypes + edge-case/system-status mapping"

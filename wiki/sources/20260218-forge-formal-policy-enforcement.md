@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Formal Policy Enforcement for Agentic Systems"
-source_raw:
-  - "[[20260218-forge-formal-policy-enforcement]]"
 canonical_url: "https://arxiv.org/abs/2602.16708"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Datalog policy + provenance substrate + reference monitor at action join points"
   - "v4 (2026-10-12) §4.4 complete mediation and faithful observation"

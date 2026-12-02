@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure"
-source_raw:
-  - "[[20260614-decentralized-granular-access-control-agentic-ai]]"
 canonical_url: "https://arxiv.org/abs/2607.22611"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "20+ agents / 60+ deterministic playbooks / thousands of daily operations"
   - "8 months production; zero unauthorized writes reported"

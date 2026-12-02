@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "A New Look at AI's Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment"
-source_raw:
-  - "[[20260630-ramp-ai-jobs-firm-spending-workforce]]"
 canonical_url: "https://ssrn.com/abstract=7024799"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Ramp AI spending × Revelio workforce records"
   - "21,559 U.S. firms"

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults"
-source_raw:
-  - "[[20260609-whats-new-in-claude-managed-agents]]"
 created: 2026-06-13
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - deployment
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://claude.com/blog/whats-new-in-claude-managed-agents"
 ---
 
 # New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults

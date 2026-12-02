@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "How KTern.AI built agentic AI for SAP on Amazon Bedrock AgentCore"
-source_raw:
-  - "[[20260710-aws-ktern-agentcore-sap]]"
 canonical_url: "https://aws.amazon.com/blogs/machine-learning/how-ktern-ai-built-agentic-ai-for-sap-on-amazon-bedrock-agentcore/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "20+ production agents / 50+ configurations"
   - "per-agent least privilege + session isolation + private network path"

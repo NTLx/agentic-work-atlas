@@ -45,31 +45,49 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20250319-patchdiff-swe-bench-correctness.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "170107ad81853842d334aa7ff279e9d12efc4174fc3975173863c60250119836",
+      "canonical_url": "https://arxiv.org/abs/2503.15223",
       "compiled_at": "2026-09-20T10:20:00+08:00",
+      "object_sha256": "25378df7368986646adbd422c6d9a48cb0aabbb9a9249a05f321d385f1f8bd4e",
+      "object_size": 2280,
       "raw_file": "20250319-patchdiff-swe-bench-correctness.md",
+      "raw_object_key": "raw/2025/03/20250319-patchdiff-swe-bench-correctness/25378df7368986646adbd422c6d9a48cb0aabbb9a9249a05f321d385f1f8bd4e.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20250319-patchdiff-swe-bench-correctness.md",
-      "updated_at": "2026-09-20T10:20:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20250703-agentic-benchmark-checklist.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "4e82685e97d50edc0a35683aeb7bbd377192cce49b8012469f9d31293def40ad",
+      "canonical_url": "https://arxiv.org/abs/2507.02825",
       "compiled_at": "2026-09-20T09:48:00+08:00",
+      "object_sha256": "69c3891a2e03f276eb16a8faa2d253c440d4c4783ef740d33987697703352c9a",
+      "object_size": 2126,
       "raw_file": "20250703-agentic-benchmark-checklist.md",
+      "raw_object_key": "raw/2025/07/20250703-agentic-benchmark-checklist/69c3891a2e03f276eb16a8faa2d253c440d4c4783ef740d33987697703352c9a.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20250703-agentic-benchmark-checklist.md",
-      "updated_at": "2026-09-20T09:48:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20250724-anthropic-product-design-claude-code.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "502744f861720ac96ad357c3fb5a79acd651256750736113544bfd692b5a7c11",
+      "canonical_url": "https://claude.com/blog/how-anthropic-teams-use-claude-code",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "afccf22b708d8f3c1bb0b6029ec3e920f1dea04edc97d1217e2d9377d2ca8b66",
+      "object_size": 2241,
       "raw_file": "20250724-anthropic-product-design-claude-code.md",
+      "raw_object_key": "raw/2025/07/20250724-anthropic-product-design-claude-code/afccf22b708d8f3c1bb0b6029ec3e920f1dea04edc97d1217e2d9377d2ca8b66.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20250724-anthropic-product-design-claude-code.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "2026-ai-agent-evaluation-pipeline-methodology.md": {
       "body_sha256": "28f9f9ee15d8de41d82a2b824dbef1c8149bc0b26006ae269ea3bf9a0c4beeee",
@@ -154,13 +172,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260218-forge-formal-policy-enforcement.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "d84e058a5678c4e704d89daecfb371b8805b8589403b6e5d2c8701a5d9a20ab7",
+      "canonical_url": "https://arxiv.org/abs/2602.16708",
       "compiled_at": "2026-09-20T14:12:00+08:00",
+      "object_sha256": "8c2dbd04dce8a8f7d5cbfa2101ad864e2b7d9ed6b3c46698aef621f78468d235",
+      "object_size": 2091,
       "raw_file": "20260218-forge-formal-policy-enforcement.md",
+      "raw_object_key": "raw/2026/02/20260218-forge-formal-policy-enforcement/8c2dbd04dce8a8f7d5cbfa2101ad864e2b7d9ed6b3c46698aef621f78468d235.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260218-forge-formal-policy-enforcement.md",
-      "updated_at": "2026-09-20T14:12:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260218-openai-evmbench.md": {
       "body_sha256": "f1e91c707bcd3c2b9e5a1ce830a7d49b211ce0574b75d1c4baa4086bea24b779",
@@ -172,13 +196,19 @@
       "updated_at": "2026-09-19T15:53:41+08:00"
     },
     "20260223-openai-swe-bench-verified-audit.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "b60e0d017172294f2b0ccbdcc741c4b42776bd8ea1cf847868bd3bb16793562a",
+      "canonical_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
       "compiled_at": "2026-09-20T09:48:00+08:00",
+      "object_sha256": "dfe3ca6328a3f1ff60b69b085c660aefc065e68f93e301414dd15939e6e74fbe",
+      "object_size": 1954,
       "raw_file": "20260223-openai-swe-bench-verified-audit.md",
+      "raw_object_key": "raw/2026/02/20260223-openai-swe-bench-verified-audit/dfe3ca6328a3f1ff60b69b085c660aefc065e68f93e301414dd15939e6e74fbe.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260223-openai-swe-bench-verified-audit.md",
-      "updated_at": "2026-09-20T09:48:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260226-pro-worker-ai-hamilton-project.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -196,13 +226,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260301-jenny-wen-design-process-dead.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "2ad5eafcab4f655f1cb5d9e8efb8ddff360f7b7051a04847099cd3115a807e9c",
+      "canonical_url": "https://www.lennysnewsletter.com/p/the-design-process-is-dead",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "db07a3bbf93b66e84012f5ed8fbc761f2dda7fa83b92d655743353bde99a077f",
+      "object_size": 2226,
       "raw_file": "20260301-jenny-wen-design-process-dead.md",
+      "raw_object_key": "raw/2026/03/20260301-jenny-wen-design-process-dead/db07a3bbf93b66e84012f5ed8fbc761f2dda7fa83b92d655743353bde99a077f.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260301-jenny-wen-design-process-dead.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260305-anthropic-labor-market-impacts-ai.md": {
       "body_sha256": "2f6cae3e76964ae79b448d83f1ea086e0f159c8d6af8e4b48c987e7539997a04",
@@ -214,13 +250,19 @@
       "updated_at": "2026-09-19T21:12:00+08:00"
     },
     "20260306-anthropic-browsecomp-eval-awareness.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "24941b60fe73a4fa865837aa08f8ec8d7d8e7d548b157fc5c8484092106868db",
+      "canonical_url": "https://www.anthropic.com/engineering/eval-awareness-browsecomp",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "27638369fe5ead3dc03fe22acf081e18fdfaf0b7e665ce0717424b57fcd49cff",
+      "object_size": 1948,
       "raw_file": "20260306-anthropic-browsecomp-eval-awareness.md",
+      "raw_object_key": "raw/2026/03/20260306-anthropic-browsecomp-eval-awareness/27638369fe5ead3dc03fe22acf081e18fdfaf0b7e665ce0717424b57fcd49cff.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260306-anthropic-browsecomp-eval-awareness.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260321-acrfence-semantic-rollback.md": {
       "body_sha256": "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1",
@@ -490,31 +532,49 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260422-security-recall-divergence.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "670c3390a5f517a1c546f4d7bc9f896cbaf4e5f7354e1037b08f97389fbfce1a",
+      "canonical_url": "https://arxiv.org/abs/2604.20911",
       "compiled_at": "2026-09-20T15:26:00+08:00",
+      "object_sha256": "c3fd5bf7ae592ee05440d34c5ed3141b90e7b1e83c8bb774b0ba2c6f5259f557",
+      "object_size": 2010,
       "raw_file": "20260422-security-recall-divergence.md",
+      "raw_object_key": "raw/2026/04/20260422-security-recall-divergence/c3fd5bf7ae592ee05440d34c5ed3141b90e7b1e83c8bb774b0ba2c6f5259f557.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260422-security-recall-divergence.md",
-      "updated_at": "2026-09-20T15:26:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260423-openai-genebench-target-identifiability.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "110888126fb25430de8adf3d4254b165cc7cf8d1559bfe5019c92eb40a1afebc",
+      "canonical_url": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
       "compiled_at": "2026-09-20T09:48:00+08:00",
+      "object_sha256": "ed10ba2d16bbf2111a7ce8fe4ee5144a02b16c7c0eb58dba96120ea1a54e4ef8",
+      "object_size": 2267,
       "raw_file": "20260423-openai-genebench-target-identifiability.md",
+      "raw_object_key": "raw/2026/04/20260423-openai-genebench-target-identifiability/ed10ba2d16bbf2111a7ce8fe4ee5144a02b16c7c0eb58dba96120ea1a54e4ef8.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260423-openai-genebench-target-identifiability.md",
-      "updated_at": "2026-09-20T09:48:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260428-census-youre-not-hired-ai-early-career.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "94cb8acf19567c2097dd631c618435b4c04ded534deedceb1af951a4a76dd0d9",
+      "canonical_url": "https://lehd.ces.census.gov/applications/creat/paper-profile/1415",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "d2202cedba024938bad11d98d377b93f9bff7da26a68e90867a6edd1d94474d3",
+      "object_size": 2001,
       "raw_file": "20260428-census-youre-not-hired-ai-early-career.md",
+      "raw_object_key": "raw/2026/04/20260428-census-youre-not-hired-ai-early-career/d2202cedba024938bad11d98d377b93f9bff7da26a68e90867a6edd1d94474d3.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260428-census-youre-not-hired-ai-early-career.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "202605-code-cleanliness-coding-agents-minimal-pair.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -601,22 +661,34 @@
       "updated_at": "2026-07-09T13:16:22+08:00"
     },
     "20260514-alibaba-agentic-ai-hitl-field-experiment.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "0cc810c106174686e294cc69801154471792b6e763c0125b0fa84d50f84cefca",
+      "canonical_url": "https://arxiv.org/abs/2605.14830",
       "compiled_at": "2026-09-19T17:44:00+08:00",
+      "object_sha256": "3095e9e02eb3f9a96db52b8b6d5727a848f4bd03c245f4c13914b4cf5600513e",
+      "object_size": 2001,
       "raw_file": "20260514-alibaba-agentic-ai-hitl-field-experiment.md",
+      "raw_object_key": "raw/2026/05/20260514-alibaba-agentic-ai-hitl-field-experiment/3095e9e02eb3f9a96db52b8b6d5727a848f4bd03c245f4c13914b4cf5600513e.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260514-alibaba-agentic-ai-hitl-field-experiment.md",
-      "updated_at": "2026-09-19T17:44:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260514-sleeper-memory-poisoning.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "3a7787baecfdd9d0dc5a3049ae412b6fbc1665c9d066df628978e23a4dffe442",
+      "canonical_url": "https://arxiv.org/abs/2605.15338",
       "compiled_at": "2026-09-20T15:26:00+08:00",
+      "object_sha256": "dedb1e63afb0b9f6632de4fad10acac912e89d8eebcf43ee314e7de3fb4dac80",
+      "object_size": 1982,
       "raw_file": "20260514-sleeper-memory-poisoning.md",
+      "raw_object_key": "raw/2026/05/20260514-sleeper-memory-poisoning/dedb1e63afb0b9f6632de4fad10acac912e89d8eebcf43ee314e7de3fb4dac80.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260514-sleeper-memory-poisoning.md",
-      "updated_at": "2026-09-20T15:26:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260518-zero-trust-for-ai-agents.md": {
       "body_sha256": "b71bdda59e6a98b3a466344cca251bb102f272e88df1efac84a6051dd78cb836",
@@ -681,30 +753,49 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260528-apple-nine-judges-two-effective-votes.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "ca3511bb214602a674f294beadb72a631d21d48a9e8cb613eaa0066c84c30703",
+      "canonical_url": "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "ecd2e39cd26af50a0986e8f4ef27edf43f71b5c7bf2de18c450e750cfc715646",
+      "object_size": 2099,
       "raw_file": "20260528-apple-nine-judges-two-effective-votes.md",
+      "raw_object_key": "raw/2026/05/20260528-apple-nine-judges-two-effective-votes/ecd2e39cd26af50a0986e8f4ef27edf43f71b5c7bf2de18c450e750cfc715646.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-apple-nine-judges-two-effective-votes.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260528-corporate-america-ai-rationing.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "311badb70cd65331b207af194799a0a3164854fa04ede5aa8523a87604731606",
+      "canonical_url": "https://www.wsj.com/tech/ai/corporate-america-is-starting-to-ration-ai-as-cost-skyrockets-1eb99d7a",
       "compiled_at": "2026-07-09T13:16:22+08:00",
+      "object_sha256": "0357fe7e1ac533edc859979043d406d6da10a3fada5bb4fc7a357679ee2b7c6b",
+      "object_size": 2300,
       "raw_file": "20260528-corporate-america-ai-rationing.md",
+      "raw_object_key": "raw/2026/05/20260528-corporate-america-ai-rationing/0357fe7e1ac533edc859979043d406d6da10a3fada5bb4fc7a357679ee2b7c6b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-corporate-america-ai-rationing.md",
-      "updated_at": "2026-07-09T13:16:22+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260528-harness-updating-not-harness-benefit.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "83850eaa535e84ea406c1f8b870d436d0a8f87a1f3333f6d6053bc24418cf743",
+      "canonical_url": "https://arxiv.org/abs/2605.30621",
       "compiled_at": "2026-09-19T16:39:00+08:00",
+      "object_sha256": "5183f84c9231a02ab00f9b611f3f753a90f9bc0d02e11f495c6ceaa3b2bdfa0b",
+      "object_size": 1963,
       "raw_file": "20260528-harness-updating-not-harness-benefit.md",
+      "raw_object_key": "raw/2026/05/20260528-harness-updating-not-harness-benefit/5183f84c9231a02ab00f9b611f3f753a90f9bc0d02e11f495c6ceaa3b2bdfa0b.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-harness-updating-not-harness-benefit.md",
-      "updated_at": "2026-09-19T16:39:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260528-microsoft-copilot-new-design.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -1112,12 +1203,19 @@
       "updated_at": "2026-12-02T15:42:18+08:00"
     },
     "20260609-whats-new-in-claude-managed-agents.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "ab1d7581a98f9d014a3195ef02100f531796a277999653ae681b88cf9d286c58",
+      "canonical_url": "https://claude.com/blog/whats-new-in-claude-managed-agents",
       "compiled_at": "2026-07-09T13:16:27+08:00",
+      "object_sha256": "952fa9a92605c98d764173f14c6686f8d89c38016827585ca4a08144e7eb4fe2",
+      "object_size": 2037,
       "raw_file": "20260609-whats-new-in-claude-managed-agents.md",
+      "raw_object_key": "raw/2026/06/20260609-whats-new-in-claude-managed-agents/952fa9a92605c98d764173f14c6686f8d89c38016827585ca4a08144e7eb4fe2.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260609-whats-new-in-claude-managed-agents.md",
-      "updated_at": "2026-07-09T13:16:27+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260610-ai-exponential-policy.md": {
       "body_sha256": "fb1b6b50ce855cee700543e4ddeeb21de6bd4aba5fddfeaae33ea0f29d061932",
@@ -1320,13 +1418,19 @@
       "updated_at": "2026-12-02T15:42:18+08:00"
     },
     "20260614-decentralized-granular-access-control-agentic-ai.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "46d05e3bf81fc9780b2d18bcbcda78ebf94e2e4c2734e842a6bf813323e4bb44",
+      "canonical_url": "https://arxiv.org/abs/2607.22611",
       "compiled_at": "2026-09-19T20:39:00+08:00",
+      "object_sha256": "a074d7f9560aaea462466f638e3af03c4e398233d4be37aff40fc76cab907a71",
+      "object_size": 2203,
       "raw_file": "20260614-decentralized-granular-access-control-agentic-ai.md",
+      "raw_object_key": "raw/2026/06/20260614-decentralized-granular-access-control-agentic-ai/a074d7f9560aaea462466f638e3af03c4e398233d4be37aff40fc76cab907a71.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260614-decentralized-granular-access-control-agentic-ai.md",
-      "updated_at": "2026-09-19T20:39:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260615-ai-layoff-wave-powder-keg.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -1780,13 +1884,19 @@
       "updated_at": "2026-07-09T13:16:33+08:00"
     },
     "20260630-ramp-ai-jobs-firm-spending-workforce.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "ee61af511a51d7999f059a2f18641ce48734faf6270c79baebef36ef4b3035f6",
+      "canonical_url": "https://ssrn.com/abstract=7024799",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "77635e1656002a95d7d09aa75e9f12304b38959115492b7f6cf1ba603197f8d7",
+      "object_size": 2158,
       "raw_file": "20260630-ramp-ai-jobs-firm-spending-workforce.md",
+      "raw_object_key": "raw/2026/06/20260630-ramp-ai-jobs-firm-spending-workforce/77635e1656002a95d7d09aa75e9f12304b38959115492b7f6cf1ba603197f8d7.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260630-ramp-ai-jobs-firm-spending-workforce.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260701-grant-sanderson-ai-math-future.md": {
       "body_sha256": "47e2b1c5a6bf0dfc0aab8ec82c3e7913a3da7d0d72c3be7676fd72a701c5b24b",
@@ -1976,13 +2086,19 @@
       "updated_at": "2026-07-13T11:36:54+08:00"
     },
     "20260708-openai-swe-bench-pro-audit.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "d0c45ef2c2310ff2dfe5a8aac71f93c03b987a6548074ce078e00a26905141d6",
+      "canonical_url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
       "compiled_at": "2026-09-20T09:48:00+08:00",
+      "object_sha256": "dd6d9266da3f7ad8c784d388e1bc77eb9bfe0a1c78d9e7cc5b7fa82c77d11098",
+      "object_size": 2154,
       "raw_file": "20260708-openai-swe-bench-pro-audit.md",
+      "raw_object_key": "raw/2026/07/20260708-openai-swe-bench-pro-audit/dd6d9266da3f7ad8c784d388e1bc77eb9bfe0a1c78d9e7cc5b7fa82c77d11098.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-openai-swe-bench-pro-audit.md",
-      "updated_at": "2026-09-20T09:48:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260708-towards-autonomous-software-dev.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -2033,22 +2149,34 @@
       "updated_at": "2026-07-13T11:36:54+08:00"
     },
     "20260710-aws-ktern-agentcore-sap.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "94b8c41667b800f68358180edd6585f8b433567447f157aaa34ff06670715ff6",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-ktern-ai-built-agentic-ai-for-sap-on-amazon-bedrock-agentcore/",
       "compiled_at": "2026-09-19T20:39:00+08:00",
+      "object_sha256": "8cf191897498756142972cf73220364fc6d6970c4c52ba4d21211aa6b1d3fa3f",
+      "object_size": 2308,
       "raw_file": "20260710-aws-ktern-agentcore-sap.md",
+      "raw_object_key": "raw/2026/07/20260710-aws-ktern-agentcore-sap/8cf191897498756142972cf73220364fc6d6970c4c52ba4d21211aa6b1d3fa3f.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260710-aws-ktern-agentcore-sap.md",
-      "updated_at": "2026-09-19T20:39:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260711-llms-as-a-jury-shared-error-floor.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "f1fe4e6b68c7f0e1a4d50354fb3ff19278e7598f74ac099327143e5a803781b5",
+      "canonical_url": "https://arxiv.org/abs/2607.10139",
       "compiled_at": "2026-09-19T19:14:00+08:00",
+      "object_sha256": "ca2aa3d59eeca3d2622adb17b08bab6c0b9d925634ef368cc4b66bee5dd5dfd6",
+      "object_size": 2274,
       "raw_file": "20260711-llms-as-a-jury-shared-error-floor.md",
+      "raw_object_key": "raw/2026/07/20260711-llms-as-a-jury-shared-error-floor/ca2aa3d59eeca3d2622adb17b08bab6c0b9d925634ef368cc4b66bee5dd5dfd6.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260711-llms-as-a-jury-shared-error-floor.md",
-      "updated_at": "2026-09-19T19:14:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260712-reverse-information-paradox-nadella.md": {
       "body_sha256": "4477f6c244f938091a2618382e121853e795dd3c397e3cf9f52506c309a9518a",
@@ -2193,12 +2321,19 @@
       "updated_at": "2026-07-27T10:54:01+08:00"
     },
     "20260718-bytebytego-mcp-vs-a2a-vs-acp.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "75699ff8dd68c1bec0b322b0a5d096f7f15b7e05e6e83bf80a6578600d7997e3",
+      "canonical_url": "https://blog.bytebytego.com/p/mcp-vs-a2a-vs-acp-how-ai-agents-actually",
       "compiled_at": "2026-07-27T10:55:14+08:00",
+      "object_sha256": "8e370c45a4d15324e019539d7fef03b2382925ecfd6eb553b66a4465b547c520",
+      "object_size": 2173,
       "raw_file": "20260718-bytebytego-mcp-vs-a2a-vs-acp.md",
+      "raw_object_key": "raw/2026/07/20260718-bytebytego-mcp-vs-a2a-vs-acp/8e370c45a4d15324e019539d7fef03b2382925ecfd6eb553b66a4465b547c520.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260718-bytebytego-mcp-vs-a2a-vs-acp.md",
-      "updated_at": "2026-07-27T10:55:14+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260719-if-ai-is-so-great-why-isnt-it-working.md": {
       "body_sha256": "fb841fc3d29dfaae8b101d42a8f160ce3203367279a534bf38fd3d206d24a552",
@@ -2786,13 +2921,19 @@
       "updated_at": "2026-12-02T15:42:18+08:00"
     },
     "20260806-skilltv-bench.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "0e4354e7651962ee984b3e4f3580a60b056b47d46a038d3260606c0f26eaa700",
+      "canonical_url": "https://arxiv.org/abs/2608.05573",
       "compiled_at": "2026-09-19T16:23:35+08:00",
+      "object_sha256": "3bbea09c2175525eb7c4bea69cff667e69f0021957d1cbcd45f9d89933b05f3b",
+      "object_size": 1945,
       "raw_file": "20260806-skilltv-bench.md",
+      "raw_object_key": "raw/2026/08/20260806-skilltv-bench/3bbea09c2175525eb7c4bea69cff667e69f0021957d1cbcd45f9d89933b05f3b.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260806-skilltv-bench.md",
-      "updated_at": "2026-09-19T16:23:35+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260806-why-you-should-almost-never-use-ai-to-write-anything-substantive.md": {
       "body_sha256": "8b64cba998eba7de7555262a4d8bcab272b52911c5f2ebd970ac47af0107692c",
@@ -3493,13 +3634,19 @@
       "updated_at": "2026-12-02T15:37:06+08:00"
     },
     "20260831-microsoft-coreai-product-simplicity.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "dca02d2797c1f545a70c41bffb07bce8d9807738b9e227976ccf785dcf7aff75",
+      "canonical_url": "https://commandline.microsoft.com/design-product-simplicity-seamless-ux-ui-agentic-ai-azure-developer-services-foundry/",
       "compiled_at": "2026-09-19T23:00:00+08:00",
+      "object_sha256": "2a8e32a32a5b930e9ec1baba67de9d6da8664d271559d7d63016f17afbc56395",
+      "object_size": 2190,
       "raw_file": "20260831-microsoft-coreai-product-simplicity.md",
+      "raw_object_key": "raw/2026/08/20260831-microsoft-coreai-product-simplicity/2a8e32a32a5b930e9ec1baba67de9d6da8664d271559d7d63016f17afbc56395.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260831-microsoft-coreai-product-simplicity.md",
-      "updated_at": "2026-09-19T23:00:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260831-the-price-of-entry-to-the-frontier.md": {
       "body_sha256": "b6a3c10da3ab0ff933db036a7d1fd7dd400daa2a12f93b6aefb10ae9988f960e",
@@ -3526,13 +3673,19 @@
       "updated_at": "2026-09-20T11:14:04+08:00"
     },
     "20260901-dallasfed-ai-automation-job-postings.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "fb789734ffebbe1eab011d6ddd8f4842b9da037772fde5c04e1b1cfdd5de17cd",
+      "canonical_url": "https://www.dallasfed.org/research/economics/2026/0901",
       "compiled_at": "2026-09-19T22:51:00+08:00",
+      "object_sha256": "227b3255f6dd8bb2c616fcf877b802abbf6be8cb7146521b87cb813665034d48",
+      "object_size": 1973,
       "raw_file": "20260901-dallasfed-ai-automation-job-postings.md",
+      "raw_object_key": "raw/2026/09/20260901-dallasfed-ai-automation-job-postings/227b3255f6dd8bb2c616fcf877b802abbf6be8cb7146521b87cb813665034d48.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260901-dallasfed-ai-automation-job-postings.md",
-      "updated_at": "2026-09-19T22:51:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260901-databricks-genie-ontology-data-stack.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -3673,13 +3826,19 @@
       "updated_at": "2026-09-05T01:57:32+08:00"
     },
     "20260905-numezis-governed-business-agent-sme.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "45be717431c44693c65b46651808704b44749e41fa69bd16211675595b39ea67",
+      "canonical_url": "https://advisory.numezis.com/en/work/business-agent-platform-sme",
       "compiled_at": "2026-09-19T20:39:00+08:00",
+      "object_sha256": "3d11b3c8fa74486eb9d4732f69558d0a2240066ff7bcbf4dfbea901726da17af",
+      "object_size": 2142,
       "raw_file": "20260905-numezis-governed-business-agent-sme.md",
+      "raw_object_key": "raw/2026/09/20260905-numezis-governed-business-agent-sme/3d11b3c8fa74486eb9d4732f69558d0a2240066ff7bcbf4dfbea901726da17af.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260905-numezis-governed-business-agent-sme.md",
-      "updated_at": "2026-09-19T20:39:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260906-lenny-companies-series-loops.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -4013,22 +4172,34 @@
       "updated_at": "2026-09-22T17:39:11+08:00"
     },
     "20260919-google-gemini-visual-design.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "846606bb634c497691071e09d78cf1bc6323229863fba086c619ddfba7708a93",
+      "canonical_url": "https://design.google/library/gemini-ai-visual-design",
       "compiled_at": "2026-09-19T23:00:00+08:00",
+      "object_sha256": "0e200e736562cb27372fb9c6082bdf814b5e0a3c8fe60fb535228602e4056fc3",
+      "object_size": 2037,
       "raw_file": "20260919-google-gemini-visual-design.md",
+      "raw_object_key": "raw/2026/09/20260919-google-gemini-visual-design/0e200e736562cb27372fb9c6082bdf814b5e0a3c8fe60fb535228602e4056fc3.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260919-google-gemini-visual-design.md",
-      "updated_at": "2026-09-19T23:00:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260919-google-sre-ai-operator-handoff.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "06923e6f00245b82503b7591590d0a15ba912605c6871a51ab6656e155aa58c1",
+      "canonical_url": "https://sre.google/resources/practices-and-processes/ai-engineering-reliable-operations/",
       "compiled_at": "2026-09-19T17:44:00+08:00",
+      "object_sha256": "91f93d9c8fe2aec0a526ea0b294c0edaae8ebde99e0c6acf2cffaa2fae706254",
+      "object_size": 1959,
       "raw_file": "20260919-google-sre-ai-operator-handoff.md",
+      "raw_object_key": "raw/2026/09/20260919-google-sre-ai-operator-handoff/91f93d9c8fe2aec0a526ea0b294c0edaae8ebde99e0c6acf2cffaa2fae706254.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260919-google-sre-ai-operator-handoff.md",
-      "updated_at": "2026-09-19T17:44:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260919-microsoft-saga-compensation.md": {
       "body_sha256": "8c32b88d347f43091a09237600a29ca89798f033665518c2e0be5ffe29a6511c",
@@ -4040,13 +4211,19 @@
       "updated_at": "2026-09-19T16:39:00+08:00"
     },
     "20260919-otel-genai-agent-observability-main.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "c366ea14295fb30f3d3479b75256f3e4e339b11944efaf60338f53b685b83396",
+      "canonical_url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md",
       "compiled_at": "2026-09-19T20:39:00+08:00",
+      "object_sha256": "68e7eb4e4d182b8f07c52668732bcb39cf1d0460c4e21ff2309fa380086d9504",
+      "object_size": 2166,
       "raw_file": "20260919-otel-genai-agent-observability-main.md",
+      "raw_object_key": "raw/2026/09/20260919-otel-genai-agent-observability-main/68e7eb4e4d182b8f07c52668732bcb39cf1d0460c4e21ff2309fa380086d9504.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260919-otel-genai-agent-observability-main.md",
-      "updated_at": "2026-09-19T20:39:00+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260919-otel-genai-open-governance-proposals.md": {
       "body_sha256": "9e74ff973f449463708bb323862d9e5083e8a6dc3dffc5ba74682c86b1641f5a",
@@ -4891,13 +5068,19 @@
       "updated_at": "2026-10-22T23:29:53+08:00"
     },
     "20261023-vercel-agent-production-safe-access.md": {
+      "archived_at": "2026-12-02T16:35:17+08:00",
       "body_sha256": "2f04e2c3394df3ac4ea8947ef6848f92689d4e90029787dfa0bddf1890d32256",
+      "canonical_url": "https://vercel.com/blog/how-vercel-agent-accesses-production-safely",
       "compiled_at": "2026-10-28T10:14:11+08:00",
+      "object_sha256": "4f9a9d608c7b3a28a8427b3dae75b618ec3ec5cb2c8d0dc0e3438181cb2deeb7",
+      "object_size": 2088,
       "raw_file": "20261023-vercel-agent-production-safe-access.md",
+      "raw_object_key": "raw/2026/10/20261023-vercel-agent-production-safe-access/4f9a9d608c7b3a28a8427b3dae75b618ec3ec5cb2c8d0dc0e3438181cb2deeb7.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261023-vercel-agent-production-safe-access.md",
-      "updated_at": "2026-10-28T10:14:11+08:00"
+      "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20261024-langchain-company-harness.md": {
       "body_sha256": "8cb83f6987a5415608ae8e34e5ce0178bcdbb5c9ecdd8bfb6239839b2850f444",
@@ -6262,6 +6445,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T16:07:11+08:00",
+  "updated_at": "2026-12-02T16:35:17+08:00",
   "version": 1
 }

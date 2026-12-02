@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "SkillTV-Bench: Benchmarking How Well Judges Perform on Skill-Augmented Agentic Execution"
-source_raw:
-  - "[[20260806-skilltv-bench]]"
 canonical_url: "https://arxiv.org/abs/2608.05573"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "681 trajectories / 50 source tasks / 11 domains; evaluation 203 cases / 14 source tasks, evolution 478 cases / 36 source tasks; source-task disjoint"
   - "case package: trajectory + task-time skills + artifacts + inspectable environment + hidden verifier label"

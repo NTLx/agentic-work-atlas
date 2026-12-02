@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Corporate America Is Starting to Ration AI as Cost Skyrockets"
-source_raw:
-  - "[[20260528-corporate-america-ai-rationing]]"
 created: 2026-05-31
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - token-economics
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.wsj.com/tech/ai/corporate-america-is-starting-to-ration-ai-as-cost-skyrockets-1eb99d7a"
 ---
 
 # Corporate America Is Starting to Ration AI as Cost Skyrockets

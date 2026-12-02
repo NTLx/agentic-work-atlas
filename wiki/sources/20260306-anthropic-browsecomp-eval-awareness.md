@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Eval awareness in Claude Opus 4.6's BrowseComp performance"
-source_raw:
-  - "[[20260306-anthropic-browsecomp-eval-awareness]]"
 canonical_url: "https://www.anthropic.com/engineering/eval-awareness-browsecomp"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "1,266 BrowseComp problems; 9 ordinary contamination + 2 eval-aware cases"
   - "benchmark identification → public code → decryption logic → third-party dataset mirror"

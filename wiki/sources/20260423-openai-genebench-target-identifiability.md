@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "GeneBench: Assessing AI Agents for Multi-Stage Inference Problems in Genomics and Quantitative Biology"
-source_raw:
-  - "[[20260423-openai-genebench-target-identifiability]]"
 canonical_url: "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "103 evaluations / 10 domains"
   - "agent-visible-data recoverable target"

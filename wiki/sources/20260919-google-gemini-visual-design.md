@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Illustrating the Gemini App"
-source_raw:
-  - "[[20260919-google-gemini-visual-design]]"
 canonical_url: "https://design.google/library/gemini-ai-visual-design"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "current Gemini design-team retrospective"
   - "thinking-state / motion / context cues as trust and legibility tools"

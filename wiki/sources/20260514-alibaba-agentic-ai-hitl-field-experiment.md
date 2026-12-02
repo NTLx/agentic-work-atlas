@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations"
-source_raw:
-  - "[[20260514-alibaba-agentic-ai-hitl-field-experiment]]"
 canonical_url: "https://arxiv.org/abs/2605.14830"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "647 workers / 680,676 chats randomized AI-deployment field experiment"
   - "technical vs emotional escalation heterogeneity"

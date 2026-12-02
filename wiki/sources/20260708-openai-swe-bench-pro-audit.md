@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Separating signal from noise in coding evaluations"
-source_raw:
-  - "[[20260708-openai-swe-bench-pro-audit]]"
 canonical_url: "https://openai.com/index/separating-signal-from-noise-coding-evaluations/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "731 tasks → 286 flagged"
   - "agent audit 200 / human audit 249; five engineers per flagged task"

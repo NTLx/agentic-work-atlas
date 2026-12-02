@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "MCP vs A2A vs ACP: How AI Agents Actually Talk to Each Other"
-source_raw:
-  - "[[20260718-bytebytego-mcp-vs-a2a-vs-acp]]"
 created: 2026-07-27
 updated: 2026-11-29
 tags:
@@ -10,6 +8,9 @@ tags:
   - infrastructure
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/mcp-vs-a2a-vs-acp-how-ai-agents-actually"
 ---
 
 # MCP vs A2A vs ACP: How AI Agents Actually Talk to Each Other

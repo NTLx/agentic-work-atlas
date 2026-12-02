@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Designing product simplicity for the AI era"
-source_raw:
-  - "[[20260831-microsoft-coreai-product-simplicity]]"
 canonical_url: "https://commandline.microsoft.com/design-product-simplicity-seamless-ux-ui-agentic-ai-azure-developer-services-foundry/"
 raw_state: full
+raw_storage: r2
 source_locator:
   - "Jenny Lanier Wolski / Principal Design Manager, CoreAI"
   - "designers contributing to production code via VS Code / Copilot CLI"
