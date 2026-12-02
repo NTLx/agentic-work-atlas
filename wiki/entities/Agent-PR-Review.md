@@ -6,7 +6,7 @@ aliases:
   - Agent Pull Request Review
 definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-12-01
+updated: 2026-12-02
 tags:
   - Agentic-Engineering
   - code-review
@@ -21,6 +21,7 @@ related_entities:
   - "[[Stacked-PRs]]"
   - "[[Policy-as-Code-for-Agent-Governance]]"
 source_raw:
+  - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
   - "[[20261020-tessl-verifying-intent-not-code]]"
@@ -74,6 +75,12 @@ GitHub指南的10分钟检查及超过5个无关文件时建议拆分为作者�
 - **从评论到规则需经挑战和审批**：重复出现在至少两个 PR 且能从 diff 识别的模式才进入候选；三个 Agent 尝试证伪，最后由人通过 PR 批准。
 
 **边界**：Observe → Enforce 有助于发现误报，但来源描述两次阻断后允许下一次提交的防死锁例外，不能将该 gate 当作绝对安全边界。规则必须有 owner、适用范围和清理机制；回滚、历史事故和稳定控制样本均可能带有选择偏差。
+
+## Release-bound 人类裁决与动态发布权限（2026-11）
+
+[[20261119-pragmaticengineer-harjot-gill]]（24:37–32:04、33:29–34:54）：CodeRabbit CEO 区分逐行人工 code review 与人的价值/风险 review，描述以 release 聚合 PR 风险、由能理解 blast radius 的工程师/SRE 承担放行和事故处置。Driving License 按经验、过去表现、回归归因及生产暴露时间动态切换免人审与需人审组，证明期后恢复。该实践没有给出独立安全评估、具体阈值或普适合规结论。
+
+**可复用边界**：把批准绑定具体 release/commit、任务风险、领域及责任人；高风险/不可逆变更保留独立人工裁决；免人审不意味着关闭测试、安全门禁或扩大 Agent 权限。故障归因需考虑跨变更因素、风险暴露、样本量与主动报告激励。权限可撤回且恢复条件明确；生产反馈应与前置验证互补而不是以快速回滚正当化冒险。与上节 commit-bound review、受保护规则兼容。
 
 ## 机制化与实际状态
 

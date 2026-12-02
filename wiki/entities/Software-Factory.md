@@ -6,7 +6,7 @@ aliases:
   - 软件工厂
 definition: "Agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织为可持续运行的 Agent 流水线，覆盖从问题输入到构建、测试、部署与维护的多个环节；人类角色从逐步操作转向目标定义、验证、风险决策与例外处理。"
 created: 2026-08-13
-updated: 2026-11-28
+updated: 2026-12-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20260804-agent-development-lifecycle-adlc]]"
   - "[[20260804-astro-software-factory-issue-triage]]"
   - "[[20260805-how-we-use-ai-cloudflare-os]]"
@@ -70,6 +71,14 @@ source_raw:
 
 - **证据**：[[20260915-openai-software-factory]]、[[20260914-anthropic-test-impact-analysis-ci]]。
 - **边界**：OpenAI 材料是付费外部报告且只呈现部分内容；Anthropic 数据来自内部自报；两者都不能直接代表一般团队的收益。
+
+## CodeRabbit：按任务可验证性分流，并用发布闭环管理工厂（2026-11）
+
+[[20261119-pragmaticengineer-harjot-gill]]（访谈 15:02–24:08、33:29–34:54、40:04–45:00）将交互式 Potter's Wheel（开放目标与人类审美/权衡）与目标明确的 Software Factory（可检验任务持续迭代）区分。分流依据是目标确定性、反馈可得性、风险和验证代价，不是前端/后端或任务复杂程度。TLA+、确定性模拟、emulator、真实环境测试、渐进发布及生产观测是互补反馈环，而非任一层通过即正确。
+
+受访者自报个人月 PR 超过 5,000、约 40 人工程团队、发布每 30–45 分钟、CI 约 4 分钟；大量 PR 是 CI、测试、缓存等工厂自身维护，非 5,000 项功能或发布。局部实现加速可能使 merge queue、CPU/RAM、人工风险裁决和生产观测成为限制，不能用 Agent 忙碌率代替有效产出。持续工厂应支持异步接班、持久状态、预算、停止与责任边界，而不是要求个人持续唤醒；大额 AI 支出及自建基础设施为其 DevTools 竞争情境，并非普遍经济性结论。
+
+**证据边界**：CodeRabbit CEO 自述，未核账单、PR 和事故明细；其质量改善尚待测量。与 [[Agent-PR-Review]] 的动态发布授权及 [[Agent-Verification]] 的独立验证配合，生产反馈不能替代事前门禁，回滚不能撤销全部副作用。
 
 ## 关键数据点
 

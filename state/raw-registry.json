@@ -4164,6 +4164,21 @@
       "summary_path": "wiki/sources/20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md",
       "updated_at": "2026-11-20T11:09:39+08:00"
     },
+    "20261119-pragmaticengineer-harjot-gill.md": {
+      "archived_at": "2026-12-02T11:56:47+08:00",
+      "body_sha256": "38c35988db5ad888863e494eb24f4f8eb093baa59879bf945825571afe7a7012",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
+      "compiled_at": "2026-12-02T11:56:47+08:00",
+      "object_sha256": "6ab4e9dc9ad077aff9c527166ecc9e843693cac2a7ba143221c2d143acecf6a1",
+      "object_size": 123698,
+      "raw_file": "20261119-pragmaticengineer-harjot-gill.md",
+      "raw_object_key": "raw/2026/11/20261119-pragmaticengineer-harjot-gill/6ab4e9dc9ad077aff9c527166ecc9e843693cac2a7ba143221c2d143acecf6a1.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261119-pragmaticengineer-harjot-gill.md",
+      "updated_at": "2026-12-02T11:56:47+08:00"
+    },
     "20261122-lenny-sherif-mansour-first-principles-pm.md": {
       "body_sha256": "5c4f216643eca4d35a3b9bd800522253c8f5dbd1cce8824972ae1a9481dd68e5",
       "canonical_url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
@@ -4846,6 +4861,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-01T21:06:47+08:00",
+  "updated_at": "2026-12-02T11:56:47+08:00",
   "version": 1
 }
