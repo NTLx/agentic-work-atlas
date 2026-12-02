@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "What is agentic engineering? - Agentic Engineering Patterns"
-source_raw:
-  - "[[What is agentic engineering? - Agentic Engineering Patterns]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - software-engineering
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/"
 ---
 
 # What is agentic engineering? — Agentic Engineering Patterns

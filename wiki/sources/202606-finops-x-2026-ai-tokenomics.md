@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "FinOps X 2026 Recap: Tokenomics, the Nine Cost Buckets, and the Shift to Technology Value"
-source_raw:
-  - "[[202606-finops-x-2026-ai-tokenomics]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - enterprise-ai
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.mavvrik.ai/blog/finops-x-2026-ai-token-economics"
 ---
 
 # FinOps X 2026 Recap: Tokenomics, the Nine Cost Buckets, and the Shift to Technology Value

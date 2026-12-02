@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI at enterprise scale: How Lightspeed rewired support with Fin"
-source_raw:
-  - "[[20260601-lightspeed-fin-ai-agent]]"
 created: 2026-06-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - ai-deployment
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://fin.ai/customers/lightspeed-transformation"
 ---
 
 # AI at enterprise scale: How Lightspeed rewired support with Fin

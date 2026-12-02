@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Klarna AI assistant handles two-thirds of customer service chats in its first month"
-source_raw:
-  - "[[20260601-klarna-ai-assistant-customer-service]]"
 created: 2026-06-05
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-ai
   - customer-service
   - standard-ai-product
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
 ---
 
 # Klarna AI assistant handles two-thirds of customer service chats in its first month

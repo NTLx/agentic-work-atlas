@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Mercado Libre frees developers' minds to focus on their mission with GitHub"
-source_raw:
-  - "[[20260601-mercado-libre-github-copilot]]"
 created: 2026-06-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - enterprise-ai
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.com/customer-stories/mercado-libre"
 ---
 
 # Mercado Libre frees developers' minds to focus on their mission with GitHub

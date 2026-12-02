@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI Agent Frameworks: LangGraph vs CrewAI vs AutoGen 2026"
-source_raw:
-  - "[[202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison]]"
 created: 2026-07-05
 updated: 2026-11-30
 tags:
@@ -12,6 +10,9 @@ tags:
   - comparison
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://pecollective.com/blog/ai-agent-frameworks-compared"
 ---
 
 # AI Agent Frameworks: LangGraph vs CrewAI vs AutoGen 2026

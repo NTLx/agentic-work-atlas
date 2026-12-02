@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Ford had to hire back former engineers to fix mistakes made by its automated systems"
-source_raw:
-  - "[[20260625-ford-ai-quality-jd-power]]"
 created: 2026-06-27
 updated: 2026-11-28
 tags:
   - source-summary
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.theverge.com/transportation/956316/ford-quality-jd-power-ranking-ai-automated-mistakes"
 ---
 
 # Ford had to hire back former engineers to fix mistakes made by its automated systems

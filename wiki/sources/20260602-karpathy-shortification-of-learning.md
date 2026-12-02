@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Andrej Karpathy: on shortification of learning"
-source_raw:
-  - "[[20260602-karpathy-shortification-of-learning]]"
 created: 2026-06-05
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - karpathy
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/karpathy/status/1756380066580455557"
 ---
 
 # Andrej Karpathy: on shortification of learning

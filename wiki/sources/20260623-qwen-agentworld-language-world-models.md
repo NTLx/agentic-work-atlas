@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Qwen-AgentWorld: Language World Models for General Agents"
-source_raw:
-  - "[[20260623-qwen-agentworld-language-world-models]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-Agent
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://arxiv.org/abs/2606.24597"
 ---
 
 # Qwen-AgentWorld: Language World Models for General Agents

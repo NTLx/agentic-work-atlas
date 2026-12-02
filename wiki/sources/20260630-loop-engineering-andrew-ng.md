@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Loop Engineering — Andrew Ng 的三个关键循环"
-source_raw:
-  - "[[20260630-loop-engineering-andrew-ng]]"
 created: 2026-07-05
 updated: 2026-07-05
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-Agent
 evidence_level: medium
 claim_type: extracted
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/AndrewYNg/status/2071988145667928442"
 ---
 
 # Loop Engineering — Andrew Ng 的三个关键循环

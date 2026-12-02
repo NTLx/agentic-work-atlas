@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Agent Loop: How AI Goes From Answering Questions to Doing Things"
-source_raw:
-  - "[[20260708-agent-loop-bytebytego.md]]"
 created: 2026-07-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: extracted
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/the-agent-loop-how-ai-goes-from-answering"
 ---
 
 # The Agent Loop: How AI Goes From Answering Questions to Doing Things

@@ -106,28 +106,58 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "2026-ai-agent-evaluation-pipeline-methodology.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "28f9f9ee15d8de41d82a2b824dbef1c8149bc0b26006ae269ea3bf9a0c4beeee",
+      "canonical_url": "https://www.digitalapplied.com/blog/ai-agent-evaluation-pipeline-2026-testing-methodology",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "3074c12fd2bdb6ca5ac76eeb17dbe75f40e32dade90eb87e8044a65c5216635d",
+      "legacy_object_size": 1809,
+      "legacy_type_added": true,
+      "object_sha256": "dc9c2d23c42e7d4da4d0659500045832f0db597aa4911db7aa97e27372315a2c",
+      "object_size": 1819,
       "raw_file": "2026-ai-agent-evaluation-pipeline-methodology.md",
+      "raw_object_key": "raw/undated/2026-ai-agent-evaluation-pipeline-methodology/dc9c2d23c42e7d4da4d0659500045832f0db597aa4911db7aa97e27372315a2c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/2026-ai-agent-evaluation-pipeline-methodology.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "fa4cef80caa8c14880da801be6f24b492ec70b8b571fe0af381beac25f19907f",
+      "canonical_url": "https://www.digitalapplied.com/blog/ai-agent-protocol-ecosystem-map-2026-mcp-a2a-acp-ucp",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "6e15194ed2be706f899a3913dc4dabb4820ce1cca851bd6b592a14a33f44a9a2",
+      "legacy_object_size": 2027,
+      "legacy_type_added": true,
+      "object_sha256": "adf0df8c10b260249f560c73c319079b65adcadcc4e82f5203326e440b400678",
+      "object_size": 2037,
       "raw_file": "2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp.md",
+      "raw_object_key": "raw/undated/2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp/adf0df8c10b260249f560c73c319079b65adcadcc4e82f5203326e440b400678.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "2026-eu-ai-act-compliance-autonomous-agents.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "4d88b40d86dad1bd0848ee36ba9df73b6c423700b9f25452455234dee7a3c4cc",
+      "canonical_url": "https://www.covasant.com/blogs/eu-ai-act-compliance-autonomous-agents-enterprise-2026",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "legacy_object_sha256": "3873028aa5f4f5047991f3a3698ceec494c393e824ed53a5b66812e501925be7",
+      "legacy_object_size": 1705,
+      "legacy_type_added": true,
+      "object_sha256": "ab6729dd93552193816cf59688a5570e5d4b5145759d30c6c16386b7f356d445",
+      "object_size": 1715,
       "raw_file": "2026-eu-ai-act-compliance-autonomous-agents.md",
+      "raw_object_key": "raw/undated/2026-eu-ai-act-compliance-autonomous-agents/ab6729dd93552193816cf59688a5570e5d4b5145759d30c6c16386b7f356d445.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/2026-eu-ai-act-compliance-autonomous-agents.md",
-      "updated_at": "2026-07-09T13:16:35+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260127-claude-coding-notes.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -146,12 +176,22 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "50c9463e18195e48acfb2e88e149fce3ead1dcf626857fffce8820f7befb02b5",
+      "canonical_url": "https://pecollective.com/blog/ai-agent-frameworks-compared",
       "compiled_at": "2026-07-09T13:16:19+08:00",
+      "legacy_object_sha256": "346e545bcd12acb2c57b39b915ea032289cc0ed89f4f37594a2968e9d554afc6",
+      "legacy_object_size": 1958,
+      "legacy_type_added": true,
+      "object_sha256": "c77af9620548f2c0f5a50fcb313aabc30ace9b084df584e92d9f94fc95579cc2",
+      "object_size": 1968,
       "raw_file": "202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison.md",
+      "raw_object_key": "raw/undated/202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison/c77af9620548f2c0f5a50fcb313aabc30ace9b084df584e92d9f94fc95579cc2.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/202602-ai-agent-frameworks-langgraph-crewai-autogen-comparison.md",
-      "updated_at": "2026-07-09T13:16:19+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "202602-tau3-task-fixes.md": {
       "body_sha256": "1afaa4edb740520b4b53eb9d15ec5a0ccbd7516e10f14873c5d7ae698451d474",
@@ -341,12 +381,22 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260330-reward-hacking-equilibrium-finite-evaluation.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "29e634429b7f76d06b1c00ec13fe04eae81f47630b586e531bc9265e15f3ffb9",
+      "canonical_url": "https://arxiv.org/abs/2603.28063",
       "compiled_at": "2026-07-09T13:16:20+08:00",
+      "legacy_object_sha256": "81017872bf50ab59fbaea56c1dd6ff83fb8f74325f42fb3e360342c79cf78647",
+      "legacy_object_size": 3318,
+      "legacy_type_added": true,
+      "object_sha256": "27819f6757622a59e59e58d1802ccdcc0d16bfbeb1fb457b3e9f5ac7c6c06b7b",
+      "object_size": 3328,
       "raw_file": "20260330-reward-hacking-equilibrium-finite-evaluation.md",
+      "raw_object_key": "raw/2026/03/20260330-reward-hacking-equilibrium-finite-evaluation/27819f6757622a59e59e58d1802ccdcc0d16bfbeb1fb457b3e9f5ac7c6c06b7b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260330-reward-hacking-equilibrium-finite-evaluation.md",
-      "updated_at": "2026-07-09T13:16:20+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260331-elt-bench-verified.md": {
       "body_sha256": "27ad0356cc18bb9ac52a7aa6ac5ae34607351023dd32faae3b9162d7c1f8768b",
@@ -472,12 +522,22 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260414-cybersecurity-proof-of-work.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "b753c4ea2661a267368b52645b4f2fd4d41402ce0e81aba68290dd359babcf25",
+      "canonical_url": "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html",
       "compiled_at": "2026-07-09T13:16:21+08:00",
+      "legacy_object_sha256": "16ab22b49a670ed8827ad3d4a247f1f9784983d1a75523aff29f1eb7aae58917",
+      "legacy_object_size": 6536,
+      "legacy_type_added": true,
+      "object_sha256": "6b0302088f0c25ea224e3f22e17dee550ffdfdd7ea162a0b5766d0312bf2e8f0",
+      "object_size": 6546,
       "raw_file": "20260414-cybersecurity-proof-of-work.md",
+      "raw_object_key": "raw/2026/04/20260414-cybersecurity-proof-of-work/6b0302088f0c25ea224e3f22e17dee550ffdfdd7ea162a0b5766d0312bf2e8f0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260414-cybersecurity-proof-of-work.md",
-      "updated_at": "2026-07-09T13:16:21+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260414-martin-fowler-fragments.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -724,12 +784,22 @@
       "updated_at": "2026-12-01T17:43:03+08:00"
     },
     "20260512-finops-for-ai-token-level-visibility.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "659cfa3fff68f5d838bc535308efabfabf087406b379d70cbc26c078deaf7a1e",
+      "canonical_url": "https://www.virtasant.com/blog/finops-for-ai",
       "compiled_at": "2026-07-09T13:16:22+08:00",
+      "legacy_object_sha256": "81c7462f8c46596c24df29d236e76ce1a0c900d8bd311a73351f90459790ce0d",
+      "legacy_object_size": 1906,
+      "legacy_type_added": true,
+      "object_sha256": "f06730bb37d8fef6924cc6ad14359c0244b07d29cf4d23f5dd5083dc416ce5f6",
+      "object_size": 1916,
       "raw_file": "20260512-finops-for-ai-token-level-visibility.md",
+      "raw_object_key": "raw/2026/05/20260512-finops-for-ai-token-level-visibility/f06730bb37d8fef6924cc6ad14359c0244b07d29cf4d23f5dd5083dc416ce5f6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260512-finops-for-ai-token-level-visibility.md",
-      "updated_at": "2026-07-09T13:16:22+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260514-alibaba-agentic-ai-hitl-field-experiment.md": {
       "archived_at": "2026-12-02T16:35:17+08:00",
@@ -988,76 +1058,166 @@
       "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "202606-finops-x-2026-ai-tokenomics.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "25ce8bb47668bf51c7963e72b18e7cdff86611634d841aae4dfe6c451ed0dcc7",
+      "canonical_url": "https://www.mavvrik.ai/blog/finops-x-2026-ai-token-economics",
       "compiled_at": "2026-07-09T13:16:33+08:00",
+      "legacy_object_sha256": "b90ad69860c94b23953044b018cf842901961353982f9d436adf5dbdfe197697",
+      "legacy_object_size": 1531,
+      "legacy_type_added": true,
+      "object_sha256": "46e233284116a412c91c4d1ff0ceeda5110c8c5af1e0f6af68742d0bba244d9d",
+      "object_size": 1541,
       "raw_file": "202606-finops-x-2026-ai-tokenomics.md",
+      "raw_object_key": "raw/undated/202606-finops-x-2026-ai-tokenomics/46e233284116a412c91c4d1ff0ceeda5110c8c5af1e0f6af68742d0bba244d9d.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/202606-finops-x-2026-ai-tokenomics.md",
-      "updated_at": "2026-07-09T13:16:33+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-klarna-ai-assistant-customer-service.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "65e9b41762c5e173734e8fd3e0e67adc3a1f90eee30c35a4562c2482eb24ccb6",
+      "canonical_url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
       "compiled_at": "2026-07-09T13:16:23+08:00",
+      "legacy_object_sha256": "660f4f168e81c4fa9f5c691075b8ebbc7a10893216718156cb7ccb1bf010ffdd",
+      "legacy_object_size": 2287,
+      "legacy_type_added": true,
+      "object_sha256": "8f11cab181dbcefadc5c8c7cae83c5aef8aca0d07fd47335fe1d57a063e9c3dd",
+      "object_size": 2297,
       "raw_file": "20260601-klarna-ai-assistant-customer-service.md",
+      "raw_object_key": "raw/2026/06/20260601-klarna-ai-assistant-customer-service/8f11cab181dbcefadc5c8c7cae83c5aef8aca0d07fd47335fe1d57a063e9c3dd.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-klarna-ai-assistant-customer-service.md",
-      "updated_at": "2026-07-09T13:16:23+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-lightspeed-fin-ai-agent.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "a8accf174f9d74047692a2080e6274764ef92d6073cc9b2256b236c8dc085caf",
+      "canonical_url": "https://fin.ai/customers/lightspeed-transformation",
       "compiled_at": "2026-07-09T13:16:24+08:00",
+      "legacy_object_sha256": "ebe272eaf47144609cd5da7caed6c0c8f1dbcf192eb58a263667e2bc7f6379a7",
+      "legacy_object_size": 1875,
+      "legacy_type_added": true,
+      "object_sha256": "c347052b16a06fc21a79d4cc6d2d12eb7a3204a96937bef9b30b6bc5b2386cf4",
+      "object_size": 1885,
       "raw_file": "20260601-lightspeed-fin-ai-agent.md",
+      "raw_object_key": "raw/2026/06/20260601-lightspeed-fin-ai-agent/c347052b16a06fc21a79d4cc6d2d12eb7a3204a96937bef9b30b6bc5b2386cf4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-lightspeed-fin-ai-agent.md",
-      "updated_at": "2026-07-09T13:16:24+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-mercado-libre-github-copilot.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "a76e24cbbb781605f62c373aeb453e52b52e9ba290ed4f6463adc48096ea59b9",
+      "canonical_url": "https://github.com/customer-stories/mercado-libre",
       "compiled_at": "2026-07-09T13:16:24+08:00",
+      "legacy_object_sha256": "f725a91fc22d519619eded72ab9aa261d0044f607b81c3f9bb5dc37cfd273003",
+      "legacy_object_size": 2048,
+      "legacy_type_added": true,
+      "object_sha256": "9cdbd9985023bdccb1c67b4cc3cfc210af972b30dbace3d7900b709b4b56f75f",
+      "object_size": 2058,
       "raw_file": "20260601-mercado-libre-github-copilot.md",
+      "raw_object_key": "raw/2026/06/20260601-mercado-libre-github-copilot/9cdbd9985023bdccb1c67b4cc3cfc210af972b30dbace3d7900b709b4b56f75f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-mercado-libre-github-copilot.md",
-      "updated_at": "2026-07-09T13:16:24+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-mit-nanda-genai-divide.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "5402208817136b13b6db2637a941c326a232098322a54e76413a67729a8d7c8d",
+      "canonical_url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
       "compiled_at": "2026-07-09T13:16:24+08:00",
+      "legacy_object_sha256": "feee89a45273f4b4a5afff40ce46bcf012be1ec5d8fd7cc523bdf11098d83b86",
+      "legacy_object_size": 3991,
+      "legacy_type_added": true,
+      "object_sha256": "7deabd6233efac293ada0917e996d6473f9953cbce25fab7fa2ba68646cb3d8b",
+      "object_size": 4001,
       "raw_file": "20260601-mit-nanda-genai-divide.md",
+      "raw_object_key": "raw/2026/06/20260601-mit-nanda-genai-divide/7deabd6233efac293ada0917e996d6473f9953cbce25fab7fa2ba68646cb3d8b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-mit-nanda-genai-divide.md",
-      "updated_at": "2026-07-09T13:16:24+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-octopus-energy-ai-customer-service.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "96112cc5b1b7e8f60ecdeda912c1552e69ccd299f23e98e5a2308324e2568a87",
+      "canonical_url": "https://news.sky.com/story/artificial-intelligence-to-hit-workplace-like-a-freight-train-energy-boss-warns-12883712",
       "compiled_at": "2026-07-09T13:16:24+08:00",
+      "legacy_object_sha256": "801cc9cf6398806a9334f0f5544eae050e15fb0bff200c17945fc11c17a1ea34",
+      "legacy_object_size": 1849,
+      "legacy_type_added": true,
+      "object_sha256": "5d89280cac08ef0fb33aa5a9b264e9425b729613119a44e702e147303ccb5ee0",
+      "object_size": 1859,
       "raw_file": "20260601-octopus-energy-ai-customer-service.md",
+      "raw_object_key": "raw/2026/06/20260601-octopus-energy-ai-customer-service/5d89280cac08ef0fb33aa5a9b264e9425b729613119a44e702e147303ccb5ee0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-octopus-energy-ai-customer-service.md",
-      "updated_at": "2026-07-09T13:16:24+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260601-stanford-enterprise-ai-playbook.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "909c055f21a3fe730e6ff378b9911ed665b65f38f23bcbb2d6c0f01f7d0046bb",
+      "canonical_url": "https://digitaleconomy.stanford.edu/publication/enterprise-ai-playbook/",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "legacy_object_sha256": "54f0faafccc2f362f3dcdcb013bf7ab43032410376fb082436400f453510a32c",
+      "legacy_object_size": 4048,
+      "legacy_type_added": true,
+      "object_sha256": "7a08e3255b0e2267813e4b07709cb8544330fae41b117aaedf019fd0534dbb5c",
+      "object_size": 4058,
       "raw_file": "20260601-stanford-enterprise-ai-playbook.md",
+      "raw_object_key": "raw/2026/06/20260601-stanford-enterprise-ai-playbook/7a08e3255b0e2267813e4b07709cb8544330fae41b117aaedf019fd0534dbb5c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260601-stanford-enterprise-ai-playbook.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260602-ibm-agent-logic-scalable-ai-adoption.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "ea8c8de3bc25ff65fa92b0260669093476db719d023cd9e654bf8517a3ffe755",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/agent-logic-and-scalable-ai-adoption",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "legacy_object_sha256": "7bed81188eccfc8c0bb59551a7fbfbcde9e09a1468f42d9573ec96dd42949572",
+      "legacy_object_size": 4890,
+      "legacy_type_added": true,
+      "object_sha256": "534019ac3011f19709db9bf39b79bb9413430f38f3f13d52bee0ab713bf43fa0",
+      "object_size": 4900,
       "raw_file": "20260602-ibm-agent-logic-scalable-ai-adoption.md",
+      "raw_object_key": "raw/2026/06/20260602-ibm-agent-logic-scalable-ai-adoption/534019ac3011f19709db9bf39b79bb9413430f38f3f13d52bee0ab713bf43fa0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260602-ibm-agent-logic-scalable-ai-adoption.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260602-karpathy-shortification-of-learning.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "53a66401ff266fe2c8f841876a7069e9e28ff6490476a332332ffb9896e4fef1",
+      "canonical_url": "https://x.com/karpathy/status/1756380066580455557",
       "compiled_at": "2026-07-09T13:16:25+08:00",
+      "legacy_object_sha256": "ae39fa7c2f935860d9595a573ac8f69e086f4b90ed46b745845da353ebeeb0a8",
+      "legacy_object_size": 2241,
+      "legacy_type_added": true,
+      "object_sha256": "419db731cd8bdc024ab6a36568435b0b13734658f272febbdfe16608d4775c0e",
+      "object_size": 2251,
       "raw_file": "20260602-karpathy-shortification-of-learning.md",
+      "raw_object_key": "raw/2026/06/20260602-karpathy-shortification-of-learning/419db731cd8bdc024ab6a36568435b0b13734658f272febbdfe16608d4775c0e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260602-karpathy-shortification-of-learning.md",
-      "updated_at": "2026-07-09T13:16:25+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260603-anthropic-self-service-data-analytics.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -1910,28 +2070,58 @@
       "updated_at": "2026-12-02T16:07:11+08:00"
     },
     "20260623-ibm-cuga-agent-harness.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "ac0e557fd12b183f19d3469a57da9679ff7f517e21a8066d4baea16ec1d8b099",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-apps",
       "compiled_at": "2026-07-09T13:16:31+08:00",
+      "legacy_object_sha256": "5ffdfe5201c7bcb73c0631e38208f06a31794b2ee067e1a08a1ad7e82e8fb7bb",
+      "legacy_object_size": 3833,
+      "legacy_type_added": true,
+      "object_sha256": "4d333fea76eba255993016b75e0ffdb796638d285a262445e0e3b1f9b73fdb76",
+      "object_size": 3843,
       "raw_file": "20260623-ibm-cuga-agent-harness.md",
+      "raw_object_key": "raw/2026/06/20260623-ibm-cuga-agent-harness/4d333fea76eba255993016b75e0ffdb796638d285a262445e0e3b1f9b73fdb76.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260623-ibm-cuga-agent-harness.md",
-      "updated_at": "2026-07-09T13:16:31+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260623-qwen-agentworld-language-world-models.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "6f8a17df601d2dd2c58107db520763e0657a100d622e4c0216e8346dd3b3f173",
+      "canonical_url": "https://arxiv.org/abs/2606.24597",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "legacy_object_sha256": "52a6b3225de3a1d8b0761c5ba78e0328de5e80edc18cc38d9727f954cc1ba456",
+      "legacy_object_size": 2343,
+      "legacy_type_added": true,
+      "object_sha256": "43ce3cb18cb385be124985ba0fa2bac4b8b4d4e902c2c458837b50044477074b",
+      "object_size": 2353,
       "raw_file": "20260623-qwen-agentworld-language-world-models.md",
+      "raw_object_key": "raw/2026/06/20260623-qwen-agentworld-language-world-models/43ce3cb18cb385be124985ba0fa2bac4b8b4d4e902c2c458837b50044477074b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260623-qwen-agentworld-language-world-models.md",
-      "updated_at": "2026-07-09T13:16:32+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260624-gemini-3-5-flash-computer-use.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "e02ef1d60107787375b13c12549212f9d201054b8468995312c44e0c13140b0b",
+      "canonical_url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "legacy_object_sha256": "a816e875f609ce665412ddbfbc37e9112503d34ab400cf46f620668075e6af49",
+      "legacy_object_size": 2358,
+      "legacy_type_added": true,
+      "object_sha256": "73e6f12a0f9fac1016d81d44f734b999e05c157f7380dd15bf0099ae011fd553",
+      "object_size": 2368,
       "raw_file": "20260624-gemini-3-5-flash-computer-use.md",
+      "raw_object_key": "raw/2026/06/20260624-gemini-3-5-flash-computer-use/73e6f12a0f9fac1016d81d44f734b999e05c157f7380dd15bf0099ae011fd553.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260624-gemini-3-5-flash-computer-use.md",
-      "updated_at": "2026-07-09T13:16:32+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260624-loops-rediscovering-cybernetics.md": {
       "archived_at": "2026-12-02T16:07:11+08:00",
@@ -1964,12 +2154,22 @@
       "updated_at": "2026-12-02T16:36:56+08:00"
     },
     "20260625-ford-ai-quality-jd-power.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "61e8afc1ba07c0c435ebac204b1e780c1b557a7c74539922ee18fc7c7222f75b",
+      "canonical_url": "https://www.theverge.com/transportation/956316/ford-quality-jd-power-ranking-ai-automated-mistakes",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "legacy_object_sha256": "fdbd7520e70c4d83a9b066cc3a1b508a34dd473225d161c7e2795a32417b4e41",
+      "legacy_object_size": 5713,
+      "legacy_type_added": true,
+      "object_sha256": "96c2356782f6f7467d0c6a449e2568413ebad1b84a892a4a27cca60f95a8960d",
+      "object_size": 5723,
       "raw_file": "20260625-ford-ai-quality-jd-power.md",
+      "raw_object_key": "raw/2026/06/20260625-ford-ai-quality-jd-power/96c2356782f6f7467d0c6a449e2568413ebad1b84a892a4a27cca60f95a8960d.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260625-ford-ai-quality-jd-power.md",
-      "updated_at": "2026-07-09T13:16:32+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260626-anthropic-economic-index-june-2026-report.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -2029,12 +2229,22 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260630-loop-engineering-andrew-ng.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "a78e5c8e811b0814c906120592f1242f5105fd8892cdc9bfc1673f9486d7b9db",
+      "canonical_url": "https://x.com/AndrewYNg/status/2071988145667928442",
       "compiled_at": "2026-07-09T13:16:33+08:00",
+      "legacy_object_sha256": "b1c3ae4c92a58770c1e7bc8cb3aa8671ae85593cd95d193cb3e6e123e2bf88b6",
+      "legacy_object_size": 5233,
+      "legacy_type_added": true,
+      "object_sha256": "4c40e7aab19f8902f3addd569f2862542743e7682062448f9f14cd7bf4f539a4",
+      "object_size": 5243,
       "raw_file": "20260630-loop-engineering-andrew-ng.md",
+      "raw_object_key": "raw/2026/06/20260630-loop-engineering-andrew-ng/4c40e7aab19f8902f3addd569f2862542743e7682062448f9f14cd7bf4f539a4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260630-loop-engineering-andrew-ng.md",
-      "updated_at": "2026-07-09T13:16:33+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260630-ramp-ai-jobs-firm-spending-workforce.md": {
       "archived_at": "2026-12-02T16:35:17+08:00",
@@ -2223,20 +2433,34 @@
       "updated_at": "2026-07-09T13:16:34+08:00"
     },
     "20260708-agent-loop-bytebytego.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "f637bbf4a2e134d0cf965b99432275162b57604f97d5fdf911106c9c3d24f9f4",
+      "canonical_url": "https://blog.bytebytego.com/p/the-agent-loop-how-ai-goes-from-answering",
       "compiled_at": "2026-07-13T11:36:53+08:00",
+      "object_sha256": "094401ee4fa0f9f374d6b2a2d6f7c3100e909d6b4aa600a04ce5dc47b09f62ba",
+      "object_size": 5162,
       "raw_file": "20260708-agent-loop-bytebytego.md",
+      "raw_object_key": "raw/2026/07/20260708-agent-loop-bytebytego/094401ee4fa0f9f374d6b2a2d6f7c3100e909d6b4aa600a04ce5dc47b09f62ba.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-agent-loop-bytebytego.md",
-      "updated_at": "2026-07-13T11:36:53+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260708-bun-in-rust.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "9cb0f953fed7485a350a68f6ef38f17344dc2a73665cfee874cfd4cd9219d5ae",
+      "canonical_url": "https://bun.com/blog/bun-in-rust",
       "compiled_at": "2026-07-13T11:36:54+08:00",
+      "object_sha256": "2a8b011024f9c4245724bd2b13fd6a5278baaa0511fe616c7c2b72b52f349f3e",
+      "object_size": 4037,
       "raw_file": "20260708-bun-in-rust.md",
+      "raw_object_key": "raw/2026/07/20260708-bun-in-rust/2a8b011024f9c4245724bd2b13fd6a5278baaa0511fe616c7c2b72b52f349f3e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-bun-in-rust.md",
-      "updated_at": "2026-07-13T11:36:54+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260708-openai-swe-bench-pro-audit.md": {
       "archived_at": "2026-12-02T16:35:17+08:00",
@@ -2270,12 +2494,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260708-vercel-agent.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "bc547bf83a09149a8e9f66d9fc49f16cd938f76b6ab7526f25320527c29abffc",
+      "canonical_url": "https://vercel.com/blog/vercel-agent",
       "compiled_at": "2026-07-13T11:36:54+08:00",
+      "object_sha256": "ce79fdc1cd3b1de49301afb43bc9737c4fdc1befb5bf8f9008114f353d558405",
+      "object_size": 2676,
       "raw_file": "20260708-vercel-agent.md",
+      "raw_object_key": "raw/2026/07/20260708-vercel-agent/ce79fdc1cd3b1de49301afb43bc9737c4fdc1befb5bf8f9008114f353d558405.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260708-vercel-agent.md",
-      "updated_at": "2026-07-13T11:36:54+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260709-agents-that-teach-knowledge-debt.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -2294,12 +2525,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260709-github-durable-owner.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "d7b52945b5406bb85e9876e2131796be08f1d42d0961f7b703b22c0dc9cabdb4",
+      "canonical_url": "https://github.blog/security/application-security/how-github-gave-every-repository-a-durable-owner/",
       "compiled_at": "2026-07-13T11:36:54+08:00",
+      "object_sha256": "629b6dc1c79deee2376dbdb3779146c95c62608f4f98cfbee52e205ebdad9cda",
+      "object_size": 5449,
       "raw_file": "20260709-github-durable-owner.md",
+      "raw_object_key": "raw/2026/07/20260709-github-durable-owner/629b6dc1c79deee2376dbdb3779146c95c62608f4f98cfbee52e205ebdad9cda.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260709-github-durable-owner.md",
-      "updated_at": "2026-07-13T11:36:54+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260710-aws-ktern-agentcore-sap.md": {
       "archived_at": "2026-12-02T16:35:17+08:00",
@@ -2505,12 +2743,22 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260719-if-ai-is-so-great-why-isnt-it-working.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "fb841fc3d29dfaae8b101d42a8f160ce3203367279a534bf38fd3d206d24a552",
+      "canonical_url": "https://www.varickagents.com/blog/if-ai-is-so-great-why-isn-t-it-working",
       "compiled_at": "2026-07-27T12:04:17+08:00",
+      "legacy_object_sha256": "e081a260f0c3ae3eaeda1ec9f759eec24a406931fc52437652dcee1d2b89065a",
+      "legacy_object_size": 6662,
+      "legacy_type_added": true,
+      "object_sha256": "64b9cb8d14120af9bc7e5694c291fdf61a2893c25e2fb6e75721dec784038e32",
+      "object_size": 6672,
       "raw_file": "20260719-if-ai-is-so-great-why-isnt-it-working.md",
+      "raw_object_key": "raw/2026/07/20260719-if-ai-is-so-great-why-isnt-it-working/64b9cb8d14120af9bc7e5694c291fdf61a2893c25e2fb6e75721dec784038e32.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260719-if-ai-is-so-great-why-isnt-it-working.md",
-      "updated_at": "2026-07-27T12:04:17+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260726-berkeley-auto-software-dev.md": {
       "archived_at": "2026-12-02T16:39:22+08:00",
@@ -6279,12 +6527,22 @@
       "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "Enabling agent-first process redesign.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "425952a51bb4b7cfa79bcdcf9d703fae089f2edda4c58eed8e7932bbbb0847dd",
+      "canonical_url": "https://www.technologyreview.com/2026/04/07/1134966/enabling-agent-first-process-redesign/",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "legacy_object_sha256": "80ef51437d8a516e0968df1d55e457f51809f57e7c51c45ff0a2ccd2d037591e",
+      "legacy_object_size": 4150,
+      "legacy_type_added": true,
+      "object_sha256": "42e7ecd21b61c4cd7a9aaca40e85b4385bc8cf44fafb1a84a23cb9c84b68d2ee",
+      "object_size": 4160,
       "raw_file": "Enabling agent-first process redesign.md",
+      "raw_object_key": "raw/undated/Enabling agent-first process redesign/42e7ecd21b61c4cd7a9aaca40e85b4385bc8cf44fafb1a84a23cb9c84b68d2ee.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Enabling agent-first process redesign.md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "Every Agentic Engineering Hack I Know (June 2026).md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -6487,12 +6745,22 @@
       "updated_at": "2026-12-02T15:54:02+08:00"
     },
     "ITBench-AA Frontier Models Score Below 50% on the First Benchmark for Agentic Enterprise IT Tasks — by Artificial Analysis and IBM.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "5be22057647a73f03c6fd50393c6cf9f08a09c7359498ee47d78b97835654055",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/itbench-aa",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "00211c7e0862764556f39c46f24bbdd6021774c25c31e2c896800491612e181d",
+      "legacy_object_size": 6251,
+      "legacy_type_added": true,
+      "object_sha256": "6b465f4ba9c20c651d4e15515dc2cade5c0152ce59f2f9e80e5f946f1d7503f6",
+      "object_size": 6261,
       "raw_file": "ITBench-AA Frontier Models Score Below 50% on the First Benchmark for Agentic Enterprise IT Tasks — by Artificial Analysis and IBM.md",
+      "raw_object_key": "raw/undated/ITBench-AA Frontier Models Score Below 50% on the First Benchmark for Agentic Enterprise IT Tasks — by Artificial Analysis and IBM/6b465f4ba9c20c651d4e15515dc2cade5c0152ce59f2f9e80e5f946f1d7503f6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/ITBench-AA Frontier Models Score Below 50% on the First Benchmark for Agentic Enterprise IT Tasks — by Artificial Analysis and IBM.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "If You Want Taste, You're Gonna Have to Eat.md": {
       "archived_at": "2026-12-02T16:42:08+08:00",
@@ -6564,12 +6832,22 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     },
     "Learning on the Shop floor.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "d274d03ef64623a7442c2694af326424e635ea4652610e5f5537dfd6d35c66ad",
+      "canonical_url": "https://x.com/tobi/status/2053121182044451016",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "legacy_object_sha256": "a6e1dac372a260114afdd984dfc5a24c7028003126a0029aaf639e5935b40b34",
+      "legacy_object_size": 7123,
+      "legacy_type_added": true,
+      "object_sha256": "91170af5374fb5f2842c5f5ca1595f21230c4595801ac41e202a32eca76338ff",
+      "object_size": 7133,
       "raw_file": "Learning on the Shop floor.md",
+      "raw_object_key": "raw/undated/Learning on the Shop floor/91170af5374fb5f2842c5f5ca1595f21230c4595801ac41e202a32eca76338ff.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Learning on the Shop floor.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "MachinaCheck Building a Multi-Agent CNC Manufacturability System on AMD MI300X.md": {
       "archived_at": "2026-12-02T16:42:08+08:00",
@@ -7042,12 +7320,22 @@
       "updated_at": "2026-12-02T16:42:08+08:00"
     },
     "What is agentic engineering? - Agentic Engineering Patterns.md": {
+      "archived_at": "2026-12-02T16:52:15+08:00",
       "body_sha256": "b924fb9507349110fb00db5a9147390a6e56b909cf12a1d65e2eaf10870b3351",
+      "canonical_url": "https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/",
       "compiled_at": "2026-07-09T13:16:43+08:00",
+      "legacy_object_sha256": "6e5a75d9ea7bb6be515c42b199d27e8cec5a46f069db70c5d0a06c0b4307c8f0",
+      "legacy_object_size": 6453,
+      "legacy_type_added": true,
+      "object_sha256": "4d96df1d8bc3bd6422a82423b88f6dd59ac3a97d9df41ae2a2f1a63fbba3ffdb",
+      "object_size": 6463,
       "raw_file": "What is agentic engineering? - Agentic Engineering Patterns.md",
+      "raw_object_key": "raw/undated/What is agentic engineering? - Agentic Engineering Patterns/4d96df1d8bc3bd6422a82423b88f6dd59ac3a97d9df41ae2a2f1a63fbba3ffdb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/What is agentic engineering? - Agentic Engineering Patterns.md",
-      "updated_at": "2026-07-09T13:16:43+08:00"
+      "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "Why I Don’t Vibe Code.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -7201,6 +7489,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T16:42:08+08:00",
+  "updated_at": "2026-12-02T16:52:15+08:00",
   "version": 1
 }

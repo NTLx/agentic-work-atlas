@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic"
-source_raw:
-  - "[[20260602-ibm-agent-logic-scalable-ai-adoption]]"
 created: 2026-06-02
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - agentic-ai
   - agent-harness
   - ai-adoption
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/ibm-research/agent-logic-and-scalable-ai-adoption"
 ---
 
 # Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Rewriting Bun in Rust"
-source_raw:
-  - "[[20260708-bun-in-rust.md]]"
 created: 2026-07-13
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - ai-assisted-development
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://bun.com/blog/bun-in-rust"
 ---
 
 # Rewriting Bun in Rust

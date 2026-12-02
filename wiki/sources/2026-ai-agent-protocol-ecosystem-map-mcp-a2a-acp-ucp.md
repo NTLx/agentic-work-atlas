@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI Agent Protocol Ecosystem Map 2026"
-source_raw:
-  - "[[2026-ai-agent-protocol-ecosystem-map-mcp-a2a-acp-ucp]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - AI-Agent
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.digitalapplied.com/blog/ai-agent-protocol-ecosystem-map-2026-mcp-a2a-acp-ucp"
 ---
 
 # AI Agent Protocol Ecosystem Map 2026

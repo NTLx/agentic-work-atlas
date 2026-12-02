@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How GitHub Gave Every Repository a Durable Owner"
-source_raw:
-  - "[[20260709-github-durable-owner.md]]"
 created: 2026-07-13
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - governance
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://github.blog/security/application-security/how-github-gave-every-repository-a-durable-owner/"
 ---
 
 # How GitHub Gave Every Repository a Durable Owner

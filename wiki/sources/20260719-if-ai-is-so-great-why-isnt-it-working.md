@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "If AI is so great, why isn't it working?"
-source_raw:
-  - "[[20260719-if-ai-is-so-great-why-isnt-it-working]]"
 created: 2026-07-27
 updated: 2026-11-29
 tags:
@@ -13,6 +11,9 @@ tags:
   - organizational-change
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.varickagents.com/blog/if-ai-is-so-great-why-isn-t-it-working"
 ---
 
 # If AI is so great, why isn't it working?

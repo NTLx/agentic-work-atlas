@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Learning on the Shop floor"
-source_raw:
-  - "[[Learning on the Shop floor]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - organizational-learning
   - AI-Agent
   - shopify
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/tobi/status/2053121182044451016"
 ---
 
 # Learning on the Shop floor

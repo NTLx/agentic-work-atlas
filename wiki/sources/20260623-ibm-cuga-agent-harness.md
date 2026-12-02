@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Build real agentic apps using CUGA: IBM's lightweight agent harness"
-source_raw:
-  - "[[20260623-ibm-cuga-agent-harness]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - enterprise-ai
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/ibm-research/cuga-apps"
 ---
 
 # Build real agentic apps using CUGA: IBM's lightweight agent harness

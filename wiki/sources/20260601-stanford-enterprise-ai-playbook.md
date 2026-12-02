@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Enterprise AI Playbook: Lessons from 51 Successful Deployments"
-source_raw:
-  - "[[20260601-stanford-enterprise-ai-playbook]]"
 created: 2026-06-01
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - enterprise-ai
   - ai-deployment
   - organizational-change
+raw_state: full
+raw_storage: r2
+canonical_url: "https://digitaleconomy.stanford.edu/publication/enterprise-ai-playbook/"
 ---
 
 # The Enterprise AI Playbook: Lessons from 51 Successful Deployments

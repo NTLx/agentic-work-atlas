@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Enabling agent-first process redesign"
-source_raw:
-  - "[[Enabling agent-first process redesign]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - AI-Agent
   - enterprise
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.technologyreview.com/2026/04/07/1134966/enabling-agent-first-process-redesign/"
 ---
 
 # Enabling agent-first process redesign

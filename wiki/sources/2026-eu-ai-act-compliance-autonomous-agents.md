@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "EU AI Act Compliance for Autonomous AI Agents in 2026"
-source_raw:
-  - "[[2026-eu-ai-act-compliance-autonomous-agents]]"
 created: 2026-07-05
 updated: 2026-11-30
 tags:
@@ -11,6 +9,9 @@ tags:
   - enterprise-ai
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.covasant.com/blogs/eu-ai-act-compliance-autonomous-agents-enterprise-2026"
 ---
 
 # EU AI Act Compliance for Autonomous AI Agents in 2026

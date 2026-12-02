@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building an AI Agent Evaluation Pipeline: 2026 Methodology"
-source_raw:
-  - "[[2026-ai-agent-evaluation-pipeline-methodology]]"
 created: 2026-07-05
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - AI-Agent
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.digitalapplied.com/blog/ai-agent-evaluation-pipeline-2026-testing-methodology"
 ---
 
 # Building an AI Agent Evaluation Pipeline: 2026 Methodology

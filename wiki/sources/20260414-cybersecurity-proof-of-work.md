@@ -1,12 +1,13 @@
 ---
 type: source-summary
 title: "Cybersecurity Looks Like Proof of Work Now"
-source_raw:
-  - "[[20260414-cybersecurity-proof-of-work]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html"
 ---
 
 # Cybersecurity Looks Like Proof of Work Now

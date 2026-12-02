@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Vercel Agent: An Agent You Can Let Near Production"
-source_raw:
-  - "[[20260708-vercel-agent.md]]"
 created: 2026-07-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://vercel.com/blog/vercel-agent"
 ---
 
 # Vercel Agent: An Agent You Can Let Near Production

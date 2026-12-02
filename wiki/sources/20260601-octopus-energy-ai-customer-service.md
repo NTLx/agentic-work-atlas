@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Artificial intelligence to hit workplace like a freight train, energy boss warns"
-source_raw:
-  - "[[20260601-octopus-energy-ai-customer-service]]"
 created: 2026-06-05
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - customer-service
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://news.sky.com/story/artificial-intelligence-to-hit-workplace-like-a-freight-train-energy-boss-warns-12883712"
 ---
 
 # Artificial intelligence to hit workplace like a freight train, energy boss warns

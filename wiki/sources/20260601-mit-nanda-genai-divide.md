@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "The GenAI Divide: State of AI in Business 2025"
-source_raw:
-  - "[[20260601-mit-nanda-genai-divide]]"
 created: 2026-06-01
 updated: 2026-11-28
 tags:
   - source-summary
   - enterprise-ai
   - ai-adoption
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf"
 ---
 
 # The GenAI Divide: State of AI in Business 2025

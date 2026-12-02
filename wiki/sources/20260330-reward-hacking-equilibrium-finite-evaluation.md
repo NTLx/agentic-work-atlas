@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Reward Hacking as Equilibrium under Finite Evaluation"
-source_raw:
-  - "[[20260330-reward-hacking-equilibrium-finite-evaluation]]"
 created: 2026-07-05
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - verification
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://arxiv.org/abs/2603.28063"
 ---
 
 # Reward Hacking as Equilibrium under Finite Evaluation

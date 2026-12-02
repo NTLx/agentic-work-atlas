@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "ITBench-AA: Frontier Models Score Below 50% on Agentic Enterprise IT Tasks"
-source_raw:
-  - "[[ITBench-AA Frontier Models Score Below 50% on the First Benchmark for Agentic Enterprise IT Tasks — by Artificial Analysis and IBM]]"
 created: 2026-05-28
 updated: 2026-11-28
 tags:
   - source-summary
   - agent-evaluation
   - agentic-engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/ibm-research/itbench-aa"
 ---
 
 # ITBench-AA: Frontier Models Score Below 50% on Agentic Enterprise IT Tasks
