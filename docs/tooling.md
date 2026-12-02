@@ -6,25 +6,25 @@
 
 现有 tools/compile_registry.py 是兼容 Registry 实现。新可公开 Raw 使用 Markdown，历史 PDF 仍可读。顶层 raw 文件用 ensure 登记 pending，完成同 stem Source Summary 后 mark-compiled；检查 registry status。hash 只表示实际捕获的 Markdown 正文（工具排除 frontmatter）或历史 PDF 字节，不能声称是网页 HTML 哈希。
 
-Raw 采用 Git + 私有 R2 双存储，Registry 是唯一索引。旧 Git 记录无需迁移：raw_storage 缺省即 git。R2 仅存合法私有留存的完整 UTF-8 Markdown，不将私有内容写入 checkout（包括 raw/ 和 Git history）。Quartz 排除 Raw。index 仅用于历史或确实不能保存的例外；removed 保留历史退役记录。不得因已编译或 URL 可访问主动降级。
+Raw 采用 Git + 私有 R2 双存储，Registry 是唯一索引。旧 Git 记录无需迁移：raw_storage 缺省即 git。R2 存合法私有留存的 UTF-8 Markdown（完整原文为 full，历史不完整捕获为 index），不将私有内容写入 checkout（包括 raw/ 和 Git history）。Quartz 排除 Raw。index 仅用于历史或确实不能保存的例外；removed 保留历史退役记录。不得因已编译或 URL 可访问主动降级。
 
 ### R2 原文存储操作协议
 
-固定私有 Standard bucket：`llm-wiki-raw`。对象 key 为 `raw/YYYY/MM/<stem>/<object_sha256>.md`（stem 的前八位为有效日期且随后是连字符；否则 `raw/undated/...`）。object_sha256 是完整对象原始字节 SHA-256；body_sha256 延续 Registry 正文算法，UTF-8、通用换行、排除 frontmatter 和紧随其后的空行。不要用 ETag、临时登记文件、网页 HTML 或摘录哈希冒充。Registry 记录 raw_file、raw_state: full、raw_storage: r2、status: compiled、raw_object_key、object_sha256、object_size（字节）、body_sha256、canonical_url、summary_path、archived_at、compiled_at、updated_at（含时区时间戳）。Summary 使用 raw_state: full、raw_storage: r2、canonical_url、同 stem 和来源定位，不含 source_raw 或旧 index 专用字段。稳定页继续链接同 stem Summary。
+固定私有 Standard bucket：`llm-wiki-raw`。对象 key 为 `raw/YYYY/MM/<stem>/<object_sha256>.md`（stem 的前八位为有效日期且随后是连字符；否则 `raw/undated/...`）。object_sha256 是完整对象原始字节 SHA-256；body_sha256 延续 Registry 正文算法，UTF-8、通用换行、排除 frontmatter 和紧随其后的空行。不要用 ETag、临时登记文件、网页 HTML 或摘录哈希冒充。Registry 记录 raw_file、raw_state: full | index、raw_storage: r2、status: compiled、raw_object_key、object_sha256、object_size（字节）、body_sha256、canonical_url 或 source_identity、summary_path、archived_at、compiled_at、updated_at（含时区时间戳）。Summary 使用对应 raw_state、raw_storage: r2、canonical_url 或 source_identity、同 stem 和来源定位，不含 source_raw；full 不含 index 专用字段，index 另记录 original_raw_file、original_body_sha256 与 indexed_at。无单一真实 URL 时，Raw 的 source 保留真实来源标签或列表，同时 Raw、Summary 和 Registry 使用 `source_identity: capture:sha256:<body_sha256>`，不伪造网址。该标识指实际捕获版本，不代表外部作品的永久 ID。非 URL 捕获和 R2 index 必须在 Raw 明确 capture_scope，说明内容缺口；私有摘录不计入全文数。稳定页继续链接同 stem Summary。
 
 所有本地/SSH/Coding Agent 共用 `tools/raw_archive.py`。在可信 checkout 中执行；从运行时 secret store 或私有配置注入三个环境变量 R2_ACCOUNT_ID、R2_ACCESS_KEY_ID、R2_SECRET_ACCESS_KEY。使用只授权此 bucket 的 R2 Object Read & Write S3 凭据（查询 Agent 可只读）；不使用 Cloudflare 管理 token 代替 S3 secret。禁止在 Git、提示词、日志、命令参数、公开知识页、签名 URL 中保存凭据。安装环境独立于 CI：uv run --with boto3 --frozen python tools/raw_archive.py --help。Boto3 为可选运行依赖，不改变现有 Wiki lock；首次运行可能需要下载依赖。需可信环境和网络，无法提供时报告阻塞。
 
 操作顺序：
 
-1. 获取合法完整原文，在 checkout 之外的用户私有目录（0700）保存 Raw Markdown（0600），含 type: raw、source: canonical URL 与实际捕获范围。核对完整性，阅读并编译。
+1. 获取合法完整原文，在 checkout 之外的用户私有目录（0700）保存 Raw Markdown（0600），含 type: raw、真实 source 与实际捕获范围；非 URL 来源另含 source_identity。核对完整性，阅读并编译。
 2. 创建同 stem 的 R2 Source Summary，检查是否存在 Git raw 同名 Markdown/PDF 或不同版本 Registry 记录。所有写入者串行维护同一 checkout，先检查 Git 状态；不可与其他 Worker 并行修改 Registry。
-3. 从仓库根运行 `uv run --with boto3 --frozen python tools/raw_archive.py archive /private/path/source.md YYYYMMDD-source.md --canonical-url https://example.com/article`（替换示例值）。CLI 在 PUT 前校验 Summary 与 Registry，使用 If-None-Match: * 条件创建；仅在 412 后验证已存在对象，不覆盖。认证 GET 回读精确字节及两类 SHA-256 通过后登记 full/compiled。网络异常不得宣称成功；相同内容可重试。
+3. 从仓库根运行 `uv run --with boto3 --frozen python tools/raw_archive.py archive /private/path/source.md YYYYMMDD-source.md --canonical-url https://example.com/article`（替换示例值）。无单一真实 URL 使用 `--source-identity capture:sha256:<body_sha256>` 替代 `--canonical-url`；私有历史摘录另加 `--index-capture`，提前填写 Summary 的 index 字段。CLI 在 PUT 前校验 Summary 与 Registry，使用 If-None-Match: * 条件创建；仅在 412 后验证已存在对象，不覆盖。认证 GET 回读精确字节及两类 SHA-256 通过后按完整性登记 full/compiled 或 index/compiled。网络异常不得宣称成功；相同内容可重试。
 4. `uv run --with boto3 --frozen python tools/raw_archive.py verify YYYYMMDD-source.md` 校验既有对象；`uv run --with boto3 --frozen python tools/raw_archive.py fetch YYYYMMDD-source.md /private/path/retrieved.md` 下载到 checkout 外不存在的文件。无权限、对象缺失或校验失败均返回非零。
 5. 同步 index（Raw 文章计数为 Git + R2 的 full 来源数），执行离线 Registry/Lint，审查 Git diff，确认仅公开 Summary、稳定页、Registry 与 index 等明确路径提交。认证回读与离线 lint 均通过才完成；离线 PASS 不代表云端仍可用。
 
 仅通过 Cloudflare connector + ServerFS 操作的 Agent 可使用已授权的私有 R2 对象接口（不依赖 S3 密钥）；遵循相同 key 和字节协议。必须真实计算双哈希、确认对象创建不覆盖不同内容、认证回读精确字节，再以 revision-checked Registry 编辑添加等价记录，运行 lint；若接口不支持完整字节或并发安全创建，使用 CLI 或明确阻塞，不使用伪造的 Raw 登记文件。不要将公开访问打开，也不要生成公开分享 URL。
 
-恢复旧 index 时先核对 Git 历史与历史哈希、来源身份和版本；登记哈希为摘录的要据真实原文重新研究，不冒充历史同一版本。先更新 Summary 为 R2 形式再 archive，完成后同步 index；现有 full Git 来源不自动迁移或重写历史。不同对象版本使用新的可识别 stem，原版本保留。失败时保留原文私有暂存，恢复或完成未提交 Summary；对象已写但 Registry 未登记可按同一内容重试，不自动删除孤立对象。已登记 R2 的删除/退役、历史公开 Git 去除、密钥轮换须单独授权。本工具不提供删除。存储私有不等于备份，后续按需做独立备份/抽查。
+恢复旧 index 时先核对 Git 历史与历史哈希、来源身份和版本；登记哈希为摘录的要据真实原文重新研究，不冒充历史同一版本。先更新 Summary 为 R2 形式再 archive，完成后同步 index；现有 full Git 来源不自动迁移或重写历史。不同对象版本使用新的可识别 stem，原版本保留。失败时保留原文私有暂存，恢复或完成未提交 Summary；对象已写但 Registry 未登记可按同一内容重试，不自动删除孤立对象。已私有归档的 index 恢复出不同的完整版本时使用新的可识别 stem，保留旧捕获，不覆盖。已登记 R2 的删除/退役、历史公开 Git 去除、密钥轮换须单独授权。本工具不提供删除。存储私有不等于备份，后续按需做独立备份/抽查。
 
 PDF 提取使用 uv run python tools/pdf-extract.py，按 --help 获取实际参数；保留页定位、表格、公式及提取缺口。新来源不将 PDF 二进制作为默认 Raw；现有 PDF 保留到经验证转换迁移完成。
 

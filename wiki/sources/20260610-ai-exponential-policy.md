@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Policy on the AI Exponential — Dario Amodei + Anthropic 政策框架"
-source_raw:
-  - "[[20260610-ai-exponential-policy]]"
 created: 2026-06-12
 updated: 2026-11-28
 tags:
@@ -11,6 +9,12 @@ tags:
   - regulation
   - frontier-AI
   - Anthropic
+raw_state: index
+raw_storage: r2
+source_identity: "capture:sha256:fb1b6b50ce855cee700543e4ddeeb21de6bd4aba5fddfeaae33ea0f29d061932"
+original_raw_file: "20260610-ai-exponential-policy.md"
+original_body_sha256: "fb1b6b50ce855cee700543e4ddeeb21de6bd4aba5fddfeaae33ea0f29d061932"
+indexed_at: "2026-12-02T18:10:26+08:00"
 ---
 
 # Policy on the AI Exponential
@@ -44,3 +48,5 @@ tags:
 - [[Societal-Resilience]]
 - [[Mythos]]
 - [[AISI]]
+
+> 来源完整性：历史捕获原样私有存档，非完整原文；original_body_sha256 仅校验实际保留的正文。Historical composite of a personal article, announcement and framework notes; individual source completeness is not established.

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "2026 全国 CIO 大会：企业 AI 落地实践与障碍"
-source_raw:
-  - "[[20260618-cio-conference-ai-practices]]"
 created: 2026-06-22
 updated: 2026-11-28
 tags:
@@ -11,6 +9,12 @@ tags:
   - ai-adoption
 evidence_level: medium
 claim_type: mixed
+raw_state: index
+raw_storage: r2
+source_identity: "capture:sha256:cd2eaa1b3b7cae82a7992cef2672c51fb63d6c1eab4906818a6e5036558de3fb"
+original_raw_file: "20260618-cio-conference-ai-practices.md"
+original_body_sha256: "cd2eaa1b3b7cae82a7992cef2672c51fb63d6c1eab4906818a6e5036558de3fb"
+indexed_at: "2026-12-02T18:10:26+08:00"
 ---
 
 # 2026 全国 CIO 大会：企业 AI 落地实践与障碍
@@ -53,3 +57,5 @@ claim_type: mixed
 - [[AI-Deployment-Valley-of-Death]]
 - [[AI-Factory]]
 - [[Organization-as-Agent-Harness]]
+
+> 来源完整性：历史捕获原样私有存档，非完整原文；original_body_sha256 仅校验实际保留的正文。Historical conference notes collection, not a verbatim transcript of the talks.

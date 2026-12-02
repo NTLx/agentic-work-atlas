@@ -188,3 +188,81 @@ def test_fetch_never_writes_into_repo_or_overwrites(archive_module, setup_source
     assert module.main(args + [str(target)]) == 0
     assert target.read_bytes() == RAW
     assert module.main(args + [str(target)]) == 1
+
+
+@pytest.mark.parametrize("state", ["full", "index"])
+def test_non_url_capture_roundtrip(archive_module, setup_source, state, monkeypatch):
+    module = archive_module
+    root, source, summary = setup_source
+    body = "Historical captured text.\n"
+    digest = hashlib.sha256(body.encode()).hexdigest()
+    identity = module.registry.capture_identity(digest)
+    source.write_text(
+        f"---\ntype: raw\nsource: user-supplied document\nsource_identity: {identity}\n"
+        f"capture_scope: retained text, not inferred external source\n---\n\n{body}",
+        encoding="utf-8",
+    )
+    index = (
+        f"original_raw_file: {NAME}\noriginal_body_sha256: {digest}\nindexed_at: \"{STAMP}\"\n"
+        if state == "index" else ""
+    )
+    summary.write_text(
+        f"---\ntype: source-summary\nsource_identity: {identity}\nraw_state: {state}\n"
+        f"raw_storage: r2\n{index}---\n\nStudy.\n", encoding="utf-8",
+    )
+    client = MemoryS3()
+    entry = module.archive(client, root, source, NAME, None, source_identity=identity, state=state)
+    assert entry["source_identity"] == identity and "canonical_url" not in entry
+    assert entry["raw_state"] == state and module.verified_bytes(client, entry) == source.read_bytes()
+    assert module.archive(client, root, source, NAME, None, source_identity=identity, state=state) == entry
+    assert len(client.objects) == 1
+    registry, anomalies, candidates = module.registry.reconcile_registry(root)
+    assert registry["items"][NAME] == entry and not anomalies and not candidates
+    assert module.registry.bootstrap_registry(root)["items"][NAME] == entry
+    spec = importlib.util.spec_from_file_location("capture_wiki_lint", ROOT / "tools" / "wiki-lint.py")
+    lint = importlib.util.module_from_spec(spec)
+    monkeypatch.setitem(sys.modules, spec.name, lint)
+    spec.loader.exec_module(lint)
+    monkeypatch.setattr(lint, "ROOT", root)
+    monkeypatch.setattr(lint, "RAW", root / "raw")
+    monkeypatch.setattr(lint, "WIKI", root / "wiki")
+    monkeypatch.setattr(lint, "COUNT_LABELS", {"Raw 文章": ("raw", root / "raw")})
+    assert lint.actual_counts()["raw"] == (1 if state == "full" else 0)
+    issues, compiled, pending, skipped, candidates = lint.check_registry_consistency()
+    assert not issues and compiled == ([summary] if state == "full" else [])
+    assert not pending and not skipped and not candidates
+    summary.write_text(summary.read_text().replace(identity, "capture:sha256:" + "0" * 64))
+    assert module.registry.reconcile_registry(root)[1]
+    bad = dict(entry, source_identity="capture:sha256:" + "0" * 64)
+    with pytest.raises(ValueError):
+        module.registry.validate_r2_entry(NAME, bad)
+
+
+def test_capture_rejects_missing_scope_or_ambiguous_identity(archive_module):
+    r = archive_module.registry
+    body = "Capture.\n"
+    identity = r.capture_identity(hashlib.sha256(body.encode()).hexdigest())
+    raw = f"---\ntype: raw\nsource: local notes\nsource_identity: {identity}\n---\n\n{body}".encode()
+    with pytest.raises(ValueError):
+        r.r2_compiled_entry(NAME, raw, None, STAMP, source_identity=identity)
+    with pytest.raises(ValueError):
+        r.r2_compiled_entry(NAME, RAW, URL, STAMP, source_identity=identity)
+    with pytest.raises(ValueError):
+        r.r2_compiled_entry(NAME, RAW, URL, STAMP, state="index")
+
+
+def test_web_index_capture_roundtrip(archive_module, setup_source):
+    module = archive_module
+    root, source, summary = setup_source
+    source.write_bytes(RAW.replace(b"type: raw\n", b"type: raw\ncapture_scope: historical excerpt\n"))
+    digest = hashlib.sha256("完整原文\n".encode()).hexdigest()
+    summary.write_text(
+        f"---\ntype: source-summary\ncanonical_url: {URL}\nraw_state: index\nraw_storage: r2\n"
+        f"original_raw_file: {NAME}\noriginal_body_sha256: {digest}\nindexed_at: \"{STAMP}\"\n---\n\nStudy.\n",
+        encoding="utf-8",
+    )
+    client = MemoryS3()
+    entry = module.archive(client, root, source, NAME, URL, state="index")
+    assert entry["raw_state"] == "index" and entry["indexed_at"] == STAMP
+    assert module.verified_bytes(client, entry) == source.read_bytes()
+    assert module.archive(client, root, source, NAME, URL, state="index") == entry

@@ -49,20 +49,27 @@ def verified_bytes(client, entry: dict) -> bytes:
     if len(content) != entry["object_size"] or hashlib.sha256(content).hexdigest() != entry["object_sha256"]:
         raise ValueError("R2 object size or SHA-256 mismatch")
     actual = registry.r2_compiled_entry(
-        entry["raw_file"], content, entry["canonical_url"], entry["archived_at"]
+        entry["raw_file"], content, entry.get("canonical_url"), entry["archived_at"],
+        source_identity=entry.get("source_identity"), state=registry.raw_state(entry),
     )
     if actual["body_sha256"] != entry["body_sha256"]:
         raise ValueError("R2 body SHA-256 mismatch")
     return content
 
 
-def archive(client, root: Path, path: Path, raw_file: str, canonical_url: str) -> dict:
+def archive(client, root: Path, path: Path, raw_file: str, canonical_url: str | None,
+            *, source_identity: str | None = None, state: str = "full") -> dict:
     root = root.resolve()
     path = path.resolve(strict=True)
     if path.is_relative_to(root):
         raise ValueError("private input must be outside the checkout")
     content = path.read_bytes()
-    entry = registry.r2_compiled_entry(raw_file, content, canonical_url, registry.now_iso())
+    entry = registry.r2_compiled_entry(raw_file, content, canonical_url, registry.now_iso(),
+                                       source_identity=source_identity, state=state)
+    if state == "index":
+        summary = root / registry.expected_summary_path(raw_file)
+        entry["indexed_at"] = registry.note_metadata(summary.read_text(encoding="utf-8")).get("indexed_at")
+        registry.validate_r2_entry(raw_file, entry)
     # Reject conflicting local/registry state before the remote side effect.
     state = registry.load_registry(root)
     registry.register_r2_compiled(root, state, entry)
@@ -92,7 +99,10 @@ def main(argv=None) -> int:
     store = commands.add_parser("archive", help="archive verified private Raw and register compiled source")
     store.add_argument("input", type=Path)
     store.add_argument("raw_file")
-    store.add_argument("--canonical-url", required=True)
+    identity = store.add_mutually_exclusive_group(required=True)
+    identity.add_argument("--canonical-url")
+    identity.add_argument("--source-identity", help="capture:sha256:<normalized body SHA-256> for non-URL sources")
+    store.add_argument("--index-capture", action="store_true", help="retain an incomplete historical capture, not source full text")
     for command in ("verify", "fetch"):
         sub = commands.add_parser(command)
         sub.add_argument("raw_file")
@@ -103,7 +113,9 @@ def main(argv=None) -> int:
         client = client_from_env()
         root = args.root.resolve()
         if args.command == "archive":
-            entry = archive(client, root, args.input, args.raw_file, args.canonical_url)
+            entry = archive(client, root, args.input, args.raw_file, args.canonical_url,
+                            source_identity=args.source_identity,
+                            state="index" if args.index_capture else "full")
         else:
             entry = registry.load_registry(root)["items"][args.raw_file]
             if registry.raw_storage(entry) != "r2":

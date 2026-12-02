@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "古德哈特定律：指标的暴政"
-source_raw:
-  - "[[20260706-goodharts-law-tyranny-of-metrics]]"
 created: 2026-07-09
 updated: 2026-11-28
 tags:
@@ -12,6 +10,12 @@ tags:
   - evaluation
 evidence_level: low
 claim_type: mixed
+raw_state: index
+raw_storage: r2
+source_identity: "capture:sha256:5354011161445af31ce2f88d77c2a08cb8face4b9cfa85451032ac9df26e4aa4"
+original_raw_file: "20260706-goodharts-law-tyranny-of-metrics.md"
+original_body_sha256: "5354011161445af31ce2f88d77c2a08cb8face4b9cfa85451032ac9df26e4aa4"
+indexed_at: "2026-12-02T18:10:26+08:00"
 ---
 
 # 古德哈特定律：指标的暴政
@@ -43,3 +47,5 @@ claim_type: mixed
 - [[Agent-Verification]]
 - [[Reward-Hacking]]
 - [[Input-Output-Outcome]]
+
+> 来源完整性：历史捕获原样私有存档，非完整原文；original_body_sha256 仅校验实际保留的正文。Historical subscription lesson capture, completeness against the original not verified.

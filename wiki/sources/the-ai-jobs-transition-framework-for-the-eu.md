@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The AI Jobs Transition Framework for the EU (OpenAI Economic Research)"
-source_raw:
-  - "[[the-ai-jobs-transition-framework-for-the-eu]]"
 created: 2026-07-05
 updated: 2026-11-30
 tags:
@@ -13,6 +11,12 @@ tags:
   - regulation
 evidence_level: medium
 claim_type: mixed
+raw_state: index
+raw_storage: r2
+source_identity: "capture:sha256:d28dcd9bc119132a46fb60b84bcf9eb550897754b61fb8930d46a02a0c86c333"
+original_raw_file: "the-ai-jobs-transition-framework-for-the-eu.md"
+original_body_sha256: "d28dcd9bc119132a46fb60b84bcf9eb550897754b61fb8930d46a02a0c86c333"
+indexed_at: "2026-12-02T18:10:26+08:00"
 ---
 
 # The AI Jobs Transition Framework for the EU (OpenAI Economic Research)
@@ -45,3 +49,5 @@ claim_type: mixed
 [[Labor-Market-Impact]]、[[Agent-Adoption-Curve]]、[[AI-Ready-Organization]]、[[AI-Deployment-Valley-of-Death]]、[[Jevons-Paradox-for-Knowledge-Work]]：从任务可执行性到组织交付、成本传导、需求变化及岗位配置需要独立证据。企业可结合真实任务覆盖、实际人工监督成本、交付量、客户需求、职业责任与转岗表现验证候选路径，不以14%预测裁员或以12%保证就业增长。
 
 未取得职业级数据、模型snapshot/完整prompts或复算映射权重，未独立校准估计及政策效果；high/extracted→medium/mixed，保留原Raw（其中临时提取路径不是已验证可恢复档案），原PDF补证待正式来源晋升。
+
+> 来源完整性：历史捕获原样私有存档，非完整原文；original_body_sha256 仅校验实际保留的正文。Historical PDF summary and excerpts; the referenced full extraction is not present in this capture.

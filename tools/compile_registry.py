@@ -126,10 +126,26 @@ def r2_object_key(raw_file: str, object_sha256: str) -> str:
     return f"raw/{prefix}/{stem}/{object_sha256}.md"
 
 
+def capture_identity(body_sha256: str) -> str:
+    """Identify a specific captured artifact, not an inferred external document."""
+    if not is_sha256_digest(body_sha256):
+        raise ValueError("invalid capture digest")
+    return "capture:sha256:" + body_sha256
+
+
+def valid_source_identity(entry: dict) -> bool:
+    url = entry.get("canonical_url")
+    identity = entry.get("source_identity")
+    if isinstance(url, str) and is_http_url(url):
+        return identity is None
+    digest = entry.get("body_sha256")
+    return url is None and is_sha256_digest(digest) and identity == capture_identity(digest)
+
+
 def validate_r2_entry(raw_file: str, entry: dict) -> None:
     digest = entry.get("object_sha256")
     if (
-        raw_state(entry) != "full"
+        raw_state(entry) not in {"full", "index"}
         or entry.get("status") != "compiled"
         or not isinstance(digest, str)
         or not is_sha256_digest(digest)
@@ -139,8 +155,8 @@ def validate_r2_entry(raw_file: str, entry: dict) -> None:
         or type(entry.get("object_size")) is not int
         or entry["object_size"] <= 0
         or entry.get("summary_path") != expected_summary_path(raw_file)
-        or not isinstance(entry.get("canonical_url"), str)
-        or not is_http_url(entry["canonical_url"])
+        or not valid_source_identity(entry)
+        or (raw_state(entry) == "index" and not is_iso_timestamp(entry.get("indexed_at")))
         or not isinstance(entry.get("archived_at"), str)
         or not is_iso_timestamp(entry["archived_at"])
         or datetime.fromisoformat(entry["archived_at"]).tzinfo is None
@@ -162,36 +178,72 @@ def note_metadata(text: str) -> dict:
     return metadata
 
 
-def check_r2_summary(root: Path, raw_file: str, canonical_url: str) -> None:
+def check_r2_summary(root: Path, raw_file: str, canonical_url: str | None,
+                     *, source_identity: str | None = None, state: str = "full",
+                     body_sha256: str | None = None, indexed_at: str | None = None) -> None:
     summary = root / expected_summary_path(raw_file)
     meta = note_metadata(summary.read_text(encoding="utf-8"))
+    index_fields = ("original_raw_file", "original_body_sha256", "indexed_at")
+    index_ok = (
+        all(key not in meta for key in index_fields) if state == "full"
+        else meta.get("original_raw_file") == raw_file
+        and meta.get("original_body_sha256") == body_sha256
+        and meta.get("indexed_at") == indexed_at
+    )
     if (
         meta.get("type") != "source-summary"
-        or meta.get("raw_state") != "full"
+        or meta.get("raw_state") != state
         or meta.get("raw_storage") != "r2"
         or meta.get("canonical_url") != canonical_url
+        or meta.get("source_identity") != source_identity
         or "source_raw" in meta
-        or any(key in meta for key in ("original_raw_file", "original_body_sha256", "indexed_at"))
+        or not index_ok
     ):
         raise ValueError(f"R2 summary metadata mismatch: {raw_file}")
 
 
-def r2_compiled_entry(raw_file: str, content: bytes, canonical_url: str, now: str) -> dict:
-    """Describe verified, complete-as-captured UTF-8 Markdown; never upload here."""
+def check_r2_record_summary(root: Path, raw_file: str, entry: dict) -> None:
+    check_r2_summary(root, raw_file, entry.get("canonical_url"),
+                     source_identity=entry.get("source_identity"), state=raw_state(entry),
+                     body_sha256=entry.get("body_sha256"), indexed_at=entry.get("indexed_at"))
+
+
+def r2_compiled_entry(raw_file: str, content: bytes, canonical_url: str | None, now: str,
+                      *, source_identity: str | None = None, state: str = "full") -> dict:
+    """Describe verified UTF-8 Markdown; index captures are not source full text."""
     text = content.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
     meta = note_metadata(text)
     body = body_text(text)
-    if meta.get("type") != "raw" or meta.get("source") != canonical_url or not body.strip():
+    body_digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    scope = meta.get("capture_scope")
+    source = meta.get("source")
+    if canonical_url is not None:
+        source_ok = source == canonical_url and source_identity is None and meta.get("source_identity") is None
+    else:
+        source_ok = (source_identity == capture_identity(body_digest)
+                     and meta.get("source_identity") == source_identity
+                     and (isinstance(source, str) and bool(source.strip())
+                          or isinstance(source, list) and bool(source)
+                          and all(isinstance(x, str) and x.strip() for x in source)))
+    if (meta.get("type") != "raw" or not source_ok or not body.strip()
+            or ((canonical_url is None or state == "index")
+                and (not isinstance(scope, str) or not scope.strip()))):
         raise ValueError("R2 raw must contain a source-matched Raw frontmatter and body")
     digest = hashlib.sha256(content).hexdigest()
     entry = {
-        "raw_file": raw_file, "status": "compiled", "raw_state": "full",
+        "raw_file": raw_file, "status": "compiled", "raw_state": state,
         "raw_storage": "r2", "raw_object_key": r2_object_key(raw_file, digest),
         "object_sha256": digest, "object_size": len(content),
-        "body_sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
-        "canonical_url": canonical_url, "summary_path": expected_summary_path(raw_file),
+        "body_sha256": body_digest,
+        "summary_path": expected_summary_path(raw_file),
         "archived_at": now, "compiled_at": now, "updated_at": now,
     }
+    if canonical_url is not None:
+        entry["canonical_url"] = canonical_url
+    else:
+        entry["source_identity"] = source_identity
+    if state == "index":
+        entry["indexed_at"] = now
     validate_r2_entry(raw_file, entry)
     return entry
 
@@ -202,16 +254,17 @@ def register_r2_compiled(root: Path, registry: dict, entry: dict) -> dict:
     validate_r2_entry(raw_file, entry)
     if raw_path_for(root, raw_file).exists() or raw_path_for(root, Path(raw_file).with_suffix(".pdf").name).exists():
         raise ValueError("R2 Raw must not exist in public raw/")
-    check_r2_summary(root, raw_file, entry["canonical_url"])
+    check_r2_record_summary(root, raw_file, entry)
     existing = registry["items"].get(raw_file)
     if existing:
         if raw_storage(existing) == "r2":
             if all(existing.get(key) == entry.get(key) for key in (
-                "raw_object_key", "object_sha256", "object_size", "body_sha256", "canonical_url"
+                "raw_object_key", "object_sha256", "object_size", "body_sha256", "canonical_url", "source_identity", "raw_state"
             )):
                 return existing
             raise ValueError("existing R2 version differs; use a new versioned source stem")
-        if raw_state(existing) != "index" or existing.get("canonical_url") != entry["canonical_url"]:
+        if (raw_state(existing) != "index" or existing.get("canonical_url") != entry.get("canonical_url")
+                or existing.get("source_identity") != entry.get("source_identity")):
             raise ValueError("existing source is not a matching historical index")
     registry["items"][raw_file] = entry
     registry["updated_at"] = entry["updated_at"]
@@ -253,7 +306,7 @@ def _validate_registry(registry: dict, path: Path) -> None:
                 raise ValueError(f"invalid registry file: {path}")
             if not isinstance(entry.get("summary_path"), str) or not entry["summary_path"]:
                 raise ValueError(f"invalid registry file: {path}")
-            if not isinstance(entry.get("canonical_url"), str) or not is_http_url(entry["canonical_url"]):
+            if not valid_source_identity(entry):
                 raise ValueError(f"invalid registry file: {path}")
             if not isinstance(entry.get("indexed_at"), str) or not is_iso_timestamp(entry["indexed_at"]):
                 raise ValueError(f"invalid registry file: {path}")
@@ -482,7 +535,7 @@ def reconcile_registry(
             state = raw_state(entry)
             if raw_storage(entry) == "r2":
                 try:
-                    check_r2_summary(root, raw_file, entry["canonical_url"])
+                    check_r2_record_summary(root, raw_file, entry)
                 except (ValueError, OSError):
                     anomalies.append({"raw_file": raw_file, "reason": "r2-summary-mismatch"})
                 if raw_path_for(root, Path(raw_file).with_suffix(".pdf").name).exists():
@@ -512,7 +565,8 @@ def render_status(registry: dict, recompile_candidates: list[dict], anomalies: l
         "=" * 60,
         f"pending={counts.get('pending', 0)} compiled={counts.get('compiled', 0)} skipped={counts.get('skipped', 0)}",
         f"raw_state=full:{raw_state_counts['full']} index:{raw_state_counts['index']} removed:{raw_state_counts['removed']}",
-        f"r2_full={sum(raw_storage(entry) == 'r2' for entry in registry.get('items', {}).values())} (offline metadata only)",
+        f"r2_full={sum(raw_storage(entry) == 'r2' and raw_state(entry) == 'full' for entry in registry.get('items', {}).values())} (offline metadata only)",
+        f"r2_index={sum(raw_storage(entry) == 'r2' and raw_state(entry) == 'index' for entry in registry.get('items', {}).values())} (offline metadata only)",
     ]
     if recompile_candidates:
         lines.append("recompile-candidates:")

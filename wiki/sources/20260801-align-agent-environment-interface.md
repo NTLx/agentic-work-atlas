@@ -18,7 +18,7 @@ claim_type: extracted
 
 # Agent-Environment Alignment via Automated Interface Generation（ALIGN 论文）
 
-> Raw 生命周期：论文 PDF 已降级为可恢复索引；保留 [[20260801-openbmb-align-tweet|2026-07-31 OpenBMB 推文]] 历史剪藏作为作者传播与发现记录，不是第二份独立实验。论文版本须区分：本摘要历史于 2026-08 编译，arXiv 当前 [v3（2026-10-22）](https://arxiv.org/abs/2505.21055v3) 已有 Appendix D/E 补充分析及成本核算；以下旧结果不自动归为 v3。本轮回核v1（2025-05-27）与[v3 HTML（2026-10-22）](https://arxiv.org/html/2505.21055v3) 主实验、消融及Appendix C–F；保留原索引与历史传播记录，不改Raw/Registry；未重跑实验或逐行审计代码。
+> Raw 生命周期：论文原文现由私有 R2 保留；[[20260801-openbmb-align-tweet|2026-07-31 OpenBMB 推文]] 历史摘记另存私有 R2，标记为 index，仅作作者传播与发现记录，不是第二份独立实验。论文版本须区分：本摘要历史于 2026-08 编译，arXiv 当前 [v3（2026-10-22）](https://arxiv.org/abs/2505.21055v3) 已有 Appendix D/E 补充分析及成本核算；以下旧结果不自动归为 v3。本轮回核v1（2025-05-27）与[v3 HTML（2026-10-22）](https://arxiv.org/html/2505.21055v3) 主实验、消融及Appendix C–F；保留原索引与历史传播记录，不改Raw/Registry；未重跑实验或逐行审计代码。
 
 > TsinghuaNLP (THUNLP-MT) / OpenBMB 论文（2025-05-27, arXiv:2505.21055）。提出自动生成agent-environment对齐接口的研究框架，不主张首创。
 >

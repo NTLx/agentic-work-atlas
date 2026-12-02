@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI 裁员后重新招聘：企业决策纠偏案例"
-source_raw:
-  - "[[20260702-ai-layoffs-reversed]]"
 created: 2026-07-05
 updated: 2026-11-30
 tags:
@@ -12,6 +10,12 @@ tags:
   - labor-market
 evidence_level: medium
 claim_type: mixed
+raw_state: index
+raw_storage: r2
+source_identity: "capture:sha256:29701ed7134676cef8c45eb9105667fccab3012baa2cb9e1adc759fb86c32d8e"
+original_raw_file: "20260702-ai-layoffs-reversed.md"
+original_body_sha256: "29701ed7134676cef8c45eb9105667fccab3012baa2cb9e1adc759fb86c32d8e"
+indexed_at: "2026-12-02T18:10:26+08:00"
 ---
 
 # AI 裁员后重新招聘：企业决策纠偏案例
@@ -52,3 +56,5 @@ Vercel Sandbox 直接请求返回 Access Denied；随后通过 Cloudflare Browse
 - [[Agent-Adoption-Curve]]
 - [[Institutional-Knowledge]]
 - [[Skill-Atrophy-and-Knowledge-Debt]]
+
+> 来源完整性：历史捕获原样私有存档，非完整原文；original_body_sha256 仅校验实际保留的正文。Historical mixed excerpts and synthesis of two sources, not verified full articles.

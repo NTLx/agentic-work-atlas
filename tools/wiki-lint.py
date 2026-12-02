@@ -680,6 +680,7 @@ def actual_counts() -> dict[str, int]:
         return counts  # registry-consistency reports the blocking defect
     counts["raw"] += sum(
         COMPILE_REGISTRY.raw_storage(entry) == "r2"
+        and COMPILE_REGISTRY.raw_state(entry) == "full"
         and not (RAW / raw_file).exists()
         for raw_file, entry in registry["items"].items()
     )
@@ -770,7 +771,8 @@ def check_registry_consistency() -> tuple[list[Issue], list[Path], list[Path], l
     # R2 full records are compiled sources, not missing Git files. The
     # offline gate checks their metadata; authenticated object checks are separate.
     for raw_file, entry in registry["items"].items():
-        if COMPILE_REGISTRY.raw_storage(entry) == "r2" and not (RAW / raw_file).exists():
+        if (COMPILE_REGISTRY.raw_storage(entry) == "r2"
+                and COMPILE_REGISTRY.raw_state(entry) == "full" and not (RAW / raw_file).exists()):
             compiled.append(ROOT / entry["summary_path"])
     for summary in sorted((WIKI / "sources").glob("*.md")):
         meta, err = load_frontmatter(summary)
@@ -841,7 +843,8 @@ def collect_issues(
     for entry in registry.get("items", {}).values():
         raw_state = entry.get("raw_state", "full")
         lifecycle_counts[raw_state] = lifecycle_counts.get(raw_state, 0) + 1
-    stats["raw_r2"] = sum(COMPILE_REGISTRY.raw_storage(entry) == "r2" for entry in registry.get("items", {}).values())
+    stats["raw_r2"] = sum(COMPILE_REGISTRY.raw_storage(entry) == "r2" and COMPILE_REGISTRY.raw_state(entry) == "full" for entry in registry.get("items", {}).values())
+    stats["raw_r2_index"] = sum(COMPILE_REGISTRY.raw_storage(entry) == "r2" and COMPILE_REGISTRY.raw_state(entry) == "index" for entry in registry.get("items", {}).values())
     stats["raw_full"] = lifecycle_counts.get("full", 0)
     stats["raw_indexed"] = lifecycle_counts.get("index", 0)
     stats["raw_removed"] = lifecycle_counts.get("removed", 0)
@@ -900,6 +903,7 @@ def render_report(
         f"| Raw 全文保留 | {stats['raw_full']} |",
         f"| 其中 R2 全文（离线元数据） | {stats.get('raw_r2', 0)} |",
         f"| Raw 索引化 | {stats['raw_indexed']} |",
+        f"| 其中 R2 私有摘录（离线元数据） | {stats.get('raw_r2_index', 0)} |",
         f"| Raw 已移除 | {stats['raw_removed']} |",
         f"| Entity | {stats['entities']} |",
         f"| Topic | {stats['topics']} |",
@@ -986,7 +990,7 @@ def print_summary(
     print("Agentic Work Atlas Lint")
     print("=" * 60)
     print(
-        f"Raw 全文（Git + R2）: {stats['raw']}（全文 {stats['raw_full']}，R2 {stats.get('raw_r2', 0)}（离线元数据），索引 {stats['raw_indexed']}，"
+        f"Raw 全文（Git + R2）: {stats['raw']}（全文 {stats['raw_full']}，R2 {stats.get('raw_r2', 0)}（离线元数据），索引 {stats['raw_indexed']}（含 R2 摘录 {stats.get('raw_r2_index', 0)}），"
         f"已移除 {stats['raw_removed']}；已编译 {stats['raw_compiled']}，"
         f"待编译 {stats['raw_pending']}，已跳过 {stats['raw_skipped']}）"
     )
