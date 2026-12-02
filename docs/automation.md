@@ -65,11 +65,11 @@ Hourly `wiki_compile` manifest 由 Weekly 作出真实晋升裁决，当前由 B
 
 ## n8n Wiki Claim / Complete 证据门（第一阶段增量合同）
 
-`Mutate AI work state` 的生产版本（2026-12-02 实际核验 `0db5d43b-82ac-4795-a11c-fc7cd54c5ff9`）将 `wiki_compile` 的真实性校验延伸至队列状态边界，不再仅依赖 Worker 提示词：
+`Mutate AI work state` 的生产版本（2026-12-02 实际发布并回读核验 `f595b1d1-55d7-4cc6-923b-2411cc2c6df9`）将 `wiki_compile` 的真实性校验延伸至队列状态边界，不再仅依赖 Worker 提示词：
 
 - **Claim 前准入**：`wiki_compile` 必须由 `source_event_id` 指向一条实际存在、`approved`、`decision=promote`、project/correlation 一致且包含 `canonical_key`、`promotion_id`、`accepted_scope`、`success_criteria` 与 `execution_policy` 为 `ai_direct_only` 或兼容值 `chatgpt_direct_only` 的 Promotion Manifest。缺失或不一致时拒绝 Claim，不能开始仓库写入，也不能在未取得 Claim 所有权时擅自 Block 队列。
 - **Complete 前验收**：必须匹配本条 `wiki_compile` 的 queue、原 Promotion Manifest 和 Integration Result Event。Result Event 必须提供同一 `work_id`、`source_event_id`、`canonical_key`、`promotion_id` 与 correlation，且由 Result 内容决定合法状态：
-  - `compiled`：接受现行 `knowledge.integration.result`（`status=compiled`）以及已有 `knowledge.integration.completed` recovery（`status=completed`）；Result 需含实际 Git commit、`push_verified=true`、`lint_blocking=0`（历史可为 `wiki_lint_blocking=0`）及非空 `wiki_paths`；queue Complete 的 `result_ref` 必须是匹配的 `git:<40hexSHA>`。
+  - `compiled`：接受现行 `knowledge.integration.result`（`status=compiled`）以及已有 `knowledge.integration.completed` recovery（`status=completed`）；Result 需含实际 Git commit、`push_verified=true`、`lint_blocking=0`（必须是 JSON 数字 0，历史兼容 `wiki_lint_blocking` 数字 0；拒绝空值、布尔、数字字符串等隐式转换）及非空 `wiki_paths`；queue Complete 的 `result_ref` 必须是匹配的 `git:<40hexSHA>`。
   - `no_delta` 或 `duplicate`：必须写独立 `knowledge.integration.result` Event，`status` 与 result 一致，metadata 中 `no_repository_write=true`，具体 `decision_basis` 与非空 `checked_wiki_paths`（指向真实核查的 `wiki/...md` 页面）；queue Complete 的 `result_ref=work_events:<实际Event ID>`。不得创造空 Git commit 或将旧提交伪装为新结果。
   - `source_gap`、`blocked` 不可冒充以上成功结果，应走真实 Block/Defer 及证据缺口处理。
 - **终态与所有权**：以上为原状态机前置质量门，原有 `claimed_by`、`attempt_count`、`lease_until` 的 CAS 与 terminal 不可重开规则继续生效；招聘监控专有结果门以及其他 work kind 的原完成路径不变。
@@ -92,6 +92,13 @@ Integration Gate 先校验 manifest 的 operation、目标和 lineage，再检�
 ## `wiki_compile`
 
 Hourly 执行经有效 Promotion Manifest 批准的材料。将 canonical/source URL 作为既定输入，按 `schema/compile.md` 与 `schema/knowledge.md` 完成现有 `clip → compile`。继续检查 raw、Registry、source summaries、entities、topics、comparisons 覆盖；重复且无增量返回 `duplicate`，确有证据增量才编译。每次输入无法执行时返回 `blocked` 或 `source_gap`，不得改判 promotion 或转而发现其他候选。
+
+### 可恢复执行的最短路径
+
+- 以本次 Claim 实际 `lease_until` 为截止依据，不以历史 policy 文本的固定分钟数代替。当前生产 Claim 为 30 分钟。保留足够的提交、回读和 Report 时间；遇到可继续推进的步骤，直接推进，不以完成预检作为一次正常执行的结束条件。
+- 先读 README（若 AGENTS.md 为指向 README 的 symlink 且接口拒绝读取，直接使用已确认的 README，不把 symlink 拒绝当作整个项目阻塞）、适用 Schema 和已确认的 Manifest。优先复用 previous_checkpoint 的真实证据；先按 canonical/source URL、Registry、同 stem Source Summary 与 Manifest 指定页面精确查重，再决定是否需要重新获取原文。已登记的原文按 Git/R2 定位读取；不重复全库扫描，不读取历史迁移临时材料。
+- 若已有充分覆盖，实际复核批准范围和成功标准后直接走 `duplicate/no_delta`，不重复写 Raw、不生成空提交。若仍有实质缺口，先做该增量，再按实际变更路径执行完整编译验收。现有 Raw 可直接作为一手依据；历史 index 不能冒充全文。
+- 若本轮确有未完成的研究或写入，保留可复用的事实、原文位置、已核验的页面/文件 revision、已发生的 commit/push（如有）及下一项未完成动作，通过 Report 保存 checkpoint。恢复时只重新验证可能改变的事实与当前仓库状态。无实质进展的预检循环、仅工具发现或反复阅读相同规则不能作为完成证明。不得为验收而生成虚假工单结果。
 
 ## Weekly evidence-gap resolution
 
