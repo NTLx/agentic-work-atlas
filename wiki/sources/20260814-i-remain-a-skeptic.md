@@ -2,7 +2,7 @@
 type: source-summary
 title: "Why I remain a skeptic"
 created: "2026-08-19"
-updated: "2026-11-29"
+updated: "2026-12-02"
 tags:
   - source-summary
   - ai-skepticism
@@ -26,7 +26,7 @@ canonical_url: "https://blog.jsbarretto.com/post/i-remain-a-skeptic"
 ### 2. 质疑与证据对照
 
 - 单一开源维护者的自报观察，缺样本量、PR来源判定准确性、匹配任务、缺陷分母及纵向成本数据。1.5万亿美元投资未给来源；行业无改善、厂商意图和工人议价能力变化均不可当作已证事实。
-- [METR 2025-07-10原研究说明](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)：16名经验丰富的开源开发者、246项熟悉项目任务，2025年2–6月工具可用条件下平均完成时间增加19%（区间+2%至+39%）。[2026-02-24更新](https://metr.org/blog/2026-02-24-uplift-update/)承认新实验存在参与选择及并行计时偏差，新数据不能可靠估计当前提速幅度；不可把早期结果直接外推到2026年。
+- [[20250710-metr-early-2025-ai-experienced-os-dev-study|METR 2025-07-10原研究与2026-02-24更新]]（[原研究](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)、[更新](https://metr.org/blog/2026-02-24-uplift-update/)）：原研究16名经验丰富的开源开发者、246项熟悉项目任务，2025年2–6月工具可用条件下平均完成时间增加19%（区间+2%至+39%）。2026-02-24更新（57人/143仓库/800+任务；原参与者子集-18% [-38%, +9%]，新参与者-4% [-15%, +9%]）承认新实验存在参与选择、任务选择及并发计时偏差，新数据不能可靠估计当前提速幅度；不可把早期结果直接外推到2026年。
 - [Cui等2026期刊论文摘要](https://doi.org/10.1287/mnsc.2025.00535)及[作者团队介绍](https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/)：三家企业随机分配AI编码助手的现场实验，共4,867开发者，合并估计完成任务数增加26.08%（SE 10.3%）。这是任务数量口径，不是端到端产品价值、缺陷或全生命周期ROI；实验年代、任务与人群不同，不能与METR直接求平均。本轮核研究摘要、原研究说明及更新，未复算原始数据或审计全部方法。
 - 原编译误将采用量、Token增长及另一从业者的乐观自报作为反例。采用与生产率不同，既不能证成总体提效，也不能证伪作者的特定维护体验。就业、议价与专业分工需要另行统计或因果研究。
 - [Naur 1985原版](https://ingenieria-de-software-i.github.io/assets/bibliografia/programming-as-theory-building.pdf) p.253、256及修改/交接相关段落支持理解的重要性；不是50年受控实证或LLM能力证明。生成更便宜也不自动意味着审查、验证和维护成本趋零。
@@ -44,4 +44,5 @@ canonical_url: "https://blog.jsbarretto.com/post/i-remain-a-skeptic"
 - [[Joshua-Barretto]]、[[Peter-Naur]]
 - [[Generation-Verification-Asymmetry]]、[[Jevons-Paradox-for-Knowledge-Work]]
 - [[Taste]]、[[Specificity]]
+- [[20250710-metr-early-2025-ai-experienced-os-dev-study]]
 - [[20260816-openai-head-of-design-best-time]]、[[20260815-engineers-history-reinvention]]

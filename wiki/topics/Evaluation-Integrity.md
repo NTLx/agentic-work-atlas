@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261110-wiz-cyber-model-arena-benchmark]]"
   - "[[20261029-figma-fluent-editing-model]]"
@@ -38,6 +39,13 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## 现场随机实验的有效性边界：自报偏差、选择偏差与并发计时失真（METR 2025–2026）
+
+[[20250710-metr-early-2025-ai-experienced-os-dev-study]] 揭示了真实软件工程评测中两类容易被忽视的测量失效：
+
+- **自报生产力与客观计时的背离**：2025-07-10 原研究（16 名熟悉大型开源仓库的开发者、246 项任务）中，允许 AI 条件实测耗时增加 19%（+2% 至 +39%），但开发者事前预期提速 24%、事后仍主观认为提速 20%。
+- **工具普及导致的 RCT 内部效度崩塌**：2026-02-24 更新（57 名开发者、143 仓库、800+ 任务）中，原参与者子集估计为 -18%（-38% 至 +9%）、新参与者为 -4%（-15% 至 +9%），但作者明确判定新估计**不可靠**——高预期开发者退出、30%–50% 开发者避开提交高收益任务、AI-disallowed 组完成率下降以及并发使用多 Agent 导致单任务计时失真，使实验难以直接外推至当前所有 Agent。
 
 ## Agent 系统评测：任务分布、评分语义与运行配置（2026-11）
 

@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-11-28
+updated: 2026-12-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
@@ -110,6 +111,10 @@ Outcome 更不一定改善
 [[Running an AI-native engineering org]] 给出了软件组织内部的直接样本：当 Claude Code 团队默认使用 coding agents 后，写代码、测试和重构不再是主要瓶颈，verification、code review、security 和 product taste 成为更稀缺能力。
 
 [[20260603-anthropic-self-service-data-analytics]] 给出了数据团队样本：SQL 生成不是瓶颈，真正瓶颈是 canonical datasets、semantic layer、domain skills、evals 和 correction harvesting。两个Anthropic团队案例提示这些候选约束，非独立因果验证或普遍规律。
+
+### METR 开源开发者 RCT：单任务耗时与任务数量口径不能直接合并（2025–2026）
+
+[[20250710-metr-early-2025-ai-experienced-os-dev-study]] 在熟悉大型开源代码库的高审查标准任务中测得早期 AI 工具使单任务耗时增加 19%（+2% 至 +39%），而 2026-02-24 更新因参与/任务选择偏差及并发计时失真（原参与者 -18% [-38%, +9%]，新参与者 -4% [-15%, +9%]）被作者判定为不可靠下界。该研究测量的是**单任务完成耗时**，与 Cui 等（2026，4,867 名开发者）测量的**完成任务数量**（+26.08%，SE 10.3%）属于不同口径，不可直接合并或外推为普遍端到端提效。
 
 ### Decide–Execute–Deliver：软件工程样本
 
