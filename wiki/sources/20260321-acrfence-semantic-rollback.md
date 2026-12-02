@@ -2,7 +2,8 @@
 type: source-summary
 title: "ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore"
 canonical_url: "https://arxiv.org/abs/2603.20625"
-raw_state: index
+raw_state: full
+raw_storage: r2
 source_locator:
   - "Action Replay: 10/10 duplicate commits after checkpoint restore vs 0/10 no-checkpoint"
   - "Authority Resurrection: stateless token reuse 2/2; stateful validation rejects tested reuses"
@@ -15,9 +16,8 @@ tags:
   - verification
 evidence_level: medium
 claim_type: mixed
-original_raw_file: "20260321-acrfence-semantic-rollback.md"
-original_body_sha256: "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1"
-indexed_at: "2026-12-02T17:45:57+08:00"
+
+capture_url: "https://arxiv.org/html/2603.20625v1"
 ---
 
 # ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore
@@ -58,7 +58,7 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 
 ## 历史证据摘记（非原文）
 
-> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；历史索引哈希校验的是该摘记正文，而非原网页或 PDF 全文。现已恢复所引用的官方版本全文至私有 R2；旧摘记及其哈希继续保留于历史记录。
 
 ### ACRFence: Preventing Semantic Rollback Attacks in Agent Checkpoint-Restore
 
@@ -75,3 +75,6 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 #### Evidence boundary
 
 The paper experimentally validates the attacks, but explicitly states that the proposed ACRFence implementation itself was not yet evaluated. Its analyzer LLM introduces additional classification/evasion risks. The result supports an output-commit boundary, not a claim that ACRFence has already solved production rollback.
+
+
+> 原文恢复：https://arxiv.org/html/2603.20625v1。本轮恢复官方版本的全部 HTML 文本，保留旧索引哈希与版本链；未重新运行论文实验，图片/复杂版式请参阅原网页。

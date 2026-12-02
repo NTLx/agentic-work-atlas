@@ -2,7 +2,8 @@
 type: source-summary
 title: "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities"
 canonical_url: "https://arxiv.org/abs/2603.29399"
-raw_state: index
+raw_state: full
+raw_storage: r2
 source_locator:
   - "100 tasks; 81 transformation-failure tasks audited"
   - "82.7% contain benchmark-attributable error"
@@ -16,9 +17,8 @@ tags:
   - agent-evaluation
 evidence_level: high
 claim_type: mixed
-original_raw_file: "20260331-elt-bench-verified.md"
-original_body_sha256: "27ad0356cc18bb9ac52a7aa6ac5ae34607351023dd32faae3b9162d7c1f8768b"
-indexed_at: "2026-12-02T17:45:57+08:00"
+
+capture_url: "https://arxiv.org/html/2603.29399v2"
 ---
 
 # ELT-Bench-Verified
@@ -79,7 +79,7 @@ Otherwise pre/post-correction results can be mistaken for model progress or regr
 
 ## 历史证据摘记（非原文）
 
-> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；历史索引哈希校验的是该摘记正文，而非原网页或 PDF 全文。现已恢复所引用的官方版本全文至私有 R2；旧摘记及其哈希继续保留于历史记录。
 
 ### ELT-Bench-Verified
 
@@ -109,3 +109,6 @@ Otherwise pre/post-correction results can be mistaken for model progress or regr
 #### Evidence boundary
 
 The 82.7% figure applies to the 81 transformation-failure tasks in the audit scope, not all 100 tasks. Benchmark correction changes evaluation logic and removes unreliable ground-truth columns; it is not a randomized reference-only intervention. The 22.66% to 32.51% comparison holds agent/model setup fixed, but does not by itself prove a universal ranking effect across all agents. Low agreement on the 30 ground-truth columns is evidence for ambiguity, not a license to replace them by majority vote.
+
+
+> 原文恢复：https://arxiv.org/html/2603.29399v2。本轮恢复官方版本的全部 HTML 文本，保留旧索引哈希与版本链；未重新运行论文实验，图片/复杂版式请参阅原网页。

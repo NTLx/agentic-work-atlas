@@ -345,19 +345,26 @@
       "updated_at": "2026-12-02T16:35:17+08:00"
     },
     "20260321-acrfence-semantic-rollback.md": {
-      "body_sha256": "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1",
+      "archived_at": "2026-12-02T18:18:27+08:00",
+      "body_sha256": "d4597b3454d95ffcc36e070abeefceb880467330484706cc5736cbee188aee70",
       "canonical_url": "https://arxiv.org/abs/2603.20625",
+      "capture_url": "https://arxiv.org/html/2603.20625v1",
       "compiled_at": "2026-09-19T16:39:00+08:00",
-      "indexed_at": "2026-12-02T17:45:57+08:00",
-      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
-      "legacy_object_sha256": "08991ab38806aeca6adfb3d95d6f2bf09d8172f9f117090aeb2b6ad5c2ae0277",
-      "legacy_object_size": 1461,
+      "object_sha256": "bb7b34b25f5c0529b5f50f6e4180196e6b0274df5f3d7050866e78e1280e8fc8",
+      "object_size": 28222,
       "raw_file": "20260321-acrfence-semantic-rollback.md",
-      "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_object_key": "raw/2026/03/20260321-acrfence-semantic-rollback/bb7b34b25f5c0529b5f50f6e4180196e6b0274df5f3d7050866e78e1280e8fc8.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "recovered_from_index": {
+        "body_sha256": "ad2843c423974b2913476393701ea88fd9b2de5d111e66add9965a3bea4bd8b1",
+        "indexed_at": "2026-12-02T17:45:57+08:00",
+        "registry_commit": "77d1705089c8b07a2d32613b48e52ea5f3e027d0"
+      },
+      "source_html_sha256": "591d62a2667a2bd8e22296878f510f0172bca0c9d7f53285a38aa2b75d7d4250",
       "status": "compiled",
       "summary_path": "wiki/sources/20260321-acrfence-semantic-rollback.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T18:18:27+08:00"
     },
     "20260321-oap-pre-action-authorization.md": {
       "archived_at": "2026-12-02T16:36:56+08:00",
@@ -423,34 +430,48 @@
       "updated_at": "2026-12-02T16:52:15+08:00"
     },
     "20260331-elt-bench-verified.md": {
-      "body_sha256": "27ad0356cc18bb9ac52a7aa6ac5ae34607351023dd32faae3b9162d7c1f8768b",
+      "archived_at": "2026-12-02T18:18:27+08:00",
+      "body_sha256": "725dc37cf39a0e3a2e2419ca0a3edc055e8c5f13ceff5221ae290305ea2243a2",
       "canonical_url": "https://arxiv.org/abs/2603.29399",
+      "capture_url": "https://arxiv.org/html/2603.29399v2",
       "compiled_at": "2026-09-20T10:20:00+08:00",
-      "indexed_at": "2026-12-02T17:45:57+08:00",
-      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
-      "legacy_object_sha256": "0d6834c02900687bee4f1c1c5c54949466e86592e7bdc2838e24b65dc6b06ef2",
-      "legacy_object_size": 2882,
+      "object_sha256": "857426e68ed37e56b6a48e8e8d607d7a6c3374b8513c854ba82697b3bc0ea4cc",
+      "object_size": 82807,
       "raw_file": "20260331-elt-bench-verified.md",
-      "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_object_key": "raw/2026/03/20260331-elt-bench-verified/857426e68ed37e56b6a48e8e8d607d7a6c3374b8513c854ba82697b3bc0ea4cc.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "recovered_from_index": {
+        "body_sha256": "27ad0356cc18bb9ac52a7aa6ac5ae34607351023dd32faae3b9162d7c1f8768b",
+        "indexed_at": "2026-12-02T17:45:57+08:00",
+        "registry_commit": "77d1705089c8b07a2d32613b48e52ea5f3e027d0"
+      },
+      "source_html_sha256": "bf3531f3778bb7bf2d60989754043b9f424a073c7e6d20c005fabe60aa552cdc",
       "status": "compiled",
       "summary_path": "wiki/sources/20260331-elt-bench-verified.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T18:18:27+08:00"
     },
     "20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md": {
-      "body_sha256": "638fcb407772879ca1e3ee2ce345ab2a7b23c4ee26c87ae031a6dba318e3c41c",
+      "archived_at": "2026-12-02T18:18:27+08:00",
+      "body_sha256": "96e883c4d7714207c8a3cd47fc41541cd65a075dc8b5c43ff433c589666ed812",
       "canonical_url": "https://arxiv.org/abs/2604.07650",
+      "capture_url": "https://arxiv.org/html/2604.07650v2",
       "compiled_at": "2026-09-19T15:53:41+08:00",
-      "indexed_at": "2026-12-02T17:45:57+08:00",
-      "legacy_git_commit": "df133a6a2a0567337eed48561db2e5cf361a987f",
-      "legacy_object_sha256": "4064d7dc011a7cdf31bfba0cb7d23911dcc115f81e8f77478621df9e248ca527",
-      "legacy_object_size": 1603,
+      "object_sha256": "fc7e07c7cd3b673852a61f94f8774257e5eb20569c39f7b518b66e0a39a52a84",
+      "object_size": 80254,
       "raw_file": "20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md",
-      "raw_state": "index",
-      "retention_note": "Historical evidence notes only; body_sha256 refers to the original note, not source full text.",
+      "raw_object_key": "raw/2026/04/20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement/fc7e07c7cd3b673852a61f94f8774257e5eb20569c39f7b518b66e0a39a52a84.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "recovered_from_index": {
+        "body_sha256": "638fcb407772879ca1e3ee2ce345ab2a7b23c4ee26c87ae031a6dba318e3c41c",
+        "indexed_at": "2026-12-02T17:45:57+08:00",
+        "registry_commit": "77d1705089c8b07a2d32613b48e52ea5f3e027d0"
+      },
+      "source_html_sha256": "6009e3a5a948f289995d1ff8efbbc78a7fbc40d1b429170c95f96ba0c27d4d6b",
       "status": "compiled",
       "summary_path": "wiki/sources/20260408-arxiv-2604.07650-llm-judge-behavioral-entanglement.md",
-      "updated_at": "2026-12-02T17:45:57+08:00"
+      "updated_at": "2026-12-02T18:18:27+08:00"
     },
     "20260409-ai-capability-gap-ai-psychosis.md": {
       "archived_at": "2026-12-02T15:54:02+08:00",
@@ -7736,6 +7757,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T18:10:26+08:00",
+  "updated_at": "2026-12-02T18:18:27+08:00",
   "version": 1
 }
