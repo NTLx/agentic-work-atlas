@@ -2,7 +2,8 @@
 type: source-summary
 title: "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation"
 canonical_url: "https://arxiv.org/abs/2604.18240"
-raw_state: index
+raw_state: full
+raw_storage: r2
 source_locator:
   - "benchmark overview: 155 tasks / 516 trajectories across Search, DS, GUI"
   - "three capabilities: information acquisition, state verification, process verification"
@@ -15,9 +16,8 @@ tags:
   - agent-evaluation
 evidence_level: high
 claim_type: mixed
-original_raw_file: "20260420-aj-bench-agent-as-judge.md"
-original_body_sha256: "9fec243ea48646b1272d06d701442bbeba05da17cc564bc1c76e7f3cde3d1087"
-indexed_at: "2026-12-02T17:45:57+08:00"
+
+capture_url: "https://aclanthology.org/2026.findings-acl.1269.pdf"
 ---
 
 # AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
@@ -54,7 +54,7 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 
 ## 历史证据摘记（非原文）
 
-> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；历史索引哈希校验的是旧摘记正文，而非本次归档全文。旧摘记及其哈希继续保留于历史记录。
 
 ### AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
 
@@ -73,3 +73,6 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 #### Evidence boundary
 
 AJ-Bench tests whether a judge can actively acquire environment evidence and verify state/process. It does not isolate verifier-family independence, and its labels remain benchmark-provided ground truth rather than an independent study of reference integrity.
+
+
+> 原文恢复：https://aclanthology.org/2026.findings-acl.1269.pdf（正式出版 PDF，全部 43 页文本层）。历史解读所依据的 arXiv 版本仍以原 canonical URL 为准；正式出版版本并非历史版本逐字恢复，未逐项比较实验结果。图片、公式布局、复杂表格请参阅原 PDF。旧索引哈希与版本链保留在 Registry。

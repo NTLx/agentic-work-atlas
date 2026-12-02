@@ -2,7 +2,8 @@
 type: source-summary
 title: "Access change propagation in Google Cloud IAM"
 canonical_url: "https://docs.cloud.google.com/iam/docs/access-change-propagation"
-raw_state: index
+raw_state: full
+raw_storage: r2
 source_locator:
   - "eventual-consistency boundary for access changes"
   - "policy change typically ≈2 min, potentially 7+ min"
@@ -15,9 +16,8 @@ tags:
   - verification
 evidence_level: high
 claim_type: extracted
-original_raw_file: "20260920-google-iam-access-change-propagation.md"
-original_body_sha256: "8b7f893eb5e30c8aa9fa21d74c7500e7a3c78affb1357193135bbd453f125e59"
-indexed_at: "2026-12-02T17:45:57+08:00"
+
+capture_url: "https://docs.cloud.google.com/iam/docs/access-change-propagation"
 ---
 
 # Access change propagation in Google Cloud IAM
@@ -54,7 +54,7 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 
 ## 历史证据摘记（非原文）
 
-> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；original_body_sha256 校验的是该摘记正文，而非原网页或 PDF 全文。完整原文待合法恢复，未重新验证来源内容。
+> 本来源此前被误标为全文，实际只有历史证据摘记或压缩摘要。本节保留当时的证据笔记；历史索引哈希校验的是旧摘记正文，而非本次归档全文。旧摘记及其哈希继续保留于历史记录。
 
 ### Access change propagation in Google Cloud IAM
 
@@ -71,3 +71,6 @@ indexed_at: "2026-12-02T17:45:57+08:00"
 #### Evidence boundary
 
 These are platform propagation estimates, not Agent-specific revoke measurements and not hard upper bounds. They measure when authorization state becomes effective across IAM, not whether already-sent requests, existing connections, queued work or committed external effects have stopped or been reversed.
+
+
+> 原文恢复：https://docs.cloud.google.com/iam/docs/access-change-propagation。本次保存当前官方文档正文及表格，不宣称与 2026-09-20 的历史页面完全相同；旧索引哈希与版本链保留在 Registry。

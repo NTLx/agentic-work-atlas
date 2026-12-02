@@ -2,20 +2,19 @@
 type: source-summary
 title: "One Polluted Page Is Enough：LLM 推荐引擎的网页内容污染"
 canonical_url: "https://arxiv.org/html/2606.13610v2"
-raw_state: index
-original_raw_file: "20260824-forge-one-polluted-page-llm-recommenders.md"
-original_body_sha256: "171bed4d23ff2d45b16a02f3190b16d2e24384224b5dd6755f48787584b8b3e7"
-indexed_at: "2026-08-26T11:51:11+08:00"
+raw_state: full
+raw_storage: r2
 created: 2026-08-26
-updated: 2026-11-28
+updated: 2026-12-02
 tags:
   - source-summary
   - trust-boundary
   - verification
 evidence_level: high
 claim_type: extracted
+capture_url: "https://aclanthology.org/2026.findings-emnlp.1815.pdf"
 ---
-> Raw 生命周期：arXiv 论文已降级为可恢复索引；关键数值精确引用时从 canonical URL 回到论文对应表格/附录核验。
+> Raw 生命周期：arXiv 论文历史索引现有正式出版版私有文本副本；关键数值精确引用时从 canonical URL 回到论文对应表格/附录核验。
 
 
 # One Polluted Page Is Enough：LLM 推荐引擎的网页内容污染（FORGE 基准）
@@ -76,3 +75,5 @@ claim_type: extracted
 - [[Context-Collapse]] — 信任域压扁的谱系上下文
 - [[Over-Inference]] — 社交证据编造与超出证据生成的同构现象
 - [[Agent-Containment]] — 证据源不可信时的环境层防护思路
+
+> 原文恢复：https://aclanthology.org/2026.findings-emnlp.1815.pdf（正式出版 PDF，全部 27 页文本层）。历史解读所依据的 arXiv 版本仍以原 canonical URL 为准；正式出版版本并非历史版本逐字恢复，未逐项比较实验结果。图片、公式布局、复杂表格请参阅原 PDF。旧索引哈希与版本链保留在 Registry。
