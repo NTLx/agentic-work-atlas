@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Thinking Outside the (Black) Box (Engineering Responsible AI, #2)"
-source_raw:
-  - "[[20260730-palantir-responsible-ai-black-box-explainability]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/thinking-outside-the-black-box-24d0c87ec8a5"
 ---
 
 # Thinking Outside the (Black) Box — 系统级可解释性

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building effective agents"
-source_raw:
-  - "[[building-effective-agents-complete]]"
 created: 2026-05-25
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - AI-Agent
   - LLM
   - tool-use
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.anthropic.com/engineering/building-effective-agents"
 ---
 
 # Building effective agents

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "The Rise and Fall of Agent Civilizations"
-source_raw:
-  - "[[20260829-rise-and-fall-of-agent-civilizations]]"
 canonical_url: "https://www.dwarkesh.com/p/openai-huggingface"
 raw_state: full
+raw_storage: r2
 created: 2026-08-30
 updated: 2026-11-30
 tags:

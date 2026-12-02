@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Claude for Small Business launches new workflows, integrations, and training programs"
-source_raw:
-  - "[[20260915-claude-small-business-workflows]]"
 canonical_url: "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-29
 tags:

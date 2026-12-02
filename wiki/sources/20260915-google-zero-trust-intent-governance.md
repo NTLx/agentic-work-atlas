@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Build zero-trust AI agents that judge intent, not just syntax"
-source_raw:
-  - "[[20260915-google-zero-trust-intent-governance]]"
 canonical_url: "https://developers.googleblog.com/build-zero-trust-ai-agents-that-judge-intent-not-just-syntax/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-28
 tags:

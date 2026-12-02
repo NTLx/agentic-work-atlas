@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "1Password's AI patching benchmark is misleading"
-source_raw:
-  - "[[20260915-trail-of-bits-1password-ai-patching-benchmark]]"
 canonical_url: "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-29
 tags:

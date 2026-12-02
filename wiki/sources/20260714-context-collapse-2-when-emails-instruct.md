@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Context Collapse, Part 2 - When Emails Instruct"
-source_raw:
-  - "[[20260714-context-collapse-2-when-emails-instruct]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - prompt-injection
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://enklypesalt.com/posts/context-collapse-part2-when-emails-instruct/"
 ---
 
 # Context Collapse, Part 2 - When Emails Instruct

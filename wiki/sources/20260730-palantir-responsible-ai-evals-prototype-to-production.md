@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "From Prototype to Production (Engineering Responsible AI, #3): AIP Evals"
-source_raw:
-  - "[[20260730-palantir-responsible-ai-evals-prototype-to-production]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/from-prototype-to-production-engineering-responsible-ai-3-ea18818cd222"
 ---
 
 # From Prototype to Production — Evals 作为 AI 系统的单元测试范式

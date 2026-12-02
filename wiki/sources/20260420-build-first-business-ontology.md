@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "20260420-build-first-business-ontology"
-source_raw:
-  - "[[20260420-build-first-business-ontology]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - ontology
   - enterprise-AI
 evidence_level: low
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/zbBZJQ2MFBn-OcetV4fg5Q"
 ---
 
 # 手把手带你构建第一个业务本体（Ontology）：为 Agent 绘制业务地图

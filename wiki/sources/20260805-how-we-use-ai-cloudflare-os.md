@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How we're rethinking work at Cloudflare with Cloudflare OS"
-source_raw:
-  - "[[20260805-how-we-use-ai-cloudflare-os]]"
 created: 2026-08-06
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - context-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/"
 ---
 
 # How we're rethinking work at Cloudflare with Cloudflare OS

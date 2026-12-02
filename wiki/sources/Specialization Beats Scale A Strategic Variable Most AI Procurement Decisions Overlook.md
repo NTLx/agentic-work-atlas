@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Specialization Beats Scale: A Strategic Variable Most AI Procurement Decisions Overlook"
-source_raw:
-  - "[[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - model-selection
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/Dharma-AI/specialization-beats-scale"
 ---
 
 # Specialization Beats Scale: A Strategic Variable Most AI Procurement Decisions Overlook

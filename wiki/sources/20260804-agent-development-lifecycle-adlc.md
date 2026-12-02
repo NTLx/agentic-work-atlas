@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "The Agent Development Lifecycle has arrived on Cloudflare"
-source_raw:
-  - "[[20260804-agent-development-lifecycle-adlc]]"
 created: 2026-08-13
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - software-factory
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.cloudflare.com/agent-development-lifecycle/"
 ---
 
 # The Agent Development Lifecycle has arrived on Cloudflare

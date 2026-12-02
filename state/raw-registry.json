@@ -327,12 +327,19 @@
       "updated_at": "2026-07-09T13:16:20+08:00"
     },
     "20260413-why-ai-first-strategy-wrong.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "8bdd8e2cffd90f988ba1fbcfc1f30d626b4bb13c8ce875d41675229ffddc8b40",
+      "canonical_url": "https://x.com/intuitiveml/status/2043545596699750791",
       "compiled_at": "2026-07-09T13:16:20+08:00",
+      "object_sha256": "a93694a3704f3826bd05f85d4e32b5e8ab1e182de4e4a31eeba0f7b334444458",
+      "object_size": 19182,
       "raw_file": "20260413-why-ai-first-strategy-wrong.md",
+      "raw_object_key": "raw/2026/04/20260413-why-ai-first-strategy-wrong/a93694a3704f3826bd05f85d4e32b5e8ab1e182de4e4a31eeba0f7b334444458.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260413-why-ai-first-strategy-wrong.md",
-      "updated_at": "2026-07-09T13:16:20+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260414-cybersecurity-proof-of-work.md": {
       "body_sha256": "b753c4ea2661a267368b52645b4f2fd4d41402ce0e81aba68290dd359babcf25",
@@ -377,20 +384,34 @@
       "updated_at": "2026-09-19T15:53:41+08:00"
     },
     "20260420-build-first-business-ontology.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "9c4d3281de049ea7f918f730cc3e0e503a3d8ad850f3abaea5bf95a7657b43c4",
+      "canonical_url": "https://mp.weixin.qq.com/s/zbBZJQ2MFBn-OcetV4fg5Q",
       "compiled_at": "2026-07-09T13:16:21+08:00",
+      "object_sha256": "0eaa88811d0a78e5934542ed64389d2aeb8b8727ae41e1634dfd80ba6f0eadb6",
+      "object_size": 18855,
       "raw_file": "20260420-build-first-business-ontology.md",
+      "raw_object_key": "raw/2026/04/20260420-build-first-business-ontology/0eaa88811d0a78e5934542ed64389d2aeb8b8727ae41e1634dfd80ba6f0eadb6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260420-build-first-business-ontology.md",
-      "updated_at": "2026-07-09T13:16:21+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260420-ontology-enterprise-ai-agent.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "da0e7b78531697fd35965c4b2b3430864cb231a883ac6fa056798fcc102220f3",
+      "canonical_url": "https://mp.weixin.qq.com/s/lZfLogUUGq5YfwGP6UpRiA",
       "compiled_at": "2026-07-09T13:16:21+08:00",
+      "object_sha256": "b11021ca1b28ee8d831751fa3b469e145d68898dcf90b0fd5c9ba55b2a744ae7",
+      "object_size": 16615,
       "raw_file": "20260420-ontology-enterprise-ai-agent.md",
+      "raw_object_key": "raw/2026/04/20260420-ontology-enterprise-ai-agent/b11021ca1b28ee8d831751fa3b469e145d68898dcf90b0fd5c9ba55b2a744ae7.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260420-ontology-enterprise-ai-agent.md",
-      "updated_at": "2026-07-09T13:16:21+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260420-ontology-meets-agent-case-study.md": {
       "body_sha256": "677eb38955638acaf96796875ad56e08b4363fe1f5b41cb3119c13a9c4625eb8",
@@ -871,12 +892,19 @@
       "updated_at": "2026-07-09T13:16:27+08:00"
     },
     "20260608-reflecting-on-year-of-claude-code.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "1db0dceb580208883a205b6074f0fc9bbeea106a47d4c67017e9b7da02029f0c",
+      "canonical_url": "https://www.youtube.com/watch?v=Hth_tLaC2j8",
       "compiled_at": "2026-07-09T13:16:27+08:00",
+      "object_sha256": "73bfc400bfcd63b98dfeca71c62809276dd09ff66b51752398641f08bc4f5c5f",
+      "object_size": 22474,
       "raw_file": "20260608-reflecting-on-year-of-claude-code.md",
+      "raw_object_key": "raw/2026/06/20260608-reflecting-on-year-of-claude-code/73bfc400bfcd63b98dfeca71c62809276dd09ff66b51752398641f08bc4f5c5f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260608-reflecting-on-year-of-claude-code.md",
-      "updated_at": "2026-07-09T13:16:27+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260608-thousand-token-wood-v3.md": {
       "body_sha256": "863d0ffabb95f3ac34a6014a5bfaf410a54c79b328d3dc35317d43b19b76cd24",
@@ -973,12 +1001,19 @@
       "updated_at": "2026-07-09T13:16:28+08:00"
     },
     "20260611-openai-harness-engineering.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "85d31337ad70b3c77352fd25d47a869438e0ee23b9312b7015a846b91d3ee1e3",
+      "canonical_url": "https://openai.com/index/harness-engineering/",
       "compiled_at": "2026-07-09T13:16:28+08:00",
+      "object_sha256": "1fa8014045ab38bfef953387297c7dfbfe843042fda89edef7cd980b85060e36",
+      "object_size": 18955,
       "raw_file": "20260611-openai-harness-engineering.md",
+      "raw_object_key": "raw/2026/06/20260611-openai-harness-engineering/1fa8014045ab38bfef953387297c7dfbfe843042fda89edef7cd980b85060e36.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260611-openai-harness-engineering.md",
-      "updated_at": "2026-07-09T13:16:28+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260613-NLAH-natural-language-agent-harnesses.md": {
       "body_sha256": "4d9dc595a8b6dc5e0b0c124cd04cb61c51aa3205a54f0fa86be1d1caad9f2002",
@@ -989,12 +1024,19 @@
       "updated_at": "2026-07-09T13:16:28+08:00"
     },
     "20260613-aliyun-agent-infra-constraint-infrastructure.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "9fc97226f47e6d15d116a92629a1966fdddf1fda93ae3417c257583a0a7c4a71",
+      "canonical_url": "https://mp.weixin.qq.com/s/hsVWjVsixKaC3nht0thDTA",
       "compiled_at": "2026-07-09T13:16:28+08:00",
+      "object_sha256": "d6cc770f6832a9936787b346333bd21b11f2ad8c8a2ebe62f15feb65e09654b5",
+      "object_size": 16364,
       "raw_file": "20260613-aliyun-agent-infra-constraint-infrastructure.md",
+      "raw_object_key": "raw/2026/06/20260613-aliyun-agent-infra-constraint-infrastructure/d6cc770f6832a9936787b346333bd21b11f2ad8c8a2ebe62f15feb65e09654b5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260613-aliyun-agent-infra-constraint-infrastructure.md",
-      "updated_at": "2026-07-09T13:16:28+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260613-anthropic-public-record.md": {
       "body_sha256": "7f1fdcd9f6b64eb3b90ede1a98e90ef94c147577e2411f385ef82796f3f4b734",
@@ -1013,12 +1055,19 @@
       "updated_at": "2026-07-09T13:16:28+08:00"
     },
     "20260613-ontology-for-agent-optimization.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "9651cf7e23d9d27a3619b0840be11f59ee026e352e159b0113e238b7f646ee64",
+      "canonical_url": "https://mp.weixin.qq.com/s/eMtpfpKLakXYlGMewDNfdg",
       "compiled_at": "2026-07-09T13:16:28+08:00",
+      "object_sha256": "6f1402cc6d37234343969fa9d5b945d57878da83dbda2b854e8822817c892811",
+      "object_size": 16195,
       "raw_file": "20260613-ontology-for-agent-optimization.md",
+      "raw_object_key": "raw/2026/06/20260613-ontology-for-agent-optimization/6f1402cc6d37234343969fa9d5b945d57878da83dbda2b854e8822817c892811.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260613-ontology-for-agent-optimization.md",
-      "updated_at": "2026-07-09T13:16:28+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260613-ontology-tokenmaxxing.md": {
       "body_sha256": "7450a4657a9adb226a445f30b5cf2a3feb36a257c4b4b76a020ed4c8b6ad9bdf",
@@ -1054,15 +1103,20 @@
       "updated_at": "2026-07-09T13:16:29+08:00"
     },
     "20260615-normaltech-ai-hasnt-replaced-software-engineers.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "6f5d0b2ee7b4d02c5f76e90d20a9c95e740541d217990d2455e7d88d5fdd2fc1",
       "canonical_url": "https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers",
       "compiled_at": "2026-07-09T13:16:29+08:00",
+      "object_sha256": "4db611e2e2def54c4eac30e2695946cbb86874cbef9e0406b00b43ab08997d91",
+      "object_size": 20232,
       "raw_file": "20260615-normaltech-ai-hasnt-replaced-software-engineers.md",
+      "raw_object_key": "raw/2026/06/20260615-normaltech-ai-hasnt-replaced-software-engineers/4db611e2e2def54c4eac30e2695946cbb86874cbef9e0406b00b43ab08997d91.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260615-normaltech-ai-hasnt-replaced-software-engineers.md",
-      "updated_at": "2026-12-01T07:52:58.124Z"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260615-satyanadella-frontier-ecosystem.md": {
       "body_sha256": "23a1328b8aa6a58b14dffeab1784416e0db20e08314a9b0c05deaec46b18191a",
@@ -1344,14 +1398,19 @@
       "updated_at": "2026-09-19T17:44:00+08:00"
     },
     "20260630-building-headless-automation-claude-code.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "2fd0036a8995f9c0bb2cd4135b5f21ff1a51e938e31bf1aee45dee9b44256d3c",
       "canonical_url": "https://www.youtube.com/watch?v=dRsjO-88nBs",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "object_sha256": "98ec99a500ca0ab1fb1305493c32a5ade5715c1140aa20745492e9edb8873409",
+      "object_size": 22022,
       "raw_file": "20260630-building-headless-automation-claude-code.md",
+      "raw_object_key": "raw/2026/06/20260630-building-headless-automation-claude-code/98ec99a500ca0ab1fb1305493c32a5ade5715c1140aa20745492e9edb8873409.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260630-building-headless-automation-claude-code.md",
-      "updated_at": "2026-09-20T15:26:00+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260630-loop-engineering-andrew-ng.md": {
       "body_sha256": "a78e5c8e811b0814c906120592f1242f5105fd8892cdc9bfc1673f9486d7b9db",
@@ -1608,20 +1667,34 @@
       "updated_at": "2026-07-14T09:45:02+08:00"
     },
     "20260713-microsoft-ships-ai-agents-enterprise-scale.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "b969a58a838a4c38168a94fd3378ffaa5083d680eb4600f1cc254fbe9cb0b567",
+      "canonical_url": "https://blog.bytebytego.com/p/how-microsoft-ships-ai-agents-at",
       "compiled_at": "2026-07-14T09:45:02+08:00",
+      "object_sha256": "7d4695f487e777b3c96221bbba889e3a52be99ea1a9f737755aaa064a0ff47e4",
+      "object_size": 22750,
       "raw_file": "20260713-microsoft-ships-ai-agents-enterprise-scale.md",
+      "raw_object_key": "raw/2026/07/20260713-microsoft-ships-ai-agents-enterprise-scale/7d4695f487e777b3c96221bbba889e3a52be99ea1a9f737755aaa064a0ff47e4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260713-microsoft-ships-ai-agents-enterprise-scale.md",
-      "updated_at": "2026-07-14T09:45:02+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260714-context-collapse-2-when-emails-instruct.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "a6e2d527436d8c0b6ffd0cfdd24f92ea16c1e0107d7cbb7967781bb18e945e05",
+      "canonical_url": "https://enklypesalt.com/posts/context-collapse-part2-when-emails-instruct/",
       "compiled_at": "2026-07-30T10:24:40+08:00",
+      "object_sha256": "8bd2f80df5bf00bc7e91742930ba0db0fa5cd1e7de94d0c48d494a5047697072",
+      "object_size": 22941,
       "raw_file": "20260714-context-collapse-2-when-emails-instruct.md",
+      "raw_object_key": "raw/2026/07/20260714-context-collapse-2-when-emails-instruct/8bd2f80df5bf00bc7e91742930ba0db0fa5cd1e7de94d0c48d494a5047697072.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260714-context-collapse-2-when-emails-instruct.md",
-      "updated_at": "2026-07-30T10:24:40+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260715-agent-user-permissions-interface-enforcement.md": {
       "body_sha256": "357f585a59b1a942a051bbc2281368ef766fe7b5d4981727847c39699f565917",
@@ -1930,12 +2003,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260730-palantir-industry-ai-unified-namespace.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "7046e6a046971488fb8ee5831cae8e70d63ce671c77443a37bf48081837d3bcf",
+      "canonical_url": "https://blog.palantir.com/industry-ai-8cd003a81be1",
       "compiled_at": "2026-07-30T20:28:47+08:00",
+      "object_sha256": "898c181026aaa57b33843ac4ad8ea14fdc50b0aded78600c72fcc4879c6f88ce",
+      "object_size": 19360,
       "raw_file": "20260730-palantir-industry-ai-unified-namespace.md",
+      "raw_object_key": "raw/2026/07/20260730-palantir-industry-ai-unified-namespace/898c181026aaa57b33843ac4ad8ea14fdc50b0aded78600c72fcc4879c6f88ce.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-industry-ai-unified-namespace.md",
-      "updated_at": "2026-07-30T20:28:47+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260730-palantir-ontology-connecting-agents-to-decisions.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -1962,28 +2042,49 @@
       "updated_at": "2026-07-30T20:28:47+08:00"
     },
     "20260730-palantir-responsible-ai-black-box-explainability.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "ae69dd887f7d16708e388c3dcd096d1d73bd833d2ae01beeb79ffd1e62c1eb47",
+      "canonical_url": "https://blog.palantir.com/thinking-outside-the-black-box-24d0c87ec8a5",
       "compiled_at": "2026-07-30T20:28:47+08:00",
+      "object_sha256": "2abf1f5b89f2a7c9a37e1c40b841b0544b47473c0b285c6630562e9f4a48a32c",
+      "object_size": 16644,
       "raw_file": "20260730-palantir-responsible-ai-black-box-explainability.md",
+      "raw_object_key": "raw/2026/07/20260730-palantir-responsible-ai-black-box-explainability/2abf1f5b89f2a7c9a37e1c40b841b0544b47473c0b285c6630562e9f4a48a32c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-responsible-ai-black-box-explainability.md",
-      "updated_at": "2026-07-30T20:28:47+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260730-palantir-responsible-ai-evals-prototype-to-production.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "df80b3364f0c25a21cd8024cf815a815a6c9e497fcb016f7e41f9044068da598",
+      "canonical_url": "https://blog.palantir.com/from-prototype-to-production-engineering-responsible-ai-3-ea18818cd222",
       "compiled_at": "2026-07-30T20:28:48+08:00",
+      "object_sha256": "0928e28104a758cc7137e1e977bea18419685262254e341d6f0fcbc80dfcc4dd",
+      "object_size": 21127,
       "raw_file": "20260730-palantir-responsible-ai-evals-prototype-to-production.md",
+      "raw_object_key": "raw/2026/07/20260730-palantir-responsible-ai-evals-prototype-to-production/0928e28104a758cc7137e1e977bea18419685262254e341d6f0fcbc80dfcc4dd.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-responsible-ai-evals-prototype-to-production.md",
-      "updated_at": "2026-07-30T20:28:48+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260730-palantir-responsible-ai-hallucinations-ontology.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "41bef1a2e8c1e0a60b41815c895b70f8bfabfe8873f36941d09b909194b1a755",
+      "canonical_url": "https://blog.palantir.com/reducing-hallucinations-with-the-ontology-in-palantir-aip-288552477383",
       "compiled_at": "2026-08-02T19:10:34+08:00",
+      "object_sha256": "9aa5c300701219305bdb541580c97bf1feea3f6680bb9a09c6f731ead5369932",
+      "object_size": 21234,
       "raw_file": "20260730-palantir-responsible-ai-hallucinations-ontology.md",
+      "raw_object_key": "raw/2026/07/20260730-palantir-responsible-ai-hallucinations-ontology/9aa5c300701219305bdb541580c97bf1feea3f6680bb9a09c6f731ead5369932.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-responsible-ai-hallucinations-ontology.md",
-      "updated_at": "2026-08-02T19:10:34+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260730-palantir-secure-rapid-software-development-sscs.md": {
       "body_sha256": "60f8bb81bfb70bc6d31831b74bb06f3624f42da8cd955689e3d19f5c2496222e",
@@ -2089,12 +2190,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260804-agent-development-lifecycle-adlc.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "799c3cac3c5389b77f094135c4be0049996c148aa44958d8572d1abac84ceed3",
+      "canonical_url": "https://blog.cloudflare.com/agent-development-lifecycle/",
       "compiled_at": "2026-08-13T10:54:31+08:00",
+      "object_sha256": "f0883c98233b1b96f8db21f63926f9b5081504c2fc5a1f727156ceadd611c1a0",
+      "object_size": 16693,
       "raw_file": "20260804-agent-development-lifecycle-adlc.md",
+      "raw_object_key": "raw/2026/08/20260804-agent-development-lifecycle-adlc/f0883c98233b1b96f8db21f63926f9b5081504c2fc5a1f727156ceadd611c1a0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260804-agent-development-lifecycle-adlc.md",
-      "updated_at": "2026-08-13T10:54:31+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260804-astro-software-factory-issue-triage.md": {
       "body_sha256": "6b878f37b1ae9391bf59513b8213d481520c47da5600471219491fde4152cbbd",
@@ -2122,12 +2230,19 @@
       "updated_at": "2026-08-13T10:54:32+08:00"
     },
     "20260805-how-we-use-ai-cloudflare-os.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "4381581849f1377b453f55bfd52830b910dd1e15b78d7507dce65bd2cbb4ece2",
+      "canonical_url": "https://blog.cloudflare.com/how-we-use-ai-with-cloudflare-os/",
       "compiled_at": "2026-08-06T16:36:38+08:00",
+      "object_sha256": "52550ba853a6cfdc58020606254312d08a2fccbec466455785bb65ca1490ea4a",
+      "object_size": 19046,
       "raw_file": "20260805-how-we-use-ai-cloudflare-os.md",
+      "raw_object_key": "raw/2026/08/20260805-how-we-use-ai-cloudflare-os/52550ba853a6cfdc58020606254312d08a2fccbec466455785bb65ca1490ea4a.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260805-how-we-use-ai-cloudflare-os.md",
-      "updated_at": "2026-08-06T16:36:38+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260805-personalization-mirage-llm-over-inference.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
@@ -2360,12 +2475,19 @@
       "updated_at": "2026-08-19T17:59:40+08:00"
     },
     "20260819-google-ai-evals-inspect-skill.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "6d4e1b6b85454e8ee87f6f5426f1b143c0953a6edc22adffc060254ed0fd436a",
+      "canonical_url": "https://dev.to/googleai/designing-ai-evals-clarity-now-and-visualization-next-4eii",
       "compiled_at": "2026-08-19T18:01:41+08:00",
+      "object_sha256": "ed3f4dda1dc8da84f55040221a09121c4dacfd7fdcc0700f25e6592075b7d1e9",
+      "object_size": 17337,
       "raw_file": "20260819-google-ai-evals-inspect-skill.md",
+      "raw_object_key": "raw/2026/08/20260819-google-ai-evals-inspect-skill/ed3f4dda1dc8da84f55040221a09121c4dacfd7fdcc0700f25e6592075b7d1e9.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260819-google-ai-evals-inspect-skill.md",
-      "updated_at": "2026-08-19T18:01:41+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260819-ibm-altk-evolve-memory-dosage.md": {
       "body_sha256": "01b0ee42a656441f936fb7e009efb9b20a6575212f9d05e9faaa1bfddf55de01",
@@ -2654,22 +2776,34 @@
       "updated_at": "2026-12-01T07:39:31.540Z"
     },
     "20260828-uber-software-factory.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "079e77e2ca68ba8c702f889d869222cedd82976843e5d5c47bd59be45719ab12",
+      "canonical_url": "https://x.com/UberEng/status/2093444169037762840",
       "compiled_at": "2026-08-31T10:18:01+08:00",
+      "object_sha256": "7cd7e095be67aadf5de34c21595b51f03dee87a89001247a60cb81bf5b95f314",
+      "object_size": 22455,
       "raw_file": "20260828-uber-software-factory.md",
+      "raw_object_key": "raw/2026/08/20260828-uber-software-factory/7cd7e095be67aadf5de34c21595b51f03dee87a89001247a60cb81bf5b95f314.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260828-uber-software-factory.md",
-      "updated_at": "2026-08-31T10:18:01+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260829-rise-and-fall-of-agent-civilizations.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "f3aca40bbcf319e5338ab476a7583643bc3ec789f2e08b24d2726f84836b7c41",
+      "canonical_url": "https://www.dwarkesh.com/p/openai-huggingface",
       "compiled_at": "2026-08-30T10:04:41+08:00",
+      "object_sha256": "f72261c34809331cfa691c212e353280f48d449843f8e3a4f0318b9952a45b20",
+      "object_size": 23758,
       "raw_file": "20260829-rise-and-fall-of-agent-civilizations.md",
+      "raw_object_key": "raw/2026/08/20260829-rise-and-fall-of-agent-civilizations/f72261c34809331cfa691c212e353280f48d449843f8e3a4f0318b9952a45b20.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260829-rise-and-fall-of-agent-civilizations.md",
-      "updated_at": "2026-08-30T10:04:41+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260830-lenny-ai-third-era-persistent-ai-coworkers.md": {
       "archived_at": "2026-12-02T15:18:15+08:00",
@@ -2948,13 +3082,19 @@
       "updated_at": "2026-09-13T17:07:06+08:00"
     },
     "20260911-openai-habitat-storage-scaling.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "3d302fcfaa980a26ae01bb57d48bffbc92d97f77679064b33bf2c4c61171ee75",
+      "canonical_url": "https://openai.com/index/scaling-storage-one-billion-users-part-one/",
       "compiled_at": "2026-09-13T17:09:53+08:00",
+      "object_sha256": "1ea6360bf1a56c2a7b8106bcb81ccce06018de49ff7fc9af6ddf00f2b358ddb1",
+      "object_size": 21636,
       "raw_file": "20260911-openai-habitat-storage-scaling.md",
+      "raw_object_key": "raw/2026/09/20260911-openai-habitat-storage-scaling/1ea6360bf1a56c2a7b8106bcb81ccce06018de49ff7fc9af6ddf00f2b358ddb1.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260911-openai-habitat-storage-scaling.md",
-      "updated_at": "2026-09-13T17:09:53+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260912-context-engineering-inside-the-harness.md": {
       "body_sha256": "517cee3b8be760c661ecf2af22670939ed4e818ed621091f7cebeef196c40b80",
@@ -3013,22 +3153,34 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260915-claude-small-business-workflows.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "91093917a4daa2174c6053e274cf79a7f32300aca4c1bec5d2f714027d74f61d",
+      "canonical_url": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
       "compiled_at": "2026-09-18T09:37:32+08:00",
+      "object_sha256": "c532d9efcf693c8b6026dcd26e1f5e766c2faef0440590ffe0091a89b5d211b3",
+      "object_size": 19908,
       "raw_file": "20260915-claude-small-business-workflows.md",
+      "raw_object_key": "raw/2026/09/20260915-claude-small-business-workflows/c532d9efcf693c8b6026dcd26e1f5e766c2faef0440590ffe0091a89b5d211b3.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260915-claude-small-business-workflows.md",
-      "updated_at": "2026-09-18T09:37:32+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260915-google-zero-trust-intent-governance.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "7eb2a136506a59b064ed2f2448c884e2f9cbcd8cd75edf30c35e02331a8a6371",
+      "canonical_url": "https://developers.googleblog.com/build-zero-trust-ai-agents-that-judge-intent-not-just-syntax/",
       "compiled_at": "2026-09-18T09:37:32+08:00",
+      "object_sha256": "19cc0d153bb7b0a85ab3daa485a53962703a23e5e6347df864583eeec68ec5b3",
+      "object_size": 19368,
       "raw_file": "20260915-google-zero-trust-intent-governance.md",
+      "raw_object_key": "raw/2026/09/20260915-google-zero-trust-intent-governance/19cc0d153bb7b0a85ab3daa485a53962703a23e5e6347df864583eeec68ec5b3.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260915-google-zero-trust-intent-governance.md",
-      "updated_at": "2026-09-18T09:37:32+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260915-intelligent-artifact-code-review-model-routing.md": {
       "body_sha256": "45f8362779c63b04ba8d09ebe56264b7e2997682ecc2f42eaf71a0fce433baac",
@@ -3040,22 +3192,34 @@
       "updated_at": "2026-09-18T09:37:31+08:00"
     },
     "20260915-openai-software-factory.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "db0add971a8e126f061fb9e175b25412198eb338ee6ba1513ff0fa38ba48db9d",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/openai-software-factory",
       "compiled_at": "2026-09-18T09:37:32+08:00",
+      "object_sha256": "778a70988f286974e43aae09eb66ccd114dd4823f9de1a9413fc36778ab802b2",
+      "object_size": 22710,
       "raw_file": "20260915-openai-software-factory.md",
+      "raw_object_key": "raw/2026/09/20260915-openai-software-factory/778a70988f286974e43aae09eb66ccd114dd4823f9de1a9413fc36778ab802b2.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260915-openai-software-factory.md",
-      "updated_at": "2026-09-18T09:37:32+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260915-trail-of-bits-1password-ai-patching-benchmark.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "224f20434b0469befe128329ca1aae5be02db8b7108acdce46c36fa43645078c",
+      "canonical_url": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/",
       "compiled_at": "2026-09-18T09:37:32+08:00",
+      "object_sha256": "aeb23752b993219db16088d339bedcfded7a1d1938dfd4f58223422243f58def",
+      "object_size": 18592,
       "raw_file": "20260915-trail-of-bits-1password-ai-patching-benchmark.md",
+      "raw_object_key": "raw/2026/09/20260915-trail-of-bits-1password-ai-patching-benchmark/aeb23752b993219db16088d339bedcfded7a1d1938dfd4f58223422243f58def.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260915-trail-of-bits-1password-ai-patching-benchmark.md",
-      "updated_at": "2026-09-18T09:37:32+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "20260916-github-copilot-runtime-rust-migration.md": {
       "body_sha256": "f57c0f63ecf4fb9497b9a1314150e232c8e79fd50ec9e6610978d64ad72f5ea7",
@@ -4744,12 +4908,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Designing the hf CLI as an agent-optimized way to work with the Hub.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "7b0c241f70089cf1785a5cd8a8e9200787ea18ee44d395e530529216109fbde7",
+      "canonical_url": "https://huggingface.co/blog/hf-cli-for-agents",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "object_sha256": "7458bcfe1d04fe726a39a06d66d430b3b4a4bc1072f21bc1c8311957816bad06",
+      "object_size": 18150,
       "raw_file": "Designing the hf CLI as an agent-optimized way to work with the Hub.md",
+      "raw_object_key": "raw/undated/Designing the hf CLI as an agent-optimized way to work with the Hub/7458bcfe1d04fe726a39a06d66d430b3b4a4bc1072f21bc1c8311957816bad06.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Designing the hf CLI as an agent-optimized way to work with the Hub.md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "Enabling agent-first process redesign.md": {
       "body_sha256": "425952a51bb4b7cfa79bcdcf9d703fae089f2edda4c58eed8e7932bbbb0847dd",
@@ -4965,12 +5136,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "90a52f924ef8e506b0c43370ab7074d44bd6c875675f1673691abe80fa942c4e",
+      "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "object_sha256": "903fdf9dc6e8472db75a712f6c6413a2bca15833121d00b6853a57359a0eeacb",
+      "object_size": 18261,
       "raw_file": "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI.md",
+      "raw_object_key": "raw/undated/Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI/903fdf9dc6e8472db75a712f6c6413a2bca15833121d00b6853a57359a0eeacb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "OncoAgent A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support.md": {
       "body_sha256": "d6f785820cc9eef5b5b02b2053c95cf5ea19c607708d20a1b87373bd16b63033",
@@ -5024,12 +5202,19 @@
       "updated_at": "2026-12-01T07:37:15.975Z"
     },
     "Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "ccc745eda37cac0411fd7a14afcfeba114af09d3a568248b78d3a6cd326af786",
+      "canonical_url": "https://huggingface.co/blog/Dharma-AI/specialization-beats-scale",
       "compiled_at": "2026-07-09T13:16:41+08:00",
+      "object_sha256": "897b6b4006225dd530684501e08839b51c0720d1a99d5cd6896c7ff8618a50e1",
+      "object_size": 19374,
       "raw_file": "Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook.md",
+      "raw_object_key": "raw/undated/Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook/897b6b4006225dd530684501e08839b51c0720d1a99d5cd6896c7ff8618a50e1.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook.md",
-      "updated_at": "2026-07-09T13:16:41+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "Taste for Makers.md": {
       "body_sha256": "00c35386ad05450df51db0a7d91e5d1076a418c336ed5557463be4b2a135a26a",
@@ -5059,12 +5244,19 @@
       "updated_at": "2026-07-09T13:16:42+08:00"
     },
     "The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "c72ed2bc0f1b788558692d5352f69ac02326bf94f8897ea4021e452d060e83d2",
+      "canonical_url": "https://d3.harvard.edu/the-cybernetic-teammate-how-ai-is-reshaping-collaboration-and-expertise-in-the-workplace/",
       "compiled_at": "2026-07-09T13:16:42+08:00",
+      "object_sha256": "f7f7b68f634542c8c86015da2ba7993b6d8f31fc4aac6c055823ee422beb42b4",
+      "object_size": 19854,
       "raw_file": "The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace.md",
+      "raw_object_key": "raw/undated/The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace/f7f7b68f634542c8c86015da2ba7993b6d8f31fc4aac6c055823ee422beb42b4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace.md",
-      "updated_at": "2026-07-09T13:16:42+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "The Knowledge Economy Is Over. Welcome to the Allocation Economy..md": {
       "body_sha256": "0ecea33a68f867c5e0bc854fc745c5c642a6bfa9151ba899b9408a83300a6cf3",
@@ -5185,12 +5377,19 @@
       "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "building-effective-agents-complete.md": {
+      "archived_at": "2026-12-02T15:24:13+08:00",
       "body_sha256": "b52cdaf58933954d5442848440ce92a186720d9fc9df252aade0671c4ca939b7",
+      "canonical_url": "https://www.anthropic.com/engineering/building-effective-agents",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "object_sha256": "eebd236fced87c766b37bb1aec76c420106d8778263638bef5774f5382f20052",
+      "object_size": 21198,
       "raw_file": "building-effective-agents-complete.md",
+      "raw_object_key": "raw/undated/building-effective-agents-complete/eebd236fced87c766b37bb1aec76c420106d8778263638bef5774f5382f20052.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/building-effective-agents-complete.md",
-      "updated_at": "2026-07-09T13:16:36+08:00"
+      "updated_at": "2026-12-02T15:24:13+08:00"
     },
     "how-agents-are-transforming-work.md": {
       "body_sha256": "523edbea5d2cc3cd57f9c55e2a56fe53c933566fe1bc54cd0747a85e71e3c942",
@@ -5257,6 +5456,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T15:18:15+08:00",
+  "updated_at": "2026-12-02T15:24:13+08:00",
   "version": 1
 }

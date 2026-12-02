@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Inside OpenAI's agentic software factory"
-source_raw:
-  - "[[20260915-openai-software-factory]]"
 canonical_url: "https://newsletter.pragmaticengineer.com/p/openai-software-factory"
 raw_state: full
+raw_storage: r2
 created: 2026-09-18
 updated: 2026-11-29
 tags:

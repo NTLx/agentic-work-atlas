@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "阿里云 Agent Infra 上长出的约束基建"
-source_raw:
-  - "[[20260613-aliyun-agent-infra-constraint-infrastructure]]"
 created: 2026-06-13
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - agent-infra
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/hsVWjVsixKaC3nht0thDTA"
 ---
 
 # 阿里云 Agent Infra 上长出的约束基建

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Industry AI: How Palantir AIP Enables the Unified Namespace"
-source_raw:
-  - "[[20260730-palantir-industry-ai-unified-namespace]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - ontology
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/industry-ai-8cd003a81be1"
 ---
 
 # Industry AI: How Palantir AIP Enables the Unified Namespace

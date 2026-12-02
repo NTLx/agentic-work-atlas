@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Rapidly scaling online storage to serve over 1 billion ChatGPT users"
-source_raw:
-  - "[[20260911-openai-habitat-storage-scaling]]"
 canonical_url: "https://openai.com/index/scaling-storage-one-billion-users-part-one/"
 source_locator:
   - "What is Habitat? / Build a service：从客户端库到独立服务，减少跨服务发布扇出并集中安全控制"
@@ -10,6 +8,7 @@ source_locator:
   - "Why Habitat does less：受限 NoSQL object/edge API、常量工作量与 CDC→Rockset 复杂查询逃生舱"
   - "Migrate from Python to Rust：Q2 2026 两名工程师、Codex 与 GPT-5.5，Rust 承担 95% 生产请求"
 raw_state: full
+raw_storage: r2
 created: "2026-09-13"
 updated: "2026-11-28"
 tags:

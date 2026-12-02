@@ -3,8 +3,7 @@ type: source-summary
 title: "Why AI hasn't replaced software engineers, and won't"
 canonical_url: "https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"
 raw_state: full
-source_raw:
-  - "[[20260615-normaltech-ai-hasnt-replaced-software-engineers]]"
+raw_storage: r2
 created: 2026-06-15
 updated: 2026-11-29
 tags:

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Reducing Hallucinations with the Ontology in Palantir AIP (Engineering Responsible AI, #1)"
-source_raw:
-  - "[[20260730-palantir-responsible-ai-hallucinations-ontology]]"
 created: 2026-08-02
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.palantir.com/reducing-hallucinations-with-the-ontology-in-palantir-aip-288552477383"
 ---
 
 # Reducing Hallucinations with the Ontology in Palantir AIP

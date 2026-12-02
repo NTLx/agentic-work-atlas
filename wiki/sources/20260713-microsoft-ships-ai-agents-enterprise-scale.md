@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "How Microsoft Ships AI Agents at Enterprise Scale"
-source_raw:
-  - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
 created: 2026-07-14
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - evaluation
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://blog.bytebytego.com/p/how-microsoft-ships-ai-agents-at"
 ---
 
 # How Microsoft Ships AI Agents at Enterprise Scale

@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Running a Software Factory Efficiently at Uber Scale"
-source_raw:
-  - "[[20260828-uber-software-factory]]"
 canonical_url: "https://x.com/UberEng/status/2093444169037762840"
 raw_state: full
+raw_storage: r2
 created: "2026-08-31"
 updated: "2026-11-28"
 tags:

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building headless automation with Claude Code | Code w/ Claude"
-source_raw:
-  - "[[20260630-building-headless-automation-claude-code]]"
 canonical_url: "https://www.youtube.com/watch?v=dRsjO-88nBs"
 created: 2026-06-30
 updated: 2026-11-28
@@ -12,6 +10,8 @@ tags:
   - sdk
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
 ---
 
 # Building headless automation with Claude Code | Code w/ Claude

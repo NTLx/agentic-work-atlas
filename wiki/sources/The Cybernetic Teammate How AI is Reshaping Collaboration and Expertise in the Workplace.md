@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "The Cybernetic Teammate: How AI is Reshaping Collaboration and Expertise in the Workplace"
-source_raw:
-  - "[[The Cybernetic Teammate How AI is Reshaping Collaboration and Expertise in the Workplace]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
   - source-summary
   - AI-collaboration
   - organization
+raw_state: full
+raw_storage: r2
+canonical_url: "https://d3.harvard.edu/the-cybernetic-teammate-how-ai-is-reshaping-collaboration-and-expertise-in-the-workplace/"
 ---
 
 # The Cybernetic Teammate: How AI is Reshaping Collaboration and Expertise in the Workplace

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "20260420-ontology-enterprise-ai-agent"
-source_raw:
-  - "[[20260420-ontology-enterprise-ai-agent]]"
 created: 2026-05-24
 updated: 2026-11-29
 evidence_level: low
@@ -12,6 +10,9 @@ tags:
   - AI-Agent
   - Ontology
   - Enterprise-AI
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/lZfLogUUGq5YfwGP6UpRiA"
 ---
 
 # 20260420-ontology-enterprise-ai-agent

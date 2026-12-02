@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Harness engineering: leveraging Codex in an agent-first world"
-source_raw:
-  - "[[20260611-openai-harness-engineering]]"
 created: 2026-06-11
 updated: 2026-11-28
 tags:
   - source-summary
   - agentic-engineering
   - openai
+raw_state: full
+raw_storage: r2
+canonical_url: "https://openai.com/index/harness-engineering/"
 ---
 
 # Harness engineering: leveraging Codex in an agent-first world

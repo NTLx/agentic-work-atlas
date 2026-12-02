@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Designing AI Evals: Clarity Now and Visualization Next"
-source_raw:
-  - "[[20260819-google-ai-evals-inspect-skill]]"
 created: 2026-08-19
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - agent-skills
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://dev.to/googleai/designing-ai-evals-clarity-now-and-visualization-next-4eii"
 ---
 
 # Designing AI Evals: Clarity Now and Visualization Next

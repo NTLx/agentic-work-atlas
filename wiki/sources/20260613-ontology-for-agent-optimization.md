@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "本体论又火了，他能优化我的 Agent 效果么？"
-source_raw:
-  - "[[20260613-ontology-for-agent-optimization]]"
 created: 2026-06-13
 updated: 2026-06-13
 tags:
   - source-summary
   - ontology
   - aiops
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/eMtpfpKLakXYlGMewDNfdg"
 ---
 
 # 本体论又火了，他能优化我的 Agent 效果么？

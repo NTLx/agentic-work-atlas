@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Designing the hf CLI as an agent-optimized way to work with the Hub"
-source_raw:
-  - "[[Designing the hf CLI as an agent-optimized way to work with the Hub]]"
 created: 2026-06-07
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - token-efficiency
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/hf-cli-for-agents"
 ---
 
 # Designing the hf CLI as an agent-optimized way to work with the Hub

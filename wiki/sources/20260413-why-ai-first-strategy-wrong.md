@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Why Your 'AI-First' Strategy Is Probably Wrong"
-source_raw:
-  - "[[20260413-why-ai-first-strategy-wrong]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
   - AI-Agent
   - engineering
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/intuitiveml/status/2043545596699750791"
 ---
 
 # Why Your 'AI-First' Strategy Is Probably Wrong

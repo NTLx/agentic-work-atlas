@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI"
-source_raw:
-  - "[[Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI]]"
 created: 2026-06-07
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - guardrails
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety"
 ---
 
 # Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI
