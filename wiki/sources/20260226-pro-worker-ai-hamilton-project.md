@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Building Pro-Worker AI (Hamilton Project)"
-source_raw:
-  - "[[20260226-pro-worker-ai-hamilton-project]]"
 created: 2026-07-09
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - labor-economics
 evidence_level: high
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=VSzmjU33dzE"
 ---
 
 # Building Pro-Worker AI (Hamilton Project)

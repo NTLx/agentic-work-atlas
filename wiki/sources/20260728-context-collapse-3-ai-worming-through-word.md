@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Context Collapse, Part 3 - AI Worming through Word"
-source_raw:
-  - "[[20260728-context-collapse-3-ai-worming-through-word]]"
 created: 2026-07-30
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - prompt-injection
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://enklypesalt.com/posts/context-collapse-part3-ai-worming-through-word/"
 ---
 
 # Context Collapse, Part 3 - AI Worming through Word

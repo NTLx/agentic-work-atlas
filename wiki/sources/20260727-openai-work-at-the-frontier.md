@@ -3,8 +3,7 @@ type: source-summary
 title: "Work at the Frontier: How AI is expanding what people do at work"
 canonical_url: "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/"
 raw_state: full
-source_raw:
-  - "[[20260727-openai-work-at-the-frontier]]"
+raw_storage: r2
 created: 2026-07-28
 updated: 2026-11-29
 tags:

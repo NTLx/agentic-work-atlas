@@ -29,15 +29,20 @@
       "updated_at": "2026-10-05T00:58:11+08:00"
     },
     "202310-superlinear-returns.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "6efe542e3cebbcf7d8cdf69bece05ab8074f728cce202ff8865e3fd6e91fc959",
       "canonical_url": "https://paulgraham.com/superlinear.html",
       "compiled_at": "2026-08-13T10:54:31+08:00",
+      "object_sha256": "88af3ba598d7c9d13fee70a06cb1c9b98493f70227ea3236d5c84a1cfe2484cc",
+      "object_size": 25915,
       "raw_file": "202310-superlinear-returns.md",
+      "raw_object_key": "raw/undated/202310-superlinear-returns/88af3ba598d7c9d13fee70a06cb1c9b98493f70227ea3236d5c84a1cfe2484cc.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/202310-superlinear-returns.md",
-      "updated_at": "2026-12-01T07:35:50.664Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20250319-patchdiff-swe-bench-correctness.md": {
       "body_sha256": "170107ad81853842d334aa7ff279e9d12efc4174fc3975173863c60250119836",
@@ -170,12 +175,19 @@
       "updated_at": "2026-09-20T09:48:00+08:00"
     },
     "20260226-pro-worker-ai-hamilton-project.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "b85017f778bbbccea1c7bc78c8c3336df17399105c7914fb60737373d2cd5649",
+      "canonical_url": "https://www.youtube.com/watch?v=VSzmjU33dzE",
       "compiled_at": "2026-07-09T13:16:19+08:00",
+      "object_sha256": "c1751cd4c5fc6ac45a1bcfa5715530a5577b889b333d1f12e799d6a3c0932990",
+      "object_size": 25110,
       "raw_file": "20260226-pro-worker-ai-hamilton-project.md",
+      "raw_object_key": "raw/2026/02/20260226-pro-worker-ai-hamilton-project/c1751cd4c5fc6ac45a1bcfa5715530a5577b889b333d1f12e799d6a3c0932990.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260226-pro-worker-ai-hamilton-project.md",
-      "updated_at": "2026-07-09T13:16:19+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260301-jenny-wen-design-process-dead.md": {
       "body_sha256": "2ad5eafcab4f655f1cb5d9e8efb8ddff360f7b7051a04847099cd3115a807e9c",
@@ -416,15 +428,20 @@
       "updated_at": "2026-09-19T22:51:00+08:00"
     },
     "202605-code-cleanliness-coding-agents-minimal-pair.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "b0019ed6cbe30fbb7e04a93ee9900ff25042aaa3fe5f3474f98b28914931a679",
       "canonical_url": "https://arxiv.org/abs/2605.20049",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "object_sha256": "4a01bec03fdb55ae5bb52f9a8efacca4a15984dea8c46fed960b58cc14d83c16",
+      "object_size": 54238,
       "raw_file": "202605-code-cleanliness-coding-agents-minimal-pair.md",
+      "raw_object_key": "raw/undated/202605-code-cleanliness-coding-agents-minimal-pair/4a01bec03fdb55ae5bb52f9a8efacca4a15984dea8c46fed960b58cc14d83c16.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 202605-code-cleanliness-coding-agents-minimal-pair.pdf SHA-256 ff5d78e7ccbf58ca32a4b06e3a8792e40d2872a373c334b84dadc288a6b0b24a，Git 7a41580fd3bb7e835ec219d2062ef7e3442f80ec；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/202605-code-cleanliness-coding-agents-minimal-pair.md",
-      "updated_at": "2026-12-01T08:12:39.298Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260502-ghost-in-context-policy-carriage-integrity.md": {
       "body_sha256": "ac7f2348c7c0aa898a2f4355c50d2bf799730c5067f09bcc049097fbe593e506",
@@ -531,12 +548,19 @@
       "updated_at": "2026-07-09T13:16:22+08:00"
     },
     "20260528-agentic-ai-2026-landscape.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "f406117df6999382a7adc6dd66ada29c54d09c50d4ea90302b6cc35adfe6899f",
+      "canonical_url": "https://mp.weixin.qq.com/s/sYpVDlaEpNvZYDCeP421sA",
       "compiled_at": "2026-07-09T13:16:22+08:00",
+      "object_sha256": "6ff0f5a40b39be47d99df6b40042ba1c22818b8088ad6c50e99ec3f341a6ca7c",
+      "object_size": 35226,
       "raw_file": "20260528-agentic-ai-2026-landscape.md",
+      "raw_object_key": "raw/2026/05/20260528-agentic-ai-2026-landscape/6ff0f5a40b39be47d99df6b40042ba1c22818b8088ad6c50e99ec3f341a6ca7c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260528-agentic-ai-2026-landscape.md",
-      "updated_at": "2026-07-09T13:16:22+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260528-ai-model-simulation.md": {
       "body_sha256": "ac996b51fd409a7ec7383d4efc647ddc629467552fef296f1291c0983564a093",
@@ -598,12 +622,19 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20260529-gemini-co-leads-origins.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "00bfefeceac9f18af1a719fb920da28b53127c07bb8851620a832ba93c398157",
+      "canonical_url": "https://www.youtube.com/watch?v=8hfpLa5wPGo",
       "compiled_at": "2026-07-09T13:16:23+08:00",
+      "object_sha256": "6a3881c9283a1dbff37981eff9f1883034a04c3e799c6f5c9367cd5b9cdf5610",
+      "object_size": 47568,
       "raw_file": "20260529-gemini-co-leads-origins.md",
+      "raw_object_key": "raw/2026/05/20260529-gemini-co-leads-origins/6a3881c9283a1dbff37981eff9f1883034a04c3e799c6f5c9367cd5b9cdf5610.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260529-gemini-co-leads-origins.md",
-      "updated_at": "2026-07-09T13:16:23+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260529-last-technical-interview.md": {
       "body_sha256": "c2177e16a0261ddd5b817d3600d13436cbf4ce646e5b45b3384b6bef976f40c7",
@@ -809,12 +840,19 @@
       "updated_at": "2026-07-09T13:16:26+08:00"
     },
     "20260608-become-ai-native-org.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "95f7b24edeb8143cf2305760316ee57cf8bd862ef7bcf2d3865e9efbd27d7b22",
+      "canonical_url": "https://www.youtube.com/watch?v=LztPaNmcWGU",
       "compiled_at": "2026-07-09T13:16:26+08:00",
+      "object_sha256": "7c4c2025945dff7850744c0d225c0427039449636689b5673aa13a381515ce2a",
+      "object_size": 43076,
       "raw_file": "20260608-become-ai-native-org.md",
+      "raw_object_key": "raw/2026/06/20260608-become-ai-native-org/7c4c2025945dff7850744c0d225c0427039449636689b5673aa13a381515ce2a.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260608-become-ai-native-org.md",
-      "updated_at": "2026-07-09T13:16:26+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260608-connector-observability-directory.md": {
       "body_sha256": "9211f8c1f370c43e359f17f0b301791155177e960fab9c4561b4656b3875f1dc",
@@ -1035,12 +1073,19 @@
       "updated_at": "2026-07-09T13:16:29+08:00"
     },
     "20260616-why-is-meta-destroying-its-engineering.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "1e1b1cca05a9b868ebe635fb74b48c55b41ab09b58e5e875a7e4a10dc94c9423",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/why-is-meta-destroying-its-engineering",
       "compiled_at": "2026-07-09T13:16:29+08:00",
+      "object_sha256": "fa608da1026e0d4efafa55e2e8154bbab2552cef9f70e4e40fcc0eb07ac7a234",
+      "object_size": 38634,
       "raw_file": "20260616-why-is-meta-destroying-its-engineering.md",
+      "raw_object_key": "raw/2026/06/20260616-why-is-meta-destroying-its-engineering/fa608da1026e0d4efafa55e2e8154bbab2552cef9f70e4e40fcc0eb07ac7a234.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260616-why-is-meta-destroying-its-engineering.md",
-      "updated_at": "2026-07-09T13:16:29+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260617-anthropic-claude-code-expertise.md": {
       "body_sha256": "40857d81e74ad2e844e918994ad6947862b57299b69d65b2203bb5dfe7d10297",
@@ -1173,12 +1218,19 @@
       "updated_at": "2026-07-09T13:16:31+08:00"
     },
     "20260620-l8-principal-agentic-workflow.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "2d3be631e511a43f7858f748b46f3ecef7d9eca22088a0a202f63728d7711060",
+      "canonical_url": "https://www.youtube.com/watch?v=iQyg-KypKAA",
       "compiled_at": "2026-07-09T13:16:31+08:00",
+      "object_sha256": "5fe51c9a795f302b94e9d40d82b9918f14d38b8891b642146ab6dce6d5f4cd81",
+      "object_size": 41154,
       "raw_file": "20260620-l8-principal-agentic-workflow.md",
+      "raw_object_key": "raw/2026/06/20260620-l8-principal-agentic-workflow/5fe51c9a795f302b94e9d40d82b9918f14d38b8891b642146ab6dce6d5f4cd81.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260620-l8-principal-agentic-workflow.md",
-      "updated_at": "2026-07-09T13:16:31+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260621-governance-decay-constraintrot.md": {
       "body_sha256": "7faff3492da9765bc5d84be1dd94edc6413c7f57971582897ab461ec7b340c46",
@@ -1256,15 +1308,20 @@
       "updated_at": "2026-07-09T13:16:32+08:00"
     },
     "20260626-anthropic-economic-index-june-2026-report.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "8058fa61279bdeb19279056a577cbb2ffd863c46f88be62bfb162582828c10cc",
       "canonical_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "compiled_at": "2026-07-09T13:16:32+08:00",
+      "object_sha256": "705bc41462ff1e0a06999dc7e5d859a82ff58fff979ba7d2d08798b8e42d5370",
+      "object_size": 51194,
       "raw_file": "20260626-anthropic-economic-index-june-2026-report.md",
+      "raw_object_key": "raw/2026/06/20260626-anthropic-economic-index-june-2026-report/705bc41462ff1e0a06999dc7e5d859a82ff58fff979ba7d2d08798b8e42d5370.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260626-anthropic-economic-index-june-2026-report.md",
-      "updated_at": "2026-12-01T07:36:48.789Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260626-llm-as-judge-healthcare.md": {
       "body_sha256": "134c10db8287483c0f9d6f22011f1beda5461fecaba762ebe296182951867561",
@@ -1478,15 +1535,20 @@
       "updated_at": "2026-07-13T11:36:54+08:00"
     },
     "20260709-agents-that-teach-knowledge-debt.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "d07d4ff33138b33f030cce80ecaf0efd4e8a4aad815d14cb6e02581450387cff",
       "canonical_url": "https://arxiv.org/html/2607.06101v1",
       "compiled_at": "2026-07-09T13:16:35+08:00",
+      "object_sha256": "6eac9b2a1cc703328d17480e6908b6960072808f6443cc06d3798de133ab61b9",
+      "object_size": 25986,
       "raw_file": "20260709-agents-that-teach-knowledge-debt.md",
+      "raw_object_key": "raw/2026/07/20260709-agents-that-teach-knowledge-debt/6eac9b2a1cc703328d17480e6908b6960072808f6443cc06d3798de133ab61b9.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260709-agents-that-teach-knowledge-debt.md",
-      "updated_at": "2026-12-01T06:07:32.414Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260709-github-durable-owner.md": {
       "body_sha256": "d7b52945b5406bb85e9876e2131796be08f1d42d0961f7b703b22c0dc9cabdb4",
@@ -1692,26 +1754,36 @@
       "updated_at": "2026-07-27T12:29:14+08:00"
     },
     "20260727-openai-work-at-the-frontier.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "b68c6dd43d76c38ef240a5825b030553ff8c33bc49de9eed7c05e6ccd00d5252",
       "canonical_url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/",
       "compiled_at": "2026-07-28T13:52:35+08:00",
+      "object_sha256": "e3272facd3c18db1c136d7c5714d06a85db6aa850b39ee1fd56e34ce6ad96b12",
+      "object_size": 34374,
       "raw_file": "20260727-openai-work-at-the-frontier.md",
+      "raw_object_key": "raw/2026/07/20260727-openai-work-at-the-frontier/e3272facd3c18db1c136d7c5714d06a85db6aa850b39ee1fd56e34ce6ad96b12.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260727-openai-work-at-the-frontier.pdf SHA-256 3ffb4cc2bb97aaac8dc0f5bf715ee17f6f4b4629097b89558aa9d8ab199d4781，Git 635cfec964cdbd97ba1908595dc2151ad2456bbf；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-openai-work-at-the-frontier.md",
-      "updated_at": "2026-12-01T08:09:53.734Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260727-palantir-ai-sovereignty-alpha-playbook.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "12978d42efd6ccb039476c4718fcc08de05395ac6a5bb626fcd356a1189ce614",
       "canonical_url": "https://blog.palantir.com/ai-sovereignty-is-your-alpha-how-to-avoid-transferring-your-alpha-to-a-hosted-model-provider-774a1b35bf98",
       "compiled_at": "2026-07-30T14:31:16+08:00",
+      "object_sha256": "aa1ebf2cb1b50a323f0bcacb452e768ec58f7246299480fb2446efda7a83822d",
+      "object_size": 24755,
       "raw_file": "20260727-palantir-ai-sovereignty-alpha-playbook.md",
+      "raw_object_key": "raw/2026/07/20260727-palantir-ai-sovereignty-alpha-playbook/aa1ebf2cb1b50a323f0bcacb452e768ec58f7246299480fb2446efda7a83822d.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260727-palantir-ai-sovereignty-alpha-playbook.md",
-      "updated_at": "2026-12-01T07:35:50.664Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260727-vectoral-token-relay-market.md": {
       "body_sha256": "0025688ac7cfb899eb45552a0a3b00721c1d1a7d794fcc6752efb7138202abe0",
@@ -1730,12 +1802,19 @@
       "updated_at": "2026-07-29T15:30:56+08:00"
     },
     "20260728-context-collapse-3-ai-worming-through-word.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "db6edd7598b2cf95cd988f10f31622876faa9ce9e6fdc96a72389756d5ce6126",
+      "canonical_url": "https://enklypesalt.com/posts/context-collapse-part3-ai-worming-through-word/",
       "compiled_at": "2026-07-30T10:27:32+08:00",
+      "object_sha256": "f2ae9d79ed8cd46bd624c452ee9aff166c59d3c23832732fb90cc614458d45d5",
+      "object_size": 26457,
       "raw_file": "20260728-context-collapse-3-ai-worming-through-word.md",
+      "raw_object_key": "raw/2026/07/20260728-context-collapse-3-ai-worming-through-word/f2ae9d79ed8cd46bd624c452ee9aff166c59d3c23832732fb90cc614458d45d5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260728-context-collapse-3-ai-worming-through-word.md",
-      "updated_at": "2026-07-30T10:27:32+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260728-fowler-orchestrator-tax.md": {
       "body_sha256": "4b62d4f3b22e19c329f1530f94e56dc3157827ec11ff5ae1247ac07abb37f51c",
@@ -1859,15 +1938,20 @@
       "updated_at": "2026-07-30T20:28:47+08:00"
     },
     "20260730-palantir-ontology-connecting-agents-to-decisions.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "a827259db31f61fa10d79b631d52fae4b5a6ad763981f1061e96c37fa652c1a0",
       "canonical_url": "https://blog.palantir.com/connecting-agents-to-decisions-277dee8ddb40",
       "compiled_at": "2026-07-30T20:28:46+08:00",
+      "object_sha256": "effdf094743b775081c320a5b8a85be41c20ff27031db2491549b08f4dff0bd6",
+      "object_size": 26569,
       "raw_file": "20260730-palantir-ontology-connecting-agents-to-decisions.md",
+      "raw_object_key": "raw/2026/07/20260730-palantir-ontology-connecting-agents-to-decisions/effdf094743b775081c320a5b8a85be41c20ff27031db2491549b08f4dff0bd6.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260730-palantir-ontology-connecting-agents-to-decisions.md",
-      "updated_at": "2026-12-01T07:36:20.201Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260730-palantir-operational-responsibility.md": {
       "body_sha256": "267f1e8de9ce4c3673a2cf456cf25872ea5ecfed3033fe2a2e7b882c67a0a4ec",
@@ -2172,26 +2256,36 @@
       "updated_at": "2026-09-19T21:12:00+08:00"
     },
     "20260813-pl-tokens-token-efficiency.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "235471ab11d87225717950b8100eec455028ad7c36673493f11c0c64781e1f4e",
       "canonical_url": "https://danluu.com/pl-tokens/",
       "compiled_at": "2026-08-13T10:54:32+08:00",
+      "object_sha256": "ab2edd2f83646e6336e444d54290c4f30382320e7b753baa85c57a570caafdcb",
+      "object_size": 58491,
       "raw_file": "20260813-pl-tokens-token-efficiency.md",
+      "raw_object_key": "raw/2026/08/20260813-pl-tokens-token-efficiency/ab2edd2f83646e6336e444d54290c4f30382320e7b753baa85c57a570caafdcb.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260813-pl-tokens-token-efficiency.md",
-      "updated_at": "2026-12-01T07:39:03.308Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260814-anthropic-multiagent-systems.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "aa73cc916b22083b9a224d851e92304d8b9f43f5908a33f686661f3bba49a9de",
       "canonical_url": "https://www.anthropic.com/research/multiagent-systems",
       "compiled_at": "2026-08-14T10:55:46+08:00",
+      "object_sha256": "763de2ea938b6bf656f95a5fbb30c410465fe1558fb0858767bab30fe483789e",
+      "object_size": 29580,
       "raw_file": "20260814-anthropic-multiagent-systems.md",
+      "raw_object_key": "raw/2026/08/20260814-anthropic-multiagent-systems/763de2ea938b6bf656f95a5fbb30c410465fe1558fb0858767bab30fe483789e.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260814-anthropic-multiagent-systems.md",
-      "updated_at": "2026-12-01T06:07:32.414Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260814-i-remain-a-skeptic.md": {
       "body_sha256": "67da0c29c5265adfc94222b839e28da6494becdcd40732529840802b53e4abda",
@@ -2290,26 +2384,36 @@
       "updated_at": "2026-08-21T18:32:18+08:00"
     },
     "20260820-arxiv-2608.15304-cognition-induced-risks.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "b277bd3550a05b619a9814c7504a5756abfbbcb2820fb9bc0005bca1be24fb7c",
       "canonical_url": "https://arxiv.org/abs/2608.15304",
       "compiled_at": "2026-08-20T12:20:59+08:00",
+      "object_sha256": "94df8e0d52650c24c70964d897b5d248b587b91cfd889d0ef04106a106746354",
+      "object_size": 37279,
       "raw_file": "20260820-arxiv-2608.15304-cognition-induced-risks.md",
+      "raw_object_key": "raw/2026/08/20260820-arxiv-2608.15304-cognition-induced-risks/94df8e0d52650c24c70964d897b5d248b587b91cfd889d0ef04106a106746354.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260820-arxiv-2608.15304-cognition-induced-risks.pdf SHA-256 8d4fa7fd9fe4d021a2a976d7c2c0cca3fa17e412acf8d2710fe48b523d9702a6，Git fdd402c5aa7af2a843f9bf6d45c96862614f84f4；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-arxiv-2608.15304-cognition-induced-risks.md",
-      "updated_at": "2026-12-01T08:09:53.734Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260820-arxiv-2608.16753-mathematics-ai.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "9c22758bc67878cb7b0725226e94970bc55f1774f9325a21dc339437475b9d96",
       "canonical_url": "https://arxiv.org/abs/2608.16753",
       "compiled_at": "2026-08-20T12:18:02+08:00",
+      "object_sha256": "f8fcbdb17082d37d71a24113ce0334fc7111c2ab29b5c4c8e872f386f2af2835",
+      "object_size": 35580,
       "raw_file": "20260820-arxiv-2608.16753-mathematics-ai.md",
+      "raw_object_key": "raw/2026/08/20260820-arxiv-2608.16753-mathematics-ai/f8fcbdb17082d37d71a24113ce0334fc7111c2ab29b5c4c8e872f386f2af2835.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "PDF 全部文本层逐页转为 Markdown；原 PDF 20260820-arxiv-2608.16753-mathematics-ai.pdf SHA-256 ea1d16a81ec79f362914f85b832996e3eb8c3b81b1c983358fc6d76ac7420ee0，Git fdd402c5aa7af2a843f9bf6d45c96862614f84f4；图形、布局与图像内文字不保证完整。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260820-arxiv-2608.16753-mathematics-ai.md",
-      "updated_at": "2026-12-01T08:09:53.734Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260820-bytebytego-graphrag.md": {
       "body_sha256": "600110977ecdd0781756230a27f64472408ffe1743332029eee67af0bb22f20e",
@@ -2441,15 +2545,20 @@
       "updated_at": "2026-08-26T11:51:11+08:00"
     },
     "20260825-emerge-enterprise-ai-adoption.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "75fd37e8492249c6cfd792f376022bc9c4d07b4faf2c1f50803be5f0b49466a6",
       "canonical_url": "https://emergecapital.vc/enterprise-ai-adoption-are-forward-deployed-engineers-the-whole-solution/",
       "compiled_at": "2026-08-26T09:39:36+08:00",
+      "object_sha256": "05594d0cdb65dad4909a524f2bcd458d15a5e3cfb72bb4b0aa5dbce90f2a581a",
+      "object_size": 43698,
       "raw_file": "20260825-emerge-enterprise-ai-adoption.md",
+      "raw_object_key": "raw/2026/08/20260825-emerge-enterprise-ai-adoption/05594d0cdb65dad4909a524f2bcd458d15a5e3cfb72bb4b0aa5dbce90f2a581a.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "retention_note": "从历史 Git 版本原样恢复；正文 SHA-256 与原 Registry 一致。",
       "status": "compiled",
       "summary_path": "wiki/sources/20260825-emerge-enterprise-ai-adoption.md",
-      "updated_at": "2026-12-01T07:48:44.480Z"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260825-enterprise-ai-workflow-redesign.md": {
       "body_sha256": "52f7cdd6dc8667bf912cfe9407b0e517da3dbca91091ad481c5f00fc225d5f22",
@@ -2563,13 +2672,22 @@
       "updated_at": "2026-08-30T10:04:41+08:00"
     },
     "20260830-lenny-ai-third-era-persistent-ai-coworkers.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "b6d9b9aff5c21498b41989cdd8ecf1294d5d8ee68c8502f4ed7105539b7974e7",
+      "canonical_url": "https://www.lennysnewsletter.com/p/ais-third-era-the-rise-of-persistent",
+      "capture_url": "https://www.lennysnewsletter.com/p/ais-third-era-the-rise-of-persistent?showTranscript=true",
       "compiled_at": "2026-08-31T12:38:07+08:00",
+      "legacy_object_sha256": "d012811c50e3bb67a792baa126217b9fab125f5f15bf5f7974a93182978b6777",
+      "legacy_object_size": 111411,
+      "object_sha256": "b40af56b209c260ae5efd8d0cf1576deca03dbca95c7102caa8256642b607d6c",
+      "object_size": 111501,
       "raw_file": "20260830-lenny-ai-third-era-persistent-ai-coworkers.md",
+      "raw_object_key": "raw/2026/08/20260830-lenny-ai-third-era-persistent-ai-coworkers/b40af56b209c260ae5efd8d0cf1576deca03dbca95c7102caa8256642b607d6c.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260830-lenny-ai-third-era-persistent-ai-coworkers.md",
-      "updated_at": "2026-08-31T12:38:07+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260831-agency-and-agents.md": {
       "body_sha256": "4400a0a4fdbdd6df36dfd99a3b206b7e08f9718bf5471c695fded761eb2f9134",
@@ -2623,13 +2741,19 @@
       "updated_at": "2026-09-19T22:51:00+08:00"
     },
     "20260901-databricks-genie-ontology-data-stack.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "f0512de11ff06bc2c82e6569a56b1cec440a070a82e0a8a13125563ecb1fa043",
+      "canonical_url": "https://www.databricks.com/blog/operationalizing-genie-ontology-your-data-stack",
       "compiled_at": "2026-09-02T09:45:34+08:00",
+      "object_sha256": "2e3b9bddc8b079c6aabfdd9fc44a316dece4b56a2077d372904c88c33a08853b",
+      "object_size": 24086,
       "raw_file": "20260901-databricks-genie-ontology-data-stack.md",
+      "raw_object_key": "raw/2026/09/20260901-databricks-genie-ontology-data-stack/2e3b9bddc8b079c6aabfdd9fc44a316dece4b56a2077d372904c88c33a08853b.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260901-databricks-genie-ontology-data-stack.md",
-      "updated_at": "2026-09-02T09:45:34+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260901-google-ai-evaluations-trust.md": {
       "body_sha256": "f204b6d7188f763869b3310e56955a5c92e168bc6535be80a1b8c08a9803956f",
@@ -2746,13 +2870,22 @@
       "updated_at": "2026-09-19T20:39:00+08:00"
     },
     "20260906-lenny-companies-series-loops.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "a5971e9b4edd44802856ff672dfff735814e255871c42561957712eeb8d8fb43",
+      "canonical_url": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series",
+      "capture_url": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series?showTranscript=true",
       "compiled_at": "2026-09-07T13:09:35+08:00",
+      "legacy_object_sha256": "b132b69098085d32d764b8a3a13c336bcaa3cbf12befa6ed82e52e0b865eeb7d",
+      "legacy_object_size": 117246,
+      "object_sha256": "d40333c6a9c321a0bb0f6348d00a891caa275e84fc2da6247d4b70062948e72a",
+      "object_size": 117335,
       "raw_file": "20260906-lenny-companies-series-loops.md",
+      "raw_object_key": "raw/2026/09/20260906-lenny-companies-series-loops/d40333c6a9c321a0bb0f6348d00a891caa275e84fc2da6247d4b70062948e72a.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260906-lenny-companies-series-loops.md",
-      "updated_at": "2026-09-07T13:09:35+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260908-dwarkesh-pretraining-progress-data.md": {
       "body_sha256": "fa27a1ac0db6c5ac3f466ac1ee23cf3b425907bdfc89751732f8285628df20ef",
@@ -2788,13 +2921,22 @@
       "updated_at": "2026-09-09T18:25:29+08:00"
     },
     "20260911-dwarkesh-recursive-self-improvement-debate.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "25f8a692089d3267142732d98a012deb0f64a25154ce969e97a1e073f09d125a",
+      "canonical_url": "https://www.dwarkesh.com/p/john-beren-charlie",
+      "capture_url": "https://www.dwarkesh.com/p/john-beren-charlie?showTranscript=true",
       "compiled_at": "2026-09-13T17:12:31+08:00",
+      "legacy_object_sha256": "b24f9b066799bc38184681ba0f2388b530df930fe3437b9abfd751cea3084953",
+      "legacy_object_size": 102975,
+      "object_sha256": "e3ec8679bb1cb2488d38e06a187f41a3afff7426781b194dc86a39ac24aa7cb8",
+      "object_size": 103039,
       "raw_file": "20260911-dwarkesh-recursive-self-improvement-debate.md",
+      "raw_object_key": "raw/2026/09/20260911-dwarkesh-recursive-self-improvement-debate/e3ec8679bb1cb2488d38e06a187f41a3afff7426781b194dc86a39ac24aa7cb8.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20260911-dwarkesh-recursive-self-improvement-debate.md",
-      "updated_at": "2026-09-13T17:12:31+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20260911-github-marketing-ops-as-code.md": {
       "body_sha256": "779fd5ab9a020857a2dd4c8f829521fdb34cc2954609a570d43b7b224139dd4d",
@@ -4060,13 +4202,22 @@
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
     "20261101-lenny-hector-serrano-wispr-flow-growth.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "74d1330a6b66a4dfe2668faa91a9e826b999ff0d8ce30f6f1122efd7d2398bb0",
+      "canonical_url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
+      "capture_url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the?showTranscript=true",
       "compiled_at": "2026-11-02T09:16:16+08:00",
+      "legacy_object_sha256": "50db06ac2d12e5a51bbb882aac9b91d3f07540aaf0aec8a0de90dc10841f7fec",
+      "legacy_object_size": 128534,
+      "object_sha256": "09da91525d850cad94b29be7e151448b54108a6a59f9f509b0c7bdec35189186",
+      "object_size": 128622,
       "raw_file": "20261101-lenny-hector-serrano-wispr-flow-growth.md",
+      "raw_object_key": "raw/2026/11/20261101-lenny-hector-serrano-wispr-flow-growth/09da91525d850cad94b29be7e151448b54108a6a59f9f509b0c7bdec35189186.md",
       "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261101-lenny-hector-serrano-wispr-flow-growth.md",
-      "updated_at": "2026-11-02T09:16:16+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "20261102-latent-space-legora-legal-agents.md": {
       "body_sha256": "7cdb50e751db8c482a1627e17a72053c829ae20564d72ca06b6e838363cb28f4",
@@ -4495,20 +4646,34 @@
       "updated_at": "2026-07-09T13:16:35+08:00"
     },
     "Andrej Karpathy: From Vibe Coding to Agentic Engineering.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "51f5ed85e2a91c0953c88c08983eb4deed13ae856222d6e7dfb8ea6a7e492926",
+      "canonical_url": "https://youtu.be/96jN2OCOfLs",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "object_sha256": "7bb761f7e1abff339ab613bf8e06f7f7d4e3577cf91b627bf1a90cb95e7af4eb",
+      "object_size": 33011,
       "raw_file": "Andrej Karpathy: From Vibe Coding to Agentic Engineering.md",
+      "raw_object_key": "raw/undated/Andrej Karpathy: From Vibe Coding to Agentic Engineering/7bb761f7e1abff339ab613bf8e06f7f7d4e3577cf91b627bf1a90cb95e7af4eb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Andrej Karpathy: From Vibe Coding to Agentic Engineering.md",
-      "updated_at": "2026-07-09T13:16:36+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "035cd873510ac9d6000db66e7064ce1710aeab451feb1dec7f5f8afc273b10b8",
+      "canonical_url": "https://youtu.be/SlGRN8jh2RI",
       "compiled_at": "2026-07-09T13:16:36+08:00",
+      "object_sha256": "66bceaa0664e322366f19fc8f1e94311c9b8664cbac4c10bcdb551c4f5ff2c65",
+      "object_size": 27284,
       "raw_file": "Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next.md",
+      "raw_object_key": "raw/undated/Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next/66bceaa0664e322366f19fc8f1e94311c9b8664cbac4c10bcdb551c4f5ff2c65.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next.md",
-      "updated_at": "2026-07-09T13:16:36+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Building a general-purpose accessibility agent—and what we learned in the process.md": {
       "body_sha256": "52475b0a2381b633745f1fc0f0b1bc616fd660fe464df88939e21cf2198aeb62",
@@ -4564,12 +4729,19 @@
       "updated_at": "2026-07-09T13:16:37+08:00"
     },
     "Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "a5600364d1f9b928898b7f833ad630e1e9b22dfb6287e4685c3fc2433c89cc01",
+      "canonical_url": "https://youtu.be/JNyuX1zoOgU",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "object_sha256": "bcea303a3c54dc7286015dfa0a9c92083eeef6779bf56efe7db15bd470720ef4",
+      "object_size": 43030,
       "raw_file": "Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough.md",
+      "raw_object_key": "raw/undated/Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough/bcea303a3c54dc7286015dfa0a9c92083eeef6779bf56efe7db15bd470720ef4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough.md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Designing the hf CLI as an agent-optimized way to work with the Hub.md": {
       "body_sha256": "7b0c241f70089cf1785a5cd8a8e9200787ea18ee44d395e530529216109fbde7",
@@ -4588,12 +4760,19 @@
       "updated_at": "2026-07-09T13:16:37+08:00"
     },
     "Every Agentic Engineering Hack I Know (June 2026).md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "7b008db78d1e4e57bac5e37be660099ec5fefbbb47fc76c0b706694759806cb0",
+      "canonical_url": "https://x.com/mvanhorn/status/2061877533885473181",
       "compiled_at": "2026-07-09T13:16:37+08:00",
+      "object_sha256": "00153c608555323df66dcf97cf42f74ad51f8bcf35d53b4e8a944f477ad0abf2",
+      "object_size": 32350,
       "raw_file": "Every Agentic Engineering Hack I Know (June 2026).md",
+      "raw_object_key": "raw/undated/Every Agentic Engineering Hack I Know (June 2026)/00153c608555323df66dcf97cf42f74ad51f8bcf35d53b4e8a944f477ad0abf2.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Every Agentic Engineering Hack I Know (June 2026).md",
-      "updated_at": "2026-07-09T13:16:37+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Forward Deployed Engineer (FDE) - NYC.md": {
       "body_sha256": "8be50f8432f480c61014fe722af8919b790c82d24c1aaa5bb9b1d7a5a2807501",
@@ -4771,12 +4950,19 @@
       "updated_at": "2026-07-09T13:16:40+08:00"
     },
     "Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "f2c147de27b03a1ecff2465ac4da62b63df91a6457072e2c1165c9668458be98",
+      "canonical_url": "https://mp.weixin.qq.com/s/kEFDJlpt_wqJhZa1rbtqXQ",
       "compiled_at": "2026-07-09T13:16:40+08:00",
+      "object_sha256": "e53668e4df78544a6c6aff56f1761d36596677c8cf2f378e224e5e76c7d302af",
+      "object_size": 35657,
       "raw_file": "Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势.md",
+      "raw_object_key": "raw/undated/Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势/e53668e4df78544a6c6aff56f1761d36596677c8cf2f378e224e5e76c7d302af.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势.md",
-      "updated_at": "2026-07-09T13:16:40+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI.md": {
       "body_sha256": "90a52f924ef8e506b0c43370ab7074d44bd6c875675f1673691abe80fa942c4e",
@@ -4984,12 +5170,19 @@
       "updated_at": "2026-07-09T13:16:43+08:00"
     },
     "Why I Don’t Vibe Code.md": {
+      "archived_at": "2026-12-02T15:18:15+08:00",
       "body_sha256": "79b9561061835ac99cd2bea0d37a96f4c4357c46c721ba9b9a824bd45a4d1622",
+      "canonical_url": "https://jacobharr.is/personal/i-dont-vibe-code",
       "compiled_at": "2026-07-09T13:16:44+08:00",
+      "object_sha256": "709de1b068efd022effae14a636548dfed248ab06d9a166e65b79c32a130b293",
+      "object_size": 28870,
       "raw_file": "Why I Don’t Vibe Code.md",
+      "raw_object_key": "raw/undated/Why I Don’t Vibe Code/709de1b068efd022effae14a636548dfed248ab06d9a166e65b79c32a130b293.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/Why I Don’t Vibe Code.md",
-      "updated_at": "2026-07-09T13:16:44+08:00"
+      "updated_at": "2026-12-02T15:18:15+08:00"
     },
     "building-effective-agents-complete.md": {
       "body_sha256": "b52cdaf58933954d5442848440ce92a186720d9fc9df252aade0671c4ca939b7",
@@ -5064,6 +5257,6 @@
       "updated_at": "2026-07-09T13:16:44+08:00"
     }
   },
-  "updated_at": "2026-12-02T15:13:06+08:00",
+  "updated_at": "2026-12-02T15:18:15+08:00",
   "version": 1
 }

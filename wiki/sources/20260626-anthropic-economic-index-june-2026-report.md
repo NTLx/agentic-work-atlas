@@ -3,8 +3,7 @@ type: source-summary
 title: "Anthropic Economic Index report: Cadences"
 canonical_url: "https://www.anthropic.com/research/economic-index-june-2026-report"
 raw_state: full
-source_raw:
-  - "[[20260626-anthropic-economic-index-june-2026-report]]"
+raw_storage: r2
 source_locator: "Anthropic Economic Index 原文：§ Cadences（Figure 1.1–1.4）、§ Artifacts（Figure 2.1–2.6）、§ Perceptions（约 9,700 名受访者；Figure 3.1–3.9）。"
 created: 2026-06-30
 updated: 2026-11-29

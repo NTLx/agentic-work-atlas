@@ -3,8 +3,7 @@ type: source-summary
 title: "How do programming languages impact token efficiency and correctness?"
 canonical_url: "https://danluu.com/pl-tokens/"
 raw_state: full
-source_raw:
-  - "[[20260813-pl-tokens-token-efficiency]]"
+raw_storage: r2
 source_locator: "Dan Luu 的 programming-language token eval：Zstd、Pandoc、What does it all mean? 及 Appendix（medium / ultra、Guards of Atlantis、eval limitations）；核心结论是不能由两个任务推出语言类别的强优劣。"
 created: 2026-08-13
 updated: 2026-11-29

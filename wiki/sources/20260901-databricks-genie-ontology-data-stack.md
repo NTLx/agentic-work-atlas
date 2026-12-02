@@ -1,10 +1,9 @@
 ---
 type: source-summary
 title: "Operationalizing Genie Ontology in Your Data Stack"
-source_raw:
-  - "[[20260901-databricks-genie-ontology-data-stack]]"
 canonical_url: "https://www.databricks.com/blog/operationalizing-genie-ontology-your-data-stack"
 raw_state: full
+raw_storage: r2
 created: 2026-09-02
 updated: 2026-11-28
 tags:

@@ -3,8 +3,7 @@ type: source-summary
 title: "Enterprise AI adoption: are 'forward deployed engineers' the whole solution?"
 canonical_url: "https://emergecapital.vc/enterprise-ai-adoption-are-forward-deployed-engineers-the-whole-solution/"
 raw_state: full
-source_raw:
-  - "[[20260825-emerge-enterprise-ai-adoption]]"
+raw_storage: r2
 created: 2026-08-26
 updated: 2026-11-28
 tags:

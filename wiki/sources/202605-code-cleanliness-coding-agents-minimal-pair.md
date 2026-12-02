@@ -3,8 +3,7 @@ type: source-summary
 title: "Does Code Cleanliness Affect Coding Agents? A Controlled Minimal-Pair Study"
 canonical_url: "https://arxiv.org/abs/2605.20049"
 raw_state: full
-source_raw:
-  - "[[202605-code-cleanliness-coding-agents-minimal-pair]]"
+raw_storage: r2
 created: 2026-07-08
 updated: 2026-11-28
 tags:

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Andrej Karpathy: From Vibe Coding to Agentic Engineering"
-source_raw:
-  - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - agentic-engineering
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://youtu.be/96jN2OCOfLs"
 ---
 
 # Andrej Karpathy: From Vibe Coding to Agentic Engineering

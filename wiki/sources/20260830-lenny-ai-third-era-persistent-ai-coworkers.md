@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI’s third era: the rise of persistent AI coworkers | Tara Seshan (OpenAI’s product lead)"
-source_raw:
-  - "[[20260830-lenny-ai-third-era-persistent-ai-coworkers]]"
 canonical_url: "https://www.lennysnewsletter.com/p/ais-third-era-the-rise-of-persistent"
 source_locator:
   - "00:00–05:33：OpenAI 的 founders-led 组织与产品反馈循环"
@@ -15,6 +13,7 @@ source_locator:
   - "53:13–60:13：写作作为思考与写作作为汇报"
   - "65:09–66:46：编码输出验证与知识工作过程验证"
 raw_state: full
+raw_storage: r2
 created: 2026-08-31
 updated: 2026-11-29
 tags:
@@ -24,6 +23,7 @@ tags:
   - knowledge-work
 evidence_level: medium
 claim_type: mixed
+transcript_url: "https://www.lennysnewsletter.com/p/ais-third-era-the-rise-of-persistent?showTranscript=true"
 ---
 
 # AI’s third era: the rise of persistent AI coworkers | Tara Seshan (OpenAI’s product lead)

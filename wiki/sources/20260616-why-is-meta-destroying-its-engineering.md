@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Meta 正在摧毁其工程组织——AI psychosis 的企业级案例"
-source_raw:
-  - "[[20260616-why-is-meta-destroying-its-engineering]]"
 created: 2026-06-21
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - organizational-change
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://newsletter.pragmaticengineer.com/p/why-is-meta-destroying-its-engineering"
 ---
 
 # Why is Meta destroying its engineering organization?（组织转型的媒体报道与评论）

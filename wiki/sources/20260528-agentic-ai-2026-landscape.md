@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Agentic AI 2026：当黑客松式的狂欢冷却下来"
-source_raw:
-  - "[[20260528-agentic-ai-2026-landscape]]"
 created: 2026-05-29
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - open-source
   - developer-ecosystem
   - agent-infra
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/sYpVDlaEpNvZYDCeP421sA"
 ---
 
 # Agentic AI 2026：当黑客松式的狂欢冷却下来

@@ -1,14 +1,15 @@
 ---
 type: source-summary
 title: "Why I Don’t Vibe Code"
-source_raw:
-  - "[[Why I Don’t Vibe Code]]"
 created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://jacobharr.is/personal/i-dont-vibe-code"
 ---
 
 # Why I Don’t Vibe Code

@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Become AI Native in less than 60 mins"
-source_raw:
-  - "[[20260608-become-ai-native-org]]"
 created: 2026-06-23
 updated: 2026-11-28
 tags:
@@ -12,6 +10,9 @@ tags:
   - context-engineering
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=LztPaNmcWGU"
 ---
 
 # Become AI Native in less than 60 mins

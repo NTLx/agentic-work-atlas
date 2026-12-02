@@ -3,8 +3,7 @@ type: source-summary
 title: "AI Sovereignty is Your Alpha: How to Avoid Transferring Your Alpha to a Hosted Model Provider"
 canonical_url: "https://blog.palantir.com/ai-sovereignty-is-your-alpha-how-to-avoid-transferring-your-alpha-to-a-hosted-model-provider-774a1b35bf98"
 raw_state: full
-source_raw:
-  - "[[20260727-palantir-ai-sovereignty-alpha-playbook]]"
+raw_storage: r2
 source_locator: "Palantir 官方博客：§1 Contractually Protect Your Alpha（含 ZDR）、§2 Track and Permit Only Services、§3 Clamp Down on Unilateral Changes、§4 Mitigate Risk of Operational Disruption、Key Takeaways。"
 created: 2026-07-30
 updated: 2026-11-28

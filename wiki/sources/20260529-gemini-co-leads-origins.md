@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Gemini co-leads on project origins and what's next"
-source_raw:
-  - "[[20260529-gemini-co-leads-origins]]"
 created: 2026-05-30
 updated: 2026-11-29
 tags:
@@ -12,6 +10,9 @@ tags:
   - organization
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=8hfpLa5wPGo"
 ---
 
 # Gemini co-leads on project origins and what's next

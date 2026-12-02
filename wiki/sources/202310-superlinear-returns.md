@@ -3,8 +3,7 @@ type: source-summary
 title: "Superlinear Returns"
 canonical_url: "https://paulgraham.com/superlinear.html"
 raw_state: full
-source_raw:
-  - "[[202310-superlinear-returns]]"
+raw_storage: r2
 source_locator: "Paul Graham 官方单页文章：正文围绕 exponential growth 与 thresholds 两类成因、学习的复利效应、机会与不平等展开；原文无分节标题。"
 created: 2026-08-13
 updated: 2026-11-30

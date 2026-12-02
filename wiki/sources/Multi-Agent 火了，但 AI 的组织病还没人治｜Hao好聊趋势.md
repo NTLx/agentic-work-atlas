@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Multi-Agent 火了，但 AI 的组织病还没人治"
-source_raw:
-  - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
 created: 2026-05-23
 updated: 2026-11-28
 tags:
@@ -10,6 +8,9 @@ tags:
   - multi-agent
   - AI-Agent
   - governance
+raw_state: full
+raw_storage: r2
+canonical_url: "https://mp.weixin.qq.com/s/kEFDJlpt_wqJhZa1rbtqXQ"
 ---
 
 # Multi-Agent 火了，但 AI 的组织病还没人治

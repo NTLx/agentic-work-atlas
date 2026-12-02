@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough"
-source_raw:
-  - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - AI-Agent
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://youtu.be/JNyuX1zoOgU"
 ---
 
 # Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough

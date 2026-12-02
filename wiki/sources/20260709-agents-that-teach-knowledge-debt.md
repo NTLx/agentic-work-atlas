@@ -3,8 +3,7 @@ type: source-summary
 title: "Agents That Teach: Towards Designing Incidental Learning Back into AI-Assisted Software Development"
 canonical_url: "https://arxiv.org/html/2607.06101v1"
 raw_state: full
-source_raw:
-  - "[[20260709-agents-that-teach-knowledge-debt]]"
+raw_storage: r2
 source_locator: "arXiv HTML 原文：§2 Related Work、§3 Designing Incidental Learning into Developer-Agent Interactions、§4 SHIELD（§4.1 Architecture、§4.2 Implementation）、§5 Conclusion and Future Work。"
 created: 2026-07-09
 updated: 2026-11-29

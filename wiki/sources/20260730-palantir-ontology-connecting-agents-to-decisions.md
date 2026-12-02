@@ -3,8 +3,7 @@ type: source-summary
 title: "Connecting Agents to Decisions"
 canonical_url: "https://blog.palantir.com/connecting-agents-to-decisions-277dee8ddb40"
 raw_state: full
-source_raw:
-  - "[[20260730-palantir-ontology-connecting-agents-to-decisions]]"
+raw_storage: r2
 source_locator: "Palantir 官方博客：## Data、## Logic、## Action、## Security、## An Operational Example、## Onward with the Ontology、## Real-World Examples。"
 created: 2026-07-30
 updated: 2026-11-28

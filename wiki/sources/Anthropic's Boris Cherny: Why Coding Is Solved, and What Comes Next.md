@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next"
-source_raw:
-  - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
 created: 2026-05-24
 updated: 2026-11-29
 tags:
@@ -11,6 +9,9 @@ tags:
   - ai-coding
 evidence_level: low
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://youtu.be/SlGRN8jh2RI"
 ---
 
 # Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next

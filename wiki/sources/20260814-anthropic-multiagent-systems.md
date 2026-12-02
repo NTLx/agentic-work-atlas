@@ -3,8 +3,7 @@ type: source-summary
 title: "Patterns and problems in multiagent systems（Anthropic Frontier Red Team）"
 canonical_url: "https://www.anthropic.com/research/multiagent-systems"
 raw_state: full
-source_raw:
-  - "[[20260814-anthropic-multiagent-systems]]"
+raw_storage: r2
 source_locator: "Anthropic Frontier Red Team 原文：## Measuring coordination、## Failures from conformity、## Epistemic failures、## Incompatible goals、## Conclusion。"
 created: 2026-08-14
 updated: 2026-11-28

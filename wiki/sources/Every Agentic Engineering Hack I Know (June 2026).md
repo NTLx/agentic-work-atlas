@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Every Agentic Engineering Hack I Know (June 2026)"
-source_raw:
-  - "[[Every Agentic Engineering Hack I Know (June 2026)]]"
 created: 2026-06-04
 updated: 2026-11-28
 tags:
@@ -11,6 +9,9 @@ tags:
   - coding-agents
   - workflow
 evidence_level: medium
+raw_state: full
+raw_storage: r2
+canonical_url: "https://x.com/mvanhorn/status/2061877533885473181"
 ---
 
 # Every Agentic Engineering Hack I Know (June 2026)

@@ -1,11 +1,10 @@
 ---
 type: source-summary
 title: "How a 19-year-old intern built the growth engine behind this \u00242B AI company | Hector Serrano"
-source_raw:
-  - "[[20261101-lenny-hector-serrano-wispr-flow-growth]]"
 canonical_url: "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the"
 transcript_url: "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the?showTranscript=true"
 raw_state: full
+raw_storage: r2
 created: 2026-11-02
 updated: 2026-11-29
 tags:

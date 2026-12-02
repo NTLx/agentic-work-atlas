@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "AI researchers debate how close we are to recursive self-improvement"
-source_raw:
-  - "[[20260911-dwarkesh-recursive-self-improvement-debate]]"
 canonical_url: "https://www.dwarkesh.com/p/john-beren-charlie"
 source_locator:
   - "00:00:00–00:18:39：RSI 失败情景、模型判断/self-checking、代码生成与生产率的差距"
@@ -10,6 +8,7 @@ source_locator:
   - "00:45:24–01:18:03：sim-to-real、部署数据、hive mind、持续学习与灾难性遗忘"
   - "01:18:03–01:28:32：RL 的高信噪比、Move 37、熵坍缩与时间预测分歧"
 raw_state: full
+raw_storage: r2
 created: "2026-09-13"
 updated: "2026-11-29"
 tags:
@@ -17,6 +16,7 @@ tags:
   - agentic-engineering
 evidence_level: low
 claim_type: mixed
+transcript_url: "https://www.dwarkesh.com/p/john-beren-charlie?showTranscript=true"
 ---
 
 # AI researchers debate how close we are to recursive self-improvement

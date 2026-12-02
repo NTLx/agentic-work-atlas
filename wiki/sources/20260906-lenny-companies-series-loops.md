@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "Why companies are becoming a series of loops | Anish Acharya (a16z)"
-source_raw:
-  - "[[20260906-lenny-companies-series-loops]]"
 canonical_url: "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series"
 source_locator:
   - "00:00–10:49：永久底层阶级叙事、AI 扩散速度与组织重构"
@@ -13,6 +11,7 @@ source_locator:
   - "54:56–65:12：护城河、用户体验、分发与口碑"
   - "65:12–70:18：创业雄心、持续 shipping 与个人建议"
 raw_state: full
+raw_storage: r2
 created: 2026-09-07
 updated: 2026-11-29
 tags:
@@ -22,6 +21,7 @@ tags:
   - product-strategy
 evidence_level: medium
 claim_type: mixed
+transcript_url: "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series?showTranscript=true"
 ---
 
 # Why companies are becoming a series of loops | Anish Acharya (a16z)

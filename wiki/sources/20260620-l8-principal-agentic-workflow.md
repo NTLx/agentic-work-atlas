@@ -1,8 +1,6 @@
 ---
 type: source-summary
 title: "L8 Principal's Agentic Engineering Workflow"
-source_raw:
-  - "[[20260620-l8-principal-agentic-workflow]]"
 created: 2026-06-22
 updated: 2026-11-28
 tags:
@@ -13,6 +11,9 @@ tags:
   - multi-agent
 evidence_level: medium
 claim_type: mixed
+raw_state: full
+raw_storage: r2
+canonical_url: "https://www.youtube.com/watch?v=iQyg-KypKAA"
 ---
 
 # L8 Principal's Agentic Engineering Workflow
