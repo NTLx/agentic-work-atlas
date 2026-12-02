@@ -6,15 +6,23 @@
 
 ## 角色与执行边界
 
-固定编排链为：`Daily Evidence Discovery → work_events(canonical candidate lineage) → ai_work_queue(worker=weekly, kind=knowledge_promotion_review) → ChatGPT Weekly Promotion / Research Decision → work_events(promotion manifest) + ai_work_queue(worker=hourly, kind=wiki_compile) → ChatGPT Hourly Integration → VPS ServerFS MCP（直接仓库操作） → 本仓库稳定知识 → ChatGPT Monthly Knowledge Governance`。
+知识职责链（Daily / Weekly / Hourly / Monthly 表示逻辑职责及队列路由，而非四套专属 ChatGPT 定时任务）：`Daily Evidence Discovery → work_events(canonical candidate lineage) → ai_work_queue(worker=weekly, kind=knowledge_promotion_review) → ChatGPT Weekly Promotion / Research Decision → work_events(promotion manifest) + ai_work_queue(worker=hourly, kind=wiki_compile) → ChatGPT Hourly Integration → VPS ServerFS MCP（直接仓库操作） → 本仓库稳定知识 → ChatGPT Monthly Knowledge Governance`。
 
 - **Daily** 执行 intelligence discovery、verification 与 canonicalization；完整报告以 Markdown 交付，机器可消费的候选语义与 lineage 通过 `work_events` 的 canonical candidate Event 持久化。Daily 不直接决定耐久知识保留，也不生成 sidecar / Daily GitHub artifact 作为知识代谢接口。
 - **Weekly** 是自动发现候选的唯一 Promotion Gate 与 Promotion 前 evidence-gap resolution 层：审阅 canonicalized 候选、检查现有 Wiki coverage、由当前 ChatGPT 直接完成必要的有界补研，最终决定 `promote`、`research_needed` 或 `ignore`。只有 `promote` 才创建 `worker=hourly, kind=wiki_compile`；完整 promotion manifest 持久化为 `work_events` Event，并由 queue 的 `source_event_id` 引用。Weekly 不创建 `wiki_research` 或 `wiki_maintenance`。
-- **Hourly** 是可恢复 Integration Gate，正常只执行 Weekly 已批准且边界冻结的 `wiki_compile`。clip、compile、lint、registry 与必要 Git 操作由 ChatGPT 本身通过直接非 Agent 工具完成；跨运行恢复依赖 `work_id` / `correlation_id`、`source_event_id` 指向的 promotion manifest、队列状态、仓库当前状态与已有 commit，而不是服务器侧 Agent task。Hourly 不承担 Promotion、开放式研究或既有知识治理；对已批准文章必须深度研究，必要核证及关联分析不属于另开研究工单。
+- **Hourly** 是可恢复 Integration Gate，只执行已有有效 Promotion Manifest 且边界冻结的 `wiki_compile`。clip、compile、lint、registry 与必要 Git 操作由 ChatGPT 本身通过直接非 Agent 工具完成；跨运行恢复依赖 `work_id` / `correlation_id`、`source_event_id` 指向的 promotion manifest、队列状态、仓库当前状态与已有 commit，而不是服务器侧 Agent task。Hourly 不承担 Promotion、开放式研究或既有知识治理；对已批准文章必须深度研究，必要核证及关联分析不属于另开研究工单。
 - **ServerFS MCP / 本仓库** 是 repository-local Integration / Governance 的直接工具通道：ChatGPT 使用 ServerFS MCP 当前直接暴露的文件、Repo Actions 与核心 repository/Git 能力读取、创建、修改仓库内容。ServerFS 不作为二次 AI Agent 编排层，也不替 ChatGPT 再调用服务器上的 AI Agent；如果某个必要步骤没有直接暴露的非 Agent 能力，应显式返回 `blocked` 或保留待完成步骤，而不是把任务静默委派给服务器 AI Agent。
 - **Monthly** 是 Knowledge Governance Layer：直接评估并治理已经存在于本仓库的稳定知识，包括 utility、merge、supersede、stale/orphan、alias、relationship/structure、provenance continuity 与 knowledge debt。Monthly 不把 `wiki_maintenance` 派给 Hourly；若治理暴露出新的来源、事实或稳定知识命题，则创建窄范围 `worker=weekly` evidence / promotion work，重新进入 Weekly Gate。
 
 `work_events`、queue 与 work recovery 是外部运行状态。本仓库不复制其状态，不新增运行表、注册表或周度运行账本。Daily 通过 `work_events` 提供已验证、已 canonicalize 的候选语义；Weekly 通过 `work_events` 提供 promotion decision 与完整 integration manifest；`ai_work_queue` 只承载 worker 路由和运行状态。ServerFS MCP 只提供 ChatGPT 当前可直接调用的仓库操作能力，不开展广泛新闻发现，也不自动启动服务器 AI Agent。
+
+## 当前 Broker 执行入口
+
+当前生产 Worker 经 `Acquire Next AI Task` → 实际业务执行 → `Report AI Task Result` 获取与结算单一工单，使用 n8n 发放的真实 `work_id`、`claimed_by`、`attempt_count`、`claim_id` 与有效租约。逻辑 worker 不等于物理执行器；以 Acquire 返回的当期专业规则、typed contract 和已核验 checkpoint 为准。Worker 不自行挑选队列行、直接修改队列、调用底层 Mutate 或领取第二件工作。Report 成功须回读同一执行的实际终态、相同 claim 身份、审计回执及租约释放，不以 workflow execution success 代替业务完成。
+
+当前 Weekly Gate 同时处理周期批量候选和用户提交 URL 的单来源评审（均为 `worker=weekly, kind=knowledge_promotion_review`，后者 work_id 为 `wiki_promotion:<URL>`）。单来源不是七天批量评审。两条路径均只做真实来源与 Wiki 覆盖核验、裁决及证据回报；依 Acquire 提供的 `knowledge_promotion_weekly_contract_v1` 或 `knowledge_promotion_review_contract_v1` 通过 Report 统一持久化 Manifest、派发已批准的 `wiki_compile`、交付和结算，不直接 Record/Enqueue/Discord，不在晋升阶段写 Wiki。Daily A 的知识候选按当期 `daily_a_candidate_batch_v1` 契约由 Report 持久化，不直接写候选 Event。用户在对话中明确要求剪藏编译的直接策展仍按根 README，不受自动工单晋升流程替代。
+
+Hourly 收到有效工单后先核对当前仓库与 Manifest，而不是机械重做已在手工策展或其他合法集成中完成的工作。已存在的提交不能冒充本轮 compiled；覆盖完整则走真实 duplicate/no_delta，仍缺少审批范围内的实质知识则只补缺口。unfinished checkpoint 必须记录真实新增进度、证据引用、remaining scope 与 next action；恢复优先复用已验证事实而非重复读取。无有效领取不得代替 Worker 结算。以下历史增量合同描述数据语义和门禁；当其调用方式与当前 Broker typed contract 不一致时，以真实发布的 Broker 契约为准。
 
 ## 来源身份与候选归并（第一阶段增量契约）
 
@@ -53,13 +61,13 @@ RSS Claim 必须服从真实消费能力：Daily 先核查全量 `new` 和 `proc
 
 ## 外部 work manifest
 
-Hourly `wiki_compile` manifest 应由 Weekly 在 `work_events.metadata_object` 中持久化，并由 queue 的 `source_event_id` 引用。至少携带 `canonical_key`、`promotion_id`、parent `work_id` / `correlation_id`、canonical/source URLs、`decision=promote`、evidence summary/strength、accepted scope、expected knowledge delta、existing Wiki coverage、相关既有 Wiki paths（如有）、provenance / lineage、success criteria 与 `execution_policy=chatgpt_direct_only`。Hourly work 的恢复身份由 `work_id` / `correlation_id`、`source_event_id`、队列状态与仓库事实维护，不依赖 ServerFS Agent `task_id`。关键 manifest 缺失到无法可靠执行 Integration Gate 时返回 `blocked(manifest_incomplete)`，不自行重新 Promotion 或扩大研究输入。
+Hourly `wiki_compile` manifest 由 Weekly 作出真实晋升裁决，当前由 Broker Report 在 `work_events.metadata_object` 中持久化，并由 queue 的 `source_event_id` 引用。至少携带 `canonical_key`、`promotion_id`、parent `work_id` / `correlation_id`、canonical/source URLs、`decision=promote`、evidence summary/strength、accepted scope、expected knowledge delta、existing Wiki coverage、相关既有 Wiki paths（如有）、provenance / lineage、success criteria 与 `execution_policy=ai_direct_only`（生产新记录；兼容历史 `chatgpt_direct_only`）。两者均要求当前执行者直接研究与集成，不静默委派宿主 Agent。Hourly work 的恢复身份由 `work_id` / `correlation_id`、`source_event_id`、队列状态与仓库事实维护，不依赖 ServerFS Agent `task_id`。关键 manifest 缺失到无法可靠执行 Integration Gate 时返回 `blocked(manifest_incomplete)`，不自行重新 Promotion 或扩大研究输入。
 
 ## n8n Wiki Claim / Complete 证据门（第一阶段增量合同）
 
-已发布的 `Mutate AI work state` 生产版本 `471029ad-035a-499a-b2e3-d34d2b18b27d` 将 `wiki_compile` 的真实性校验延伸至队列状态边界，不再仅依赖 Worker 提示词：
+`Mutate AI work state` 的生产版本（2026-12-02 实际核验 `0db5d43b-82ac-4795-a11c-fc7cd54c5ff9`）将 `wiki_compile` 的真实性校验延伸至队列状态边界，不再仅依赖 Worker 提示词：
 
-- **Claim 前准入**：`wiki_compile` 必须由 `source_event_id` 指向一条实际存在、`approved`、`decision=promote`、project/correlation 一致且包含 `canonical_key`、`promotion_id`、`accepted_scope`、`success_criteria` 与现阶段 `execution_policy=chatgpt_direct_only` 的 Promotion Manifest。缺失或不一致时拒绝 Claim，不能开始仓库写入，也不能在未取得 Claim 所有权时擅自 Block 队列。
+- **Claim 前准入**：`wiki_compile` 必须由 `source_event_id` 指向一条实际存在、`approved`、`decision=promote`、project/correlation 一致且包含 `canonical_key`、`promotion_id`、`accepted_scope`、`success_criteria` 与 `execution_policy` 为 `ai_direct_only` 或兼容值 `chatgpt_direct_only` 的 Promotion Manifest。缺失或不一致时拒绝 Claim，不能开始仓库写入，也不能在未取得 Claim 所有权时擅自 Block 队列。
 - **Complete 前验收**：必须匹配本条 `wiki_compile` 的 queue、原 Promotion Manifest 和 Integration Result Event。Result Event 必须提供同一 `work_id`、`source_event_id`、`canonical_key`、`promotion_id` 与 correlation，且由 Result 内容决定合法状态：
   - `compiled`：接受现行 `knowledge.integration.result`（`status=compiled`）以及已有 `knowledge.integration.completed` recovery（`status=completed`）；Result 需含实际 Git commit、`push_verified=true`、`lint_blocking=0`（历史可为 `wiki_lint_blocking=0`）及非空 `wiki_paths`；queue Complete 的 `result_ref` 必须是匹配的 `git:<40hexSHA>`。
   - `no_delta` 或 `duplicate`：必须写独立 `knowledge.integration.result` Event，`status` 与 result 一致，metadata 中 `no_repository_write=true`，具体 `decision_basis` 与非空 `checked_wiki_paths`（指向真实核查的 `wiki/...md` 页面）；queue Complete 的 `result_ref=work_events:<实际Event ID>`。不得创造空 Git commit 或将旧提交伪装为新结果。
@@ -83,7 +91,7 @@ Integration Gate 先校验 manifest 的 operation、目标和 lineage，再检�
 
 ## `wiki_compile`
 
-Hourly 执行 Weekly 已晋升的材料。将 canonical/source URL 作为既定输入，按 `schema/compile.md` 与 `schema/knowledge.md` 完成现有 `clip → compile`。继续检查 raw、Registry、source summaries、entities、topics、comparisons 覆盖；重复且无增量返回 `duplicate`，确有证据增量才编译。每次输入无法执行时返回 `blocked` 或 `source_gap`，不得改判 promotion 或转而发现其他候选。
+Hourly 执行经有效 Promotion Manifest 批准的材料。将 canonical/source URL 作为既定输入，按 `schema/compile.md` 与 `schema/knowledge.md` 完成现有 `clip → compile`。继续检查 raw、Registry、source summaries、entities、topics、comparisons 覆盖；重复且无增量返回 `duplicate`，确有证据增量才编译。每次输入无法执行时返回 `blocked` 或 `source_gap`，不得改判 promotion 或转而发现其他候选。
 
 ## Weekly evidence-gap resolution
 
@@ -111,7 +119,7 @@ Source summary 可选记录以下可追溯 frontmatter 字段：`canonical_key`�
 
 ## 完成契约
 
-Hourly `wiki_compile` 逐项回报 `work_id`、canonical/promotion/correlation 标识、`source_event_id`、结果、去重/证据依据、实际 wiki paths、resulting commit（如已提交）与验证结果。`compiled` 必须通过现有 compile 门与 wiki lint。Monthly Governance 变更按其适用 lint/audit/utility/git 门验证，并在外部 Event 中记录治理 action 与 before/after evidence。只有实际仓库变更才按 README 和 `docs/tooling.md` 显式暂存、提交、推送。`no_delta` / `duplicate` 不制造空知识提交；`source_gap` / `blocked` 说明缺口与恢复条件。不要生成 digest、文章或额外运行报告，不新增仓库内运行账本。
+Hourly `wiki_compile` 逐项回报 `work_id`、canonical/promotion/correlation 标识、`source_event_id`、结果、去重/证据依据、实际 wiki paths、resulting commit（如已提交）与验证结果，并经当前 Report 合同完成原工单结算。`compiled` 必须通过现有 compile 门与 wiki lint。Monthly Governance 变更按其适用 lint/audit/utility/git 门验证，并在外部 Event 中记录治理 action 与 before/after evidence。只有实际仓库变更才按 README 和 `docs/tooling.md` 显式暂存、提交、推送。`no_delta` / `duplicate` 不制造空知识提交；`source_gap` / `blocked` 说明缺口与恢复条件。不要生成 digest、文章或额外运行报告，不新增仓库内运行账本。
 
 ## 原文留存与公开边界
 
