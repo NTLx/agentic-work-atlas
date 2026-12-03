@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-12-01
+updated: 2026-12-03
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261201-latentspace-viren-jain-connectomics]]"
   - "[[20261106-latentspace-fabian-theis-controlling-biology]]"
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
@@ -40,6 +41,12 @@ source_raw:
 ---
 
 # Scientific Discovery AI（科学发现 AI）
+
+## Oracle test：先确认预测的决策价值，再选择科学模型（2026-12）
+
+[[20261202-latentspace-sri-kosuri-scientific-method-biology]]（2:40–5:49、10:14–12:56）提出反事实需求检查：若模型完美预测某种细胞扰动后的表达，研究者会改变哪个可执行决策、如何观察结果？物理模型与计算模型都是针对问题的现实近似；表示规模或预测分数不能单独决定研究价值。复杂疾病可能跨细胞、组织、整体生理与环境，不能把局部读数直接升级为临床结果。
+
+**综合判断**：把 representation fidelity、预测准确度、干预有效性、决策价值及真实结果分别定义为验收对象。对基础科学，理解机制也可作为明确目标；不要求所有预测立即商业化。与本页 Theis 的 map→predict→steer、Jain 的结构/动态配对及 [[Lab-in-the-Loop]] 的实验反馈互补。Kosuri 关于 LLM 可能先掌握科学过程而非高保真生物模型的预测尚未以共同任务实证；这是区分 decision policy 与 domain model 的研究假说，不意味着基础模型无用，也不证明 LLM 已超过专家。
 
 ## Connectomics：同一对象的结构、活动与行为配对，才能检验机制模型（2026-12）
 

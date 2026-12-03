@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
@@ -40,6 +41,12 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## OpenADMET：共同测量环境、盲测和参与激励（2026-12）
+
+[[20261202-latentspace-sri-kosuri-scientific-method-biology]]（1:10:43–1:23:27）描述药物性质数据的选择偏差：成功分子更可能公开，失败记录缺失，跨 assay 可比性和 chemical-space activity cliffs 都限制外推。受访者以 PDB/CASP 为参照，介绍 OpenADMET 将可见反馈榜与最终留出盲榜分离，并容许匿名提交及非开源参赛，以降低商业模型参与门槛。
+
+**综合判断**：科学 benchmark 的可信性同时依赖端点定义、真实测量质量、数据切分、最终独立真值及参与激励。训练/公开调参/最终盲测的访问边界应冻结并审计，按可能的化学相似性、时间、批次等捷径设计 OOD 检验；用简单基线及重复测量校准差异。匿名与不公开代码可能扩大覆盖但不保证可重复性，主动披露身份也可能有选择偏差。榜单性能是具体任务证据，不能代表总体 ADMET 或临床安全。竞赛规模、排名和规则为访谈自报，未独立复核。
 
 ## 领域检测的测量目标：群体估计不等于个体判定（2026-11）
 

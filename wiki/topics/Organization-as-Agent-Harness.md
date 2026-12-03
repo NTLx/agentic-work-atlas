@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
   - "[[20261113-anthropic-claude-tag-startups]]"
   - "[[20261130-openai-the-future-of-the-firm]]"
@@ -69,6 +70,12 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## Octant：围绕共同结果的互补活动构成 Process Power 候选机制（2026-12）
+
+[[20261202-latentspace-sri-kosuri-scientific-method-biology]]（5:56–8:59、36:11–59:18）将公司的能力组合描述为化学、细胞测量、自动化、计算、实验节奏与药物项目选择的共同适配，而不是单独追求最佳算法或最大数据集。Kosuri 认为互补活动的复制成本可能形成 Process Power；同时主张用可获得的成熟开放算法，把有限资源投入差异化的实验和业务能力。此为创始人经营判断，不是已独立证实的护城河。
+
+**综合判断**：组织 Harness 的竞争力需通过完整工作系统的产出和学习循环验证，而非拥有组件数量。把业务目的、测量设计、数据语义、工具执行、预算与决策责任共同建模；跨专业角色须理解相邻环节的限制，避免将跨栈能力误解为人人都需要顶级全学科专长。采购成熟能力与保有差异化接口并不矛盾。与 [[Enterprise-AI-Factory]] 和 [[Lab-in-the-Loop]] 相连：工作系统应同时可复用、可验证并服务真实结果；小项目组人数不代表平台总投入。
 
 ## Microsoft：从软件产物到软件生产系统，组织边界仍需核算（2026-11）
 

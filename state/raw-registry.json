@@ -6598,6 +6598,21 @@
       "summary_path": "wiki/sources/20261201-latentspace-viren-jain-connectomics.md",
       "updated_at": "2026-12-02T15:13:06+08:00"
     },
+    "20261202-latentspace-sri-kosuri-scientific-method-biology.md": {
+      "archived_at": "2026-12-03T07:11:53.320Z",
+      "body_sha256": "676212e6c0241fd75744e112fa1bd37921c7599ac3e3c2c849cad1576413c00e",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "compiled_at": "2026-12-03T15:12:00+08:00",
+      "object_sha256": "c16a76db40e2659a321369737e658313f1304b6cf1b1e21feff9f8a9deed4318",
+      "object_size": 108876,
+      "raw_file": "20261202-latentspace-sri-kosuri-scientific-method-biology.md",
+      "raw_object_key": "raw/2026/12/20261202-latentspace-sri-kosuri-scientific-method-biology/c16a76db40e2659a321369737e658313f1304b6cf1b1e21feff9f8a9deed4318.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261202-latentspace-sri-kosuri-scientific-method-biology.md",
+      "updated_at": "2026-12-03T15:12:00+08:00"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",

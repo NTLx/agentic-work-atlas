@@ -8,7 +8,7 @@ aliases:
   - Replayable Physical Experience
 definition: "把真实实验或实验派生的可验证证据组织成 Agent 可连续提出假设、选择实验、接收反馈并修正策略的科学环境；既包括实时自动实验，也包括由预先测量数据构成的可重放物理经验。"
 created: 2026-10-18
-updated: 2026-11-28
+updated: 2026-12-03
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Continual-Learning]]"
 source_raw:
+  - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
   - "[[20261106-latentspace-fabian-theis-controlling-biology]]"
   - "[[20261014-latentspace-leash-bio-lab-in-the-loop]]"
@@ -29,6 +30,12 @@ source_raw:
 ---
 
 # Lab-in-the-Loop（实验室闭环）
+
+## Octant：项目状态、真实执行和决策策略分层（2026-12）
+
+[[20261202-latentspace-sri-kosuri-scientific-method-biology]]（1:05:45–1:10:43）提出将长期药物研究分为 program record（目标、候选系列、测量历史、预算与成本）、execution layer（真实实验/计算能力及反馈）和 decision layer（选择下一次行动、修订与停止）。受访者称已建设高吞吐平台、内部软件和人类辅助决策，Agentic 决策及与最佳研究者的比较仍是下一步计划。
+
+**综合判断**：实验闭环的有效经验单位不是 assay 数，而是有明确决策、真实反馈和状态更新的轨迹。把物理测量吞吐、独立决策轮次、时延、成本、对照/QC 和预算消耗分开记录。项目记录应区分未测、阴性、测量失败、矛盾读数及终止原因；保留实验所有者审批和可用动作边界。与 Leash 的 replay answer key 互补：固定预测量空间可诊断策略，live 环境扩展证据空间，但无全局 answer key。以同信息、同动作及预算比较领域专家、简单策略、主动学习或 Agent，再判断 RL 是否带来增益；访谈不证明策略已可迁移或自治闭环已完成。
 
 ## VIALS：实验图像理解是科学 Agent 自治前的独立门禁（2026-11）
 
