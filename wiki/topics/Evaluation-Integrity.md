@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-02
+updated: 2026-12-03
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261110-wiz-cyber-model-arena-benchmark]]"
@@ -39,6 +40,12 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## 领域检测的测量目标：群体估计不等于个体判定（2026-11）
+
+[[20261119-stanford-hai-ai-court-filings-detection]] 中 Stanford HAI 研究者使用具有法律幻觉记录的文书及历史对照构造 PhantomDocket，并通过 ScoreMix 拟合检测分数混合分布。相同文书集合的直接检测比例会随设置大幅变化；校准后的群体比例有助于观察使用趋势，却不提供可靠的单份文书身份判定。阳性参考偏向已暴露错误，专业文体、编辑程度及时间漂移都可能损害分布迁移的有效性。
+
+**综合判断**：在专业领域首先定义目标变量（群体采用率、个体分类、事实错误或业务结果），然后验证 ground truth、参考分布、阈值与误判成本；不同目标需要不同决策证据。群体混合份额估计不能直接作为个体处分依据，AUROC 也不等于精确率。与 [[Evaluator-Miscalibration]] 的连接是检测器校准；更上游的完整性问题是检测系统到底是否在测量所声称的对象。法院研究没有证明采用 AI 导致案件质量下降或审理负担增加。
 
 ## 现场随机实验的有效性边界：自报偏差、选择偏差与并发计时失真（METR 2025–2026）
 

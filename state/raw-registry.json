@@ -6450,6 +6450,21 @@
       "summary_path": "wiki/sources/20261118-openai-managing-frontier-ai-risk.md",
       "updated_at": "2026-12-02T14:16:08+08:00"
     },
+    "20261118-techcrunch-microsoft-nadella-ai-work-reorganization.md": {
+      "archived_at": "2026-12-03T06:24:06.484Z",
+      "body_sha256": "f4f9cae7c05e45cd76fa1b96843eed49bd37e7f56e99f23b1cc84433f75c25ae",
+      "canonical_url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
+      "compiled_at": "2026-12-03T14:25:00+08:00",
+      "object_sha256": "569557ee9384ec0ffe058955a8de0622d4839260359da731f46f60eec939e43c",
+      "object_size": 3833,
+      "raw_file": "20261118-techcrunch-microsoft-nadella-ai-work-reorganization.md",
+      "raw_object_key": "raw/2026/11/20261118-techcrunch-microsoft-nadella-ai-work-reorganization/569557ee9384ec0ffe058955a8de0622d4839260359da731f46f60eec939e43c.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261118-techcrunch-microsoft-nadella-ai-work-reorganization.md",
+      "updated_at": "2026-12-03T14:25:00+08:00"
+    },
     "20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md": {
       "body_sha256": "6206736e857b30fce30e3c3ac86c0f722b7ee78243247da23b5e3b4cbfb051c2",
       "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/scaling_linear_s_gtm_to_100m_arr_cristina_cordova_coo",
@@ -6476,6 +6491,21 @@
       "status": "compiled",
       "summary_path": "wiki/sources/20261119-pragmaticengineer-harjot-gill.md",
       "updated_at": "2026-12-02T11:56:47+08:00"
+    },
+    "20261119-stanford-hai-ai-court-filings-detection.md": {
+      "archived_at": "2026-12-03T06:23:45.789Z",
+      "body_sha256": "97b0f7ef1aec74e51c62f8f6244432bb3054a2347816c4a8c305a36b3c7ac547",
+      "canonical_url": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
+      "compiled_at": "2026-12-03T14:25:00+08:00",
+      "object_sha256": "2e397c98edb2a41c5ae64e2acc478ec8e0c56f6d3d9f4ca82511e125cdc29736",
+      "object_size": 8321,
+      "raw_file": "20261119-stanford-hai-ai-court-filings-detection.md",
+      "raw_object_key": "raw/2026/11/20261119-stanford-hai-ai-court-filings-detection/2e397c98edb2a41c5ae64e2acc478ec8e0c56f6d3d9f4ca82511e125cdc29736.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261119-stanford-hai-ai-court-filings-detection.md",
+      "updated_at": "2026-12-03T14:25:00+08:00"
     },
     "20261122-lenny-sherif-mansour-first-principles-pm.md": {
       "body_sha256": "5c4f216643eca4d35a3b9bd800522253c8f5dbd1cce8824972ae1a9481dd68e5",

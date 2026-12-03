@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-02
+updated: 2026-12-03
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,8 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
+  - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
@@ -76,6 +78,12 @@ source_raw:
 
 > [!summary] 核心洞察
 > AI可能降低部分生成成本，并使分配、对齐、集成和验证成为约束；原瓶颈也可能保留。相对约束变化不等于判断绝对价格必然提高，也不推出就业方向。
+
+## Microsoft 与法院：生产能力扩张后，瓶颈变化仍需结果证据（2026-11）
+
+[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]] 描述从直接开发产品到管理软件生产系统的组织构想；[[20261119-stanford-hai-ai-court-filings-detection]] 则显示法律文书的 AI 辅助比例具有群体异质性且难以直接检测。前者为管理者叙述，后者为校准后的观察性估计，二者都未识别 AI 对总劳动投入或业务结果的因果效应。
+
+**综合判断**：区分三组测量：生产层的进入量、任务结构与合格产出；验证层的排队、复核、误判、返工及专业责任；组织层的再训练、内部流动及就业变化。低成本生成可能推动验证需求，但只有独立测量这些变量才能识别瓶颈是否实际迁移。不能从群体 AI 使用比例推断法院过载，亦不能从微软自愿离职邀约覆盖范围推断实际裁员数或总体生产率。参见 [[Evaluation-Integrity]]、[[Organization-as-Agent-Harness]]。
 
 ## 生产不再是默认瓶颈
 

@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-12-01
+updated: 2026-12-03
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
   - "[[20261113-anthropic-claude-tag-startups]]"
   - "[[20261130-openai-the-future-of-the-firm]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
@@ -68,6 +69,12 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## Microsoft：从软件产物到软件生产系统，组织边界仍需核算（2026-11）
+
+[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]] 记录 Nadella 对微软 AI 重组的解释：Cowork 团队被描述为建设可生成产品的软件生产系统；自愿离职邀约则与岗位结构变化相连。这是管理者陈述，不是生产率审计。
+
+**综合判断**：[[Enterprise-AI-Factory]] 的组织对象应包含可重复交付的生产系统，而非单次代码生成。组织 Harness 承担规格、权限、验证、发布与恢复、共享平台和反馈的持续责任。以完整系统投入与合格交付衡量效率，不能把小团队人数当作全部成本，也不能把名义上的退出选择当作员工获得再配置能力的证明。岗位转型需另查训练、内部流动、责任变化与净就业结果；见 [[AI-Labor-Bottleneck-Shift]]。
 
 ## Claude Tag：共享工作界面、授权与组织学习（2026-11）
 

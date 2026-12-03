@@ -20,8 +20,8 @@ tags:
 | Entity 页面 | 424 个 |
 | Topic 页面 | 38 个 |
 | Comparison 页面 | 21 个 |
-| Raw 文章 | 381 个 |
-| Source Summary | 519 个 |
+| Raw 文章 | 383 个 |
+| Source Summary | 521 个 |
 | Output 作品 | 13 个 |
 | Research 日志 | 26 个 |
 
