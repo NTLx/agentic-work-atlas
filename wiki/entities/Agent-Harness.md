@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-01
+updated: 2026-12-03
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
@@ -101,6 +102,12 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Gemini 4：生产 Harness 与模型后训练的双向反馈（2026-12）
+
+[[20261201-latentspace-gemini4-post-training-harness]]（18:04–22:21）记录 DeepMind 后训练团队与 Antigravity 产品团队的协作：生产 Harness 改进后，训练环境尝试同步适配；内部候选模型使用反馈又推动模型迭代。受访者同时强调外部工具兼容性，主持人指出联合优化可能牺牲其他 Harness 的表现。这是公司研发机制描述，非独立对照实验。
+
+**综合判断**：生产环境匹配和跨 Harness 迁移需要同时验收。固定 Harness 比较模型、固定模型比较 Harness、联合版本比较完整系统，并在独立外部组合验证泛化；记录工具契约、权限、上下文、版本、终态、成本及人工修复。联合更新后的性能变化不能直接归因于模型或 Harness 单方。这与固定模型参数、自动搜索外层运行环境的 [[Meta-Harness-Optimization]] 不同。保留生产安全不变量，不因训练环境一致而扩大授权。
 
 ## Harness 是可进化对象，但数据遗漏与行为错误应分开诊断（2026-11）
 

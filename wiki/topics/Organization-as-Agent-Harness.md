@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
   - "[[20261113-anthropic-claude-tag-startups]]"
@@ -70,6 +71,12 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## DeepMind：内部 Dogfooding 将生产使用面转化为研发反馈基础设施（2026-12）
+
+[[20261201-latentspace-gemini4-post-training-harness]]（18:04–22:21）描述 Antigravity 的内部使用与后训练团队反馈：候选模型经真实工程任务暴露行为、偏好与体验问题，生产 Harness 的变化也反馈至训练。访谈称约十万工程师构成潜在使用及反馈群体，但未披露每次测试人数、活跃比例、反馈质量或进入训练的实际样本量。
+
+**综合判断**：企业 AI 平台可把经授权的真实任务、失败 trace、人工修复及实际终态组织成候选评测资产，形成使用→诊断→最小干预→独立验收→发布的循环。保留敏感数据边界、角色和任务分布，区分原始反馈、训练样本、回归集及独立盲测，防止内部生态过拟合；使用人数不是有效样本或生产率。与 [[Agent-Harness]] 的模型/运行环境协同及 [[Evaluation-Integrity]] 的独立验收相连。
 
 ## Octant：围绕共同结果的互补活动构成 Process Power 候选机制（2026-12）
 

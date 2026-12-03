@@ -8,7 +8,7 @@ aliases:
   - Calibration Trap
 definition: "评估器测量的不是你真正关心的行为：rubric 标准互相冲突或锚点奖励了错误的东西，使聚合分数与真实质量背离——校准失配可能产生假阳性、假阴性与虚假信心，尤其当分数被用于自动决策时"
 created: 2026-07-30
-updated: 2026-11-28
+updated: 2026-12-03
 tags:
   - evaluation
   - agentic-engineering
@@ -19,6 +19,7 @@ related_entities:
   - "[[Over-Inference]]"
   - "[[Evaluation-Integrity]]"
 source_raw:
+  - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261027-ai2-novelty-bench]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
@@ -32,6 +33,12 @@ claim_type: mixed
 ---
 
 # Evaluator Miscalibration（评估器校准错误）
+
+## 从真实失败生成有区分力的 Eval，而非生成会通过的测试（2026-12）
+
+[[20261201-latentspace-gemini4-post-training-harness]]（12:12–17:49）讨论由真实工作上下文生成任务和 rubric、快速迭代 grader 及将用户偏好纳入训练。主持人举例：为已知 bug 生成 eval 时，模型常产出本来就通过的测试；Johnson 强调任务耐久性及熟悉模型失败模式的评测设计者。
+
+**综合判断**：先冻结任务、失败证据和验收不变量；使已知错误在正当条件下失败、有效修复通过，同时检验其他合理实现与负面对照，再独立回归。真实数据、合成题、训练 grader 和留出评测是不同资产，不应无约束共享答案或将同一反馈既用于调优又作为独立证据。用户风格偏好不等于事实正确性。FrontierCode 2.0 的范围规则调整（见 [[Evaluation-Integrity]]）表明，复杂 rubric 本身也需审查，不能把规则误伤自动归因于 Agent。
 
 ## O’Reilly 教学反例：有效的替代方案被 Exact Match 排除（2026-11）
 

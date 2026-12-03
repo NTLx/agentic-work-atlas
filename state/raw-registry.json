@@ -6583,6 +6583,21 @@
       "summary_path": "wiki/sources/20261130-openai-the-future-of-the-firm.md",
       "updated_at": "2026-11-30T12:05:52+08:00"
     },
+    "20261201-latentspace-gemini4-post-training-harness.md": {
+      "archived_at": "2026-12-03T08:07:54.360Z",
+      "body_sha256": "5e0dc0bd0bc312c84a9a504cdbcdf513abe467d8e59d5e1155e84f35e5965961",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "compiled_at": "2026-12-03T16:09:00+08:00",
+      "object_sha256": "2d5f26d93f733e91195f6438761fc228f6176b8098e6b4893e44fd9a554fe0b4",
+      "object_size": 34605,
+      "raw_file": "20261201-latentspace-gemini4-post-training-harness.md",
+      "raw_object_key": "raw/2026/12/20261201-latentspace-gemini4-post-training-harness/2d5f26d93f733e91195f6438761fc228f6176b8098e6b4893e44fd9a554fe0b4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261201-latentspace-gemini4-post-training-harness.md",
+      "updated_at": "2026-12-03T16:09:00+08:00"
+    },
     "20261201-latentspace-viren-jain-connectomics.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "f312efdce52ea6a0dae6b02dd994d75e441d3b09b9d4fa82f38ec8f818b2abbf",

@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
 source_raw:
+  - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
@@ -41,6 +42,12 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Gemini 后训练与 FrontierCode：质量合同包含行为、资源和可合并性（2026-12）
+
+[[20261201-latentspace-gemini4-post-training-harness]]（4:10–12:03）将模型交付评价分为 capability、behavior、usability；长程任务还需测 token/工具调用、循环、时间及真实工作约束，而非仅终态通过。补核 [FrontierCode 2.0 原始方法说明](https://cognition.com/blog/frontier-code-2.0)（2026-10-27）：加权 rubric 设阻断条件；四模型 low→max effort 汇总的 thoroughness 检查失败率由 26.0% 降至 15.3%，scope 由 3.8% 升至 4.9%。这是检查项比例，不是任务失败率。作者承认原范围规则误伤部分合理方案并在 2.0 修订，且给出公共接口被无必要删除的具体高 effort 失败样例。
+
+**综合判断**：任务可解性、生产可合并性、执行路径、资源预算及体验分别评价；合理替代方案需纳入 rubric。固定版本回归和轮换新题互补，榜单变动不能替代真实结果。保留正负对照、独立最终验收和版本记录，避免为提高分数移动考卷。高 effort 是待测配置，不保证提升或下降；上述结果来自 benchmark 发布方，未独立复跑。
 
 ## OpenADMET：共同测量环境、盲测和参与激励（2026-12）
 
