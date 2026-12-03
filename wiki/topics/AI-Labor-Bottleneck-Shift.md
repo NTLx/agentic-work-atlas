@@ -28,6 +28,7 @@ source_raw:
   - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
+  - "[[20260227-cui-three-field-experiments-ai-coding-productivity]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
@@ -122,7 +123,7 @@ Outcome 更不一定改善
 
 ### METR 开源开发者 RCT：单任务耗时与任务数量口径不能直接合并（2025–2026）
 
-[[20250710-metr-early-2025-ai-experienced-os-dev-study]] 在熟悉大型开源代码库的高审查标准任务中测得早期 AI 工具使单任务耗时增加 19%（+2% 至 +39%），而 2026-02-24 更新因参与/任务选择偏差及并发计时失真（原参与者 -18% [-38%, +9%]，新参与者 -4% [-15%, +9%]）被作者判定为不可靠下界。该研究测量的是**单任务完成耗时**，与 Cui 等（2026，4,867 名开发者）测量的**完成任务数量**（+26.08%，SE 10.3%）属于不同口径，不可直接合并或外推为普遍端到端提效。
+[[20250710-metr-early-2025-ai-experienced-os-dev-study]] 在熟悉大型开源代码库的高审查标准任务中测得早期 AI 工具使单任务耗时增加 19%（+2% 至 +39%），而 2026-02-24 更新因参与/任务选择偏差及并发计时失真（原参与者 -18% [-38%, +9%]，新参与者 -4% [-15%, +9%]）被作者判定为不可靠下界。该研究测量的是**单任务完成耗时**，与 [[20260227-cui-three-field-experiments-ai-coding-productivity|Cui 等（2026，4,867 名开发者）]] 以随机分配为 IV 测量的**每周完成任务/PR 数量 LATE**（+26.08%，SE 10.3%）属于不同口径（参见 [[Input-Output-Outcome]] 指标分层），不可直接合并或外推为普遍端到端提效。
 
 ### Decide–Execute–Deliver：软件工程样本
 

@@ -2,7 +2,7 @@
 type: comparison
 title: Labor AI Empirical Calibration
 created: 2026-09-19
-updated: 2026-11-28
+updated: 2026-12-03
 evidence_level: high
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ source_raw:
   - "[[20260630-ramp-ai-jobs-firm-spending-workforce]]"
   - "[[20260901-dallasfed-ai-automation-job-postings]]"
   - "[[20260428-census-youre-not-hired-ai-early-career]]"
+  - "[[20260227-cui-three-field-experiments-ai-coding-productivity]]"
 ---
 
 # Labor AI Empirical Calibration（AI 劳动经济学实证校准）
@@ -27,7 +28,7 @@ source_raw:
 > [!summary] 核心用途
 > 本比较页不回答“AI 到底增加还是减少就业”这一单一问题，而是固定不同一手证据到底测量什么。企业采用、职业暴露、就业存量、招聘流量、职位发布、培训可得性和无 AI 独立能力属于不同 estimand，只有先保留各自单位、分母和时间窗，才可能进一步做联合判断。
 
-## 一张表看清当前 10 个来源
+## 一张表看清当前 11 个来源
 
 | 来源 | 观测单位 | 状态 | AI 变量 | 劳动/能力结果 | 关键数值 | 不能解释成 |
 |---|---|---|---|---|---|---|
@@ -41,6 +42,7 @@ source_raw:
 | [[20260630-ramp-ai-jobs-firm-spending-workforce]] | 美国企业 | 观察性 linked data | observed firm AI spending | total / entry-level headcount stock | High相对同强度later adopters的0–24月平均ATT：总人数+10.2%、初级log(1+y)近似+12% | entry-level hires、晋升、培训或因果效应 |
 | [[20260901-dallasfed-ai-automation-job-postings]] | occupation-industry / firm postings | 劳动力需求观测 | automatable-task exposure | online job postings | 10pp exposure 差异：约 -5%（2023末）、-8%（2025Q1）；existing firms 到 2026初约 -8–9% | 实际 hire、employment 或 layoff |
 | [[20260428-census-youre-not-hired-ai-early-career]] | industry-state × employer-employee admin | 行政 hires/employment | industry-state AI exposure | 22–24 岁 hires / employment | most-exposed quintile 10 个季度后 employment 约 -12%，主要由 hires 驱动 | observed firm adoption、培训或技能结果 |
+| [[20260227-cui-three-field-experiments-ai-coding-productivity]] | 三家企业软件开发者（4,867人） | 现场 RCT（随机分配作 IV，估计 LATE） | AI 编码助手实际采用 | 每周完成任务/PR 数量与质量代理 | 合并每周 PR +26.08%（SE 10.3%）；敏感性 +21.34%（SE 9.92%） | 固定任务耗时、全员 ITT、端到端价值或长期就业因果 |
 
 ## 不能把“方向相反”当作相互证伪
 
