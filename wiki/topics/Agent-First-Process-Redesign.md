@@ -2,7 +2,7 @@
 type: topic
 title: Agent-First Process Redesign
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-04
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - "[[Escalation-Based-Human-Oversight]]"
   - "[[AI-Deployment-Valley-of-Death]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
   - "[[20261110-latentspace-resend-designing-for-agents]]"
@@ -66,6 +67,12 @@ source_raw:
 
 > [!summary] 核心洞察
 > Agent-First 不是把 Agent 接到旧流程上，而是重新设计流程，让机器能读取目标、执行常规路径、暴露异常，并让人类从流程节点上移到治理节点。
+
+## 从连接信息到任务委托：对话式入口降低自动化建模门槛（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（8:18–11:36、36:13–44:21）给出一条产品团队的非正式采用路径：先连接少数常用信息源并做自然语言问答；再把日常工作拆成可委托任务；随后让多个 Bot 分工或路由到专业 Agent；最后才考虑端到端工作流。Matt 特别指出，非工程人员常常不是缺少可自动化任务，而是不擅长把自己的日常工作表达成自动化流程；自然语言对话降低了这一步的门槛。
+
+**综合判断**：对话式入口降低任务表达成本，但不能替代流程建模。部署时应从低风险只读任务开始，明确任务 owner、输入来源、完成判据和人工升级点；证明实际收益后，再逐步开放有限写入、主动跟进和多 Agent 协作。该采用路径是访谈启发，不是普遍成熟度模型。
 
 ## 旧流程为什么不能直接接 Agent
 

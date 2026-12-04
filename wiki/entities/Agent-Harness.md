@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-03
+updated: 2026-12-04
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
@@ -663,3 +664,9 @@ Prime Agent 将迁移任务编排成有限状态机：Planner 固化 feature 规
 
 - **证据**：[[20261025-prime-agent-rust-rewrite]]；厂商披露的 Prime Agent Rust 迁移流程。
 - **边界**：该流程依赖可执行的旧实现作为 ground truth；作者也报告 parity 覆盖外的问题由 dogfood 和内部日常使用发现，后续仍有数周人工定向、审查和修复。厂商案例不证明同一并发规模适用于缺少行为 oracle 的任务。
+
+## Personal Bot 作为轻量入口，路由到专业 Harness（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（38:44–45:46）将 Grok Bot 描述为相对轻量的 Harness：接收自然语言意图、汇聚个人/团队上下文、调用 Skills，并把重型编码任务交给 Cursor Cloud Agents。受访者称每个 Bot 有自己的云端计算机、Linux VM、终端和浏览器；官方 [Grok Bot 1.0 发布说明](https://x.ai/news/grok-bot-1-0)确认了浏览器及复杂任务能力，但本轮未独立验证 VM 的隔离、资源边界和全部插件兼容性。
+
+**综合判断**：可将产品入口与执行 Harness 分开：入口负责意图澄清、上下文检索、路由和结果沟通；专业 Harness 负责领域工具、状态管理、验证和失败恢复。一个轻量个人 Agent 可以成为多个专业 Agent 的前门，不必复制所有执行能力。模型进步可能减少临时 Prompt/Skill 脚手架，但身份、权限、隔离、审计和责任边界不是可随模型升级一并删除的“能力补丁”。与 [[Personal-AI-Assistant]]、[[Human-Agent-Teams]] 互补。

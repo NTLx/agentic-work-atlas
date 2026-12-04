@@ -7,7 +7,7 @@ aliases:
   - AXI
 definition: "面向Agent实际任务和控制循环优化工具接口、发现、输出、错误、授权及可核验终态的设计视角；AXI为其中一个作者提出的CLI设计指南。"
 created: 2026-06-22
-updated: 2026-11-28
+updated: 2026-12-04
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Agentic-Workflow-Token-Efficiency]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[20261110-latentspace-resend-designing-for-agents]]"
   - "[[20260620-l8-principal-agentic-workflow]]"
@@ -33,6 +34,12 @@ source_raw:
 ## AXI的十项原则（作者指南）
 
 [AXI原文](https://axi.md/)组织为紧凑输出、最小默认字段、带提示的截断、预计算聚合、明确空结果、结构化错误和退出码/幂等、opt-in会话上下文、内容优先、情境下一步提示、统一按需帮助。可按接口需求采用，不必强制TOON、CLI、固定字段数量或每次注入会话hook。TOON约40%节省为作者设计主张，依内容、tokenizer、字段选择和格式，不能视为端到端成本改善。
+
+## Intent Reflection：长任务执行前先验证意图（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（16:43–19:37）介绍一个极简 Skill `In Your Own Words`：让 Agent 先用自己的话复述用户意图，以检查它是否理解了目标。随着模型更擅长生成代码，失败瓶颈可能从“能否实现”转向“是否实现了用户真正想要的东西”。对长时间运行或高返工成本任务，启动前可要求 Agent 明确目标、约束、假设、未决问题和验收方式，再由用户纠正。
+
+Matt 还指出，用户掌握领域词汇有助于表达需求；与 Agent 互动可以成为学习概念和建立专业判断的过程。**综合判断**：Intent Reflection 是高风险/长周期任务的低成本预检，不应机械应用于每个简单请求；复述本身不是理解证明，仍需用具体约束和可观察结果验收。
 
 ## 关键数据点
 

@@ -9,7 +9,7 @@ aliases:
   - 人机协作团队
 definition: "人类 + AI agent 在共享工作环境中循环 handoff 的协作形态——agent 做 production work（drafting/summarizing/monitoring/preparing），人做 review/decide/redirect；核心节律是 handoff loop 而非 one-shot delegation"
 created: 2026-08-20
-updated: 2026-08-31
+updated: 2026-12-04
 tags:
   - organization
   - agentic-engineering
@@ -29,6 +29,7 @@ related_entities:
   - "[[PM-in-AI-Era]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20260820-slack-human-agent-teams]]"
   - "[[20260831-agency-and-agents]]"
   - "[[20260830-lenny-ai-third-era-persistent-ai-coworkers]]"
@@ -143,6 +144,12 @@ Tara Seshan 把工作接口的下一步描述为 **persistent coworker**：Agent
 - **[[Conversation-as-Knowledge-Base]]** 说明共享会话如何成为待提炼、审核的知识输入
 - **[[Show-and-Tell-Adoption]]** 解释 adoption 推广机制
 - **[[Skills-as-Products]]** 提供 agent scope 治理框架
+
+## Grok Bot 1.0：Team Bot 成为共享、主动的持续队友（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（7:15–14:35、31:09–35:52）展示了 Team Bot 在 Slack、Microsoft Teams 和会议中的多人协作形态：多名成员可以与同一个 Bot 对话，Bot 跟随讨论、调取既有上下文、记住团队决策，并在发现待办时主动提出接手。官方 [发布说明](https://x.ai/news/grok-bot-1-0)还声明 Bot 会学习团队偏好、尊重个人权限、对敏感动作请求确认，并检查内容是否适合发到公共频道。
+
+这比单用户的一次性 handoff 更接近共享工作环境中的持续协作，但“像同事”是产品隐喻，不意味着 Bot 自动拥有人的身份、责任或访问权。多人协作仍需要区分个人上下文与团队记忆、谁提出请求与谁有权批准、谁拥有最终任务责任；会议参与和主动跟进也要有明确范围、频率与退出控制。官方关于“学习”的描述未说明底层是否更新模型权重，不应直接称为在线训练。
 
 ## 关联概念
 

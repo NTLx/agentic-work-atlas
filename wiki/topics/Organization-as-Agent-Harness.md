@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-12-03
+updated: 2026-12-04
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
@@ -329,6 +330,14 @@ Hao 好聊趋势关于 multi-agent 组织病的文章补上了本 Topic 的反�
 - [[Multi-Agent-Pathology-and-Governance]]偏机器组织内部的群体认知和治理风险。
 - [[AI-Mediated-Organization]]偏关系地图，系统梳理人与人、人与 AI、AI 与 AI 的协作形态。
 - 本 Topic 把流程、权限、学习和组织护城河合并为一个判断：组织本身就是 Agent 的运行时。
+
+## Grok Bot：Dogfooding、Feature Flags 与内部 PMF（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（14:47–16:05、46:06–49:57）描述 SpaceXSI 团队的产品反馈机制：员工持续使用内部版本，通过 Feature Flags 试验新功能；只有获得内部用户认可的方案才进入发布候选，不合适的功能会被撤回。Matt 称团队一个月提交 11,000 个 PR，其中不足 20% 是新功能，其余主要用于可靠性、性能、修复和打磨；这些数字是受访者自报，未独立审计。
+
+团队还通过真实使用中的分歧校准产品方向，例如在定制 UI 与更多 Agent 自主性之间寻找平衡。主持人将这种团队比作模型实验室之上的 Agent Lab，是主持人的概念化描述，而非正式组织架构。
+
+**综合判断**：Dogfooding 提供高频、低延迟的产品反馈，但内部 PMF 只是发布候选门，不代表外部用户适配或生产收益。Feature Flag 应服务于可比较的真实任务，保留失败与 Unship 记录；PR 数、发布频率和功能数量不能替代用户任务完成、可靠性、成本和净效用。产品判断与用户研究仍是选择机制，不能由代码生成速度取代。
 
 ## 结论
 

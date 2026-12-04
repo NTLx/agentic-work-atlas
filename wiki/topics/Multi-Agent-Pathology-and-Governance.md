@@ -3,7 +3,7 @@ type: topic
 title: Multi-Agent Pathology and Governance
 description: "多 Agent 非默认优越解：当 Agent 从单体工具变成组织系统后，收益必须覆盖协调、从众、同质化、责任稀释与治理成本"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-04
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ related_entities:
   - "[[Model-Safety-Divergence]]"
   - "[[Emergence-World]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
   - "[[The Anatomy of an Agent Harness]]"
   - "[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]"
@@ -201,5 +202,18 @@ Multi-agent 治理的重点不是让 Agent 多说话，而是让组织结构保�
 2. **独立性、多维交叉与随机抽查**可降低部分刷分风险，不能保证不可游戏化。
 3. **审计追踪让游戏化变得困难**——决策日志 + 变更日志 + 异常日志（企业 IT 审计）
 4. **对于难以直接判定的结果**，采用可审查的代理指标与真实反馈，并记录其覆盖、误判及局限。
+
+## Team Bot：身份识别与社会语境是协作协议的一部分（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（31:09–35:52）中，Lauren 指出当前模型在多人 Slack 场景可能混淆谁在发言、谁负责任务，以及不同参与者意见的社会语境；Bot 之间已能互相沟通并交付 PR，但受访者认为协作仍不成熟。官方 [Grok Bot 1.0 发布说明](https://x.ai/news/grok-bot-1-0)称共享 Bot 能跟踪多方讨论、识别参与者，并尊重个人权限及公共频道的信息边界。
+
+**综合判断**：多人 Agent 的共享上下文至少要区分四类信息：
+
+1. **Principal**：当前采取行动的 Bot / 服务身份；
+2. **Human actor / role**：请求者、任务 owner、批准者及其明确授权；
+3. **Information scope**：个人、团队、私有线程和公共频道的可见范围；
+4. **Decision / accountability**：谁有权决定、谁接收结果、谁承担最终责任。
+
+不能让模型仅凭职位称谓、聊天语气或对话顺序推断访问权和决策权。工具服务端仍应执行权限检查；共享 Bot 的记忆和检索结果需要保留来源及可见性，不得把一个成员的私有上下文默认广播给整个团队。Agent 间消息增多不等于协调质量提高，仍需检查冲突、信息泄漏、责任稀释和实际终态。
 
 ## 结论

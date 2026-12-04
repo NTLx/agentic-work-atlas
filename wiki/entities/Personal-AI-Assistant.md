@@ -8,7 +8,7 @@ aliases:
   - Persistent Assistant
 definition: "支持个人跨会话或跨任务协作的 AI 助理，可能组合持久记忆、目标、反馈、主动服务与有界执行"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-04
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,6 +26,7 @@ related_entities:
   - "[[Memex]]"
   - "[[Exit-Sovereignty]]"
 source_raw:
+  - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20260604-openai-dreaming-memory]]"
   - "[[20261004-lenny-openai-head-chatgpt-new-era]]"
 ---
@@ -40,6 +41,12 @@ source_raw:
 - [[20260604-openai-dreaming-memory]]：2026-06发布的 Dreaming 记忆整理与 summary 管理机制支持跨会话个性化；记忆摘要不是原始来源全集，纠正、不再提及和完全删除不同。现行功能按账号与配置变化。
 - [[20261004-lenny-openai-head-chatgpt-new-era]]：Sottiaux 2026-10-04 访谈描述持续 Agent、目标、偏好、后台执行和多客户端协作；承认初始发布并不完善。DevDay 停机提醒为个人自报案例，受访者拒绝让 Dot 自主修复，恰好说明感知、通知与授权处置不同。官方[Dots产品页](https://chatgpt.com/features/dots/)为产品描述，不证明长期可用性、准确记忆、设备覆盖或安全效果。
 - Claude Cowork 与 Claude Code 为相邻工作场景，不因共享Agent能力就等同具备永久个人身份和全部跨设备状态。
+
+## Grok Bot 1.0：个人上下文扩展到团队协作（2026-12）
+
+[[20261203-latentspace-grok-bot-1-0]]（6:24–14:35、36:01–44:21）将个人助理的价值从单轮问答扩展为跨应用上下文、会议参与和主动跟进：连接日历、邮件、文档、社交平台等来源后，Bot 可以主动收集相关信息、提醒遗漏事项，并将个人任务交给专业 Agent。共享 Team Bot 又把个人助理带入 Slack、Teams 和会议，成为多人共同使用的协作入口。
+
+**综合判断**：个人助理可同时具备个人和团队场景，但这不意味着个人记忆应默认共享。个人数据、团队知识、共享决策和外部业务状态应按权威来源、主体权限及可见范围分离；主动性要有触发依据、提醒控制、动作授权和退出机制。一个全能助理还是多个专业助理，应由任务边界、数据隔离和管理成本决定。
 
 ## 设计与验收维度
 

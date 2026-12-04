@@ -6628,6 +6628,21 @@
       "summary_path": "wiki/sources/20261202-latentspace-sri-kosuri-scientific-method-biology.md",
       "updated_at": "2026-12-03T15:12:00+08:00"
     },
+    "20261203-latentspace-grok-bot-1-0.md": {
+      "archived_at": "2026-12-04T07:26:05Z",
+      "body_sha256": "a14ac87fe5ef8bff7d2fc17c78b5ad2e6684310436496fe141ea5a674ab8e733",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "compiled_at": "2026-12-04T15:26:05+08:00",
+      "object_sha256": "151332acc92fca0cfce45dbdd2a4d4cb02209b17427c3bf5f2704280d8962e7b",
+      "object_size": 78873,
+      "raw_file": "20261203-latentspace-grok-bot-1-0.md",
+      "raw_object_key": "raw/2026/12/20261203-latentspace-grok-bot-1-0/151332acc92fca0cfce45dbdd2a4d4cb02209b17427c3bf5f2704280d8962e7b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261203-latentspace-grok-bot-1-0.md",
+      "updated_at": "2026-12-04T15:26:05+08:00"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
