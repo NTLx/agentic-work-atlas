@@ -6658,6 +6658,21 @@
       "summary_path": "wiki/sources/20261204-latentspace-artificial-analysis-v5.md",
       "updated_at": "2026-12-05T04:31:06Z"
     },
+    "20261204-latentspace-ode-anthropic-ai-services.md": {
+      "archived_at": "2026-12-05T06:55:36Z",
+      "body_sha256": "f625978df34002faea6686a65b8ad785f732de1b2d2e2f5d23adc315ec3e7d28",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "compiled_at": "2026-12-05T06:55:36Z",
+      "object_sha256": "a51c9f48297dbec35cbf217f09b7e500ba9ea6b76419c235cb43f82138f46016",
+      "object_size": 105462,
+      "raw_file": "20261204-latentspace-ode-anthropic-ai-services.md",
+      "raw_object_key": "raw/2026/12/20261204-latentspace-ode-anthropic-ai-services/a51c9f48297dbec35cbf217f09b7e500ba9ea6b76419c235cb43f82138f46016.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261204-latentspace-ode-anthropic-ai-services.md",
+      "updated_at": "2026-12-05T06:55:36Z"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
@@ -7929,6 +7944,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-05T04:31:06Z",
+  "updated_at": "2026-12-05T06:55:36Z",
   "version": 1
 }

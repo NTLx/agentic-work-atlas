@@ -7,7 +7,7 @@ aliases:
   - AI 评测集
 definition: "把真实业务判断、边界案例和验收规则显式化为可复用测试样本，用来评估、迭代和迁移 AI 系统行为的关键资产"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-05
 tags:
   - AI-evaluation
   - AI-deployment
@@ -16,6 +16,7 @@ evidence_level: medium
 claim_type: mixed
 related_entities:
   - "[[Forward-Deployed-Engineer]]"
+  - "[[Ode-with-Anthropic]]"
   - "[[Tacit-Knowledge-Lock-In]]"
   - "[[Integration-Wall]]"
   - "[[Hardware-Sovereignty]]"
@@ -34,6 +35,7 @@ source_raw:
   - "[[20260930-openrouter-golden-eval-production-traffic]]"
   - "[[20260930-openrouter-agent-regression-testing]]"
   - "[[20261102-latent-space-legora-legal-agents]]"
+  - "[[20261204-latentspace-ode-anthropic-ai-services]]"
 ---
 
 # Evaluation Set（评测集）
@@ -187,6 +189,23 @@ expert-authored project worlds
 
 - **证据**：[[20261102-latent-space-legora-legal-agents]]（8:44–10:55；26:25–28:34）。
 - **边界**：来源是 Legora CTO 的一手访谈，未披露 online LLM evaluator 的 calibration、律师一致性指标或 expert-authored worlds 对真实生产分布的覆盖率；这些机制说明可行架构，不证明其评测已无偏。
+
+## Evals 决定自治度，而不只是模型排名（2026-12）
+
+[[20261204-latentspace-ode-anthropic-ai-services]]（1:00:10–1:03:15）补充了评测集的另一项用途：**决定生产系统应该采用多大程度的 Agent 自主性。**
+
+访谈描述的项目方法是：
+
+1. 为每个客户任务建立 eval set；
+2. 从最简单的确定性 pipeline 开始；
+3. 逐步比较受限模型步骤与可自主选择工具的 Agent；
+4. 只有当 Agent 在 eval 上超过较简单方案时，才增加自主性。
+
+这把 eval 从“模型采购的比较工具”扩展为“架构复杂度的验收门槛”。比较时应固定或记录任务分布、模型版本、工具、权限、上下文、预算和评分器，并同时观察质量、成本、时间、失败严重性与人工接管；否则不能判断提升来自模型、Harness 还是任务条件变化。
+
+**判断**：默认选择满足业务约束的最简单系统。Agent 的自主性是一项需要通过任务证据购买的复杂度，不是项目目标本身。
+
+**证据边界**：该流程来自服务商访谈，未公开具体 eval 集、评分器校准、holdout 设计或对照数据；可作为工程方法线索，不能当作其所有项目均已通过独立验证的证明。
 
 ## 前提与局限性
 

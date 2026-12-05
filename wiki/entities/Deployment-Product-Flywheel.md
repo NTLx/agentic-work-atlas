@@ -7,7 +7,7 @@ aliases:
   - FDE 飞轮
 definition: "将已验证局部部署中可合法复用的机制沉淀为共用产品能力，使相近任务可能减少重复工程；实际复用及净收益须独立验证。"
 created: 2026-05-22
-updated: 2026-11-28
+updated: 2026-12-05
 tags:
   - AI-deployment
   - product-management
@@ -22,12 +22,14 @@ related_entities:
   - "[[Ontology]]"
   - "[[Evaluation-Set]]"
   - "[[Tacit-Knowledge-Lock-In]]"
+  - "[[Ode-with-Anthropic]]"
 source_raw:
   - "[[当我们谈论 FDE 时，我们在谈论什么？]]"
   - "[[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？]]"
   - "[[The Return of the Deployment Company]]"
   - "[[20260730-palantir-ontology-connecting-agents-to-decisions]]"
   - "[[20260901-openai-ai-native-company-workflows]]"
+  - "[[20261204-latentspace-ode-anthropic-ai-services]]"
 ---
 
 # Deployment-Product Flywheel（部署-产品飞轮）
@@ -41,6 +43,24 @@ source_raw:
 - [[Forward-Deployed-Engineer]]第56轮：OpenAI 2026-10-22自报共用Codex harness使每项目约90% bespoke code可移除，某用例第一团队两个月、第二团队一天；范围与环境未匹配，不是全部部署平均周期或90%成本降幅。[[The-OpenAI-Deployment-Company]]的build/prove/generalize是厂商方法，不证明全面成效。
 - [[20260730-palantir-ontology-connecting-agents-to-decisions]]（2026-04-28）提出data/logic/action/security及decision lineage：决策时的上下文、选项、数据版本、应用与行动记录可供组织学习、提炼提示原则或训练；训练用途为设计设想，非已实现自动完整记录、供应商自动获得客户语料或收益实证。Onyx为虚构示例。外部系统写回不享有Ontology内部事务全部保证，详见来源页当前官方合同。
 - [[20260901-openai-ai-native-company-workflows]]既有编译描述Basis onboarding skill、Clay workspace/subagent、Exa测试与人工审核的内部复用；本轮未重核原文，不新增核销。内部经验复用不直接证明跨客户产品化。
+
+## 人力资本飞轮：Ode 的非平台型复利路径（2026-12）
+
+[[20261204-latentspace-ode-anthropic-ai-services]] 提供了一个重要边界案例：独立 AI 服务公司不一定要把每次部署都产品化为自有软件平台。Ode 将基础模型和 Claude Code 视为生产底座，主要通过工程师跨项目经验、内部 skills、playbook、临时工具和业务模式识别能力积累复利。
+
+这与传统平台飞轮不同：
+
+| 飞轮类型 | 复用资产 | 主要收益 | 关键风险 |
+|---|---|---|---|
+| 产品飞轮 | API、组件、连接器、默认工作流 | 后续部署减少重复工程 | 抽象过度、维护成本、产品化与客户差异冲突 |
+| 人力资本飞轮 | 工程判断、行业经验、协作方式、playbook | 更快理解问题、减少错误方案、提升交付质量 | 经验依赖个人、知识传承不足、规模受导师能力限制 |
+| 组织学习飞轮 | evals、模板、运行规范、案例和反例 | 提高组织自主迭代与接管能力 | 文档无人维护、知识权属不清、无法迁移 |
+
+**判断**：这并不否定产品飞轮，而是说明“可复用能力”不等于“可复用代码”。评估服务公司是否形成复利，应观察相似任务的 discovery 时间、交付周期、质量、返工和维护成本是否改善，而不是只看是否有一个平台产品。
+
+买方仍需单独核验客户资产：业务规则、evals、数据连接、配置、依赖和运行手册能否合法导出并由内部团队接管。供应商的人力资本复利与客户知识主权可以同时存在，但不会自动同时发生。
+
+**证据边界**：Ode 关于不建立通用平台、依靠人员经验和 playbook 的描述属于管理层访谈；没有公开的跨项目可比成本数据或独立迁移演练。
 
 ## 复用合同（本库综合）
 

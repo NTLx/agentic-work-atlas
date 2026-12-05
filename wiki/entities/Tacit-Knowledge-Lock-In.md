@@ -7,7 +7,7 @@ aliases:
   - 默会知识锁定
 definition: "客户关键业务知识、评测、流程或运行资产难以独立获取、解释、运行或迁移时形成的潜在切换成本；依实际权利及接管能力判断。"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-05
 tags:
   - AI-deployment
   - enterprise
@@ -17,6 +17,7 @@ claim_type: mixed
 related_entities:
   - "[[Evaluation-Set]]"
   - "[[Forward-Deployed-Engineer]]"
+  - "[[Ode-with-Anthropic]]"
   - "[[Integration-Wall]]"
   - "[[Deployment-Product-Flywheel]]"
   - "[[Layered-AI-Sourcing]]"
@@ -26,6 +27,7 @@ source_raw:
   - "[[The Return of the Deployment Company]]"
   - "[[Forward deployed engineering at OpenAI]]"
   - "[[20260811-vasuman-ai-adoption-is-a-myth]]"
+  - "[[20261204-latentspace-ode-anthropic-ai-services]]"
 ---
 
 # Tacit Knowledge Lock-In（隐性知识锁定）
@@ -39,6 +41,19 @@ source_raw:
 - 原文主张默认供应商拥有eval IP、默认退出只剩空壳；未提供代表性合同调查。实际权属、许可、保留、再利用、转移及删除需按具体合同和适用法律核查，不把作者建议当普遍法定义务。
 - [[Forward-Deployed-Engineer]]沿56轮案例：共用harness降低某些定制代码及再次部署耗时，证明不了客户拥有这些资产或可独立迁移。供应商复用与客户能力建设可以同时发生，非必然零和。
 - [[20260811-vasuman-ai-adoption-is-a-myth]]沿60轮low证据，内部共享Skill库为候选经验机制，未证明可迁移性或固定人群上限；[[20261102-latent-space-legora-legal-agents]]历史编译提供限制生产trace的反例，本轮未重新取得原转录，不新增核销或确认真实合同。
+
+## 供应商人力资本复利不等于客户隐性知识锁定（2026-12）
+
+[[20261204-latentspace-ode-anthropic-ai-services]] 补充了一个需要区分的机制：Ode 希望把跨项目经验积累在工程师、内部 playbook、skills 和工具中，而不是必然建设通用软件平台。这种供应商侧的人力资本复利本身不等于客户被锁定。
+
+客户锁定风险出现在另一层：客户特定的业务规则、例外处理、evals、提示与流程配置、数据连接、运行依赖和接管知识，如果只存在于服务商人员或不可导出的系统中，客户就无法独立维护或替换供应商。
+
+因此应分别验收两种结果：
+
+- **供应商复用**：服务商能否在合法范围内复用通用工程经验、非客户专有工具和方法。
+- **客户能力留存**：客户能否取得并理解自身业务规则、评测、配置、文档、运行手册及必要权限，并在替代环境中完成代表性任务。
+
+二者可以同时成立。合同和交付验收应明确客户专有资产、通用工具、跨客户复用许可、导出格式、版本、交接责任和退出演练；不能仅因服务商声称“经验在团队里”就推断客户资产安全，也不能将供应商通用经验一概视为客户专有知识。
 
 ## 退出合同与验收（本库综合）
 

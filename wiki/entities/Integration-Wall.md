@@ -7,7 +7,7 @@ aliases:
   - AI 集成之墙
 definition: "AI从演示进入真实业务时面临的技术、数据、权限、流程、合规、运行及组织约束；解决方式依实际任务选择。"
 created: 2026-05-22
-updated: 2026-11-28
+updated: 2026-12-05
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -15,6 +15,7 @@ tags:
   - enterprise
 related_entities:
   - "[[Forward-Deployed-Engineer]]"
+  - "[[Ode-with-Anthropic]]"
   - "[[AI-Ready-Organization]]"
   - "[[Machine-Readable-Processes]]"
   - "[[Deployment-Product-Flywheel]]"
@@ -30,6 +31,7 @@ source_raw:
   - "[[Open and closed models are on different exponentials]]"
   - "[[20260729-nejm-ai-triggered-rapid-response-mortality]]"
   - "[[20261102-latent-space-legora-legal-agents]]"
+  - "[[20261204-latentspace-ode-anthropic-ai-services]]"
 ---
 
 # Integration Wall（集成之墙）
@@ -44,6 +46,20 @@ source_raw:
 - [[The Return of the Deployment Company]]的四类风险（知识流向、数据边界、议价及退出能力）及分层sourcing是买方风险分析，不是合同统计或当前监管结论。
 - Google水文适配及NEJM AI告警部署在既有[[Open and closed models are on different exponentials]]、[[20260729-nejm-ai-triggered-rapid-response-mortality]]编译中描述实际工作流集成与长期改进；本轮未重核原始研究、临床时间线及指标，不将其作为新增效果证据。
 - [[20261102-latent-space-legora-legal-agents]]历史编译引用28:42–32:24，叙述律所已有Microsoft供应商审批和减少DPA供应商的设计选择；本轮读完整编译、原Raw已index，未重新取得转录，不核销该来源，不据此确认现行供应商、DPA条款或所有律所偏好。
+
+## Ode 的现场案例：集成与采用才是交付核心（2026-12）
+
+[[20261204-latentspace-ode-anthropic-ai-services]] 提供了几个具体的集成之墙案例：
+
+- **GRC 配置**：客户的合规软件实施依赖资深人员理解 PDF、客户流程和内部字段，再手动配置系统。AI 助手读取现有材料并调用内部 API，目标是缩短实施周期；它并没有取消实施人员的判断和最终确认。
+- **医疗 secondary review**：AI 辅助识别需要复核的编码案例并生成理由，尝试把资深人员的判断支持扩展到更多审核人员。访谈未提供独立准确率或审计结果。
+- **工作流采用**：尽量将 AI 嵌入现有 Excel、工单或业务界面，而不是默认要求员工切换到新的 chatbot。新员工 onboarding 是提取和传播隐性知识的一个切口。
+- **数据与遗留系统**：大型数据仓库、全面标准化和代码重写不是所有 Agent 项目的前置条件；但也不能据此否定数据治理或现代化。应先验证现有系统是否足以支持目标任务，再决定是否需要更大范围的改造。
+- **项目筛选**：对于缺乏明确业务结果、数据/权限不可获得或没有可信技术路径的项目，拒绝或缩小范围可能比启动大型重构更合理。
+
+**判断**：集成之墙不只是 API 和数据格式，还包括业务知识、用户行为、责任边界、审批与变更管理。模型调用能够工作，不代表生产工作流已经成立。
+
+**证据边界**：案例和周期改善主要来自公司访谈，未披露统一基线、独立审计或所有客户的平均效果；应视为交付模式示例，而非行业效果基准。
 
 ## 实际部署的最小充分合同（本库综合）
 

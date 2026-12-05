@@ -17,11 +17,11 @@ tags:
 
 | 指标 | 数值 |
 |-----|------|
-| Entity 页面 | 424 个 |
+| Entity 页面 | 425 个 |
 | Topic 页面 | 38 个 |
 | Comparison 页面 | 21 个 |
-| Raw 文章 | 387 个 |
-| Source Summary | 526 个 |
+| Raw 文章 | 388 个 |
+| Source Summary | 527 个 |
 | Output 作品 | 13 个 |
 | Research 日志 | 26 个 |
 
