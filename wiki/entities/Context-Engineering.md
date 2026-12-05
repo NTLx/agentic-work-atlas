@@ -5,7 +5,7 @@ aliases:
   - Context Engineering
 definition: "设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制，使任务质量、权限、成本与连续性满足实际合同。"
 created: 2026-04-09
-updated: 2026-11-29
+updated: 2026-12-05
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ source_raw:
   - "[[20260730-jeff-dean-1-rule-building-ai]]"
   - "[[20260924-claude-opus-5-5-context-cost]]"
   - "[[20261014-langchain-deep-agents-context-memory]]"
+  - "[[20261123-gemini-api-file-slicing]]"
 ---
 
 # Context Engineering（上下文工程）
@@ -62,6 +63,7 @@ source_raw:
 - [[20260702-anthropic-context-engineering]] 已核[官方原文](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)，官网发布2025-09-29（旧Raw日期2026-06不同）。作者提出最小充分高信号集合、明确指令与工具接口、按需检索/混合预取、compaction、结构化笔记及subagent隔离。全注意力成对计算不能证明每增加token必然降低准确率；复杂研究子Agent增益属其特定案例，摘要1000–2000 token非普适配额。按需探索可能更慢或漏读，保留必要证据。
 - [[20261014-langchain-deep-agents-context-memory]] 已核编译回读：入口控制与存量治理；offload保留可寻址内容、summarization保留允许恢复的历史、skill渐进加载、subagent上下文隔离与长期文件记忆。20K tool result/50K human message/85%为历史实现阈值，不能套用其他版本。上下文隔离非安全隔离，恢复路径不保证恢复成功；按权限及保留策略决定是否存储全文。
 - [[20260912-context-engineering-inside-the-harness]] 本轮核二手Raw全文及LangChain[2026-01-28原文](https://www.langchain.com/blog/context-management-for-deepagents)、[2026-07-29 v0.7](https://www.langchain.com/blog/deep-agents-v0-7)：工具响应20K卸载、85%摘要阈值为历史设计；强制10–20%触发并测试goal preservation与needle恢复为诊断方法。v0.7组合删默认prompt、工具描述缩43%、todo改opt-in使默认turn base input约6K→2K（−65%，非总任务token）；四模型三类评测reward差的置信区间均跨0，不证明等效。Luna token−34%、cost−15%、reward+4%；Sonnet4.6成本例外升高，作者归因两个困难任务；todo单独三模型比较略高reward/低成本在关闭时，仍有长任务、弱模型、UI适用情况。未核全部原始轨迹、现行版本或其他平台阈值。
+- [[20261123-gemini-api-file-slicing]]（Provider-specific context control pattern，已核[Google 2026-11-23 官方原文](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)）：Gemini API 支持服务端文件切片与多轮复用，适用于大 PDF/Office/OpenDocument、表格与音视频的 coarse-to-fine 上下文控制。实施与验收要点：(1) 通过 Files API 上传一次并保留稳定 URI、文件身份、版本与来源元数据，跨轮及在 `function_result` 中复用；(2) 首轮优先用 `page_text`、`transcript` 或低分辨率预览低成本定位目标区域；(3) 第二轮仅读取目标范围——文档/幻灯片按 `start_page`/`end_page`、分辨率（`low`/`medium`/`high`）与 `page_text`/`page_image` 层，表格（`.xlsx`/`.xls`/`.ods`）按 `sheet_index`/`visible_cells` 与 `data`/`formulas`/`visuals` 层，音视频按 `start_offset`/`end_offset`、`fps`、分辨率与 `transcript`/`frames`/`audio` 层，并记录每轮实际读取范围与文件版本；(4) 须以全文件或人工标注 golden set 共同验收内容覆盖、关键信息召回与答案正确性，同时记录 token、费用与延迟。限制：该能力目前是 Gemini API（Gemini 4 模型，受既有文件大小与页数上限约束）的特定产品接口，省略参数时文档默认保布局页面图像、表格默认含全部工作表求值/公式/表名；其他 Provider 的等价能力须单独验证，不得将官方或合作方测试降幅跨平台泛化。
 
 ### 组织知识、上下文经济及失败
 

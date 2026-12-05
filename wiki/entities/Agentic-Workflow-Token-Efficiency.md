@@ -6,7 +6,7 @@ aliases:
   - Token Efficiency
 definition: "在满足任务质量、权限和可靠性约束下，测量并减少Agent完成有效工作所需的推理、上下文、工具及其他运行成本；Token是成本信号而非价值指标。"
 created: 2026-05-09
-updated: 2026-11-29
+updated: 2026-12-05
 tags:
   - Agentic-Engineering
   - cost-optimization
@@ -36,6 +36,7 @@ source_raw:
   - "[[20260813-pl-tokens-token-efficiency]]"
   - "[[20260828-uber-software-factory]]"
   - "[[20260924-claude-opus-5-5-context-cost]]"
+  - "[[20261123-gemini-api-file-slicing]]"
 ---
 
 # Agentic-Workflow-Token-Efficiency（Agentic Workflow Token 效率）
@@ -64,6 +65,7 @@ source_raw:
 - [[20260828-uber-software-factory]]（已核编译回读）：以真实工作benchmark比较质量/可靠性/成本，gateway按需工具、code-mode批处理、缓存TTL与组织图谱。固定模型每千请求峰值−34%、每session峰值−52%仍非每成功任务成本；SQL和graph grounding示例非总体效果，基础设施与安全成本未披露。server和tool计数不混用。
 - [[Code-Cleanliness-Agent-Footprint]]（第78轮核原文）：特定660次试验中，过滤后input−7.1%、output−8.5%、回访−33.8%，隐藏测试比例非成功率、差异不证明等效。未测账单与长期ROI；非固定第四杠杆。
 - [[Designing the hf CLI as an agent-optimized way to work with the Hub]]（第80轮核原文）：特定Hub任务中底层API/SDK聚合token为CLI的1.3–1.8倍，多步个案最高6倍，简单读取亦有更低消耗反例；skill减少约三成命令但token相近或略升。[[20260606-the-minimill-of-ai]]（第80轮核原文）：个人系统双队列正文报告吞吐+25%，官网导语称三倍，口径未解；无独立质量/成本对照。[[20260813-pl-tokens-token-efficiency]]（第83轮核原文及MirrorCode v1 §3.2/Table5）：Zstd/Pandoc未显示静动态语言普遍优势；MirrorCode已解决任务中Opus4.7/GPT-5.5语言token倍率最大最小比1.64/1.63，条件化成功且任务/模型特定。短源码不等于低总成本，也不证明语言无关；需核真实质量、安全、维护及全部尝试成本。[[20260530-cursor-developer-habits-report]]、[[20260528-corporate-america-ai-rationing]] 保留来源入口，不以旧9倍/7倍建立通用排序。Vercel历史67%降幅本轮未复访，原链接保留为待核入口：https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less 。
+- [[20261123-gemini-api-file-slicing]]（Provider-specific 多模态上下文预算策略，已核[Google 2026-11-23 官方原文](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)）：以服务端按页码、工作表/单元格、时间区间、内容层与分辨率/fps 切片并复用 Files API URI，替代一次性全文件摄入或客户端沙箱渲染（详细接口与参数见 [[Context-Engineering]]）。应采取“先低成本文本/转录/低分辨率定位，再局部高精度读取”的两段式策略，并与全文件或 golden set 共同核验内容覆盖、关键信息召回、答案正确性及总 token/费用/延迟，避免只压低 token 而漏读关键信息；文中引述的早期合作方降幅（如文本抽取 skimming 比整页渲染少用 14× token）属首发公告引述且仅限 Gemini API 特定环境，不得外推至其他模型平台或任务。
 
 ## 前提与局限性
 
