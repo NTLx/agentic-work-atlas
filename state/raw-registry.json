@@ -6643,6 +6643,21 @@
       "summary_path": "wiki/sources/20261203-latentspace-grok-bot-1-0.md",
       "updated_at": "2026-12-04T15:26:05+08:00"
     },
+    "20261204-latentspace-artificial-analysis-v5.md": {
+      "archived_at": "2026-12-05T04:31:06Z",
+      "body_sha256": "95cee7efbf0237e08ed5b7d3f775e314b8d2296c64ba2775666b0917b402b91e",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "compiled_at": "2026-12-05T04:31:06Z",
+      "object_sha256": "ac003b5b8836d5558c0f34957ba2f2a2023cb55e665df1eb98fbdc09ccdfd189",
+      "object_size": 158966,
+      "raw_file": "20261204-latentspace-artificial-analysis-v5.md",
+      "raw_object_key": "raw/2026/12/20261204-latentspace-artificial-analysis-v5/ac003b5b8836d5558c0f34957ba2f2a2023cb55e665df1eb98fbdc09ccdfd189.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261204-latentspace-artificial-analysis-v5.md",
+      "updated_at": "2026-12-05T04:31:06Z"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
@@ -7914,6 +7929,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-02T19:45:32+08:00",
+  "updated_at": "2026-12-05T04:31:06Z",
   "version": 1
 }

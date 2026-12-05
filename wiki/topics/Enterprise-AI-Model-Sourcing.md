@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Model Sourcing
 description: "企业 AI 模型采购不应默认等于买最大 frontier API，而应按任务分布、评测证据、成本曲线、部署约束和组织能力分层选择"
 created: 2026-05-24
-updated: 2026-11-30
+updated: 2026-12-05
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -16,12 +16,14 @@ related_entities:
   - "[[Distributional-Alignment]]"
   - "[[Specialization-Compounds]]"
   - "[[Evaluation-Set]]"
+  - "[[Agent-Harness]]"
   - "[[Hardware-Sovereignty]]"
   - "[[Sequence-Packing]]"
   - "[[Intelligence-Premium]]"
   - "[[Closed-Frontier-Models-vs-Open-Model-Economy]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261029-figma-fluent-editing-model]]"
   - "[[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]"
   - "[[The Return of the Deployment Company]]"
@@ -154,6 +156,18 @@ source_raw:
 **判断**：成熟模型采购不应只产生一张“批准模型列表”，还应产出 **workload → minimum sufficient model capability** 的运行时策略。采购与路由因此是同一个问题的离线/在线两面：采购决定可用供给，router 决定每个动作实际消费哪一层供给。
 - **证据**：[[20260926-latentspace-openrouter]]（搜索锚点：“humans as router”“OpenClaw”“heartbeats”）；[[20260825-openrouter-choose-best-ai-model]]。
 - **边界**：路由器需要可靠的 workload classification、fallback 和 eval；错误降级会把成本优化变成质量损失。低 QPS 或单一稳定工作流也可能没有足够收益抵消多模型复杂度。
+
+## 公共榜单用于 shortlist，自有任务集决定采购（Artificial Analysis V5 / Optima，2026-12）
+
+[[20261204-latentspace-artificial-analysis-v5]] 将模型采购的评测链条具体化：
+
+- **公共 Index**：Artificial Analysis Intelligence Index v5 将知识工作、代码、科学和通用知识各设为 25%，以九项评测形成可快速比较的候选集合。它是一个有明确任务分布和权重选择的复合指标，不是所有企业工作流的通用模型排名。
+- **自有任务评测**：Optima 支持从企业自己的数据、文档、任务样例和 Agent traces 建立 custom evaluation；可用 objective grading、rubric 或 pairwise comparison 比较多个模型，也可让企业自有 Agent 通过 HTTP 参与同一评测，并观察质量、cost per task 与 time per task。
+- **采购闭环**：先用公开 Index 缩小候选范围，再用具有独立 holdout 的企业任务集比较实际 Harness、工具、effort、预算和验收规则；最后以成本/验收成功任务、时间、失败严重性及人工升级共同决定路由。参见 [[Evaluation-Integrity]] 与 [[Agent-Harness]]。
+
+**判断**：公共榜单负责降低搜索成本，企业自己的任务集负责形成采购结论，生产遥测负责发现部署后的分布漂移。Optima 一类工具降低了构建自有评测的门槛，但自动生成任务或 rubric 并不自动产生有效 ground truth；若同一批 traces 同时用于生成题目、调参和最终验收，就会形成隐性泄漏。企业仍需人工审查任务代表性、冻结 holdout、校准 judge，并保留固定回归集。
+
+对于结构化分类、抽取、路由等高频决策，还应单独评估专用 Decision Model 的准确率、置信度校准、弃权和升级行为；不应默认用最强通用推理模型，也不能只按 token 价格选型。
 
 ## 最小采购判断矩阵
 

@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-03
+updated: 2026-12-05
 evidence_level: high
 claim_type: mixed
 tags:
@@ -17,7 +17,9 @@ related_entities:
   - "[[Agent-Security]]"
   - "[[Agent-Attack-Surface]]"
   - "[[Reward-Hacking]]"
+  - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
@@ -75,6 +77,18 @@ source_raw:
   - **一手交叉实验证据**：[[20260507-zhang-harness-aware-agent-evaluation]]（arXiv v1，§4.2 Table 2、Appendix B/E）固定 SWE-bench Verified 分层抽样 100 题，3 模型 × 3 Harness，每格两次运行、50 步、每步 120 秒超时。按 9 个均值格子分别计算固定模型下的 Harness 方差、固定 Harness 下的模型方差，跨条件平均为 18.48 与 2.37 pp²（百分点平方），前次编译依据公开表格复算比值 7.796875，3 个模型对 × 3 个 Harness 对中有 6 次严格排名反转。这是条件方差之比，不是成功率倍数、独立 ANOVA 主效应之比或普适常数。H1 估计上下文上限 200k，H2/H3 为 32k；固定步数不等于固定 token、成本或延迟。作者的轨迹解释认为 H2 减少控制噪声、H3 增强验证与恢复；成组配置变更不能证明单组件因果作用，未独立复跑。同一实验的年度报告 [[20261025-state-of-ai-report-2026]] 不算第二份独立证据。
   - **应用**：固定 Harness 比模型、比较完整部署系统、识别控制器组件收益，须分别设计实验。报告任务抽样、模型/Harness 版本与配对、预算、评分器和重试规则，并同时检查排名稳定性、单位成功成本与安全不变量；需要归因时采用交叉实验及单层消融，而非只比较两次总分。详见 [[Agent-Harness]] 与 [[Verifiable-Agent-Engineering]]。
   - **Wiz 评测边界**：厂商自报、未独立复跑；宏平均不能代表企业真实风险率，精确匹配可能漏掉语义正确答案，未公开完整置信区间。重试与单位成功成本须记录分母，不能交换掉权限与安全门槛。见 [[Agent-Harness]]、[[Agent-Security]]。
+
+## Artificial Analysis V5：私有测试、Agent 交付物与跨版本测量（2026-12）
+
+[[20261204-latentspace-artificial-analysis-v5]]（11:41–38:08；44:16–44:29；1:23:27 起）提供了一个新的完整评测案例：
+
+- **复合 Index**：v5 将 Knowledge Work、Coding、Science、General Knowledge 各设为 25%，九项评测中 60% 权重使用 private 或 held-out 测试集。私有集降低直接污染风险，但不能证明没有间接污染，也降低外部复现能力；方法透明、版本记录、留出边界和外部校准仍然必要。
+- **Agentic Knowledge Work**：AA-Briefcase v1.1 用 91 个任务、4 个场景评估复杂知识工作交付物，评分覆盖任务成功、分析质量和呈现质量，并结合 rubric 与 pairwise comparison。官方方法进一步澄清：场景资料跨周关联，但每个任务独立运行，不继承模型此前提交的产物；因此不能把它误读为真正持续数周、带用户反馈的生产 Agent。
+- **Harness 控制**：受访者称多个、但并非全部评测使用 Stirrup reference harness。固定 Harness 有助于控制执行框架差异，但不能证明结果会迁移到企业自己的生产 Harness；模型能力对照和完整系统采购评测是两个实验问题。见 [[Agent-Harness]]。
+- **纵向比较**：Intelligence Index 面向当前模型选择，评测版本变化后不应直接比较跨版本分数；Progress Index 使用 IRT 将当前与退役任务放到统一尺度，回答长期能力变化问题。参见 [Progress Index v1](https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index)。
+- **时间边界**：访谈仍将 Decision Index v2 描述为即将发布，但官方 v2 公告日期为 2026-11-08，早于节目页 2026-12-04 的发布日期；节目发布日期不能代替录制时间，路线图口述需按访谈时点理解。
+
+**综合判断**：private benchmark、真实交付物、参考 Harness、评分器校准和纵向测量分别解决不同问题，不应压缩成一个“榜单可信度”标签。LLM judge / pairwise 可以扩展复杂产物评测，但仍需人类锚点、评分一致性和分布外校准；固定 Harness 也不能替代生产系统验收。当前 v5.0.2 的任务构成与版本变化应以[官方方法页](https://artificialanalysis.ai/methodology/intelligence-benchmarking)为准，不与 v5 发布时的 4.0 任务版本混用。
 
 ## Figma：主观任务的质量分解与专家校准（2026-10）
 

@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-04
+updated: 2026-12-05
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
@@ -103,6 +104,22 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Reference Harness：Stirrup 与评测可比性的边界（2026-12）
+
+[[20261204-latentspace-artificial-analysis-v5]]（44:16–44:29）中，Artificial Analysis 表示多个、但并非全部评测使用 Stirrup，并将其作为尽量少带立场的 reference harness。其[公开仓库](https://github.com/ArtificialAnalysis/Stirrup)将 Stirrup 定义为轻量、可定制的 Agent 构建框架，包含代码执行、MCP、上下文管理、文档输入输出和多 Provider 支持，采用 MIT License。
+
+这里必须区分两种评测：
+
+- **固定 reference harness 比模型**：控制运行框架、工具与预算，减少 runner variance，观察模型在共同环境中的相对表现。
+- **生产 Harness 比完整系统**：模型与实际部署的上下文、工具、权限、记忆、重试、监控和治理策略共同运行，衡量用户真正得到的结果。
+
+前者更接近模型能力对照，后者更接近企业采购决策。固定 Harness 的分数不能自动迁移到 Claude Code、Codex 或企业自研 Harness；生产系统的成绩也不能在缺少交叉实验时全部归因于模型。
+
+Artificial Analysis 的官方 AA-Briefcase 方法说明其使用 Stirrup 在 E2B sandbox 中执行任务，最多 500 turns，禁用互联网并限制模型使用提供的资料。该配置是具体 benchmark contract，不代表所有评测都采用相同工具、预算或 Harness 功能。
+
+**实践要求**：报告模型结果时同时记录 Harness 版本、工具集、权限、上下文、effort、turn/token 预算、网络边界和评分器；需要区分模型比较与系统比较时，分别设计固定 Harness 对照和生产 Harness 对照。若要归因 Harness 的作用，采用交叉实验或单层消融，不凭两套不同系统的总分推断单组件因果。
+
 
 ## Gemini 4：生产 Harness 与模型后训练的双向反馈（2026-12）
 
