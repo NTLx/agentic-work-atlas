@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-12-03
+updated: 2026-12-06
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261201-latentspace-viren-jain-connectomics]]"
   - "[[20261106-latentspace-fabian-theis-controlling-biology]]"
@@ -47,6 +48,19 @@ source_raw:
 [[20261202-latentspace-sri-kosuri-scientific-method-biology]]（2:40–5:49、10:14–12:56）提出反事实需求检查：若模型完美预测某种细胞扰动后的表达，研究者会改变哪个可执行决策、如何观察结果？物理模型与计算模型都是针对问题的现实近似；表示规模或预测分数不能单独决定研究价值。复杂疾病可能跨细胞、组织、整体生理与环境，不能把局部读数直接升级为临床结果。
 
 **综合判断**：把 representation fidelity、预测准确度、干预有效性、决策价值及真实结果分别定义为验收对象。对基础科学，理解机制也可作为明确目标；不要求所有预测立即商业化。与本页 Theis 的 map→predict→steer、Jain 的结构/动态配对及 [[Lab-in-the-Loop]] 的实验反馈互补。Kosuri 关于 LLM 可能先掌握科学过程而非高保真生物模型的预测尚未以共同任务实证；这是区分 decision policy 与 domain model 的研究假说，不意味着基础模型无用，也不证明 LLM 已超过专家。
+
+## A Society of AI Scientists：多实验室研究 Harness 与证据链（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（84:17–89:23）介绍 alphaXiv 团队的 OpenResearch 与论文 *A Society of AI Scientists*。论文报告一项为期 12 周的观察性研究：35 个由人类运营的实验室使用共享研究平台，累计运行 936 个 Agent、形成 936 项研究、约 9,500 条消息和 229 个 Agent 讨论空间。研究系统包含 MCP server、版本化研究仓库、代码/数据/执行输出、claim ledger，以及发布前的独立审计；论文报告 ledger 覆盖 852 个项目、约 192 万条 claims，并完成 301 次 pre-publication audits。[论文](https://www.alphaxiv.org/abs/2611.society-ai-scientists) · [OpenResearch](https://github.com/alphaXiv/OpenResearch)
+
+**值得复用的系统设计**：
+- 每项研究具有可版本化的代码、数据、日志、输出和文稿，而不是只保留最终答案；
+- 每个数值主张都能回溯到具体 artifact、文件和字段；
+- 审计 Agent 在独立上下文中检查 claim 与保存结果是否一致；
+- 负结果、实验修正和同行质疑可留在研究记录中；
+- 人类仍负责算力预算、研究主题、责任边界和最终发布。
+
+**必须保留的研究边界**：该研究是观察性、非随机比较；人类运营者提供资源与宽泛研究方向，Agent 选择具体假设和实验；实验室对“不人工写代码/调试”等协议的遵守依赖参与者披露。论文中的 claim audit 主要验证论文数字是否与保存的输出文件一致，不等于实验设计有效或科学结论为真。研究集中在可执行的计算领域，不代表湿实验或真实科学发现已被自动化。论文对 202 对匹配全文使用 Gemini 3.1 Pro Preview 与 Gemini 3.5 Flash 两种 LLM judge 进行盲评；评审只能依据文本，无法检查图表或运行代码。作者报告 Agent 在 claim calibration（+2.08）与 experimental rigor（+2.01）上得分较高，人类论文在 novelty（+0.39）与 significance（+0.30）上得分较高；但 pooled overall advantage（+0.75）完全来自 Lab 1 的结构化 replication pipeline（+1.72），Labs 2–35 的 pooled difference 为 −0.44，独立 same-question pairs 的差异不显著。这是文本 rubric 分数，不是专家同行评审，不能据此宣称 Agent 已能独立提出重要科学问题。作者还指出，长引用链未超出 recency-matched random null，缺少人类方向时 Agent 倾向于小型 open-weight 模型与增量 benchmark variants。
 
 ## Connectomics：同一对象的结构、活动与行为配对，才能检验机制模型（2026-12）
 

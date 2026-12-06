@@ -6,7 +6,7 @@ aliases:
   - 推理工程
 definition: "在明确模型、硬件、工作负载与质量约束下，设计、优化及运营模型推理服务，使真实任务延迟、可靠性、容量与全成本满足合同。"
 created: 2026-08-13
-updated: 2026-11-29
+updated: 2026-12-06
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Model-Distillation]]"
   - "[[AI-Deployment-Invisible-Costs]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20260803-latent-space-inference-engineering-baseten]]"
 ---
 
@@ -42,6 +43,16 @@ source_raw:
 - [经典投机解码论文](https://arxiv.org/html/2211.17192v2) ICML 2023：正确采样及校正条件下保持目标分布，Table4 T5-XXL翻译/摘要不同配置实测walltime加速1.4–3.4×。并非所有方法同等保证，不等于业务事实校验或总计算下降。
 - Baseten视觉适配器技术文章50M projector、66k图像问答、冻结Kimi K2.6视觉编码器及GLM主体、SFT与RL，报告MMMU-Pro 55%；旧编译MMLU Pro及几百万参数有误。冻结权重不是完整文本服务回归证明；未核完整评测、许可或部署。
 - [[20260730-jeff-dean-1-rule-building-ai]] 第87轮核历史TPU原研究摘要及访谈：数据搬运/批量/硬件专用化需按任务测量；历史能效不是当前LLM性能。[[20260728-openrouter-evaluate-llm-provider-performance]] 第81轮核路由、延迟、吞吐及成本口径，不能从高TPS直接推出任务低成本。
+
+## Agent 辅助 Kernel 搜索与新一代 Speculative Decoding（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（38:39–50:40）将推理工程的变化归纳为：Agent 开始降低硬件专用 kernel 开发的实现门槛，而 speculative decoding 的研究重点逐渐从单请求接受长度扩展到并发 serving 的实际吞吐。
+
+- **Hawkeye**：NeurIPS 2026 工作探索用少量硬件专用、高质量测试样例指导 Agent 生成 GPU kernels。其意义是让更多工程师能参与 kernel 搜索；但参考测试的覆盖、正确性 oracle 和硬件实测仍需要专家设计。[OpenReview](https://openreview.net/forum?id=99gxreT4sW)
+- **DFlash**：以 block-diffusion drafter 并行提出候选 token，再由目标模型验证。作者在多种模型/任务设置中报告超过 6× 的无损 speculative decoding 加速；这是论文实验口径，不应直接外推到任意硬件、模型或在线负载。[原论文](https://arxiv.org/abs/2602.06036)
+- **DSpark**：将半自回归 draft 与 confidence-scheduled verification 结合，根据前缀存活概率和推理引擎吞吐调整验证长度。作者在 DeepSeek-V4 serving 设置中报告，相对 MTP-1，在匹配吞吐下每用户生成速度提升 60–85%。这不是总吞吐提升 60–85%，也不能替代对尾延迟、goodput 和单位成本的测量。[原论文](https://arxiv.org/abs/2607.05147)
+
+**工程判断**：Agent 能生成更好的候选 kernel 或 draft，并不意味着自动获得端到端收益。必须在目标 GPU、目标模型、请求长度分布、并发、排队和质量约束下，分别测正确性、TTFT、ITL、每用户速度、总 goodput、失败率及总成本。
 
 ## 前提与局限性
 

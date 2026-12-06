@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-12-02
+updated: 2026-12-06
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261118-openai-inside-codex-sandbox]]"
   - "[[20261118-openai-managing-frontier-ai-risk]]"
   - "[[20261029-openai-updated-model-spec]]"
@@ -112,6 +113,20 @@ Control Room 自报从收到 halt 指令到停止进一步模型输出不超过 
 > 本页目前是一个**结构地图**，不是“完整安全已经得到证明”的定理。现有材料支持五阶段的对象与接口边界，但尚未闭合所有行动面、真实责任人、撤销时限和恢复效果。
 
 攻击入口与信任转换点参见 [[Agent-Attack-Surface]]：不可信输入可能沿检索、上下文、记忆、工具及协作链传播。本页在该地图上继续追问检测、判定、授权、执行及恢复的责任与实际控制；两张地图不能相互替代。
+
+## 客户端携带的加密 Reasoning Blocks：跨会话与模型边界（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（约 1:03:39–1:06:45）讨论了 *Stealing Reasoning Traces from Proprietary LLM APIs*。论文指出，部分供应商把加密 reasoning blocks 返回客户端，并要求客户端在后续请求中带回；作者报告这些 blocks 在同一供应商生态内可跨会话、用户和兼容模型互换，较弱模型可能被用作解码端。[原论文](https://arxiv.org/abs/2608.09867)
+
+作者从 6,708 条公开轨迹中重建 315,320 个 reasoning blocks，报告 328 个会话（4.9%）至少包含一项真实敏感信息，1,028 个 blocks（0.3%）含隐私泄漏；识别出 367 项 PII artifacts 和 182 项 credentials。论文还讨论知识产权提取、隐藏危险信息泄漏，以及通过加密块传播不可见 prompt injection 等攻击面。上述数字来自作者对公开日志的研究，不是供应商内部流量的总体泄漏率。
+
+**安全含义**：
+- 加密或 opaque 不等于可以公开记录、跨用户重放或跨模型复用；客户端持有的 token/block 仍应按敏感状态处理。
+- 应将密文与会话、用户、模型版本及用途绑定，避免仅凭有效密文即可跨信任域接受；日志、调试导出和公开仓库应默认脱敏。
+- 不能让低信任模型或不受控 Agent 获得可解码高信任模型内部状态的接口；对共享状态、工具输出和后续请求做来源与权限校验。
+- 发生泄漏时，需要能撤销相关状态、轮换凭据并追踪哪些日志/会话可能受影响。
+
+**边界**：论文报告了对多个供应商生态的研究结果，并提出密码学和系统层缓解措施；不能据此推断所有当前 API 版本都存在相同实现或风险程度。
 
 ## 五阶段安全闭环
 

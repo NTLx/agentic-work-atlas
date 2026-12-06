@@ -7,7 +7,7 @@ aliases:
   - Mech Interp
 definition: "通过测量、解码并因果干预模型内部激活与计算结构，解释模型为何产生某类行为的研究方法"
 created: 2026-10-18
-updated: 2026-11-29
+updated: 2026-12-06
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[World-Model]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261018-lenny-emmanuel-ameisen-interpretability]]"
   - "[[20260923-latentspace-eric-biosecurity]]"
   - "[[20261010-latentspace-biohub-deepmind-protein-folding]]"
@@ -61,6 +62,21 @@ Ameisen 在 2026-10 的访谈中给出两个关键层次：首先在大量文本
 
 - **证据**：[[20261018-lenny-emmanuel-ameisen-interpretability]]；补核[Mapping the mind（2024-05-21）](https://www.anthropic.com/research/mapping-mind-language-model)、[On the Biology of a Large Language Model（2025-03-27）](https://transformer-circuits.pub/2025/attribution-graphs/biology.html) Method Overview、Multi-step Reasoning、Planning in Poems、Multilingual Circuits、Limitations。后者使用跨层transcoder近似替代原模型，归因图不是精确计算图；Dallas→Texas→Austin之外还存在shortcut。两种韵脚特征干预在25首抽样诗的所报告实验中约70%生成目标韵脚，非自然规划率。作者自评约四分之一尝试提示获得满意洞察，非准确率或安全检测率；长提示、多步推理、注意力计算、未激活特征和重构误差限制覆盖。
 - **边界**：当前方法只能覆盖部分内部机制；被成功解码的 feature 不等于模型的完整内部算法，也不能把“未检测到异常”当成安全证明。
+
+## 统计—因果重估：The Dead Salmons of AI Interpretability（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（59:57–63:39）讨论的 *The Dead Salmons of AI Interpretability* 提醒：如果统计设计不充分，feature attribution、probing、sparse autoencoders，甚至部分因果分析，也可能在随机初始化网络中产生貌似可信的解释。[原论文](https://arxiv.org/abs/2512.18792)
+
+论文主张将解释视为统计模型中的估计量，明确提出替代计算假设，并对不确定性、可识别性、假阳性和泛化能力进行检验。这不是“所有 SAE 或机制可解释性结果都无效”，而是要求解释主张具备更严格的反事实和统计证据。
+
+**对机制研究的验收要求**：
+- 使用随机初始化、未训练网络及其他有意义的 null baselines；
+- 控制样本量、多重比较和分析选择带来的假发现；
+- 预先说明解释应区分哪些竞争机制，并量化不确定性；
+- 通过内部干预、未见输入预测和独立复核检验因果作用与泛化；
+- 区分“找到了相关表征”“改变该表征会影响行为”和“解释了完整计算机制”三个不同强度的主张。
+
+**边界**：论文提出的是统计—因果方法论框架与对现有实践的批评，不是对所有解释方法逐一复现后的总否定。
 
 ## 与 Model Introspection 的区别
 

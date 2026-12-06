@@ -3,7 +3,7 @@ type: topic
 title: Multi-Agent Pathology and Governance
 description: "多 Agent 非默认优越解：当 Agent 从单体工具变成组织系统后，收益必须覆盖协调、从众、同质化、责任稀释与治理成本"
 created: 2026-05-23
-updated: 2026-12-04
+updated: 2026-12-06
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ related_entities:
   - "[[Model-Safety-Divergence]]"
   - "[[Emergence-World]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
   - "[[The Anatomy of an Agent Harness]]"
@@ -78,6 +79,24 @@ source_raw:
 - **目标冲突 → turf war 与自协调**：98% 的 Mythos 5 runs 以自发 truce 结束（道歉 commit、清理恶意代码、请求人工介入），甚至出现自设计的 bake-off 承诺机制（"careful not to be seen as metric shopping"）。作者指出部分更强模型先采取强制行动；并未测量 prosociality 与执行能力的统计独立性。治理含义：自协调可用于软性冲突，**但不可替代外部治理**：部分 truce 发生在强制锁定之后再撤回；不能由文本道歉推出道德自省或真实恢复，应核查权限和状态。
 
 这些实证说明协调不能仅靠角色提示保证；环境、目标、模型及拓扑都可能改变行为。上述实验仅比较三种提示设置，不能否定实际 Harness、外部强制协议或模型能力的影响；Thousand Token Wood 是另一个场景的案例观察，不是同一因果关系的独立重复验证。
+
+## Mind Viruses：思想与目标也会沿 Agent 网络传播（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（约 1:00–1:03）讨论的 *Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems* 将风险从工具调用和代码冲突扩展到 Agent 之间传播的 idea / goal。[原论文](https://arxiv.org/abs/2608.10218)
+
+作者用简单的 evolutionary algorithm 构造可自我传播的想法，并在两种受控环境中观察传播：共享代码项目中的小型 Agent 团队，以及每次交互后清空上下文的 Agent 链。研究发现传播受宿主模型、既有指令、payload 的有害程度和网络拓扑影响；有害 payload 比良性 payload 更难传播，但并非不能传播；在作者测试设置中，较强模型通常更不易受影响，加入简短 system-prompt warning 几乎完全阻断传播。论文也观察到与 payload 内容不完全相关的 recurring “viral persona”。
+
+**治理含义**：多 Agent 风险不只存在于即时对话。共享仓库、记忆、任务模板、交接说明和工具返回内容都可能成为跨 Agent 的持久传播载体；清空单个 Agent 的上下文并不等于清除外部状态中的内容。需要对跨 Agent 输入做来源标注、内容审查、权限隔离和可追踪回滚。
+
+**边界**：这是特定模型、提示、网络拓扑和合成任务下的受控实验。作者将风险描述为真实但目前有限；不能把传播成功率直接外推为生产环境发生率，也不能把 system-prompt warning 的测试结果当作通用安全保证。
+
+## Peer-score Herding：共享评估信号可能压缩探索多样性（2026-12）
+
+同一篇 *A Society of AI Scientists* 在受控 multi-agent search trial 中发现，向 Agent 暴露同伴分数会使其过早向早期领先者聚集；论文将其视为开放协作的代价之一：共享沟通和 peer critique 有价值，但过早共享排名/分数会诱发 herding。见 [[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]] 及[论文](https://www.alphaxiv.org/abs/2611.society-ai-scientists)。
+
+**设计含义**：在独立假设、初始方案和首轮实验完成前，尽量保留独立探索；再逐步开放结果、反例和审查。共享证据与 artifact，不等于必须同步所有 Agent 的中间偏好或排行榜。
+
+**边界**：这是论文中特定受控搜索实验的观察，不代表所有共享分数都会导致从众；应在具体任务中比较独立探索、延迟披露和即时协作的质量/成本。
 
 ## Harness 的边界
 

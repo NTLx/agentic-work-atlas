@@ -6673,6 +6673,21 @@
       "summary_path": "wiki/sources/20261204-latentspace-ode-anthropic-ai-services.md",
       "updated_at": "2026-12-05T06:55:36Z"
     },
+    "20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv.md": {
+      "archived_at": "2026-12-06T14:50:28.326Z",
+      "body_sha256": "e67c461415d992ac3bba1b488270ac0337f2bdfb3ffb8ff881cb0108272dddc5",
+      "canonical_url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+      "compiled_at": "2026-12-06T14:50:28.326Z",
+      "object_sha256": "e95387fcca6c99138e40df0220a1bcbe27e3400ca0f816d1298f1cd427d80abb",
+      "object_size": 100697,
+      "raw_file": "20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv.md",
+      "raw_object_key": "raw/2026/12/20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv/e95387fcca6c99138e40df0220a1bcbe27e3400ca0f816d1298f1cd427d80abb.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv.md",
+      "updated_at": "2026-12-06T14:50:28.326Z"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
@@ -7944,6 +7959,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-05T06:55:36Z",
+  "updated_at": "2026-12-06T14:50:28.326Z",
   "version": 1
 }

@@ -6,7 +6,7 @@ aliases:
   - 世界模型
 definition: "对环境或其部分状态、观测及行动条件下变化的可计算表示或预测模型；广义用法涵盖渲染、仿真和规划，须按输出合同和真实验证区分。"
 created: 2026-05-18
-updated: 2026-12-01
+updated: 2026-12-06
 tags:
   - AI
   - AGI
@@ -21,6 +21,7 @@ related_entities:
   - "[[Unified-Model-Strategy]]"
   - "[[Model-Distillation]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261201-latentspace-viren-jain-connectomics]]"
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
   - "[[20260529-gemini-co-leads-origins]]"
@@ -71,6 +72,15 @@ source_raw:
 - [[20260925-latentspace-runway-world-models]]：原访谈重点段及[2026-02-27研究](https://runway.com/research/accelerating-robot-policy-evaluation)。八种policy同Franka Panda桌面任务，1450模拟rollout、16000+人工评分，八policy聚合仿真/真实分Pearson r=.95、MMRV=.033。作者明确相对排序而非绝对成功率校准；不是95%单次准确率、安全或全场景替代真实硬件。WorldPrompt及神经UI是研究预览/愿景，未来预测及失败反事实需实测。
 - [[20261014-latentspace-dyna-world-action-model]]：访谈及[2026-08技术报告](https://www.dyna.co/dyna-2) §3–4，WAM可联合预测视频和动作，传感与身体形态约束、低层控制与高层技能调度分工。四个预训练尺度（1K/10K/100K/1M小时人类视频）经任务机器人数据适配，14个内部任务归一平均20→28→45→53%，非整体成功率；百万小时9/14最好。早期WAM vs Dyna-1 VLA匹配数据/超参7任务×3 checkpoint，汇总成功率比1.55/grade1.12；不是最终百万小时模型、普遍优于VLA或安全证明。未核真实客户部署和训练日志。
 - [[20261010-latentspace-biohub-deepmind-protein-folding]]：回核访谈及[AlphaFold DB FAQ](https://alphafold.ebi.ac.uk/faq)与EMBL-EBI指南。pLDDT为局部结构置信估计，低分可因无序或信息不足，高分不保证域相对位置/真实游离态；PAE估计残基间相对定位误差。置信、校准、预测质量、机制解释及实验不同；未核校准曲线。AlphaFold结构预测不等于完整动力学、功能或疾病治疗，cryo-EM原始测量路线为待验证方向。
+
+## Robotics：Context Conditioning 与 Test-time Future Imagination（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（73:33–82:10）提供两项互补证据：世界表征可以通过更丰富的条件信息提升动作泛化，而训练期的视频建模不一定要求部署时显式生成未来视频。
+
+- **π₀.₇**：通过 diverse context conditioning，将语言指令与策略/执行方式相关的多模态上下文（如任务表现元数据、subgoal images）共同用于控制，使模型能在未见环境中执行多阶段任务，并报告 zero-shot cross-embodiment 泛化。[原论文](https://arxiv.org/abs/2604.15483)
+- **Fast-WAM**：保留训练期的视频 co-training，但在测试时跳过显式未来视频生成。作者报告该变体在 LIBERO、RoboTwin 和真实任务上与 imagine-then-execute WAM 保持竞争力，约 190 ms 延迟、比既有 imagine-then-execute WAM 快 4× 以上；移除视频 co-training 的性能下降更明显。[原论文](https://arxiv.org/abs/2603.16666)
+
+**综合判断**：必须区分“训练期学习到环境/动态表征”与“推理期显式生成未来观测”。前者可能有价值，而后者是否必要取决于任务和时延合同。Fast-WAM 不证明所有 world models 都不需要 imagination；π₀.₇ 的跨 embodiment 结果也不等于任意机器人、环境和安全约束下的通用能力。
 
 ## 前提与局限性
 

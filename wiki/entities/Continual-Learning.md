@@ -7,7 +7,7 @@ aliases:
   - 连续学习
 definition: "在随时间变化的数据、任务或环境中持续获得和更新能力，同时保持必要旧能力及学习新任务的能力；区分模型参数更新与系统层记忆适配。"
 created: 2026-05-08
-updated: 2026-11-29
+updated: 2026-12-06
 tags:
   - AI
   - AGI
@@ -24,6 +24,7 @@ related_entities:
   - "[[Model-Distillation]]"
   - "[[Unified-Model-Strategy]]"
 source_raw:
+  - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
   - "[[20260529-gemini-co-leads-origins]]"
   - "[[20260911-dwarkesh-recursive-self-improvement-debate]]"
@@ -44,6 +45,18 @@ source_raw:
 - [[20261009-latentspace-periodic-synthesis-superintelligence]] 已核编译回读（00:53:16–01:06:06）：团队描述保存实验状态、对话、计算、仪器条件和负结果，以及按时间冻结当时可见证据训练决策；为数据与训练流程设计，不是每次物理实验结束即更新权重的验证。负结果需绑定具体条件。
 
 - [[20260717-schema-harness-arc-agi]] 第85轮核[正式论文](https://arxiv.org/html/2609.39140v1) Appendix D.3：MazeBench单条轨迹学得运动规则后24852动作、至少35次compaction，在新房间保留58个顶层函数及类、补入几何并完成38步预测匹配路径。这是可执行外部知识的长程复用实例，不是跨独立任务、在线参数更新或普遍持续学习证据。
+
+## Post-training：采样式 SFT 与密集自蒸馏的分界（2026-12）
+
+[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]（22:09–38:36）把 SFT、on-policy self-distillation 与大规模 RL 放在同一研究图景中，但三者的优化对象不同，不能简单排成替代关系。
+
+- **Finetuning with Sampling**：论文通过 MCMC 改变 off-policy 专家轨迹的采样分布，使训练样本更贴近参考模型当前分布，再进行 SFT。作者在化学、数学推理和医学问答等任务中报告，这种 SFT 可与若干 RL / on-policy 基线竞争，并在部分设置中取得更好的泛化或较少遗忘。[原论文](https://arxiv.org/abs/2610.02140)
+- **Denser ≠ Better**：作者发现 SDPO 在教师信号稳定且对齐时能加速域内专门化，但在持续 post-training 中可能出现更差的 OOD 泛化、较强遗忘甚至 collapse；GRPO 在其设置中学习更保守、保留旧能力更好。密集 token 级监督也可能放大参数/响应漂移和格式伪影。[原论文](https://arxiv.org/abs/2607.01763)
+- **MiMo-V2.6**：节目另以更大训练吞吐、更多样的 Agent 环境和 grader compute 说明 RL scaling 的另一条路线。[论文](https://arxiv.org/abs/2610.11959)。这不是上述 SFT 采样实验的直接对照。
+
+**综合判断**：on-policy 本身不足以保证持续学习。教师稳定性、采样分布、监督粒度、奖励可信度、任务序列及旧/新能力验收共同决定结果。不能由单篇论文推出“SFT 普遍优于 RL”或“self-distillation 是持续学习默认解”。
+
+**证据边界**：以上均为作者报告的特定模型、数据和任务结果；本轮未独立复现，也不代表所有模型家族、持续学习顺序或部署分布。
 
 ## 前提与局限性
 
