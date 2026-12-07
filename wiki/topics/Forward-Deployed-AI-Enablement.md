@@ -3,7 +3,7 @@ type: topic
 title: Forward Deployed AI Enablement
 description: "FDE 式 AI 赋能：通过嵌入真实组织现场，发现黄金用例、穿越集成之墙，并把一次性部署沉淀为可复用的平台能力和组织能力"
 created: 2026-05-22
-updated: 2026-12-05
+updated: 2026-12-07
 evidence_level: high
 claim_type: mixed
 tags:
@@ -33,6 +33,7 @@ related_entities:
   - "[[Transparent-Tool-Handoff]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？]]"
   - "[[当我们谈论 FDE 时，我们在谈论什么？]]"
@@ -263,6 +264,20 @@ Palantir 2024-2026 六篇官方博客（⚠️ 全部 vendor 立场，机制层�
 **判断**：独立服务公司的学习飞轮可以成立，但它与客户侧能力建设必须分别验收。若客户最终无法导出评测、配置、业务规则或接管系统，供应商经验越丰富也可能伴随更高的客户依赖。见 [[Deployment-Product-Flywheel]] 与 [[Tacit-Knowledge-Lock-In]]。
 
 **证据边界**：pod 数、团队规模、增长倍数、客户案例和交付效果来自公司访谈或官方新闻稿，未见独立审计；不能据此推断所有 FDE 团队都应采用同样的组织结构。
+
+## Serval：分布式产品工作与分级交付（2026-12）
+
+[[20261206-lenny-jack-gaul-forward-deployed-engineering]]（附件 249–293、491–563、717–1009 行）展示了平台型 FDE 如何在 AI 编码降低实现成本时缩短需求链，并保留产品治理。与 Ode 的独立工程服务不同，Serval 以统一企业服务管理平台承接多客户需求；与 Linear 的标准产品优先模式不同，它面对更复杂的企业流程、遗留系统、权限和客户专有知识。
+
+- **产品职能而非 PM 头衔**：DS 直接面对客户，D-SWE 横跨多个项目及产品域，Core Engineering Pod 持有核心架构责任，横向设计师参与设计，CEO/CTO 保持方向。取消传统 PM 岗位不等于取消产品判断、战略和优先级管理。
+- **Counter-excavation**：同时掌握客户功能需求与平台 primitives、数据模型及方向，先寻找现有能力或合理替代，而非把客户提出的实现直接当需求。
+- **Pilots as Proof 与 Reverse Demo**：接入客户 Sandbox、用真实业务验证，客户自己操作原型并提供反馈。Pilot 通常约四周，现场 Hackathon 可更短；Sandbox 成功不等同生产成功。
+- **Match the Rigor to the Work**：局部、明确、低风险的共性缺口可快速实现；基础数据模型、认证、执行系统等侵入性变更交给相应 Pod Lead。与产品战略冲突的请求应拒绝或升级，而不是以交付速度掩盖复杂度。
+- **扩张约束**：高频内部沟通、跨客户共性识别和明确架构所有权控制碎片化；随人员规模增加需要更可追踪的决策与变更合同。驻场不是必要条件，覆盖客户数受实施复杂度、合同价值和自动化水平制约。
+
+**本库判断**：FDE 缩短的是问题发现与验证闭环，不是取消审查。对内部 AI 赋能也可采用按风险分配所有权的结构：业务侧发现并验证，平台侧维护共用能力与敏感权限，上线后明确运行责任。供应商的产品复利与客户知识主权须独立验收。
+
+证据来自公司员工访谈与官方招聘材料，未有匹配对照的交付成本、返工、长期复用、毛利或采用结果，不能由融资和个别案例证明该组织模式优于其他模式。
 
 ## 不能学错 Palantir
 

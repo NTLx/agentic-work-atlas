@@ -6688,6 +6688,21 @@
       "summary_path": "wiki/sources/20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv.md",
       "updated_at": "2026-12-06T14:50:28.326Z"
     },
+    "20261206-lenny-jack-gaul-forward-deployed-engineering.md": {
+      "archived_at": "2026-12-07T00:41:05.338Z",
+      "body_sha256": "80299fa2e5538bb1600d95e0cd69e58bc4885821955a3218a3d97a6f6e2e537e",
+      "canonical_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "compiled_at": "2026-12-07T00:41:05.338Z",
+      "object_sha256": "177d04f5f6a3b70d1da4c3dcdb23d168744e97322062a0a8cf571ac3f0bd8082",
+      "object_size": 98345,
+      "raw_file": "20261206-lenny-jack-gaul-forward-deployed-engineering.md",
+      "raw_object_key": "raw/2026/12/20261206-lenny-jack-gaul-forward-deployed-engineering/177d04f5f6a3b70d1da4c3dcdb23d168744e97322062a0a8cf571ac3f0bd8082.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261206-lenny-jack-gaul-forward-deployed-engineering.md",
+      "updated_at": "2026-12-07T00:41:05.338Z"
+    },
     "2608.19880-envharness-agent-learning.md": {
       "archived_at": "2026-12-02T15:13:06+08:00",
       "body_sha256": "26bf83937e6ef9311ba4b2f8498d43495beeb6b210f5ad6abc1c77deddbd493b",
@@ -7959,6 +7974,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-06T14:50:28.326Z",
+  "updated_at": "2026-12-07T00:41:05.338Z",
   "version": 1
 }

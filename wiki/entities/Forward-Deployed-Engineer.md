@@ -7,7 +7,7 @@ aliases:
   - 前线部署工程师
 definition: "嵌入客户实际环境，结合平台、数据、工具与业务流程解决生产问题，并在适用时将现场经验沉淀为可复用能力的工程角色；不限生成式AI"
 created: 2026-05-18
-updated: 2026-12-05
+updated: 2026-12-07
 tags:
   - career
   - AI-industry
@@ -29,6 +29,7 @@ related_entities:
   - "[[Guillermo-Rauch]]"
   - "[[Founder-Mode]]"
 source_raw:
+  - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
   - "[[Forward deployed engineering at OpenAI]]"
   - "[[Forward Deployed Engineer (FDE) - NYC]]"
   - "[[OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence]]"
@@ -120,6 +121,16 @@ self-serve platform primitive
 **重要区分**：这说明独立 AI 服务公司的复利不一定表现为客户可见的平台功能；但也不能把供应商的人力资本积累等同于客户已经获得知识主权。客户特定的业务规则、评测集、配置和运行手册仍需明确权属、交接与可迁移性。
 
 **证据边界**：团队约 100 人、20–40 个 pod、约 6x 年增长均为访谈时点的公司自述，不是行业基准或经审计的长期增长能力。
+
+## Serval：产品工程、业务判断与沟通的三轴能力（2026-12）
+
+[[20261206-lenny-jack-gaul-forward-deployed-engineering]]（附件 199–293、717–873 行）给出一种平台型 FDE 的明确分工：Deployment Strategist（DS）负责客户关系、需求发现、Pilot 与产品判断；Deployed Software Engineer（D-SWE）负责生产代码、功能缺口和跨客户泛化；Deployment Success Engineer 负责上线后的采用与支持。官方岗位页另列 Automation Engineer，协助扩大自动化。Deployment 归 CTO 领导的工程组织，Sales Engineering 仍属于销售组织。
+
+Gaul 的三轴模型是工程能力、产品判断力与沟通能力；DS 和 D-SWE 在三轴上重叠但侧重不同。真正稀缺的不一定是写代码，而是理解客户实际问题、判断值得构建什么、熟悉产品底层约束并能取得客户信任。不能将 FDE 简化为重新命名的 SE，亦不应要求每个人三项能力都达到极值。技术顾问可帮助客户理解产品价值，但不宜同时承担合同与价格谈判的主要责任。
+
+**人才评估（本库综合）**：采用真实任务，检查候选人能否从客户要求中抽出功能需求、比较现有配置和新开发、建立可验证原型、明确拒绝及升级条件。AI 加快实现不意味着可以降低系统设计、测试和权限治理要求。
+
+**证据边界**：主持人称 FDE 开放岗位一年增长 400%、全球约 1500 个；该数字来自其岗位报告，具体分类与去重口径未独立复核，岗位重新命名也是可能成因。不能等同实际雇佣增长或行业普遍适用性。
 
 ## 前提与局限性
 
