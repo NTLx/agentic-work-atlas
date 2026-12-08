@@ -1,7 +1,7 @@
 ---
 type: index
 title: 智能体时代工作图谱索引
-updated: 2026-12-07
+updated: 2026-12-08
 tags:
 ---
 
@@ -20,8 +20,8 @@ tags:
 | Entity 页面 | 425 个 |
 | Topic 页面 | 38 个 |
 | Comparison 页面 | 21 个 |
-| Raw 文章 | 390 个 |
-| Source Summary | 530 个 |
+| Raw 文章 | 391 个 |
+| Source Summary | 531 个 |
 | Output 作品 | 13 个 |
 | Research 日志 | 26 个 |
 

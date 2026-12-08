@@ -8,7 +8,7 @@ aliases:
   - Replayable Physical Experience
 definition: "把真实实验或实验派生的可验证证据组织成 Agent 可连续提出假设、选择实验、接收反馈并修正策略的科学环境；既包括实时自动实验，也包括由预先测量数据构成的可重放物理经验。"
 created: 2026-10-18
-updated: 2026-12-03
+updated: 2026-12-08
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Continual-Learning]]"
 source_raw:
+  - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
   - "[[20261106-latentspace-fabian-theis-controlling-biology]]"
@@ -157,6 +158,14 @@ Minos 的后续访谈补出 replayable loop 的第二个用途：如果实验 wo
 ## 2026-11-28 发布方证据校准
 
 [Leash 官方原文](https://leashbio.substack.com/p/making-reality-replayable)（2026-10-14）Fig1–4：约630万成员库；旗舰任务33靶点×约600万分子，100分子预算/20轮、每轮最多5、无起点，图3每靶点10次试验均值的95% CI。作者报告约10万SAR轨迹/六周，后续10-26访谈约9万rollouts，不知统计口径是否相同，勿相加或称增长。两者同发布方，非独立复现；作者明确只测结合富集、不含ADMET。实验室闭环中的“best binder”仅为该历史assay/candidate set的优值；不证明亲和力、功能或临床价值，需独立正交实测。发布方称释放少量Harbor环境与数千轨迹，本轮未下载、运行预印本或访问受限数据。2环境/日为自报、20为目标。训练与独立评测需隔离靶点、化学库、条件及数据时间；随机/朴素/非语言策略与同预算专家是候选对照。独立评估跨未见任务和新物理实验，记录失败、成本、实验所有者批准及QC。详见 [[20261026-latent-space-minos-ai-scientist-eval]]。
+
+## GMP biomanufacturing：生产执行闭环不等于科学实验闭环（2026-12）
+
+[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]（00:13:14–00:20:10、00:23:40–00:38:18、00:42:30–00:48:17）展示了另一类 Physical AI：它不负责选择新的科学假设或下一次实验，而是在既定 GMP 工艺内复现专家操作、控制单元设备、监测异常并隔离失败批次。Multiply Labs 将学习型策略主要用于少量难以预先编程的手工长尾任务；常见、确定性的单元操作仍由固定程序和专用设备执行。
+
+**概念边界**：这属于 manufacturing execution / process automation，不应仅因存在机器人、视觉反馈或模仿学习就等同于本页定义的 Lab-in-the-Loop。科学实验闭环的目标是通过真实测量更新 hypothesis / action；GMP 制造闭环的目标是忠实执行经验证的工艺、保持批次身份、隔离和可追溯性。两者可以共享视觉示教、状态监测、回放和验证基础设施，但 reward、验收对象和允许的动作空间不同。
+
+访谈估计约 5–10% 的工艺任务属于特殊长尾，并称少量视频示教可能足以学习部分任务；这些是创始人对技术进展和自身场景的判断，不是本期提供的独立 benchmark。自动化也不等于完全无人化：访谈仍提到人工检测、维护和异常清理等环节。
 
 ## 前提与局限性
 

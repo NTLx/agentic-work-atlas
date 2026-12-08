@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy.md": {
+      "archived_at": "2026-12-08T12:32:00+08:00",
+      "body_sha256": "91d84d9e858ebfa40ce04661d0804932ee1144955609f4ff3b0973fca9469056",
+      "canonical_url": "https://latent.space/p/multiply/",
+      "compiled_at": "2026-12-08T12:32:00+08:00",
+      "object_sha256": "c719b768548c8e04c51b681e4d6b1783573809ab2021f02b4895a292ac6f72e4",
+      "object_size": 111220,
+      "raw_file": "20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy.md",
+      "raw_object_key": "raw/2026/12/20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy/c719b768548c8e04c51b681e4d6b1783573809ab2021f02b4895a292ac6f72e4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy.md",
+      "updated_at": "2026-12-08T12:32:00+08:00"
+    },
     "(14) Jevons Paradox for Knowledge Work.md": {
       "archived_at": "2026-12-02T16:42:08+08:00",
       "body_sha256": "a6b800af825830f4a36a0785e1436059b170bb3a591aa80dce550e22365760b7",
@@ -7974,6 +7989,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-07T00:41:05.338Z",
+  "updated_at": "2026-12-08T12:32:00+08:00",
   "version": 1
 }

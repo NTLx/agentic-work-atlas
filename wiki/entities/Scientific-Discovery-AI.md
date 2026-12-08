@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-12-06
+updated: 2026-12-08
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261201-latentspace-viren-jain-connectomics]]"
@@ -369,6 +370,14 @@ Google 水文框架提供了一个完整转换链：
 - **竞争基线**：[Nature Methods 2025](https://doi.org/10.1038/s41592-025-02772-6) 报告特定未见遗传扰动任务深度模型未稳定超过简单线性基线；[2026 benchmark](https://doi.org/10.1038/s41592-025-02980-0) 比较27方法/29数据集/6指标；[2026-09 systematic comparison](https://pubmed.ncbi.nlm.nih.gov/42715312/) 比较13方法及基线/25数据集/24指标，提示不同指标测不同信号。当前仅摘要及可见段落核验，全文部分受限，非所有生物任务的结论；不得以大模型名号或单指标替代分布外对照。候选待晋升。
 - **过程审计**：[PNAS 2026 Hidden pitfalls](https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/) 在两套开源科研Agent、受控符号模式分类任务中研究benchmark选择、数据泄漏、指标误用及事后选择偏差。审计器仅论文时准确率53.7%/F1 .42，加入日志与代码81.5%/.81（Fig4；Fisher n=200,p<1e-4）；样本平衡，含人为注入缺陷，不是现实自然失败率或通用审计器效果。需完整保留预设/探索分析、数据切分、未成功运行、代码和实际测量；独立QC与人类核查仍必要。未复跑，待正式晋升。
 - **实验闭环**：真实读数不是无误oracle，replay只在已测动作空间内；区分绑定富集、正交验证、后续性质与临床结果。实验规划、授权、实际执行与结果解释分别验收；见 [[Lab-in-the-Loop]]。本页路线是可组合机制，不是已验证的七阶段产业路线。
+
+## Discovery-to-manufacturing：科学发现的下游交付约束（2026-12）
+
+[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]（00:02:08–00:05:17、00:23:40–00:38:18、01:13:12–01:28:03）把注意力从药物发现推进到先进疗法的 GMP 制造：候选疗法被发现之后，还必须经过无菌、过程一致性、批次隔离、质量控制和可扩张的生产体系，才能成为患者实际获得的治疗。实验室自动化与制造自动化不是同一个问题：前者偏向探索和反馈速度，后者偏向在严格约束下重复执行已经建立的工艺。
+
+**综合判断**：Scientific Discovery AI 的产业化链条不能止于 candidate discovery / preclinical evidence；还需考虑 manufacturing capacity、process transfer / comparability、质量体系、供应链和患者可及性。Multiply Labs 的路线是尽量保留生物工艺，把柔性和复杂性转移到模块化设备、机器人与示教学习，并通过多患者并行提升 batch size = 1 的产能。并行扩容并不意味着可以任意压缩细胞培养等生物周期。
+
+**证据边界**：本期关于单位成本、产能、人工配置、监管接受度和价格下降的数字或判断主要来自公司创始人口述；它们适合作为产业假说与产品路线，不应作为独立行业基准。制造自动化也不证明 AI 发现的疗法已经具备临床有效性、商业可制造性或可负担价格。
 
 ## 前提与局限性
 
