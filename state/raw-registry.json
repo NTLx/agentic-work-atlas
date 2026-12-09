@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261208-latentspace-jan-curn-apify-state-of-agentic-commerce.md": {
+      "archived_at": "2026-12-09T09:26:00+08:00",
+      "body_sha256": "0d2c493c80bfc7a42d2cb292a904eea77b50187627124196d35e22e8ecc34589",
+      "canonical_url": "https://latent.space/p/apify/",
+      "compiled_at": "2026-12-09T09:26:00+08:00",
+      "object_sha256": "01214a219f75b833e8d8ba3ab5f611ca4fc28a8f9bf95824570bb28cece41418",
+      "object_size": 36784,
+      "raw_file": "20261208-latentspace-jan-curn-apify-state-of-agentic-commerce.md",
+      "raw_object_key": "raw/2026/12/20261208-latentspace-jan-curn-apify-state-of-agentic-commerce/01214a219f75b833e8d8ba3ab5f611ca4fc28a8f9bf95824570bb28cece41418.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-latentspace-jan-curn-apify-state-of-agentic-commerce.md",
+      "updated_at": "2026-12-09T09:26:00+08:00"
+    },
     "20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy.md": {
       "archived_at": "2026-12-08T12:32:00+08:00",
       "body_sha256": "91d84d9e858ebfa40ce04661d0804932ee1144955609f4ff3b0973fca9469056",
@@ -7989,6 +8004,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-08T12:32:00+08:00",
+  "updated_at": "2026-12-09T09:26:00+08:00",
   "version": 1
 }

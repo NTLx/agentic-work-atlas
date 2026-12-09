@@ -6,7 +6,7 @@ aliases:
   - Model Context Protocol
 definition: "让 AI client 通过统一客户端-服务器协议连接工具和数据源的开放标准，用来替代模型与工具之间的一对一硬编码集成"
 created: 2026-05-13
-updated: 2026-11-28
+updated: 2026-12-09
 tags:
   - AI-Agent
   - tool-use
@@ -19,6 +19,7 @@ related_entities:
   - "[[Context-Engineering]]"
   - "[[Tool-Use-Architecture]]"
 source_raw:
+  - "[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]"
   - "[[20261110-latentspace-resend-designing-for-agents]]"
   - "[[Building an MCP Ecosystem at Pinterest]]"
   - "[[20260718-bytebytego-mcp-vs-a2a-vs-acp]]"
@@ -86,6 +87,14 @@ S&P Global Energy 的 Databricks/Genie 架构（[[20260925-databricks-spglobal-g
 
 - **证据**：[[20260925-databricks-spglobal-genie-mcp]]；每个 Genie Agent 暴露为 managed MCP server，上层 FastMCP proxy 组合 namespaced tools。
 - **边界**：组合降低客户端配置复杂度，但不会自动解决跨域 routing error、语义冲突和 tool explosion；这些仍需 eval 与 observability。
+
+## Apify：MCP 作为工具市场的分发入口（2026-12）
+
+[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]（00:10:23–00:10:35、00:20:17–00:21:58）中，Apify CEO 称 MCP 已成为有效分发渠道；公司的目标是让一个 Apify MCP 连接器在 Claude、ChatGPT 等 Agent 客户端中尽可能容易接入，并通过 Skills、纯文本接口和 Lovable 等合作集成扩展触达面。对 Actor 创作者而言，平台希望做到“发布一次，随集成网络进入多个 Agent 工作流”。
+
+**判断（综合）**：MCP 的商业角色可以从连接协议延伸为工具市场的分发接口。它降低客户端逐个接入工具的摩擦，但真正的分发能力来自市场供给、客户端集成、用户需求和创作者激励的组合，而不是 MCP 协议本身。
+
+**边界**：这是 Apify CEO 对公司策略和效果的描述；访谈未提供不同 MCP 集成带来的活跃调用、付费转化、留存或创作者收入增量数据。工具可被发现不代表它已通过质量、授权、安全和可用性验证。
 
 ## 核心组件
 

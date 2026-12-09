@@ -7,7 +7,7 @@ aliases:
   - AXI
 definition: "面向Agent实际任务和控制循环优化工具接口、发现、输出、错误、授权及可核验终态的设计视角；AXI为其中一个作者提出的CLI设计指南。"
 created: 2026-06-22
-updated: 2026-12-04
+updated: 2026-12-09
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Agentic-Workflow-Token-Efficiency]]"
 source_raw:
+  - "[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[20261110-latentspace-resend-designing-for-agents]]"
@@ -63,6 +64,16 @@ GitHub [作者公开研究](https://raw.githubusercontent.com/kunchenguid/axi/ma
 - [[20261110-latentspace-resend-designing-for-agents]] 05:02–06:54、37:55–49:53、58:28–1:12:14：原编译记录定价滑块与Markdown表示、过大返回、不同入口及权限的厂商案例；可发现或被推荐不等于理解、授权、实际交付。统一事实源是本库候选建议，不能由单次案例证明所有模型均有收益。80+工具与2-tool Code Mode未做匹配比较。
 - [[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]] 20:00–34:40：MCP让Agent读写Issue，不自动建立产品护城河；创建Issue、接受、实际完成、人类复核与业务成效各自计量。厂商观点非内建Agent普适优势。
 - 本轮对Resend及Linear仅回读已有编译相关段落，未重新取得完整访谈；不新增该两来源的核销。
+
+## Apify：AX 的分发层（2026-12）
+
+[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]（20:17–21:58）中，Apify CEO 称团队已持续建设约两年的 Agent Experience：通过 MCP 提供纯文本可调用能力，配合 Agent Skills、客户端连接器和合作平台集成（访谈举例为 Lovable），让创作者发布的 Actor 更容易进入不同 Agent 工作流。Jan 将软件快速生成后的新瓶颈概括为分发和获得受众。
+
+**综合判断**：Agent Ergonomics 不应只评估单个工具 schema 是否简洁，还应关注 Agent 能否发现工具、跨客户端接入、理解授权和价格、获得可用结果，并完成任务。分发面是 AX 的生态维度，但并非所有产品都需要建立 Marketplace；当工具供给和用户需求足够分散时，统一入口才可能形成价值。
+
+**可操作的评估建议（本库综合，非访谈实测）**：观察 discovery-to-first-success 转化、首次成功调用耗时、不同客户端的有效使用率、调用后的任务完成率，以及集成带来的创作者收入和用户留存；不能以连接器数量代替这些结果。
+
+**边界**：访谈没有提供 AX 投入的对照实验、集成前后使用增量或任务级成功率；以上是基于公司策略提出的评估框架。
 
 ## 本库综合：任务级验收
 
