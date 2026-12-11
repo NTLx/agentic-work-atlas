@@ -7,7 +7,7 @@ aliases:
   - AXI
 definition: "面向Agent实际任务和控制循环优化工具接口、发现、输出、错误、授权及可核验终态的设计视角；AXI为其中一个作者提出的CLI设计指南。"
 created: 2026-06-22
-updated: 2026-12-09
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ source_raw:
   - "[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
+  - "[[20261120-browser-use-browser-use-1-0]]"
   - "[[20261110-latentspace-resend-designing-for-agents]]"
   - "[[20260620-l8-principal-agentic-workflow]]"
   - "[[20261022-latentspace-modal-d]]"
@@ -74,6 +75,14 @@ GitHub [作者公开研究](https://raw.githubusercontent.com/kunchenguid/axi/ma
 **可操作的评估建议（本库综合，非访谈实测）**：观察 discovery-to-first-success 转化、首次成功调用耗时、不同客户端的有效使用率、调用后的任务完成率，以及集成带来的创作者收入和用户留存；不能以连接器数量代替这些结果。
 
 **边界**：访谈没有提供 AX 投入的对照实验、集成前后使用增量或任务级成功率；以上是基于公司策略提出的评估框架。
+
+## Browser Use 1.0：从动作菜单到通用执行原语（2026-11）
+
+[[20261120-browser-use-browser-use-1-0]] 将 24 个预定义浏览器动作收敛为一个持久 Python REPL 与 raw CDP，展示了工具接口从“逐个动作封装”转向“提供通用原语、由模型组合”的设计方向。
+
+- **接口设计判断**：当模型能够从已有原语可靠重写某个 helper 时，专用封装未必值得常驻；若缺少必要原语、需要额外特权能力或专用工具显著提高成功率，则应保留。工具设计应依据真实调用、重写、失败、任务结果和权限风险，而不是追求最少工具数。
+- **使用证据**：作者在 7 项任务中观察到 32 个 helper 约 50 分钟后删除 16 个、增加 4 个；详细 trace、benchmark 与 raw CDP 安全边界见 [[Agent-Harness]]。这些是单一项目的自报观察。
+- **反例与边界**：hCaptcha 小样本中，提示方案 0/3、专用工具 6/6，说明专用工具仍可能提供模型无法稳定重建的能力。BU Bench 的提升也不能单独归因于工具面收敛，因为每模型只有一次运行且默认配置同时变化。
 
 ## 本库综合：任务级验收
 

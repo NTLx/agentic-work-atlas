@@ -6507,6 +6507,51 @@
       "summary_path": "wiki/sources/20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md",
       "updated_at": "2026-11-20T11:09:39+08:00"
     },
+    "20261120-runway-software-factory.md":     {
+      "raw_file": "20261120-runway-software-factory.md",
+      "body_sha256": "1238d9a94e8518b850f12e2df5c5fa059adb7d577b85809e9ec5110215b2eb78",
+      "canonical_url": "https://runway.com/news/engineering/building-a-software-factory",
+      "object_sha256": "ad6c3c916ecf0c59c264b36b922326d9c5d760ef637be3d761888f4e696aae65",
+      "object_size": 19619,
+      "raw_object_key": "raw/2026/11/20261120-runway-software-factory/ad6c3c916ecf0c59c264b36b922326d9c5d760ef637be3d761888f4e696aae65.md",
+      "summary_path": "wiki/sources/20261120-runway-software-factory.md",
+      "archived_at": "2026-12-11T09:22:18.311+08:00",
+      "compiled_at": "2026-12-11T09:22:18.311+08:00",
+      "updated_at": "2026-12-11T09:22:18.311+08:00",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled"
+    },
+    "20261120-mit-mathocalypse-mathematicians-future.md":     {
+      "raw_file": "20261120-mit-mathocalypse-mathematicians-future.md",
+      "body_sha256": "9e27ac8a97e489aeedd47e21d02b9e817c0e7ef2ad5664661d5b2370c20410be",
+      "canonical_url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
+      "object_sha256": "0db5577d6efe6e8c5a13f9db9f365c84c8afbea78a7b6e9399fb0fad50415d51",
+      "object_size": 11568,
+      "raw_object_key": "raw/2026/11/20261120-mit-mathocalypse-mathematicians-future/0db5577d6efe6e8c5a13f9db9f365c84c8afbea78a7b6e9399fb0fad50415d51.md",
+      "summary_path": "wiki/sources/20261120-mit-mathocalypse-mathematicians-future.md",
+      "archived_at": "2026-12-11T09:22:18.311+08:00",
+      "compiled_at": "2026-12-11T09:22:18.311+08:00",
+      "updated_at": "2026-12-11T09:22:18.311+08:00",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled"
+    },
+    "20261120-browser-use-browser-use-1-0.md":     {
+      "raw_file": "20261120-browser-use-browser-use-1-0.md",
+      "body_sha256": "99d956ca7675c6523656760bfc33cc28445551dd66c76de2efa1f05f65792006",
+      "canonical_url": "https://browser-use.com/posts/browser-use-1-0",
+      "object_sha256": "634b7353a570b6642c482e9ea5dae29fdf8b054e4c281d7064c2c7cb6120cbbc",
+      "object_size": 9046,
+      "raw_object_key": "raw/2026/11/20261120-browser-use-browser-use-1-0/634b7353a570b6642c482e9ea5dae29fdf8b054e4c281d7064c2c7cb6120cbbc.md",
+      "summary_path": "wiki/sources/20261120-browser-use-browser-use-1-0.md",
+      "archived_at": "2026-12-11T09:22:18.311+08:00",
+      "compiled_at": "2026-12-11T09:22:18.311+08:00",
+      "updated_at": "2026-12-11T09:22:18.311+08:00",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled"
+    },
     "20261119-pragmaticengineer-harjot-gill.md": {
       "archived_at": "2026-12-02T11:56:47+08:00",
       "body_sha256": "38c35988db5ad888863e494eb24f4f8eb093baa59879bf945825571afe7a7012",
@@ -8004,6 +8049,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-09T09:26:00+08:00",
+  "updated_at": "2026-12-11T09:22:18.311+08:00",
   "version": 1
 }

@@ -6,7 +6,7 @@ aliases:
   - 人工策展
 definition: "人参与选择、组织、解释和传播信息的活动；可与AI辅助及内容生产互补，价值按受众和实际结果评价"
 created: 2026-07-01
-updated: 2026-11-28
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
 source_raw:
   - '[[20260701-grant-sanderson-ai-math-future]]'
   - '[[20260918-terence-tao-if-math-more-than-proof]]'
+  - '[[20261120-mit-mathocalypse-mathematicians-future]]'
 ---
 
 # Human Curation
@@ -40,6 +41,14 @@ Grant Sanderson指出，即使AI能够解决数学问题并很好地解释它们
 - **判断**：在数学研究中，策展不只是从无限结果中挑选“值得看”的结果，还包括把问题、关键想法和周边语境组织成别人能够重新走过的理解路径。
   - **证据**：Grant Sanderson 把 motivated explanation 定义为说明“如何会想到它”、为何问题值得提出以及结果如何被使用；他还建议将 open exposition problem 作为与 open research problem 对等的工作对象（[[20260918-terence-tao-if-math-more-than-proof]]）。
   - **边界**：这不是说 AI 不能生成清晰文字，也不是说所有解释都必须面向大众；作者明确把它与一般 popularization 区分开，允许主题需要深度专业知识。
+
+### 数学共同体：exposition 与研究信用（2026-11）
+
+[[20261120-mit-mathocalypse-mathematicians-future]] 报道的 MIT 数学圆桌把策展从“选择值得看的结果”推进到共同体层面的解释与吸收：参与者讨论了 exposition、重述经典结果、知识组织及 Mathematical Discourse 等形式。Bryna Kra 主张研究评价不应只看速度或谁先给出证明，还应考察研究者是否理解并能向他人解释自己的工作；Michael Hopkins 强调清晰、优雅的 exposition 本身具有专业价值。
+
+**综合判断**：当候选证明和研究稿件的生成成本下降，选择、解释、核验、建立先例关系和帮助他人继续研究，可能成为更重要的知识策展工作。教育同样需要区分“借助 AI 得到结果”与“学生已经形成数学直觉和独立理解”。
+
+**证据边界**：这是一篇对圆桌讨论的媒体报道，不是数学共同体已采纳的新评价制度，也没有测量 exposition 的职业回报或教学效果；将其作为规范讨论和实践信号，而非已验证的劳动市场结论。
 
 ### 策展的三个层次
 

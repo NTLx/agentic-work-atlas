@@ -6,7 +6,7 @@ aliases:
   - 数学AI
 definition: "AI在数学领域的应用与进展，包括自动定理证明、问题求解、概念发现等，被认为是AI能力的前沿指标"
 created: 2026-07-01
-updated: 2026-11-28
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - '[[Human-Curation]]'
 source_raw:
   - "[[20261125-oneill-weekend-machine-mathematics]]"
+  - "[[20261120-mit-mathocalypse-mathematicians-future]]"
   - '[[20260701-grant-sanderson-ai-math-future]]'
   - '[[20260801-lean-kernel-soundness-bug-postmortem]]'
   - '[[20261002-meta-solving-open-research-problems-together]]'
@@ -107,6 +108,23 @@ Grant Sanderson认为，数学是观察超级智能的第一个领域。AI在数
 完整证明发布同日出现另一组专家的独立完整证明，第三个证明也使用 closely related idea；随后又出现基于关键 criterion 的 Lean 4 formalization。这里的价值不只是“多一个 verifier”，而是引入不同 failure mode 的 oracle：独立数学推导降低单一 reasoning chain 的脆弱性，形式化则检查可机器表达的逻辑链。
 
 这与 Meta Muse Spark 案例共同说明：AI 数学的可信单位正在从“模型给出答案”扩展为 **provenance + independent replication + formal verification + community digestion**。
+
+## MIT 圆桌：“Mathocalypse”之后的数学研究规范（2026-11）
+
+[[20261120-mit-mathocalypse-mathematicians-future]] 是 MIT 对 “AI and Society: The Future of Math” 圆桌的报道，参与者包括 Jacopo Borga、Michael Hopkins、Bryna Kra、Tristan Buckmaster，由 Kevin Hartnett 主持。它补充的是数学共同体如何应对 AI，而不是新的数学证明或独立技术评测。
+
+报道提到 AI 数学能力跃迁、OpenAI 对 Navier–Stokes 相关证明的声明，以及 722 篇 AI 相关数学稿件引发的 “mathocalypse” 讨论。**这些是报道中的事件背景与公开主张；该文没有提供证明文本、形式化证书或独立审查，不能据此断言 Navier–Stokes 问题已被确认解决。** 报道中将 Millennium Prize Problem 称为 “unsolvable” 的措辞也不应作为数学结论；应表述为长期未解决的开放问题。
+
+圆桌讨论的关键分歧集中在：
+- **证明产出与理解的区别**：AI 能生成候选证明或长推导，不代表数学家已理解关键构造、假设和推理路径；参与者对当时部分 AI 数学论文的质量持怀疑态度。
+- **研究信用从优先权向解释能力扩展**：Bryna Kra 主张不要把“第一个证明”或速度作为唯一目标，招聘与晋升还应考察研究者是否真正理解并能解释自己的工作。
+- **exposition 与知识策展价值上升**：Michael Hopkins 强调清晰解释、重述旧定理和组织知识的专业价值；讨论提及 exposition 期刊及 Mathematical Discourse 视频期刊。
+- **教育路径分化**：学生既有 “AI vegans”，也有善于用 AI 探索的学生。AI 可以帮助数学直觉强、执行能力弱的人探索，但不能把借助 AI 得到答案等同于能力内化。
+- **人类贡献迁移**：问题选择、数学直觉、路线判断、结果解释、prior art、证明核验与传播，可能比单纯生成文本更稀缺。
+
+**综合判断**：AI 可能扩大数学搜索与候选证明产能；数学共同体需要把“生成的 proof artifact”转化为“可理解、可复核、可复用的数学知识”。形式化验证能检查可表达的逻辑链，但不能自动解决概念价值、原创性、研究信用或 exposition 质量。
+
+**证据边界**：本文是一场圆桌的媒体报道，不代表四位数学家形成统一结论，也没有独立验证其提到的 AI 数学成果、稿件数量或研究质量。应将其作为研究规范与职业结构的讨论材料，而不是 AI 已取代数学研究的证据。
 
 ## 前提与局限性
 

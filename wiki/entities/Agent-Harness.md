@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-06
+updated: 2026-12-11
 evidence_level: high
 claim_type: mixed
 tags:
@@ -54,6 +54,7 @@ source_raw:
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
+  - "[[20261120-browser-use-browser-use-1-0]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
@@ -121,6 +122,19 @@ Artificial Analysis 的官方 AA-Briefcase 方法说明其使用 Stirrup 在 E2B
 
 **实践要求**：报告模型结果时同时记录 Harness 版本、工具集、权限、上下文、effort、turn/token 预算、网络边界和评分器；需要区分模型比较与系统比较时，分别设计固定 Harness 对照和生产 Harness 对照。若要归因 Harness 的作用，采用交叉实验或单层消融，不凭两套不同系统的总分推断单组件因果。
 
+
+## Browser Use 1.0：持久 REPL 与工具面收敛（2026-11）
+
+[[20261120-browser-use-browser-use-1-0]] 将 24 个浏览器动作收敛为一个持久 Python REPL，并暴露 raw Chrome DevTools Protocol（CDP）。Agent 不再只能从预定义动作菜单中选项，而是能用代码组合浏览器原语；团队仍保留无法由模型从现有原语重建的 helper，因此这不是“零工具”，而是把工具抽象压缩到更通用的执行接口。
+
+作者报告的实验包括：32 个 helper 在 7 项任务、约 50 分钟观察后删除 16 个、增加 4 个；199 条 benchmark trace 中有 12,976 次代码调用、触达约 47 种 CDP 命令。1.0 的 BU Bench v2.1 成绩比 0.x 高 14–33 分、成本低 2.7–5.2 倍，但每模型只有一次运行且默认配置同时变化，不能将差异全部归因于工具数下降。
+
+**Harness 设计判断**：
+- 如果模型已有通用原语，优先提供清晰操作意图与受控执行环境，让模型按任务写代码；不要为每个可重写动作都新增工具 schema。
+- 如果模型缺少原语、需要额外特权能力或无法稳定重建，再提供专用工具。文章的 hCaptcha 小样本中，提示方案 0/3、专用工具 6/6，说明专用工具仍有价值。
+- raw CDP 提高表达力，也扩大了执行权限：网络拦截、脚本控制和页面私有 API 访问要求隔离浏览器会话、限制域名与凭据、记录高权限操作，并将不可逆副作用置于明确授权边界内。
+
+**证据边界**：benchmark、trace 和成本数据来自 Browser Use 自身；单次运行、任务样本和默认配置变化限制因果归因。不要把“工具更少”直接等同于“更可靠”，应按真实任务成功率、成本、权限风险和模型实际 helper 使用率评估。
 
 ## Gemini 4：生产 Harness 与模型后训练的双向反馈（2026-12）
 

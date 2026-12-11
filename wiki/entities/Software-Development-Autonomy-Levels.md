@@ -7,7 +7,7 @@ aliases:
   - 三级自治框架
 definition: "Berkeley RDI等提出的研究性分类法，按软件生命周期设计实现、测试部署、需求定义等阶段的实际责任归属划分Code/Pipeline/Demand Autonomy；并非认证或统一可靠性等级。"
 created: 2026-07-28
-updated: 2026-11-29
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Task-Horizon]]"
   - "[[Shared-Memory-Contamination]]"
 source_raw:
+  - "[[20261120-runway-software-factory]]"
   - "[[20260726-berkeley-auto-software-dev]]"
   - "[[20260708-towards-autonomous-software-dev.pdf]]"
 ---
@@ -47,6 +48,23 @@ source_raw:
 - [EvoClaw v1](https://arxiv.org/html/2603.13428v1) 第93轮核§4–5/Table2：98依赖里程碑、外部规划、累积工作区、隔离快照评估。15配置中连续最佳综合Score 38.03%（Opus4.6+OpenHands，Resolve 8.46%），最高Resolve 13.37%（Gemini3Pro+Gemini CLI，Score24.25%）。独立设置Score>80%是论文报告，不是解决率80→38或时间翻倍衰减定律。尚未评价III需求自主，未复跑。
 - PDF转引Vericoding Dafny约82%、Lean27%、Verus44%及NL描述增益小；本轮未查该原实验，保留为待核线索，不证明语言难度或上下文无用。MAST、SWE-CI与其他实证原研究亦待分别核验。16并行Claude、低于2万美元C编译器为Anthropic Carlini演示转引，非Cursor自引及全成本。
 - 规格提炼、动态软件、审计行业及团队变化是六项结构预测及十个前瞻命题，不是已发生或必然。长期人机合作及scaling为作者列出的其他观点，均未被框架本身实证排除。
+
+## Runway Software Factory：Pipeline Autonomy 的阶段性生产案例（2026-11）
+
+[[20261120-runway-software-factory]] 展示了自治权如何从 Code Autonomy 逐站扩展到 Pipeline Autonomy：
+
+| 流水线阶段 | 对应自治范围 | 人类仍保留的责任 |
+|---|---|---|
+| Agent 写代码、修 CI | Code Autonomy | 需求、目标与验收 |
+| AI Reviewer、低风险审批 | Pipeline Autonomy 的 review / approval 子集 | 高风险与关键代码审批、策略定义 |
+| 浏览器 QA、主干告警修复 | Pipeline Autonomy 的测试与运维子集 | 产品不变量、异常升级与发布策略 |
+| Coordinator 分派任务、排序合并 | 更广的流水线协调 | 目标优先级、架构与例外裁决 |
+
+该案例没有证明 Demand Autonomy：决定构建什么仍是上游人类判断。它更适合说明“在清晰规格、可观察状态和独立验收存在时，流水线中的部分执行权可以转移”，而不是把 Agent PR 占比当作自治等级。
+
+Runway 自报 Cloud Agent 合并 PR 占比从 6 月 0.1% 增至 10 月 38%，首次审批等待中位数从 2 小时以上降至约 5 分钟；同时保留只读 shadow mode、精确 commit 门禁、风险分层、人类审批、幂等动作、策略升级和回滚。它说明自治范围扩大必须伴随验证和恢复能力，而不是只增加模型权限。
+
+**证据边界**：公司自报的 PR、审批、QA 和告警指标没有外部复现；不同指标的分母与风险结构不同，不能合并为单一自治率，也不能直接外推到不同代码库与组织。
 
 ## 前提与局限性
 

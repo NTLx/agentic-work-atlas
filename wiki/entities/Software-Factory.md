@@ -6,7 +6,7 @@ aliases:
   - 软件工厂
 definition: "Agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织为可持续运行的 Agent 流水线，覆盖从问题输入到构建、测试、部署与维护的多个环节；人类角色从逐步操作转向目标定义、验证、风险决策与例外处理。"
 created: 2026-08-13
-updated: 2026-12-02
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261120-runway-software-factory]]"
   - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20260804-agent-development-lifecycle-adlc]]"
   - "[[20260804-astro-software-factory-issue-triage]]"
@@ -79,6 +80,23 @@ source_raw:
 受访者自报个人月 PR 超过 5,000、约 40 人工程团队、发布每 30–45 分钟、CI 约 4 分钟；大量 PR 是 CI、测试、缓存等工厂自身维护，非 5,000 项功能或发布。局部实现加速可能使 merge queue、CPU/RAM、人工风险裁决和生产观测成为限制，不能用 Agent 忙碌率代替有效产出。持续工厂应支持异步接班、持久状态、预算、停止与责任边界，而不是要求个人持续唤醒；大额 AI 支出及自建基础设施为其 DevTools 竞争情境，并非普遍经济性结论。
 
 **证据边界**：CodeRabbit CEO 自述，未核账单、PR 和事故明细；其质量改善尚待测量。与 [[Agent-PR-Review]] 的动态发布授权及 [[Agent-Verification]] 的独立验证配合，生产反馈不能替代事前门禁，回滚不能撤销全部副作用。
+
+## Runway：七站交付流水线与分阶段自治（2026-11）
+
+[[20261120-runway-software-factory]] 展示了把交付流水线逐站交给 Agent 的生产案例：写代码、收敛 CI、AI review、按风险审批、浏览器 QA、主干故障修复，最后由 coordinator 读取 issue tracker、分派任务并排序合并。它不是一次性“全自动开关”，而是每站都有自己的验证、风险门和回退机制。
+
+**关键控制**：
+- 先以只读 shadow mode 观察 coordinator 的拟议动作，再逐步授权写入。
+- 在真正合并的精确 commit 上重新检查门禁；外部动作要求可安全重复。
+- Low / medium / high 风险分流；数据库迁移、密钥、身份认证等关键代码保留人类与 code owners 审批。
+- QA 在独立 preview 中复验；主干告警先诊断和修复，无法按规则解决时再升级给人；发布系统支持自动回滚。
+- Friction map 根据 Agent 的耗时、review 发现、返工和收敛时间定位代码库摩擦，转换为有证据、边界和测试的清理任务。
+
+**公司自报指标**：Cloud Agent 合并 PR 占比从 6 月 0.1% 到 10 月 38%；六个共同仓库每周合并 PR 从 9 月约 929 到 10 月中旬后约 2,235；首次审批等待中位数从 2 小时以上降至约 5 分钟。AI Reviewer 评论线程处理率为 93%（9 月 84%）；9–10 月 977 个 AI 审批 PR 中有 15 个受到人类异议。首四天 QA loop 发现 86 个 bug、74 个修复、67 个 rerun-verified；前两周 coordinator 派发 14,000+ tasks、形成约 1,900 个 PR。
+
+**综合判断**：这是 [[Software-Development-Autonomy-Levels]] 中 Pipeline Autonomy 的阶段性实例：实现、CI、部分 review/approval、QA 和修复可被系统承接，但需求定义、架构决策、高风险变更及策略例外仍由人类负责。Agent 数量或 PR 占比不能代替质量、风险调整后的缺陷率与长期维护结果。
+
+**证据边界**：数据均为 Runway 自报，文章没有提供完整 PR 原始数据、独立复现或完整风险分层表。15/977 的人类异议率不是 AI 审批正确率；AI-only revert rate 约 0.10% 也不能脱离低风险样本结构与人工审批直接比较。
 
 ## 关键数据点
 

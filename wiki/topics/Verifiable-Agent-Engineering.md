@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-01
+updated: 2026-12-11
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Evaluator-Miscalibration]]"
 source_raw:
   - "[[20261116-claude-code-team-verification]]"
+  - "[[20261120-runway-software-factory]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261112-openrouter-self-correcting-localization]]"
   - "[[20261110-openrouter-structured-output-llm]]"
@@ -176,6 +177,19 @@ source_raw:
 - **边界**：不同来源的共同观点不是独立因果证明；本文给出的是工程风险与设计方向，没有可直接部署的 universal review threshold 或已测出的自动工厂安全指标。
 
 
+
+### Runway：把验证门禁贯穿 Agent 软件工厂（2026-11）
+
+[[20261120-runway-software-factory]] 提供了生产流水线案例：Agent 从实现和 CI 修复延伸到 AI review、风险分层审批、浏览器 QA、主干故障修复及 coordinator 调度。它的关键不是“全自动审批”，而是每一站都配有可观察证据和失败边界：
+
+- Coordinator 先以只读 shadow mode 观察拟议动作；正式执行时在**实际合并的精确 commit** 上重新检查门禁，防止检查通过后代码继续变化。
+- Low / medium / high 风险决定审批路径；数据库迁移、密钥、身份认证等关键区域仍要求人类或 code owner 审批，不确定时向高风险取整。
+- QA 在独立 preview 环境中操作真实产品并 rerun 验证修复；主干告警先重试和诊断，无法按既定规则解决时升级给人；生产 health check 失败可触发自动回滚。
+- 外部动作必须可安全重复，人员介入由策略决定，而不是依赖 Agent 偶然停下来。
+
+**综合判断**：软件工厂的验证对象不仅是代码 diff，还包括意图、审批权、执行版本、真实产品行为、外部副作用和恢复能力。只读 shadow mode、精确 commit 门禁、幂等性、人工升级与回滚分别解决不同失效模式，不能互相替代。
+
+**证据边界**：Runway 自报 Agent PR 占比、审批等待、QA 和告警数据；不同指标分母不同，且没有公开完整原始 PR 数据或外部复现。15/977 的人工异议不是 AI 审批正确率，0.10% 的 AI-only revert rate 也受低风险样本结构影响，不能直接证明自动审批优于人工审批。
 
 ## Intent contract 不是 Diff review 的替代，而是受保护的验收 Oracle（2026-10）
 
