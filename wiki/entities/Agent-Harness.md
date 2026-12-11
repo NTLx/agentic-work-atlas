@@ -55,6 +55,7 @@ source_raw:
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261126-latentspace-clay-jeff-barg-gtm-agents]]"
   - "[[20261120-browser-use-browser-use-1-0]]"
+  - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
@@ -106,6 +107,17 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Lovable：Fleet RAG、可分叉执行与跨模型适配（2026-12）
+
+[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（09:43–12:04、21:44–23:21、26:37–29:51）补充了面向真实产品规模的 Harness 经验：
+
+- **Fleet-level memory**：从用户应用运行中捕获库版本不匹配和重复错误，在相关任务中检索最新文档并注入纠正知识。它把线上失败变成跨项目可复用的上下文，但仍需控制错误归因、版本适用性和知识新鲜度。
+- **Forkable runtime**：Agent 与 Computer 均可分叉，多个候选并行探索后再合并。并行规模的首要约束不是启动多少 Agent，而是能否判断各候选是否真正改善目标。
+- **分层验证**：Build / Type Error 易于机器判定；用户价值、转化和付费则需要产品遥测与业务结果。没有可信 Outcome Oracle 时，长程、多 Agent 自动化难以可靠扩张。
+- **Model portability**：通过任务路由、Eval Set、A/B Testing 与小模型微调分配推理成本；避免把 Harness 过度优化到单一模型家族，保留快速适配能力。
+
+**综合判断**：Harness 的优化目标不是让模型在固定工具链里表现得更像某个特定模型，而是提供可分叉、可观察、可验证且能适应模型变化的运行环境。Lovable 的描述属于公司自述，未公开完整 trace、eval set 或 100-Agent 并行任务的成功率；不应把能力案例当作通用吞吐基准。
 
 ## Reference Harness：Stirrup 与评测可比性的边界（2026-12）
 

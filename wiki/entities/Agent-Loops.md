@@ -7,7 +7,7 @@ aliases:
   - 时间驱动 Agent
 definition: "让 Agent 按时间或事件持续运行、检查状态、修复问题和汇总反馈的自动化编排模式"
 created: 2026-05-08
-updated: 2026-12-01
+updated: 2026-12-11
 tags:
   - AI-agent
   - claude-code
@@ -40,6 +40,7 @@ source_raw:
   - "[[20260906-lenny-companies-series-loops]]"
   - "[[20260924-github-security-lab-ai-fuzzing-taskflow]]"
   - "[[20261014-lovable-growth-tools]]"
+  - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
 ---
 
 # Agent Loops（Agent 循环调度）
@@ -215,6 +216,10 @@ next action
 
 - **证据**：[[20261014-lovable-growth-tools]]；目标→计划、Google/Meta 广告、Analytics 回流、approval-before-spend 与 SEO/creative sections。
 - **边界**：来源是 Lovable 产品公告，没有 CAC、conversion uplift、retention 或对照实验，支持的是 loop 结构与权限边界，不支持“增长效果已经改善”的结论。
+
+[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（12:04–13:24、26:37–29:30）把 loop 的验证层向前推进：代码能编译只是实现正确性，业务是否创造价值需要看产品指标和实际付费；有这些信号后，Agent 才能探索 Landing Page 文案、Onboarding 和产品流程的不同方案。模型路由与 output-token 计费则把质量、延迟和成本反馈纳入同一运行循环。
+
+**综合判断**：这是从 build loop / growth loop 走向 outcome loop：意图 → 候选改动 → 技术验证 → 用户行为/付费信号 → 下一轮实验。访谈没有披露自动实验的分流、统计显著性、因果归因或回滚协议，因此不能将“观察业务指标”直接等同于已实现可靠的自动产品优化。
 
 ## 前提与局限性
 

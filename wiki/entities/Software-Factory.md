@@ -22,6 +22,7 @@ related_entities:
   - "[[Agent-Legibility]]"
 source_raw:
   - "[[20261120-runway-software-factory]]"
+  - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20260804-agent-development-lifecycle-adlc]]"
   - "[[20260804-astro-software-factory-issue-triage]]"
@@ -97,6 +98,22 @@ source_raw:
 **综合判断**：这是 [[Software-Development-Autonomy-Levels]] 中 Pipeline Autonomy 的阶段性实例：实现、CI、部分 review/approval、QA 和修复可被系统承接，但需求定义、架构决策、高风险变更及策略例外仍由人类负责。Agent 数量或 PR 占比不能代替质量、风险调整后的缺陷率与长期维护结果。
 
 **证据边界**：数据均为 Runway 自报，文章没有提供完整 PR 原始数据、独立复现或完整风险分层表。15/977 的人类异议率不是 AI 审批正确率；AI-only revert rate 约 0.10% 也不能脱离低风险样本结构与人工审批直接比较。
+
+## Lovable：面向用户的全栈软件工厂（2026-12）
+
+[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（07:18–13:24、23:22–26:37）展示了与 Runway 内部研发流水线不同的工厂形态：Lovable 把 Agent 生成、开发/预览/生产环境、Postgres、推理、邮件、支付、Analytics 和 A/B Testing 整合为用户从想法到经营产品的连续路径。它的自动化对象不只是研发团队的 Issue/PR，而是用户正在构建的应用及其业务结果。
+
+**关键机制**：
+- Agent 与 Computer 可分叉，多候选并行探索后合并；Fleet RAG 将应用运行中发现的错误和最新文档带入后续任务。
+- 用 Build / Type Error 等机器判据验证实现；更高层则用产品指标和付费信号判断是否真的创造价值。
+- 通过小模型路由、Eval Set 和 A/B Testing 管理不同任务的质量、延迟与推理成本。
+- 将部署、数据库、邮件、支付和分析纳入同一平台，减少用户在外部 SaaS 之间复制 API Key、配置账单和拼接工作流的摩擦。
+
+**与 Runway 的差异**：Runway 侧重内部工程交付的 CI、Review、风险审批、Browser QA、Merge 与回滚；Lovable 侧重用户应用的生成、运行和经营。二者共同说明 Software Factory 的价值不是“多开 Agent”，而是把任务、环境、验证与反馈接成可持续闭环。Lovable 的业务 Outcome 比 CI 更难判定，不能用编译通过率替代商业价值。
+
+**基础设施案例**：访谈提到 Lovable 将 Vite 以 Rust 重写为 Orange Juice，利用编译器输入输出等价和既有测试验证行为，并针对百万级日执行量优化资源。它支持“可验证的工具适合专用优化”的判断，不支持“所有性能问题都应 Rust 重写”；Fork 后的上游同步、许可证、安全更新和维护责任仍需承担。
+
+**证据边界**：上述架构和运营经验来自 CTO 访谈，没有公开完整架构图、并行 Agent 成功率、业务指标实验设计或 Orange Juice 的可复现性能基准。业务注册、银行和支付卡等内容属于下一阶段方向，不应当作已普遍交付能力。
 
 ## 关键数据点
 

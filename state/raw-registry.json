@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261210-latentspace-lovable-fabian-hedin-engineering-software-factory.md": {
+      "archived_at": "2026-12-11T10:28:26+08:00",
+      "body_sha256": "4f94edad67df257655c8257a18442b2b812796b1f506c65b06ae90a7be5cb40b",
+      "canonical_url": "https://latent.space/p/lovable/",
+      "compiled_at": "2026-12-11T10:28:26+08:00",
+      "object_sha256": "baa10d78cdcbe3ecb6b7c94976da072da8ca1abd4a815dbe7341aa46b74694e0",
+      "object_size": 52572,
+      "raw_file": "20261210-latentspace-lovable-fabian-hedin-engineering-software-factory.md",
+      "raw_object_key": "raw/2026/12/20261210-latentspace-lovable-fabian-hedin-engineering-software-factory/baa10d78cdcbe3ecb6b7c94976da072da8ca1abd4a815dbe7341aa46b74694e0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261210-latentspace-lovable-fabian-hedin-engineering-software-factory.md",
+      "updated_at": "2026-12-11T10:28:26+08:00"
+    },
     "20261208-latentspace-jan-curn-apify-state-of-agentic-commerce.md": {
       "archived_at": "2026-12-09T09:26:00+08:00",
       "body_sha256": "0d2c493c80bfc7a42d2cb292a904eea77b50187627124196d35e22e8ecc34589",
@@ -8049,6 +8064,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-11T09:22:18.311+08:00",
+  "updated_at": "2026-12-11T10:28:26+08:00",
   "version": 1
 }

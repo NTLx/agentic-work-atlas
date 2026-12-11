@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-03
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -34,6 +34,7 @@ source_raw:
   - "[[20261027-replit-cloud-agents-company-codebase]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
+  - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[The layoffs will continue till we learn to use AI]]"
   - "[[The Knowledge Economy Is Over. Welcome to the Allocation Economy.]]"
   - "[[(14) Jevons Paradox for Knowledge Work]]"
@@ -146,6 +147,22 @@ Outcome 更不一定改善
 - **边界**：这是 Linear 单一 TypeScript monorepo 的一手内部复盘，多项优化并行发生；不能把全部压力严格归因于 Agent，也不能把具体百分比或 runner-minutes 外推成通用 CI 目标。
 
 这个案例进一步精确化本 Topic 的“瓶颈迁移”：生成速度提高后，组织可能依次撞上 **human attention ceiling** 和 **machine validation ceiling**。二者都会限制最终 delivery，且后者并非简单买更多 runner 就能解决——Linear 最大收益来自 critical path、重复 setup 与测试语义的系统重构。
+
+### Lovable：并行生成的上限由 Outcome Oracle 决定（2026-12）
+
+[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（11:04–13:24、29:51–33:09）给“生成成本下降后瓶颈迁移”补充了产品级证据：Lovable 可以 Fork Agent 与 Computer 并行探索多种实现，但受访者强调，只有当团队能够验证结果时，才适合扩大并行规模。Build Error 和 Type Error 容易检查；产品是否为用户创造价值、是否有人付费则更难验证。
+
+这把瓶颈区分为三个层次：
+- **实现验证**：编译、类型、测试等机器可判定结果；
+- **产品验证**：使用、激活、转化和留存；
+- **商业验证**：付费、收入及持续经营结果。
+
+Orange Juice 重写 Vite 的例子展示了另一侧：编译器的输入输出等价和良好测试用例提供较强 Oracle，使 Agent 能协助探索并实现专用优化。但这种可验证性不能外推到用户价值、组织变革或受监管业务。
+
+**判断**：生成吞吐上升后，真正稀缺的未必只是人工 Review 时间，也可能是足以区分“代码完成”与“结果有效”的验证系统。没有 Outcome Oracle，增加 Agent 数量会放大候选产出，不会自动放大有效产出。
+
+- **证据**：[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（11:04–13:24、29:51–33:09）。
+- **边界**：Lovable 的并行规模、用户变现比例和基础设施判断来自 CTO 自述；访谈没有公开实验设计、业务因果归因或通用成功率。不能把 100 Agent 的案例当成任务吞吐基准。
 
 ### Google Deep Review：knowledge work 也开始撞上 verification capacity ceiling（2026-10）
 

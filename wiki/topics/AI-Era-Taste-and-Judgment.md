@@ -2,7 +2,7 @@
 type: topic
 title: AI 时代的品味与判断力
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ source_raw:
   - '[[Taste for Makers]]'
   - '[[Why I Don’t Vibe Code]]'
   - '[[20260806-why-you-should-almost-never-use-ai-to-write-anything-substantive]]'
+  - '[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]'
 ---
 
 # AI 时代的品味与判断力
@@ -83,6 +84,16 @@ AI 可以在几分钟内生成：
 这里的品味不是“代码看起来优雅”，而是能识别 [[Friction-as-Design-Signal|摩擦]] 什么时候代表坏工具、什么时候代表概念模型本身有问题。一个有判断力的工程师不会把所有阻力都外包给 Agent 穿过去；有些阻力正是在提醒你抽象错了、词汇错了、责任边界错了。
 
 ---
+
+### Lovable：把默认品味转化为可评测的生成策略（2026-12）
+
+[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]（16:52–20:19）描述了三种互补机制：Workspace 保存品牌资产和设计系统，Draft/Preview Fork 允许用户快速比较多个方向，Visual Editing 让用户直接修改界面；与此同时，设计团队会对初始生成结果运行大规模 Eval Set，在用户没有明确偏好时提供更有判断力的默认设计。
+
+受访者对 “slop” 的解释值得区分：某种视觉风格未必一开始就低质，但当大量生成物重复同一模板后，用户会识别出缺少投入和特异性的模式。因此，默认设计策略不应只是把 Prompt 写得更长，而应把品牌上下文、设计原则和人类评价纳入评测。
+
+**综合判断**：AI 时代的品味可以部分被产品化为 workspace context → candidate generation → design eval → user preference → iteration。默认品味用于减少空白起步成本；用户已有明确审美时，应让用户偏好覆盖默认值。Drafts 提供选择空间，Eval 提供质量门槛，两者不能互相替代。
+
+**证据边界**：这是 Lovable CTO 对内部设计流程的自述；没有公开 Eval Set、盲评结果或跨用户对照，不能据此断言生成结果已达到专业设计师水平。参见 [[Taste]]、[[Judgment]]、[[Friction-as-Design-Signal]]。
 
 ## 人类仍拥有的优势
 
