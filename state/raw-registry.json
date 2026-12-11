@@ -1,5 +1,35 @@
 {
   "items": {
+    "20261120-figma-workflow-lab-specs-figma-agent.md": {
+      "archived_at": "2026-12-11T17:46:00+08:00",
+      "body_sha256": "f2603ca06f0de2ed83d14ae1a32a87d665648a841e074b1b2e91391af18b77ce",
+      "canonical_url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+      "compiled_at": "2026-12-11T17:46:00+08:00",
+      "object_sha256": "89a9ac5c84fc8d093c87094ad2860e8527c609aa829d8ce5ec120af09fac44ad",
+      "object_size": 11007,
+      "raw_file": "20261120-figma-workflow-lab-specs-figma-agent.md",
+      "raw_object_key": "raw/2026/11/20261120-figma-workflow-lab-specs-figma-agent/89a9ac5c84fc8d093c87094ad2860e8527c609aa829d8ce5ec120af09fac44ad.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261120-figma-workflow-lab-specs-figma-agent.md",
+      "updated_at": "2026-12-11T17:46:00+08:00"
+    },
+    "20261120-arstechnica-ai-supply-chain-canary-leaks.md": {
+      "archived_at": "2026-12-11T17:46:00+08:00",
+      "body_sha256": "ced59fb7bb9ffcd784ec55453890e293697acb4b7a450fda4e8b7bb8e16633f0",
+      "canonical_url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "compiled_at": "2026-12-11T17:46:00+08:00",
+      "object_sha256": "3ca7548b21a576add2dedf20c00aca692cf0f0518626433b9c3ed9e427ed0560",
+      "object_size": 8990,
+      "raw_file": "20261120-arstechnica-ai-supply-chain-canary-leaks.md",
+      "raw_object_key": "raw/2026/11/20261120-arstechnica-ai-supply-chain-canary-leaks/3ca7548b21a576add2dedf20c00aca692cf0f0518626433b9c3ed9e427ed0560.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261120-arstechnica-ai-supply-chain-canary-leaks.md",
+      "updated_at": "2026-12-11T17:46:00+08:00"
+    },
     "20261210-latentspace-lovable-fabian-hedin-engineering-software-factory.md": {
       "archived_at": "2026-12-11T10:28:26+08:00",
       "body_sha256": "4f94edad67df257655c8257a18442b2b812796b1f506c65b06ae90a7be5cb40b",
@@ -8064,6 +8094,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-11T10:28:26+08:00",
+  "updated_at": "2026-12-11T17:46:00+08:00",
   "version": 1
 }

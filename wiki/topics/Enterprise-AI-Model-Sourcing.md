@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Model Sourcing
 description: "企业 AI 模型采购不应默认等于买最大 frontier API，而应按任务分布、评测证据、成本曲线、部署约束和组织能力分层选择"
 created: 2026-05-24
-updated: 2026-12-05
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Closed-Frontier-Models-vs-Open-Model-Economy]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261029-figma-fluent-editing-model]]"
   - "[[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]"
@@ -67,6 +68,12 @@ source_raw:
 - 模型能否替换：API、prompt、工具调用、评测集和数据管线是否可迁移？
 - 默认集成带来的便利，是否换来了单一供应商的架构依赖？
 - 开放权重的许可、托管、安全审查、硬件和运维条件是否真的可承受？
+
+### 数据处理链是采购的硬约束，而非价格权重（2026-11）
+
+[[20261120-arstechnica-ai-supply-chain-canary-leaks]]（The Wild West in the age of AI）及 [Dragos 原研究](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) 的合成秘密实验发现具体托管方入侵、转售路径差异及与 ZDR/地域预期不符的后续访问；一些受影响请求在模型执行之前就被拒绝。报道 11 月 21 日更新转引 OpenRouter 通知涉及 MiniMax 路径并撤除相关 ZDR 标记，不能据此判定所有具名服务方为攻击者或当前状态。
+
+**决策规则（综合）**：先按数据分类、实际供应商/分包链、处理区域、日志、保留删除、合同及入侵响应确定允许路由集合，再在集合内优化质量、价格、延迟、可靠性；所有 fallback、重试同样受限。敏感任务优先已批准直接供应商或受控本地推理，未知路径 fail closed。数据处理最小化与多供应商退出权并不冲突，退出路径需要重新核准。此为采购和运行时约束建议，尚未实测任何特定企业网关配置或供应商合规性；研究没有全行业概率估计。
 
 ### 退出权必须落实为运行时 Control Plane
 

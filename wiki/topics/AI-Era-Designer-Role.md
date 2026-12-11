@@ -2,7 +2,7 @@
 type: topic
 title: AI 时代设计师角色演化
 created: "2026-08-17"
-updated: "2026-11-28"
+updated: "2026-12-11"
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,6 +17,7 @@ related_entities:
   - "[[OpenAI-Design-Team]]"
   - "[[Lenny-Rachitsky]]"
 source_raw:
+  - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20260816-openai-head-of-design-best-time]]"
   - "[[20250724-anthropic-product-design-claude-code]]"
   - "[[20260301-jenny-wen-design-process-dead]]"
@@ -67,6 +68,12 @@ OpenAI / Ian Silber 强调用户理解、novelty 与 point of view；但 Anthrop
 | **自设约束** | "设计师仍要保持 classical training"——Ian 想打破但确实存在的行业惯性 |
 
 ## 主要论述点（按 source 整合）
+
+### Figma：设计师从画稿交付转向共同维护实施契约（2026-11）
+
+[[20261120-figma-workflow-lab-specs-figma-agent]]（Starting with the data；Gathering context on the canvas；Reviewing the plan and handing it off）用虚构配送功能演示：Hex 数据帮助团队判断试点城市；画布把技术 Spec、流程、交互 code layers、注释设计与组件规则汇聚；Figma agent 生成实施计划，工程师审阅并在未决设计细节上邀请设计师纠正，最后由 Coding Agent 实施。
+
+**增量判断**：画布可以成为设计意图、业务证据、工程行为与团队决策共同可读的协作面。设计角色的产物不只是一组视觉帧，还包括可引用的交互行为、决策条件和验收约束；责任人仍负责确定与修正。不要推断设计师角色必然消失、可运行原型等于生产实现，或 Spec 已自动解决全部交接。该示例不是生产实验，缺少实际返工、质量和交接周期数据。
 
 ### OpenAI 视角（Ian Silber, 2026-08）
 

@@ -3,7 +3,7 @@ type: topic
 title: Agent Data Minimization
 description: "Agent 数据最小化：把授权范围、实际读取范围、模型/上下文暴露与保留删除生命周期分开治理，避免用 least privilege 或 zero unauthorized writes 替代真实的数据最小化证据"
 created: 2026-09-19
-updated: 2026-11-28
+updated: 2026-12-11
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,8 @@ related_entities:
   - "[[Agent-Security]]"
   - "[[Zero-PHI-Policy]]"
 source_raw:
+  - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
+  - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261115-lenny-meta-muse-mona-sarantakos]]"
   - "[[20260618-mosaicleaks-privacy-agent]]"
   - "[[20260905-numezis-governed-business-agent-sme]]"
@@ -26,6 +28,14 @@ source_raw:
 ---
 
 # Agent Data Minimization（Agent 数据最小化）
+
+## 供应链维度：上下文发给谁，不等于界面显示的模型（2026-11）
+
+[[20261120-arstechnica-ai-supply-chain-canary-leaks]]（Security breaches, prompt theft, and privacy violations；The Wild West in the age of AI）及其引用的 [Dragos 研究](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) 报告约两百万合成诱饵 prompt 的 2026 年 7–11 月实验：至少三家托管/服务方的入侵证据，部分请求在模型运行前即泄露；还有 ZDR 标记请求发生后续异常访问，个别路径跨地域回访并持续数日或更久。不能把这些特定实验的事件率外推为行业泄露率，也不能从无回访推断零留存。
+
+**增量判断**：在四轴上进一步细分模型暴露的接收方：data principal → 实际读取 → 上下文最小化 → 每一跳实际 processor（含 fallback 与重试）→ 使用/日志/保留/删除。Model slug、首跳合同、TLS、ZDR、地域标签都不是全路径数据边界的证明。对敏感任务须先确定允许处理方和用途，再进行成本/质量路由；不能验证路径时拒绝或改走已批准环境。审计只记录必要的路由、政策与结果元数据，不能再次收集完整秘密。合成 canary 阳性是异常证据，阴性不是保密保证。参见 [[Enterprise-AI-Model-Sourcing]]、[[Token-Supply-Chain]]。
+
+同日 [[20261120-figma-workflow-lab-specs-figma-agent]] 的共享 Spec / MCP 工作流提供互补场景：让 Agent 更容易获得相关上下文不代表应递归展开所有引用。逐任务核对主体、字段、引用访问及下游供应链许可；富上下文与最小暴露同时成立才有价值。
 
 ## 单人助理与多 Agent 群聊的主体边界不能自动合并（Muse，2026-11）
 

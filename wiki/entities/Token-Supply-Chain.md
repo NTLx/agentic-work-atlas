@@ -6,7 +6,7 @@ aliases:
   - token 供应链管理
 definition: "模型推理资源从物理容量、模型服务、请求路由到应用消费的组织与治理体系；关注有效交付成本、可用性、权限、来源和预算，不要求独立中间层。"
 created: 2026-05-29
-updated: 2026-11-29
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Model-Distillation]]"
   - "[[Cybersecurity-Proof-of-Work]]"
 source_raw:
+  - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20260528-agentic-ai-2026-landscape]]"
   - "[[20260528-corporate-america-ai-rationing]]"
   - "[[20260606-the-minimill-of-ai]]"
@@ -44,6 +45,12 @@ source_raw:
 - [RouteLLM](https://arxiv.org/abs/2406.18665)、[IPR](https://aclanthology.org/2025.emnlp-industry.170/)沿用此前摘要核验：特定基准及质量工作点的成本路由结果（IPR作者报告43.9%），未复跑全文实验，不作普遍收益承诺。
 - [[20261022-latentspace-modal-d]] 已核访谈编译：31:30–33:00、1:09:00–1:10:30、1:18:00–1:24:00，CEO描述长期容量承诺、预付、全球资源池、模型需求迁移与按需售卖。为厂商商业模式观察，不是全部合同或行业利用率证据。区分物理容量分配和请求路由；成本还受闲置、融资、迁移和故障影响。
 - [[20260606-the-minimill-of-ai]] 第80轮核：本地/云双队列个人案例，正文吞吐约+25%而导语三倍，缺独立质量和成本，非端侧替代的产业定律。
+
+### 推理供应链同时是数据供应链（2026-11）
+
+[[20261120-arstechnica-ai-supply-chain-canary-leaks]]（The Wild West in the age of AI）与 [Dragos 原研究](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) 揭示同模型经不同 reseller 时后续数据访问可能不同，ZDR/地域标签也不等于实际链路安全。至少三家托管/服务方出现入侵证据，部分请求在模型执行前即被窃；约两百万是合成测试请求总数，不是泄露数量。研究者对特定链路的归因及比例不可扩展为全行业结论。
+
+**综合判断**：Token 采购、转售、路由和推理同时传递用户数据；质量、成本及容量比较必须以合法授权的数据路径为前置条件。对实际 endpoint、上游 processor、fallback 和日志/留存策略做版本化准入与必要审计；未知处理链不参与敏感请求的动态调度。不能以最低价、相同 model slug、TLS 或 ZDR 标签替代独立核验。参见 [[Enterprise-AI-Model-Sourcing]]、[[Agent-Data-Minimization]]。
 
 ### Provider评估与路由
 

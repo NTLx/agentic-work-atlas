@@ -8,7 +8,7 @@ aliases:
   - plan.md
 definition: "通过持久化任务意图、约束、已核状态、证据及下一步辅助跨会话恢复和交接；计划文件是候选检查点而非权威执行状态或授权。"
 created: 2026-06-04
-updated: 2026-11-29
+updated: 2026-12-11
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Verifiability]]"
 source_raw:
+  - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[Every Agentic Engineering Hack I Know (June 2026)]]"
   - "[[20260702-anthropic-harnesses-long-running-agents]]"
 ---
@@ -38,6 +39,12 @@ source_raw:
 - [[20260816-earendil-pi-compaction]] 第91轮：现文档区分summary、firstKeptEntryId、保留历史及分支摘要，默认reserve16384/keep20000（版本相关）；摘要投影不是工作区快照、权限或实际进度。原始历史存储也不保证恢复完整。 
 - [[20260717-schema-harness-arc-agi]] 第85轮核正式论文Appendix D.3：单条MazeBench轨迹在24852动作及至少35次compaction后复用先前程序规则，38步匹配预测；这是可执行知识的持久复用个案，不是计划文件本身或跨任务普适收益。
 - [[20260919-google-sre-ai-operator-handoff]]、[[20260610-aws-agentic-handoff-contract]] 第89轮核：交接调查状态与接收方责任、实际状态核验及权限分别处理。无固定packet对照；指南为规范而非效果。
+
+## Figma：计划作为跨角色的实施契约（2026-11）
+
+[[20261120-figma-workflow-lab-specs-figma-agent]]（Gathering context on the canvas；Reviewing the plan and handing it off；The path to production）展示虚构 Pickup 团队从 PRD、Hex 数据、FigJam 流程、带注释设计帧、交互 code layers、组件及设计系统生成可共同审阅的实施 Spec，再通过 MCP 把链接交给 Codex。工程师修正计划、邀请设计师补齐判断，并保留实施后的 review/test。
+
+**综合判断**：跨 Agent/角色的交接不应只传递 prompt 或摘要，而应包含带来源定位的任务契约。Skill 是可复用的生成过程指导；Spec 是任务特定的目标、约束、证据和未决决定；执行状态与审批另行管理。下游应按任务最小化读取引用，核版本、授权及真实实现，不把链接可访问或计划已生成当成执行完成。此为厂商虚构演示，未证明交接效率或生产质量改善。
 
 ## 前提与局限性
 

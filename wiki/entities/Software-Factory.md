@@ -21,6 +21,8 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
+  - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261120-runway-software-factory]]"
   - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[20261120-browser-use-browser-use-1-0]]"
@@ -173,6 +175,13 @@ Browser Use 的减法针对模型可自行组合的动作封装；Runway 的加�
 - **模型无法稳定判定的目标**：使用外部证据、独立评审、用户判断或受控实验；允许 unknown、blocked、no-go，而不是强迫每次运行产生修改。
 
 一项反例：即使某 Agent 能通过 raw CDP 完成任意浏览器操作，也不意味着它可以自行修改生产数据。即使某 PR 通过全部测试，也不意味着用户需求正确或支付操作获授权。参见 [[Tool-Use-Architecture]]、[[Agent-Harness]]、[[Agent-Verification]]。
+
+### 参考架构补充：需求上下文与推理数据边界（2026-12）
+
+- **需求契约不是单一 Prompt**：[[20261120-figma-workflow-lab-specs-figma-agent]]（Gathering context on the canvas；Reviewing the plan and handing it off；The path to production）演示将 PRD、数据、技术流程、带注释设计、交互原型与组件规则汇成可共同审阅的 Spec，通过 MCP 交接给 Coding Agent。它为 Demand & Contract 提供多源可引用工件的产品实例，而非生产提效证据。保持已确认与未决决定、来源版本、验收及授权分离；参见 [[Plan-as-Agent-Checkpoint]]。
+- **执行面还需明确数据处理链**：[[20261120-arstechnica-ai-supply-chain-canary-leaks]]（The Wild West in the age of AI）及其引用的 Dragos 实验揭示，网关、转售与托管路径可以改变数据接收方，即使模型、ZDR 标签相同。Control Plane 的模型路由应先过滤数据许可路径，再优化成本/质量；Execution Plane 的外部上下文读取和传输应最小化；Verification 应核实际路径及异常证据，不能以成功生成代码证明数据边界。详见 [[Agent-Data-Minimization]]、[[Enterprise-AI-Model-Sourcing]]。
+
+**综合原则**：上下文丰富度与数据暴露范围是两个独立控制轴。完整的意图需要充分证据，但单个执行者只应取得当前任务所需且被授权的数据。两篇分别为虚构工作流和针对特定供应链的研究报道，并无共同架构实验；这里是对参考模型的边界补充，不是厂商实现事实。
 
 ### 工单合同与可观测状态
 
