@@ -1,5 +1,23 @@
 {
   "items": {
+    "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing.md": {
+      "archived_at": "2026-12-13T23:05:00+08:00",
+      "body_sha256": "fe35e4d8078f1356bae8493310a7c63e4f2ddc6e0a0f0964cd3f482ef8a4f027",
+      "canonical_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "compiled_at": "2026-12-13T23:05:00+08:00",
+      "object_sha256": "084088dee83130bb119ae4d34d80d611d2947aa19872949bc00e64f0a303fcfe",
+      "object_size": 4834,
+      "raw_file": "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing.md",
+      "raw_object_key": "raw/2026/12/20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing/084088dee83130bb119ae4d34d80d611d2947aa19872949bc00e64f0a303fcfe.md",
+      "raw_state": "index",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing.md",
+      "original_raw_file": "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing.md",
+      "original_body_sha256": "fe35e4d8078f1356bae8493310a7c63e4f2ddc6e0a0f0964cd3f482ef8a4f027",
+      "indexed_at": "2026-12-13T23:05:00+08:00",
+      "updated_at": "2026-12-13T23:05:00+08:00"
+    },
     "20261120-figma-workflow-lab-specs-figma-agent.md": {
       "archived_at": "2026-12-11T17:46:00+08:00",
       "body_sha256": "f2603ca06f0de2ed83d14ae1a32a87d665648a841e074b1b2e91391af18b77ce",
@@ -8094,6 +8112,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-11T17:46:00+08:00",
+  "updated_at": "2026-12-13T23:05:00+08:00",
   "version": 1
 }

@@ -6,12 +6,14 @@ aliases:
   - AI 时代的产品经理
 definition: "AI 辅助产品开发中，PM 可从部分执行协调转向问题选择、目标与验收、共享上下文和反馈回路设计；需按组织、任务和风险配置职责"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-13
 tags:
   - product-management
   - AI-era
   - career
 related_entities:
+  - "[[Shared-Understanding]]"
+  - "[[User-Story-Mapping]]"
   - "[[Cat-Wu]]"
   - "[[AI-Native-Shipping]]"
   - "[[Cross-Disciplinary-Generalist]]"
@@ -21,6 +23,7 @@ related_entities:
   - "[[Boris-Cherny]]"
   - "[[Human-Agent-Teams]]"
 source_raw:
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261115-lenny-meta-muse-mona-sarantakos]]"
   - "[[20261108-lenny-tulsee-doshi-frontier-model-pm]]"
@@ -34,6 +37,18 @@ claim_type: mixed
 ---
 
 # PM in AI Era（AI 时代的产品经理）
+
+## Jeff Patton：用户接近与结果验证仍是 PM 基本功（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–23:15、27:40–33:40）把优秀产品团队的基础工作归结为两件事：持续理解真实用户，以及在发布后确认产品是否真的帮助了用户。每周接触客户是 Jeff 的个人检查尺度，不是普适频率标准；实际频率应按用户异质性、任务频率、风险和产品变化速度决定。
+
+- **从接单到诊断**：当利益相关者提出功能要求，PM 应追问谁遇到什么问题、现有替代为何不足、解决后要观察什么变化，而不是直接把请求翻译成工单。
+- **发布后仍负有结果责任**：观察目标用户是否找到功能、是否完成关键任务、是否持续使用、哪些人未采用以及原因。上线或合并不是产品工作的终点。
+- **证据组合**：Jeff 用 SOAP 临床记录作类比，提醒团队同时利用用户自述（Subjective）与可观察行为/数据（Objective），再形成评估和计划。AI 可聚合反馈和发现主题，但不能补回未采集的现场情境，也不能替代 PM 的直接用户接触和判断。
+- **组织条件**：低授权、低信任的环境会把 PM 变成需求中转站。若领导层仍只奖励交付数量和服从需求，新增流程或敏捷仪式不会自动改变文化；决策权、激励和资源必须同步改变。
+- **能力侧重**：用户关怀、商业可持续性意识、无职权领导、协作、激发团队和持续学习新技术，比入职时已经掌握某个技术栈更接近 Jeff 强调的 PM 特质；这不是招聘效果的量化结论。
+
+**证据边界**：访谈属于资深实践者经验；每周接触用户、Target 转型回退和招聘偏好均为经验或轶事，不能外推为所有组织的固定规范。
 
 ## Atlassian：PM 的责任是决策速度与共享上下文，不是垄断决策（2026-11）
 

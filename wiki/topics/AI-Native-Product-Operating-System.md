@@ -3,7 +3,7 @@ type: topic
 title: AI Native Product Operating System
 description: "AI 原生产品操作系统：当模型能力先于产品界面出现，产品组织必须重写从能力发现、发布试探、反馈闭环到市场验证的整套工作方式"
 created: 2026-05-22
-updated: 2026-12-11
+updated: 2026-12-13
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -11,6 +11,8 @@ tags:
   - product-management
   - startup
 related_entities:
+  - "[[User-Story-Mapping]]"
+  - "[[Shared-Understanding]]"
   - "[[AI-Native-Shipping]]"
   - "[[Research-Preview]]"
   - "[[PM-in-AI-Era]]"
@@ -23,6 +25,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Judgment]]"
 source_raw:
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
@@ -33,6 +36,19 @@ source_raw:
 ---
 
 # AI Native Product Operating System（AI 原生产品操作系统）
+
+## Jeff Patton：生产能力变便宜后，产品系统更要守住价值闭环（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–27:40、45:45–65:39）将 AI 时代的产品系统重新锚定在用户问题和真实结果，而不是生成速度：
+
+- 产品团队必须持续接近用户，并在发布后观察真实任务是否改善；AI 汇总客户声音可以加速研究，但不能替代现场理解和主客观证据交叉验证。
+- Output、用户 Outcome 和组织 Impact 必须分开；功能、Demo、PR 与 Token 使用量是产出或过程信号，不是价值证明。
+- AI 让原型更便宜，也让错误方向更容易扩张。产品系统需要更强的问题选择、发布后验证和停止机制，而不是无限增加功能。
+- User Story Map 可帮助对齐用户旅程、角色和发布切片；Agent 也应被显式建模为流程参与者。地图是共同讨论的外化工具，不是已验证需求或实施 Spec。
+
+**与既有 Figma Specs 工作流的关系**：Story Map 主要表达用户任务和完整旅程；Spec 进一步固定已确认的设计、数据、行为、约束与验收；Plan 组织执行；State 记录实际进展；Policy 控制授权。它们是不同层次的工件，不能用一份更长的 Prompt 互相替代。
+
+**证据边界**：访谈是实践者经验；产品行为链、组织文化与方法建议不是受控实验。Makers Manifesto 是规范性框架，不是效果评测。
 
 ## Atlassian：从开放解空间发现重复任务，再决定产品化（2026-11）
 

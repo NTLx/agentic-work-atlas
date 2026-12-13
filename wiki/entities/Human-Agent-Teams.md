@@ -9,7 +9,7 @@ aliases:
   - 人机协作团队
 definition: "人类 + AI agent 在共享工作环境中循环 handoff 的协作形态——agent 做 production work（drafting/summarizing/monitoring/preparing），人做 review/decide/redirect；核心节律是 handoff loop 而非 one-shot delegation"
 created: 2026-08-20
-updated: 2026-12-04
+updated: 2026-12-13
 tags:
   - organization
   - agentic-engineering
@@ -18,6 +18,8 @@ tags:
 evidence_level: medium
 claim_type: mixed
 related_entities:
+  - "[[Shared-Understanding]]"
+  - "[[User-Story-Mapping]]"
   - "[[Claude-Tag]]"
   - "[[On-Call-Agent]]"
   - "[[Agent-Orchestration]]"
@@ -29,6 +31,7 @@ related_entities:
   - "[[PM-in-AI-Era]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20260820-slack-human-agent-teams]]"
   - "[[20260831-agency-and-agents]]"
@@ -80,6 +83,14 @@ Tara Seshan 把工作接口的下一步描述为 **persistent coworker**：Agent
 
 - **证据**：[[20260830-lenny-ai-third-era-persistent-ai-coworkers]]（19:09–19:39、29:50–33:27）。
 - **边界**：访谈给出的是产品负责人的设计判断，没有给出连接器可靠性、权限隔离或长程任务成功率的独立测量。
+
+## User Story Mapping：把 Agent 作为流程参与者（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）把协作视角从人类用户扩展到人机流程：Agent 不应总被当作隐藏的实现细节；当它实际承担用户旅程或组织流程中的步骤时，应显式标记它的目标、输入、决策、输出、失败路径、权限和人类交接点。
+
+Story Map 可帮助团队看见完整用户任务和不同参与者的责任，但它不是权限模型，也不赋予 Agent 人类身份或独立问责。地图、Spec 和共享频道只提供共同讨论的载体；参与者仍需通过复述、场景演练和实际结果检查是否理解一致。参见 [[User-Story-Mapping]] 与 [[Shared-Understanding]]。
+
+**证据边界**：这是 Jeff Patton 的方法建议和访谈示例，不是多 Agent 团队绩效的受控评估。
 
 ## Twilight Factory：主动式 handoff
 

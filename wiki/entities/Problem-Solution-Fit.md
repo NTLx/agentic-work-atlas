@@ -6,18 +6,21 @@ aliases:
   - 问题-方案契合
 definition: "通过目标用户的实际行为及轻量方案测试，建立问题与拟议解决方式的初步契合证据"
 created: 2026-05-13
-updated: 2026-11-29
+updated: 2026-12-13
 evidence_level: medium
 claim_type: mixed
 tags:
   - Startup-Methodology
 related_entities:
+  - "[[User-Story-Mapping]]"
+  - "[[Shared-Understanding]]"
   - "[[Product-Market-Fit]]"
   - "[[AI-Native-Startup]]"
   - "[[AI-Native-Shipping]]"
   - "[[Taste]]"
   - "[[Competent-Output]]"
 source_raw:
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
   - "[[The-Founders-Playbook-05062026_v3]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
 ---
@@ -40,6 +43,16 @@ source_raw:
 高频并非必要条件：低频但高后果、强时效或必须合规的任务也可能值得解决。是否继续取决于目标人群、替代方案、投入和风险。
 
 ## 在 AI 时代的内涵
+
+### 用户接近与发布后验证：问题和方案都要回到真实行为（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–23:15）强调，问题真实性不能只由需求文档、管理层判断或 AI 汇总得出；团队需要持续接触真实用户，理解任务情境、替代方案和困难。每周接触客户是 Jeff 的经验尺度，不是通用阈值。
+
+方案契合也不能以 Demo 能运行或功能已上线为准。发布后要观察目标用户是否找到它、是否完成任务、是否重复使用，以及未采用者遇到什么阻碍。用户访谈提供主观解释，行为和任务数据提供客观线索，两者需交叉验证。AI 可以整理证据，但不能把模型生成的用户画像当作新采集的用户证据。
+
+Story Map 可把问题、任务步骤、角色和候选发布切片放在同一视图中，帮助发现遗漏并形成共同讨论；它不能代替问题验证、原型测试或实际采用证据。参见 [[User-Story-Mapping]]、[[Shared-Understanding]]。
+
+
 
 生成原型的成本下降可以使方案测试更早、更便宜；也可能使团队更容易把构建活动误当作需求证据。不是必须在写任何代码之前完成 PSF：轻量、可逆且有明确测量目标的原型本身可以用于发现，避免将未经验证的假设提前固化为昂贵的生产系统。
 

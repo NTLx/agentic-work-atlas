@@ -6,7 +6,7 @@ aliases:
   - 软件工厂
 definition: "Agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织为可持续运行的 Agent 流水线，覆盖从问题输入到构建、测试、部署与维护的多个环节；人类角色从逐步操作转向目标定义、验证、风险决策与例外处理。"
 created: 2026-08-13
-updated: 2026-12-11
+updated: 2026-12-13
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -14,6 +14,8 @@ tags:
   - organization
   - automation
 related_entities:
+  - "[[Shared-Understanding]]"
+  - "[[User-Story-Mapping]]"
   - "[[Agent-Development-Lifecycle]]"
   - "[[Agent-Orchestration]]"
   - "[[Agent-Verification]]"
@@ -21,6 +23,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261120-runway-software-factory]]"
@@ -117,6 +120,24 @@ source_raw:
 **基础设施案例**：访谈提到 Lovable 将 Vite 以 Rust 重写为 Orange Juice，利用编译器输入输出等价和既有测试验证行为，并针对百万级日执行量优化资源。它支持“可验证的工具适合专用优化”的判断，不支持“所有性能问题都应 Rust 重写”；Fork 后的上游同步、许可证、安全更新和维护责任仍需承担。
 
 **证据边界**：上述架构和运营经验来自 CTO 访谈，没有公开完整架构图、并行 Agent 成功率、业务指标实验设计或 Orange Juice 的可复现性能基准。业务注册、银行和支付卡等内容属于下一阶段方向，不应当作已普遍交付能力。
+
+## Discovery 与实施契约：Story Map、Spec、Plan 的分工（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）补充了软件工厂的需求入口：在把功能请求转成工单之前，先表达用户要完成的完整任务、参与角色、关键步骤和可发布切片。User Story Map 帮助建立问题与旅程的共同模型；它不是实现规格，也不证明需求已被验证。
+
+结合 [[20261120-figma-workflow-lab-specs-figma-agent]]，可区分五类工件：
+
+| 工件 | 主要职责 | 验收重点 |
+|---|---|---|
+| User Story Map | 用户目标、任务旅程、角色和发布切片 | 是否覆盖真实任务与关键失败路径 |
+| Spec | 已确认的数据、行为、设计、约束和验收条件 | 来源、版本、边界和可验证性 |
+| Plan | 执行步骤、依赖、顺序和检查点 | 是否可恢复、可调整、不过度预设 |
+| State | 实际进度、产物、证据、失败与未决事项 | 是否与外部真实状态一致 |
+| Policy | 权限、审批、风险和责任归属 | 是否由独立控制执行，而非文档自我授权 |
+
+**综合判断**：Story Map 主要回答用户要完成什么，Spec 说明要实现什么，Plan 说明如何执行，State 记录做到了什么，Policy 决定哪些行动被允许。共享同一张地图或 Spec 仍不保证人类与 Agent 理解一致；高价值任务应通过独立复述、场景测试和实际结果验证共同理解。参见 [[User-Story-Mapping]]、[[Shared-Understanding]]。
+
+**证据边界**：Story Map 的效果来自实践者方法建议；Figma 的 Spec 工作流是厂商示范。此处是跨来源架构综合，不是已经验证的通用软件工厂标准。
 
 ## 综合架构：从薄执行接口到结果闭环（2026-12）
 
