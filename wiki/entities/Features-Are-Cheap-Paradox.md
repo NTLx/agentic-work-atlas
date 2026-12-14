@@ -8,7 +8,7 @@ aliases:
   - Feature Economics Phase Change
 definition: "当部分功能的实现成本下降时，选择、验证、整合与持续维护仍有成本；更多功能不必然带来更多价值。"
 created: 2026-08-20
-updated: 2026-12-13
+updated: 2026-12-14
 tags:
   - product-strategy
   - agentic-engineering
@@ -24,7 +24,7 @@ related_entities:
   - "[[Taste-vs-Judgment]]"
   - "[[Simon-Willison]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20260820-talking-postgres-simon-willison-ai]]"
 ---
 
@@ -41,7 +41,7 @@ source_raw:
 
 ## AI Demo 新奇效应：更容易做出来，不等于更值得做（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（23:15–27:40）指出，AI Demo 的新奇感容易让团队把“能运行、很惊艳”误判为“有持续价值”。生成成本下降后，错误问题、低采用率功能和缺乏维护计划的原型也更容易进入生产候选。
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L314–384）指出，AI Demo 的新奇感容易让团队把“能运行、很惊艳”误判为“有持续价值”。生成成本下降后，错误问题、低采用率功能和缺乏维护计划的原型也更容易进入生产候选。
 
 - 评估对象必须从演示能力转向用户任务：谁在什么情境下使用、是否完成目标、是否愿意重复使用，以及相对替代方案是否更好。
 - AI 降低部分实现成本，但没有消除问题选择、需求验证、整合、质量、采用、支持和长期维护成本。

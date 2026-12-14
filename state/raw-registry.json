@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript.md": {
+      "archived_at": "2026-12-14T05:58:29.571Z",
+      "body_sha256": "5838c743fc2216d81f9ef7a300dfef94b31c6dd9d86ebe61a612f55f20f03b00",
+      "canonical_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "compiled_at": "2026-12-14T06:01:36.219Z",
+      "object_sha256": "0a8e88857ccfe737a87c9fbcbdab1c3c2aa40e04d756da7df2004dd5eed00106",
+      "object_size": 78002,
+      "raw_file": "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript.md",
+      "raw_object_key": "raw/2026/12/20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript/0a8e88857ccfe737a87c9fbcbdab1c3c2aa40e04d756da7df2004dd5eed00106.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript.md",
+      "updated_at": "2026-12-14T06:01:36.219Z"
+    },
     "20261213-latentspace-jessy-huang-silicon-valley-reward-hacking.md": {
       "archived_at": "2026-12-14T02:19:08.366Z",
       "body_sha256": "3be4a2c343732704a2eac8224ae8acfad9feba52c539da3f33560f06ba5e55a8",
@@ -8127,6 +8142,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-14T02:23:08.901Z",
+  "updated_at": "2026-12-14T06:01:36.219Z",
   "version": 1
 }

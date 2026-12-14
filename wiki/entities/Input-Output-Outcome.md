@@ -5,7 +5,7 @@ aliases:
   - Input Output Outcome
 definition: "按任务边界区分投入资源、工作活动、交付产物与实际结果的价值评估框架；产出不自动等于可归因的结果。"
 created: 2026-05-11
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,7 +22,7 @@ related_entities:
   - "[[Organizational-Shape-Moat]]"
   - "[[AI-Ready-Organization]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[The layoffs will continue till we learn to use AI]]"
 ---
 
@@ -40,7 +40,7 @@ source_raw:
 
 ## 产品价值交换：Output → Outcome → Impact（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–15:15）补充了一个产品视角的三层区分，与本页的完整投入—活动—产出—结果—影响链互补：
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L176–212）补充了一个产品视角的三层区分，与本页的完整投入—活动—产出—结果—影响链互补：
 
 | 层次 | 含义 | 示例 | 验收问题 |
 |---|---|---|---|

@@ -6,7 +6,7 @@ aliases:
   - 问题-方案契合
 definition: "通过目标用户的实际行为及轻量方案测试，建立问题与拟议解决方式的初步契合证据"
 created: 2026-05-13
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,7 +20,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Competent-Output]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[The-Founders-Playbook-05062026_v3]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
 ---
@@ -46,7 +46,7 @@ source_raw:
 
 ### 用户接近与发布后验证：问题和方案都要回到真实行为（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–23:15）强调，问题真实性不能只由需求文档、管理层判断或 AI 汇总得出；团队需要持续接触真实用户，理解任务情境、替代方案和困难。每周接触客户是 Jeff 的经验尺度，不是通用阈值。
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L176–310）强调，问题真实性不能只由需求文档、管理层判断或 AI 汇总得出；团队需要持续接触真实用户，理解任务情境、替代方案和困难。每周接触客户是 Jeff 的经验尺度，不是通用阈值。
 
 方案契合也不能以 Demo 能运行或功能已上线为准。发布后要观察目标用户是否找到它、是否完成任务、是否重复使用，以及未采用者遇到什么阻碍。用户访谈提供主观解释，行为和任务数据提供客观线索，两者需交叉验证。AI 可以整理证据，但不能把模型生成的用户画像当作新采集的用户证据。
 

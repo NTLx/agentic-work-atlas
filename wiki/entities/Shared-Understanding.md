@@ -7,7 +7,7 @@ aliases:
   - 共享理解
 definition: "参与者围绕同一任务形成可行动的一致心智模型，覆盖目标、用户、问题、概念、流程、证据、约束和决策权；共享文档只是载体，不是理解一致的证明。"
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,7 +24,7 @@ related_entities:
   - "[[Decision-Quality]]"
   - "[[Software-Factory]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
 ---
@@ -38,7 +38,7 @@ source_raw:
 
 - [[20261122-lenny-sherif-mansour-first-principles-pm]]（01:24–11:25）：PM 通过客户、产品/市场和商业三类上下文帮助团队共享判断背景；这是组织实践者自述，不是因果评估。
 - [[20261120-figma-workflow-lab-specs-figma-agent]]：PRD、流程图、设计帧、原型和技术约束可聚合为可共同审阅的 Spec，但仍需工程师和设计师评论、纠正与确认。
-- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）：Story Map 用于建立完整任务模型，故事文本和地图不能替代参与者之间的讨论；Agent 也可以作为流程参与者。
+- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L646–926）：Story Map 用于建立完整任务模型，故事文本和地图不能替代参与者之间的讨论；Agent 也可以作为流程参与者。
 
 ## 共享材料不等于共享理解
 
@@ -49,6 +49,12 @@ source_raw:
 - **共享理解**：参与者能以一致的任务模型解释重要概念、约束和决策，并据此采取相容行动。
 
 前两者是实现条件或基础设施，不是第三者的证明。不同参与者可以对方案持有不同意见；关键是他们是否知道彼此的假设、证据和分歧，以及哪些决定已经获得授权。
+
+## Vacation Photo Effect：文档的意义依赖共同经历
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L812–842）以旅行照片解释协作工件：共同经历者能从简短记录唤起丰富情境，未参与者却不能从同一记录恢复相同理解。文档有提示记忆与传递信息的作用，但共享阅读材料并非共享经历的证明。
+
+**工程推论**：对新成员、异步或跨会话 Agent，应提供可重建的事实、决策依据、术语、关键场景与反例，验证参与者能否形成相容行动。只增加文档长度、改善措辞或加载全部历史并不足够；高风险约束仍应由明确 Spec、测试和 Policy 保障。该类比不构成记忆机制或协作效果的定量实证。
 
 ## 共同理解的最小内容
 
@@ -90,7 +96,7 @@ source_raw:
 
 - [[20261122-lenny-sherif-mansour-first-principles-pm]]（01:24–11:25）将 PM 的职责之一描述为填补客户、产品/市场、商业三类上下文缺口，使工程师、设计师和 Agent 能够在共享背景下作出更多日常决策。该访谈是组织实践者自述，不证明共享上下文单独导致决策速度或质量提升。
 - [[20261120-figma-workflow-lab-specs-figma-agent]] 展示把 PRD、流程图、设计帧、交互原型和技术约束汇聚到可共同审阅的 Spec；工程师与设计师仍需评论、纠正和确认未决事项。它证明共享工件可以提供交接面，不证明链接被打开就产生共同理解。
-- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）将 User Story Mapping 视为理解完整用户故事和协作讨论的工具，并讨论 Agent 作为流程参与者。作者特别强调地图和故事文本不能替代真正的对话；这属于实践者经验。
+- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L646–926）将 User Story Mapping 视为理解完整用户故事和协作讨论的工具，并讨论 Agent 作为流程参与者。作者特别强调地图和故事文本不能替代真正的对话；这属于实践者经验。
 
 ## 前提与局限性
 

@@ -6,7 +6,7 @@ aliases:
   - AI 原生发布
 definition: "用研究预览、轻量协作和工程师自主发布压缩产品迭代周期的 AI 原生交付模式"
 created: 2026-05-08
-updated: 2026-12-13
+updated: 2026-12-14
 tags:
   - AI
   - product-management
@@ -20,7 +20,7 @@ related_entities:
   - "[[Claude-Code-CLI]]"
   - "[[Product-Overhang]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]]"
 evidence_level: medium
 claim_type: mixed
@@ -65,7 +65,7 @@ AI-Native Shipping 的核心不是单纯更快写代码，而是把产品发布�
 
 ## Agile 原则、流程仪式与反馈循环（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（33:40–45:45）提醒不要把 Agile 与 Sprint、Story Points、Story Cards 或评审仪式混为一谈。原始 [Agile Manifesto](https://agilemanifesto.org/) 的四项价值与[十二项原则](https://agilemanifesto.org/principles.html)明确包含客户满意、持续交付有价值的软件、客户协作、工作软件和定期反思；Jeff 的有效批评对象是部分组织把敏捷窄化为过程合规和产出速度，而不是原始宣言完全忽视价值。
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L510–608）提醒不要把 Agile 与 Sprint、Story Points、Story Cards 或评审仪式混为一谈。原始 [Agile Manifesto](https://agilemanifesto.org/) 的四项价值与[十二项原则](https://agilemanifesto.org/principles.html)明确包含客户满意、持续交付有价值的软件、客户协作、工作软件和定期反思；Jeff 在附件 L520–546 确实明确批评原宣言更关注速度而非价值；与原始文本对照，该绝对判断过宽。更可辩护的批评是部分组织把敏捷窄化为过程合规和产出速度，而不是原始宣言完全忽视价值。
 
 [Winston Royce 1970 年论文](https://www.praxisframework.org/files/royce1970.pdf)也不支持把瀑布理解成没有反馈的严格单向流程：论文讨论了阶段间反馈、前置设计、试点模型、测试规划和客户参与。它不等同于今天的 Agile，但其原文比流行的单张顺序图复杂得多。
 

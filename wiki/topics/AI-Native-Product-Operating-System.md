@@ -3,7 +3,7 @@ type: topic
 title: AI Native Product Operating System
 description: "AI 原生产品操作系统：当模型能力先于产品界面出现，产品组织必须重写从能力发现、发布试探、反馈闭环到市场验证的整套工作方式"
 created: 2026-05-22
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,7 +25,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Judgment]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
@@ -39,7 +39,7 @@ source_raw:
 
 ## Jeff Patton：生产能力变便宜后，产品系统更要守住价值闭环（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（11:57–27:40、45:45–65:39）将 AI 时代的产品系统重新锚定在用户问题和真实结果，而不是生成速度：
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L176–384、L646–926）将 AI 时代的产品系统重新锚定在用户问题和真实结果，而不是生成速度：
 
 - 产品团队必须持续接近用户，并在发布后观察真实任务是否改善；AI 汇总客户声音可以加速研究，但不能替代现场理解和主客观证据交叉验证。
 - Output、用户 Outcome 和组织 Impact 必须分开；功能、Demo、PR 与 Token 使用量是产出或过程信号，不是价值证明。

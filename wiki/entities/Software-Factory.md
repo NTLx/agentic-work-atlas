@@ -6,7 +6,7 @@ aliases:
   - 软件工厂
 definition: "Agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织为可持续运行的 Agent 流水线，覆盖从问题输入到构建、测试、部署与维护的多个环节；人类角色从逐步操作转向目标定义、验证、风险决策与例外处理。"
 created: 2026-08-13
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,7 +23,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261120-runway-software-factory]]"
@@ -123,7 +123,7 @@ source_raw:
 
 ## Discovery 与实施契约：Story Map、Spec、Plan 的分工（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）补充了软件工厂的需求入口：在把功能请求转成工单之前，先表达用户要完成的完整任务、参与角色、关键步骤和可发布切片。User Story Map 帮助建立问题与旅程的共同模型；它不是实现规格，也不证明需求已被验证。
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L646–926）补充了软件工厂的需求入口：在把功能请求转成工单之前，先表达用户要完成的完整任务、参与角色、关键步骤和可发布切片。User Story Map 帮助建立问题与旅程的共同模型；它不是实现规格，也不证明需求已被验证。
 
 结合 [[20261120-figma-workflow-lab-specs-figma-agent]]，可区分五类工件：
 

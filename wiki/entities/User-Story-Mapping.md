@@ -6,7 +6,7 @@ aliases:
   - 用户故事地图
 definition: "以用户活动和任务的完整顺序组织故事，再逐层拆解步骤并规划可成功交付的发布切片；核心用途是建立共同理解和选择发布范围，而非生成平面需求清单。"
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,7 +22,7 @@ related_entities:
   - "[[PM-in-AI-Era]]"
   - "[[Software-Factory]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
 ---
 
 # User Story Mapping（用户故事地图）
@@ -32,8 +32,8 @@ source_raw:
 
 ## 关键数据点
 
-- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–55:18）展示横向组织用户活动与任务、纵向拆解细节，并据此选择可让用户完成有意义任务的最小成功发布切片。
-- 同一来源（55:18–65:39）将地图定位为共同讨论工具，并讨论把 Agent 显式建模为流程参与者；共享地图不等于共享理解。
+- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L646–762）展示横向组织用户活动与任务、纵向拆解细节，并据此选择可让用户完成有意义任务的最小成功发布切片。
+- 同一来源（附件 L766–926）将地图定位为共同讨论工具，并讨论把 Agent 显式建模为流程参与者；共享地图不等于共享理解。
 - [Jeff Patton 的 Claude story-mapping plugin 复盘](https://jpattonassociates.com/story-mapping-claude-plugin/) 补充了问题、收益、指标、风险、发布策略与发布后学习等内容；这是作者自述，不是独立效果评测。
 
 ## 核心结构
@@ -42,7 +42,7 @@ source_raw:
 |---|---|---|
 | 横向 | 用户活动与任务的先后顺序 | 看见从开始到完成的完整故事 |
 | 纵向 | 对活动和任务逐层拆解 | 展开具体行为、选择、细节与例外 |
-| 发布切片 | 跨越旅程选择一条可用的纵向路径 | 交付能够让用户完成有意义目标的最小成功版本 |
+| 发布切片 | 横跨完整旅程，为各必要步骤选择可用方案 | 交付能够让用户完成有意义目标的最小成功版本 |
 
 地图首先要呈现完整故事，再讨论优先级和发布范围。若直接从需求卡片开始，团队容易只看到局部任务，忽略用户必须经过的前置步骤、失败路径和跨角色交接。
 
@@ -54,6 +54,10 @@ source_raw:
 4. 找出关键依赖和缺失环节，讨论哪些步骤构成一次完整的用户成功。
 5. 设计可逐步交付的发布切片，优先寻找最小成功版本，而非仅仅最小功能。
 6. 发布后回到真实使用，核对用户是否完成任务、哪些步骤失败、哪些假设需要修正。
+
+## 当前旅程与未来故事：先观察，再设计
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L660–668、L748–762）提出 good / better / best：为各步骤列出不同复杂度和效果的方案，再横跨完整任务选择最小成功发布切片。练习先映射实际发生的早晨、识别痛点，再重组卡片想象更好的未来；Patton 将前者称为 Journey Map、后者称为 Story Map。这个教学区分的实质是已观察的现状与待验证的未来设计，不是 UX 术语的排他定义。AI 生成的未来故事不能替代用户观察。
 
 ## 用户故事模板不是目的
 
@@ -92,7 +96,7 @@ Story Map 与 Figma Specs 可以组合使用：前者帮助对齐用户任务和
 
 ## 前提与局限性
 
-- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（45:45–65:39）Jeff Patton 解释地图结构、发布切片、用户故事模板的局限，以及把 Agent 作为流程参与者的可能性。访谈提供实践者方法，不是受控效果研究。
+- [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L646–926）Jeff Patton 解释地图结构、发布切片、用户故事模板的局限，以及把 Agent 作为流程参与者的可能性。访谈提供实践者方法，不是受控效果研究。
 - [Jeff Patton：Story-mapping Claude plugin](https://jpattonassociates.com/story-mapping-claude-plugin/) 是其对自己插件开发过程的复盘，补充了问题、收益、指标、风险、发布与学习等要素；属于作者自述，不是独立评测。
 - 故事地图不能代替用户访谈、行为数据、原型测试、可用性评估、技术验证或商业模型。
 - 线性地图对并行任务、复杂权限、异步 Agent、循环和长时间运行流程表达有限；必要时补充状态机、依赖图、时序或权限模型，不强迫所有复杂度进入一张图。

@@ -5,7 +5,7 @@ aliases:
   - Context Engineering
 definition: "设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制，使任务质量、权限、成本与连续性满足实际合同。"
 created: 2026-04-09
-updated: 2026-12-13
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -33,7 +33,7 @@ related_entities:
   - "[[Inference-Engineering]]"
   - "[[Recursive-Self-Improvement]]"
 source_raw:
-  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]"
+  - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
   - '[[What Is Code?]]'
   - '[[Building an MCP Ecosystem at Pinterest]]'
@@ -61,7 +61,7 @@ source_raw:
 
 ## 共享上下文不等于共同理解（2026-12）
 
-[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]]（55:18–65:39）与 [[20261120-figma-workflow-lab-specs-figma-agent]] 共同补充了上下文工程的一个独立验收目标：让人类与 Agent 不只是访问同一材料，还能对关键目标、用户、概念、流程、约束和成功条件形成可行动的一致理解。
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L766–926）与 [[20261120-figma-workflow-lab-specs-figma-agent]] 共同补充了上下文工程的一个独立验收目标：让人类与 Agent 不只是访问同一材料，还能对关键目标、用户、概念、流程、约束和成功条件形成可行动的一致理解。
 
 - Story Map 和 Spec 是上下文外化工件，可定位讨论和决策；链接可访问、文件已读取或摘要已生成，都不能证明解释一致。
 - 多 Agent 即使读取同一 Wiki，也可能因角色提示、工具、局部上下文和模型差异形成语义偏移。共享记忆不是共同理解的充分条件。
@@ -70,6 +70,10 @@ source_raw:
 - 共同理解不要求所有人意见相同，也不意味着扩大上下文或权限；应提供任务最小充分上下文，并验证其关键含义。
 
 参见 [[Shared-Understanding]]、[[User-Story-Mapping]]、[[Human-Agent-Teams]]。复述一致仍不证明事实正确，仍需外部证据和独立验收。
+
+## 文档的旅行照片效应（2026-12）
+
+[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L812–842）提醒：共同经历者可由简短记录唤起大量隐含情境，而新成员和跨会话 Agent 不一定能重建同样理解。上下文交接应区分供熟悉参与者唤回记忆的简洁提示与供陌生参与者重建任务模型的证据、决策理由、术语及反例。以场景复述和可观察行动核验，不以文档数量或长度替代共同理解。参见 [[Shared-Understanding]]。这是对访谈类比的工程推论，并非实测。
 
 ## 关键数据点
 

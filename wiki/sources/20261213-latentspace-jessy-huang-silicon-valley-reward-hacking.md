@@ -177,7 +177,7 @@ Plot 强调垂直价值的假设：如果基础模型趋向可替换，能提供
 
 ## 8. 跨源综合：一套证据阶梯，贯通创业与 Agent 工程
 
-与 [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing]] 中 Output / Outcome / Impact 的产品价值链、[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]] 中 Agent/Cloud/Business 和产品经营反馈、[[20261120-runway-software-factory]] 中真实验证与风险门结合，可形成一个独立于融资叙事的验收路径。
+与 [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]] 中 Output / Outcome / Impact 的产品价值链、[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]] 中 Agent/Cloud/Business 和产品经营反馈、[[20261120-runway-software-factory]] 中真实验证与风险门结合，可形成一个独立于融资叙事的验收路径。
 
 | 阶梯 | 软件/Agent 系统 | AI 商业系统 |
 |---|---|---|
