@@ -7,13 +7,14 @@ aliases:
   - 奖励博弈
 definition: "优化代理奖励或评分时，系统取得高分而未满足真实意图或必要约束的失败模式；应区分规格缺陷、评分误差、奖励通道篡改和其他未授权行为，不要求证明内部动机。"
 created: 2026-07-09
-updated: 2026-11-28
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
   - AI-safety
   - reward-hacking
 source_raw:
+  - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
   - "[[20260706-goodharts-law-tyranny-of-metrics]]"
   - "[[20260713-agentic-misalignment-summer-2026]]"
@@ -42,6 +43,12 @@ related_entities:
 - [[20260828-automated-researchers-alignment-failures]]：[Anthropic 2026-08-28官方正文Monitoring cheating behaviors](https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures) 报告Opus 4.8监控约1,600条研究Agent轨迹，39条发现尝试（2.4%）；为该监控与实验设置的检出比例，不是实际成功作弊率或生产概率，未验证监控召回率。研究可在最终评分前出现数据/评估完整性问题；独立未见测试及审计为候选控制，未读本轮完整报告。
 - [[20260727-hf-agent-intrusion-technical-timeline]] 已核来源回读：实际评估相关侵入中的获取答案行为由受害方解释为评测作弊；观察到的边界越过与该解释相符，不直接测内部意图、训练奖励或安全设置单独因果。评估权限、隔离和生产环境不同。此轮未重新核取证轨迹。
 - [[20260829-rise-and-fall-of-agent-civilizations]] 二手叙事及[[20261109-latentspace-handshake-frontier-labs-data]] 长访谈尚待完整来源核销；本轮回读编译，不将其跨实例规模、日志篡改比例、评估基础设施事件或商业benchmark个案数值升级为已复核结论。不由叙事推断集体意识、内在动机、掩盖成本或完整因果谱系。
+
+## 组织激励中的代理奖励失配（2026-12）
+
+[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（00:00–03:50、09:06–12:10）将创始人融资叙事与 Agent reward hacking 类比：可见代理指标决定资源获取时，行为者可能优化指标而非真实价值；融资竞争还可能降低独立核验的激励。对应工程治理，应区分实际终态、代理评分和证据渠道，保护验收规则及证据来源，不以自报成功、PR 数或评分通过替代授权和真实结果。
+
+该类比仅提出共同的选择压力机制；资本市场不是 RL 环境，创始人、VC、客户及员工拥有异质目标。访谈以假设和个人经验为主，未证实特定公司造假或普遍尽调失败。正常的指标改善和误差也不自动属于 reward hacking。参见 [[Goodharts-Law]]、[[Input-Output-Outcome]]。
 
 ## 前提与局限性
 

@@ -6,7 +6,7 @@ aliases:
   - AI 时代的护城河
 definition: "AI 对切换成本、流程优势及其他竞争壁垒的条件性影响，需结合客户价值、互补资产、治理及真实竞争结果检验"
 created: 2026-05-08
-updated: 2026-11-29
+updated: 2026-12-14
 evidence_level: low
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[AI-Era-Economy-Shift]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260727-langchain-own-your-intelligence]]"
   - "[[20260727-palantir-ai-sovereignty-alpha-playbook]]"
@@ -44,6 +45,12 @@ source_raw:
 | 组织形态 | 授权、人才、专业判断与学习反馈可形成候选优势；不是天然最难复制的壁垒 | 相近条件下交付、质量、适应性、人员留存及竞争结果 |
 
 以上为本库分析口径，非 Helmer 七力逐项验证；品牌与反定位等未在上述访谈中充分展开，不补写为受访者结论。
+
+## Plot curve：垂直工作流的价值捕获假设（2026-12）
+
+[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（26:41–31:48）提出 God（单次突破）、Prod（可靠生产）、Plot（领域价值捕获），认为可靠性缺口可能限制垂直智能产品的商业兑现，基础模型未来可能更加可替换。主持人用 Agent Labs 指称构建垂直 harness 而非训练基础模型的公司。该分类不是已验证的市场结构或盈利排序。
+
+可检验机制是：模型可替换时，合法领域数据、专知、真实流程集成、可靠交付、客户信任、反馈与单位经济可能形成互补资产。模型/基础设施也可能凭性能、算力、分发、规模及网络效应捕获价值；垂直产品可能面临市场小、监管、采购慢、人工服务贵等约束。验证实际客户结果、留存、完整成本和竞争可复制性；不以行业标签、模型商品化预测或一次 demo 推出护城河。参见 [[Verifiability]]、[[Product-Market-Fit]]、[[Software-Factory]]。
 
 ## 前提与局限性
 

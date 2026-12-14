@@ -6,7 +6,7 @@ aliases:
   - 组织形态护城河
 definition: "组织的人才、权责、学习及协调方式可能形成难复制的竞争优势；其持续性和收益需与技术、产品及其他壁垒比较"
 created: 2026-05-10
-updated: 2026-11-28
+updated: 2026-12-14
 tags:
   - business-strategy
   - organizational-design
@@ -20,6 +20,7 @@ related_entities:
   - "[[Ownership]]"
   - "[[Chosen-vs-Seen]]"
 source_raw:
+  - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[The next biggest moat in AI]]"
 ---
 
@@ -63,6 +64,12 @@ source_raw:
 - **高潜力人才被低权力使用**：个人承担 founder 级模糊性，但没有 owner 级经济参与和信息位置。
 - **部署经验不能回流**：FDE、客户成功、运营和工程都在现场学习，但这些经验没有进入产品、平台和流程。
 - **AI 放大旧组织形状**：工具让产出更快，却没有改变权力链，结果只是更快地产生冲突和返工。
+
+## Power Vacancy：增长中的授权空间与治理（2026-12）
+
+[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（10:34–11:18、12:10–21:41）提出 Inflection Point × Power Vacancy 的职业启发式：真实增长拐点提供新增需求和资源，尚未固化的职责、决策权和预算位置允许高贡献者承担更大责任。招聘团队、关键知识、客户关系和预算可能形成影响力，但人数和头衔不等于业务成果。增长停止时权力争夺可能趋向零和；增量组织能力应与权责、接班、审查、客户结果和可持续激励同步治理。
+
+其 missionaries/mercenaries 区分是动机隐喻，不能按履历、薪酬、入职时间或口头使命判断个人忠诚；以真实行为、透明权责和可纠错制度验收。个人晋升案例、企业招聘政治未有独立数据，不推导晋升概率、不可解雇性或固定人格类别。AI 减少部分执行成本是否改变权力来源仍需实测。参见 [[Ownership]]、[[AI-Era-Career-Skills]]。
 
 ## 前提与局限性
 

@@ -2,7 +2,7 @@
 type: topic
 title: AI-Era Career Skills
 created: 2026-04-09
-updated: 2026-11-30
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Evals-as-PRD]]"
   - "[[Excellence-as-Operating-System]]"
 source_raw:
+  - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[20261129-lenny-simon-willison-coding-is-solved]]"
   - '[[20260127-claude-coding-notes]]'
   - '[[Forward deployed engineering at OpenAI]]'
@@ -40,6 +41,12 @@ source_raw:
 ---
 
 # AI-Era Career Skills
+
+## 职业选择的两条轴：增长拐点与权责空位（2026-12）
+
+[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（03:50–06:24、12:10–21:41、21:41–26:41）提出 Inflection Point × Power Vacancy：增长拐点指有证据支持的新增用户/业务需求，权责空位指尚未固化的真实问题、职责与授权，而非仅仅空职位。早于拐点可能长期承担探索成本；成长已发生但关键职责固化，也可能只分享成长而难以改变方向。两轴连续、动态且不可准确预测，个人晋升案例无对照。以客户采用、合同、现金和经济性检查增长，以实际决策范围、资源、责任及反馈检查机会，不能用估值或头衔替代。
+
+Twelve Shots 是非对称机会的启发式：让失败尝试仍保留知识、技能、作品、网络和后续选择权，同时约束时间、资金、健康和不可逆风险，保留恢复时间。12 不是可用次数统计；现实机会相关、分布未知且路径依赖，不能套用扑克 GTO 或独立试验概率。个人休整与烧尽经历不作为医学因果结论。与 [[Organizational-Shape-Moat]]、[[Ownership]] 的权责分析互补：AI 技术杠杆不自动给予组织资源或决策权。
 
 ## 执行成本下降后的决策密度与注意力瓶颈（2026-11）
 

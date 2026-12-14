@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261213-latentspace-jessy-huang-silicon-valley-reward-hacking.md": {
+      "archived_at": "2026-12-14T02:19:08.366Z",
+      "body_sha256": "3be4a2c343732704a2eac8224ae8acfad9feba52c539da3f33560f06ba5e55a8",
+      "canonical_url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "compiled_at": "2026-12-14T02:23:08.901Z",
+      "object_sha256": "b8a24e2fb96c3cfa4eb0946d5ae78436bce11b21c806823aa2ffefec85de1cd6",
+      "object_size": 45696,
+      "raw_file": "20261213-latentspace-jessy-huang-silicon-valley-reward-hacking.md",
+      "raw_object_key": "raw/2026/12/20261213-latentspace-jessy-huang-silicon-valley-reward-hacking/b8a24e2fb96c3cfa4eb0946d5ae78436bce11b21c806823aa2ffefec85de1cd6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261213-latentspace-jessy-huang-silicon-valley-reward-hacking.md",
+      "updated_at": "2026-12-14T02:23:08.901Z"
+    },
     "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing.md": {
       "archived_at": "2026-12-13T23:05:00+08:00",
       "body_sha256": "fe35e4d8078f1356bae8493310a7c63e4f2ddc6e0a0f0964cd3f482ef8a4f027",
@@ -8112,6 +8127,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-13T23:05:00+08:00",
+  "updated_at": "2026-12-14T02:23:08.901Z",
   "version": 1
 }

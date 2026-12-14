@@ -7,7 +7,7 @@ aliases:
   - 产品-市场契合
 definition: "产品在特定用户群、使用情境与市场条件下持续创造可观察价值，表现为重复使用、支付或其他真实采用及推荐；没有普遍适用的单一认证阈值。"
 created: 2026-05-13
-updated: 2026-11-29
+updated: 2026-12-14
 tags:
   - Startup-Methodology
 related_entities:
@@ -17,6 +17,7 @@ related_entities:
   - "[[AI-Native-Shipping]]"
   - "[[Competent-Output]]"
 source_raw:
+  - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[The-Founders-Playbook-05062026_v3]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20261025-lenny-86-minute-guide-finding-pmf]]"
@@ -36,6 +37,12 @@ claim_type: mixed
 - [[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]] 第95轮核完整ASR：前约半年个人仅10%代码使用、2025-05 Opus4后增长为回顾；模型与产品各约50%为受访者估计，未给完整留存、交易或对照。不能证明Claude Code跳过需求验证或模型能力单因触发PMF。
 - [[20261011-lenny-google-labs-frontier-team]] 第96轮核镜像：早期原型观察前倾、兴趣，重视真实问题及愿付费；3–5次pivot为经验、非必要数；规模期转向转换及CPA等。将attention、持续问题、市场行为分开为本库综合，不把情绪反应、病毒传播或模型分数认定为PMF。
 - [[20261025-lenny-86-minute-guide-finding-pmf]] 本轮回读既有编译，PULL是Project、Unavoidable、List of options、Limitations；在具体个人当前项目中测试实际购买及相似用户重复需求，首购后看留存。原站transcript本轮不可访问，未重新核原访谈，不计该Source。框架为顾问经验，企业个人需求不等于组织预算、审批及部署完成。
+
+## 融资 traction 与可持续采用不是同一证据（2026-12）
+
+[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（03:50–07:30、07:30–12:10）强调关注、签约、回款、经常性需求与单位经济的区别。节目给出的两周订单机械年化是假设，不能证明另外 25 次订单会发生；真实付款也可能来自一次项目、预收、补贴或高度集中客户。LOI、GitHub Stars 和估值只能支持其各自口径，不是 PMF 认证。
+
+以多个期间、同群客户重复使用/购买、续约、实际任务价值及替代优势验证需求；结合合同周期、履约、现金、客户集中度和完整服务成本验证可持续性。PMF 与单位经济相互影响但不等同：产品可以有真实需求却暂未实现正贡献，也可能收入增长而留存和贡献恶化。访谈中具名企业财务和用户数字未核独立证据，不作为事实。参见 [[Goodharts-Law]]、[[AI-Native-Startup]]。
 
 ## 前提与局限性
 
