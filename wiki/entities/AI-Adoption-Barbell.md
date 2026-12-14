@@ -7,7 +7,7 @@ aliases:
   - 组织 AI 分层
 definition: "组织内AI使用深度可能高度分化的观察框架；具体形态、比例、技能变化和业务价值须独立验证，非普遍常数。"
 created: 2026-08-13
-updated: 2026-11-28
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,12 +23,17 @@ related_entities:
   - "[[Agent-Adoption-Curve]]"
   - "[[Forward-Deployed-Engineer]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[20260811-vasuman-ai-adoption-is-a-myth]]"
   - "[[20260530-cursor-developer-habits-report]]"
   - "[[20260825-emerge-enterprise-ai-adoption]]"
 ---
 
 # AI-Adoption-Barbell（采纳杠铃分布）
+
+## 非均匀采用的跨团队负外部性（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.9–18 / Figure 4）补充跨行业客户访谈：个人高水平使用 AI 可能产生有效原型，也可能向下游转移长文、代码、错误分析的审核负担。审核过载 49、员工抵抗 43、专家审核测试 42 为编码提及次数，不是采用率或独立企业人数。部分专家因岗位不安全、监控或新增职责缺少激励而抵抗；技能差距不是唯一解释。将采用深度、任务契合、局部效率与整体净价值分开评估，度量接收方阅读/复核、返工、等待和实际业务结果；提供安全公共底座、工作流 owner、培训及合理授权，避免用 Token 消耗、生成量或固定人员分层评价员工。非代表性访谈不支持固定杠铃分布。
 
 > [!definition] 定义
 > 描述组织内AI使用深度可能高度分化的观察框架：高频熟练使用、低频或低熟练使用和未使用者并存。杠铃形态及具体比例是待验证假说，不是所有组织的恒定分布。

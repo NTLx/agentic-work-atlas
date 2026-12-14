@@ -7,7 +7,7 @@ aliases:
   - "业务嵌入式 AI operating model"
 definition: "业务、数据科学、工程及产品负责人围绕真实任务协作，并按需平衡本地业务适配与共用能力的组织设计。"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,12 +21,19 @@ related_entities:
   - "[[Golden-Case]]"
   - "[[Integration-Wall]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[Inside PG AI Factory and the Push to Operationalize AI at Scale]]"
   - "[[How Procter & Gamble Uses AI to Unlock New Insights From Data  Thomas H. Davenport and Randy Bean]]"
   - "[[From Strategy to Shelf How P&G Is Deploying AI]]"
 ---
 
 # Business-Embedded AI Organization（业务嵌入式 AI 组织）
+
+## Anthropic：从业务实验到共享生产能力（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.13–23）记录非技术领域专家自行建设内部应用和报表，但 401(k) 审计原型仍需第三方实现、数月未投产；设备界面翻译因缺少相应语言的客服未发布。生产差距包括数据、集成、安全、支持、维护及跨职能决策。共享业务数据及受控运行平台使领域人员自助查询、试验与交付，报表团队可转向更深的分析和咨询。
+
+**综合**：业务 owner 持有问题、目标和结果，工程/平台提供最小可复用的安全、可靠生产能力，领域专家持续校验业务规则；不要求每个业务人员兼任运行维护者，也不要求平台垄断所有应用开发。评估实际复用、运行成本、权限、异常、端到端结果；数据自助不等于无条件开放。定性案例非最佳组织模式实证。
 
 > [!definition] 定义
 > 让业务、数据科学、工程及产品负责人围绕真实任务协作，并按需要在本地业务适配与共用能力之间分工的组织设计。P&G采用区域、领域及生产平台的混合结构；不规定所有企业的人员编制或物理共址方式。

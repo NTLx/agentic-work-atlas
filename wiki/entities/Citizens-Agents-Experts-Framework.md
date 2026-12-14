@@ -8,7 +8,7 @@ aliases:
   - 三分法
 definition: "Rachel Laycock (Thoughtworks CTO, 2026-08) 提出的 AI 时代价值流动框架——Citizens 任何能 turn ideas into working software 的人 + Agents 执行（write/refactor/test/fix/iterate）+ Experts 治理（架构/安全/韧性/operability/compliance/cost）；作者提出的价值流动视角，不是岗位分类；共享治理机制可能放大专家决策影响，未量化效果"
 created: 2026-08-20
-updated: 2026-11-28
+updated: 2026-12-14
 tags:
   - organization
   - engineering-judgment
@@ -27,10 +27,15 @@ related_entities:
   - "[[Agent-Adoption-Curve]]"
   - "[[Knowledge-Debt]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[20260820-rachel-laycock-citizens-agents-experts.md]]"
 ---
 
 # Citizens Agents Experts Framework（公民·代理·专家三分法）
+
+## 跨行业案例：领域 Builder 的生产依赖（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.5、13–17、19–23）中，100 个用途可分类软件例子 80% 自动化原人工工作、20% 替代既有软件；Figure 3 为 140 个角色×用途软件记录。技术人员集中产品与基础设施，非技术岗位多建内部工具和 dashboard。部分领域专家原型未进入生产，体现集成、安全、验证及维护依赖。不可用两个分母推断所有企业的软件分布。公民/领域专家可发现真实问题、定义约束、实现原型；Agent 执行；专家提供验证、公共生产能力和持续维护。三种贡献可以重叠，具体权限、责任与验收须明确。不能将生成能力等同于生产交付能力，也不把专家仅当审批队列。定性观察不证明 CAE 是最优分工。
 
 > [!definition] 定义
 > **Citizens Agents Experts Framework** 是 Rachel Laycock（Thoughtworks CTO，2026-08）提出的 AI 时代价值流动框架——**Citizens**（任何能 turn ideas into working software 的人）+ **Agents**（执行：write/refactor/test/fix/iterate）+ **Experts**（治理：架构/安全/韧性/operability/compliance/cost）。不是 role 分类而是 value-flow 描述：作者认为 AI 扩大软件创造的可及性，Agent 可承担部分执行，专家治理可能获得杠杆；不是全部执行移交或组织结构定律。

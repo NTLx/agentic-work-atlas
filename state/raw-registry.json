@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261123-anthropic-working-with-ai.md": {
+      "archived_at": "2026-12-14T06:42:08.339Z",
+      "body_sha256": "19446bdcb428d7643f8041fa1a27f8305ca9e903841724a7b432c5f16b9b3b8e",
+      "canonical_url": "https://www.anthropic.com/research/working-with-ai",
+      "compiled_at": "2026-12-14T06:46:32.394Z",
+      "object_sha256": "14b6d04a1bbc1d73ba4d129f38f710b3a4a6bc75f47abcb815c3da93210552c5",
+      "object_size": 55204,
+      "raw_file": "20261123-anthropic-working-with-ai.md",
+      "raw_object_key": "raw/2026/11/20261123-anthropic-working-with-ai/14b6d04a1bbc1d73ba4d129f38f710b3a4a6bc75f47abcb815c3da93210552c5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261123-anthropic-working-with-ai.md",
+      "updated_at": "2026-12-14T06:46:32.394Z"
+    },
     "20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript.md": {
       "archived_at": "2026-12-14T05:58:29.571Z",
       "body_sha256": "5838c743fc2216d81f9ef7a300dfef94b31c6dd9d86ebe61a612f55f20f03b00",
@@ -8142,6 +8157,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-14T06:01:36.219Z",
+  "updated_at": "2026-12-14T06:46:32.394Z",
   "version": 1
 }

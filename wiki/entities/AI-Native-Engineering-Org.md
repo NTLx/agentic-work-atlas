@@ -7,7 +7,7 @@ aliases:
   - AI 原生工程组织
 definition: "将Agent作为适用工程工作的基础设施，按实际瓶颈调整计划、执行、验证、安全与责任分工的组织模式；不要求统一工具或全面自治"
 created: 2026-06-05
-updated: 2026-11-28
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ related_entities:
   - "[[Skill-Chains]]"
   - "[[Captain-Mindset]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
   - "[[20261015-meta-forum-ai-native-engineering]]"
   - "[[Running an AI-native engineering org]]"
@@ -37,6 +38,10 @@ source_raw:
 ---
 
 # AI-Native Engineering Org（AI 原生工程组织）
+
+## 从写代码到持续经营工作流（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.18–23）记录工程师扩大职责至客户、需求、产品与审核；告警 Agent 上线后，一名工程师两个月逐段审阅对话、修提示和集成、补知识及审批授权，半年后仍每两周抽样回看。自报案例并非标准运维频率。按真实约束重配人力，分别设计任务执行、验证发布、生产观测及系统改进；对可判定约束优先自动测试和权限控制，保留独立审查及异常升级。生产工作流需 owner、版本、反馈、回归及持续维护。扩大岗位范围不是废除分工或所有人都写代码。模型迭代后重估瓶颈，不能假定当前岗位结构永久适用。参见 [[AI-Labor-Bottleneck-Shift]]、[[Software-Factory]]。
 
 ## Meta Forum：从写代码的 AI 工具迁移到拥有验证闭环的工程组织（2026-10）
 

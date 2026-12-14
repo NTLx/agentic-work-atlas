@@ -6,7 +6,7 @@ aliases:
   - AI 就绪组织
 definition: "组织针对具体AI任务具备明确目标、可执行工作流、责任、数据权限、验证与学习反馈等准备条件；准备度是任务相关的诊断维度，而非单一成熟度分数。"
 created: 2026-05-09
-updated: 2026-11-28
+updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ related_entities:
   - "[[Enterprise-AI-Learning-Gap]]"
   - "[[AI-Deployment-Invisible-Costs]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[20260502-most-companies-arent-ready-for-ai]]"
   - "[[20260601-stanford-enterprise-ai-playbook]]"
   - "[[20260601-mit-nanda-genai-divide]]"
@@ -35,6 +36,12 @@ source_raw:
 ---
 
 # AI-Ready Organization（AI 就绪组织）
+
+## 跨行业采用诊断：Anthropic Working with AI（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.6–17、22–27）显示，能生成应用与能组织交付有不同条件。图 4 中审核过载、员工抵抗、专业审核居前；分散数据、隐性知识、薄弱集成与维护、跨团队约束也是障碍。图 1 自报价值和组织变革程度相关 r=+0.39，非因果效应。自选的 58 家客户企业、66 次访谈不可外推总体比例。
+
+**任务级补充诊断**：除数据和模型外，识别上下游的真实容量、跨部门改变流程的授权、维护 owner、专家参与激励与替代学习机制。管理层提供资源及授权，业务探索发现需求，平台提供安全复用能力；以可验证的整体结果和总成本决定是否扩大重构，不用组织变革程度或工具采用率当成熟度指标。
 
 > [!definition] 定义
 > 针对具体AI任务，组织是否具备明确目标、可执行工作流、责任、数据与权限、验证和学习反馈等准备条件。组织清晰度是重要维度，但不能替代模型适配、技术、数据、集成与人员能力，也不是全公司必须先达到的二元状态。

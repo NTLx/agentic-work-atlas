@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-12-04
+updated: 2026-12-14
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
@@ -72,6 +73,17 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## Anthropic：围绕 AI 重构角色、任务与公共底座（2026-11）
+
+[[20261123-anthropic-working-with-ai]]（PDF pp.5–25）对比 top-down automation、bottom-up experimentation 与 reorganizing around AI。Figure 1 近 300 个应用的自报价值与编码变革程度相关 r=+0.39；不能解释为变革带来 39% 收益或识别因果。成功可能依赖变革，也可能反过来推动变革。上行治理应明确目标、跨职能授权与公共资源；下行探索让领域人员发现真实问题；有 owner 的完整工作流将验证后的应用吸收、运行与维护。
+
+- 角色扩展减少交接和上下文损失，须配合实际决策权；不取消独立审批、安全和专业复核。
+- 任务迁移追随当前真实瓶颈：审核、客户、战略、异常维护等；保留专家培养路径。律所让初级律师与资深律师共同修订 AI 草稿，是一个替代学习机制案例。
+- 共享数据、生产托管和集成使非工程人员能够建设应用，同时扩大攻击面和治理负担。按权限、业务语义、可追溯性及生产责任提供可复用能力。
+- 员工若预期知识贡献导致自身被替代，可能拒绝分享；岗位再配置、培训和收益分配可能改善激励，需实际验证。相同工具既能扩张管理监督，也能扩大员工自主性；技术本身不决定权力方向。
+
+**边界**：58 家非随机客户企业的定性、自报研究；三种方式可组合，非成熟度阶梯，不为低风险局部任务强制组织重构。组织设计不替代资源端强制权限与结果验收。
 
 ## DeepMind：内部 Dogfooding 将生产使用面转化为研发反馈基础设施（2026-12）
 
