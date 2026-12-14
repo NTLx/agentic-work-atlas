@@ -7,7 +7,7 @@ aliases:
   - 运营责任制
 definition: "为生产服务明确拥有者、运行反馈、响应与修复责任，优先将可操作告警路由到有能力且获授权的响应者；具体组织分工依环境。"
 created: 2026-07-30
-updated: 2026-11-28
+updated: 2026-12-14
 tags:
   - software-engineering
   - sre
@@ -21,11 +21,18 @@ related_entities:
   - "[[Deployment-Product-Flywheel]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20260730-palantir-operational-responsibility]]"
   - "[[20260819-anthropic-claude-tag-oncall]]"
 ---
 
 # Operational-Responsibility（生产运营责任制）
+
+## Anthropic Platform：告警分诊与系统 owner（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L326–368）称 API 轮值数月 shadow 后开始让 Claude 首先区分噪声与真实告警；真实事件通知人，Agent 并行诊断、提出修复或开展获准动作。当前主要是分诊，未来更多自动处置属目标，未披露漏报、误报、MTTR 或事故率。PM 或其他团队甚至无人主动发起的 Agent 变更引发故障，仍由拥有系统的团队接 page 并负责恢复，必要时联系变更贡献者。
+
+**本库综合**：分开告警分诊、调查、建议、获准处置、恢复验收。高严重性、未知或模型失联时确定性升级，保留原始告警、理由及误抑制记录并独立抽检；实际恢复与修复 PR、通知减少不是同一结果。自动处置须绑定权限、目标、回退及独立健康检查。系统责任不随执行者变化而消失。
 
 > [!definition] 定义
 > 为生产服务明确拥有者、运行反馈、响应及修复责任，并把可操作的告警优先路由至有能力且获授权的响应者。Palantir OR为一个实现，不是生产运维的唯一组织模型。

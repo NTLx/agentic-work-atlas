@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261126-pragmaticengineer-katelyn-lesse-anthropic-software.md": {
+      "archived_at": "2026-12-14T10:25:46.395Z",
+      "body_sha256": "085cadabdf60a75ee4eb7096109df2d716a31a9fb2864f35360bfe626b700ef8",
+      "canonical_url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "compiled_at": "2026-12-14T10:42:29.140Z",
+      "object_sha256": "0ddfb49e2af169f69831570f62aaaa227cef235231a8b502c80bc0676544031b",
+      "object_size": 124199,
+      "raw_file": "20261126-pragmaticengineer-katelyn-lesse-anthropic-software.md",
+      "raw_object_key": "raw/2026/11/20261126-pragmaticengineer-katelyn-lesse-anthropic-software/0ddfb49e2af169f69831570f62aaaa227cef235231a8b502c80bc0676544031b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261126-pragmaticengineer-katelyn-lesse-anthropic-software.md",
+      "updated_at": "2026-12-14T10:42:29.140Z"
+    },
     "20261123-anthropic-working-with-ai.md": {
       "archived_at": "2026-12-14T06:42:08.339Z",
       "body_sha256": "19446bdcb428d7643f8041fa1a27f8305ca9e903841724a7b432c5f16b9b3b8e",
@@ -8157,6 +8172,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-14T06:46:32.394Z",
+  "updated_at": "2026-12-14T10:42:29.140Z",
   "version": 1
 }

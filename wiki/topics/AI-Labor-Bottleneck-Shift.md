@@ -25,6 +25,7 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261118-techcrunch-microsoft-nadella-ai-work-reorganization]]"
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
@@ -58,6 +59,12 @@ source_raw:
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
+
+## Anthropic Platform：语言成本下降后的协调、验证与 Meta Work（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L47–118、205–260、379–449）描述语言学习、实现成本下降改变 Rust/Go 选型权衡；关键 API 迁移仍需跨团队同步功能、处理真实差异、验证及回退。Managed Agents 仍需架构、安全、可靠性设计与多方 alignment。受访者称工程师更多投入跨团队协调、工具与工作流改进；项目时长不再是稳定复杂度 proxy。与 [[20261123-anthropic-working-with-ai]] 的跨行业定性障碍互补（同属 Anthropic 相关材料，不视为独立抽样）。
+
+**综合**：区分实施成本、协调、验证、生产运行及用户价值的约束，按端到端结果、总成本、实际等待和异常重新分配资源。AI 辅助学习不消除专业诊断及维护，不能从负责人经验推断所有岗位或语言的普遍收益。工具改进的投入需验证真实重复摩擦和净价值，不追求生成/PR/Agent 数。
 
 ## Anthropic：跨行业访谈中的非均匀加速与任务再分配（2026-11）
 

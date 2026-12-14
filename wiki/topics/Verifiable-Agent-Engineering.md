@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-11
+updated: 2026-12-14
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20261120-runway-software-factory]]"
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
@@ -112,6 +113,12 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## Anthropic Rust 迁移：大范围实现与渐进式验收解耦（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L83–144、205–218）记录 Python front door 将生产请求送原系统并 shadow Rust 版本，逐步减少差异；因不读取客户 prompt/completion，比较推理入口前行为与返回 token counts，逐步切换并保留回退。旧系统持续开发曾造成差异骤增，随后用 lint/static analysis 要求双端新增功能实现。约五至六个月项目、80% PR 不逐行深读为负责人估计，不是自动合并率或独立生产率实验。
+
+**本库综合**：重写范围与发布风险可解耦。既有系统是参考而非完美 oracle，token 数相同不等价于语义相同，Rust 编译检查也不证明业务和授权正确。结合独立契约、边界测试、合成数据、错误/计费/安全/流式协议不变量、受控 shadow、真实观测、回退与退役验收；禁止未经授权读取客户内容及 shadow 重复副作用。双版本一致性适合机器约束，但两端同时错误仍需独立 oracle。与风险分流同理：仅确定性允许的机械变更可自动化，分类器误放行、漏报和验收完整性需独立校准。
 
 ## 自纠错的增量工程：源版本、确定性检查和反馈回归（2026-11）
 

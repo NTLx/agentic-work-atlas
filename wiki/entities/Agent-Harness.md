@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-11
+updated: 2026-12-14
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
@@ -107,6 +108,12 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Managed Agents：持久控制与按需执行解耦（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L219–260）描述最初将 harness 放在 sandbox 中遇到可靠性、启动延迟、凭据暴露、CPU 占用四项约束；重构为 durable server 上的 harness、独立 session storage、按需启动 sandbox，以及独立 vault 和 egress proxy 注入凭据。自报新方案平均 CPU 约为原方案三分之一，无负载、测量窗口或成本明细，不外推通用收益。
+
+**本库综合**：分离 Agent 生命周期、会话状态、执行租约和凭据生命周期，按真实故障域与权限边界选择最小部署形态。持久状态不等于 exactly-once，需要检查点、恢复、取消、重放和外部效果对账；凭据不进入 sandbox 不等于授权安全，代理必须约束主体、scope、目的地、参数、配额、审计和撤销。先测真实失败恢复、首 token 延迟、全成本与安全边界，再决定是否物理解耦。不把访谈的逻辑架构误认为完整生产实现。
 
 ## Lovable：Fleet RAG、可分叉执行与跨模型适配（2026-12）
 

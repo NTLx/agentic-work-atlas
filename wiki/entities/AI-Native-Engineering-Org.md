@@ -24,6 +24,7 @@ related_entities:
   - "[[Skill-Chains]]"
   - "[[Captain-Mindset]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
   - "[[20261015-meta-forum-ai-native-engineering]]"
@@ -38,6 +39,12 @@ source_raw:
 ---
 
 # AI-Native Engineering Org（AI 原生工程组织）
+
+## Anthropic Platform：系统责任、资深判断与组织提效（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L261–449）描述约 5–10 人的系统责任团队，偏资深以承担技术设计、跨团队协调、轮值与缺员覆盖。PM 在工程师支持下实现 prompt caching diagnostics，生产故障仍由 Developer Experience 系统 owner 负责；无人主动发起的 Agent 变更也不取消 owner。公司级、平台级和一线工程师三层提效工具并存。逐步以 Agent 驱动的代码/设计审核或构建任务替代手写 coding interview，仍在实验，设计和项目经历环节保留；绩效关注实际 impact、技术与协调复杂度，而非项目耗时 proxy。AI 辅助 onboarding 可从代码和授权数据生成解释，但代码不能替代意图、决策、授权及运行证据。
+
+**边界与综合**：不是统一团队规模、资深比例或全公司招聘政策。扩大贡献者范围须保留生产责任、独立风险门、真实能力培养及可验证结果。新面试需要任务代表性、评分一致性与公平性，不能以模型熟练度、生成数量或任职年限替代工程判断。
 
 ## 从写代码到持续经营工作流（2026-11）
 

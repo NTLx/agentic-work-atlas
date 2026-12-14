@@ -23,6 +23,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
@@ -39,6 +40,12 @@ source_raw:
 ---
 
 # Software-Factory（软件工厂）
+
+## Anthropic：风险分流、系统所有权与 Meta Work（2026-11）
+
+[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]（附件 L261–401）描述从项目目标出发的 Agent 交付、机械变更风险分类、持续 CI/QA 及 on-call 分诊；当前仅部分低风险变更无人审核，风险较高或未建立信任的系统仍需人工审查。系统 owner 承担生产责任，不随作者是工程师、PM、其他团队或 Agent 而消失。公司级 Developer Acceleration 提供公共工具，Platform Acceleration 面向领域瓶颈，一线工程师探索局部改进。持续 QA Agent 仍在试验，on-call 主要已推进噪声分诊而非全自动修复。
+
+**本库综合**：分开业务任务闭环与工厂改进闭环；以真实摩擦、净价值、独立验收和回归证据晋升工具或确定性规则。风险分类器不能自行放宽权限或验收；未知风险及高后果变更触发独立审批，绑定实际版本，CI 不得通过削弱测试变绿。系统 owner 负责实际运行质量、异常升级及维护。人退出执行环节不等于退出责任。单公司负责人自报，非自治比例或通用组织模式实证。
 
 > [!definition] 定义
 > **Software Factory** 是 agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织成持续运行的流水线，可覆盖从问题输入到构建、测试、部署与维护的多个环节。人类通常从逐步操作迁移到目标与边界定义、验证、风险决策和例外处理；实际自动化范围取决于任务可复现性、验证能力与组织基础设施。与 [[Agent-Development-Lifecycle|ADLC]] 互为表里——ADLC 是生命周期范式，Software Factory 是建立在该范式之上的生产架构。
