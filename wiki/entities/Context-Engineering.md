@@ -5,7 +5,7 @@ aliases:
   - Context Engineering
 definition: "设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制，使任务质量、权限、成本与连续性满足实际合同。"
 created: 2026-04-09
-updated: 2026-12-14
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -33,6 +33,7 @@ related_entities:
   - "[[Inference-Engineering]]"
   - "[[Recursive-Self-Improvement]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
   - '[[What Is Code?]]'
@@ -55,6 +56,10 @@ source_raw:
 ---
 
 # Context Engineering（上下文工程）
+
+## Context Drift：可用上下文也必须有正确的权威与版本（2026-11）
+
+[[20261126-patrick-kelly-context-drift]]（What broke、Giving the agent an escape hatch、Running it passively in practice）显示共享 Skill/AGENTS.md、文档、代码和记忆可能矛盾且模型静默选择；98.7%（150/152）是报告工具条件中的记录比例，不是裁决或修复率。Pro 探索更少的观察说明按需加载须同时验证来源可发现性、工具可见性与漏召回。[[Context-Drift]] 将来源维护、运行时感知、权威裁决与资源端控制分离。按作用域/有效期提供最小充分证据，显式区分当前规则、历史/派生文档及合法例外；代码证明已实现行为而非天然规范，更新时间不自动等于权威。记录低风险差异，高风险未决动作升级；不靠全量注入或额外长 Prompt 解决矛盾。
 
 > [!definition] 定义
 > 设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制。目标是满足任务质量、权限、成本与连续性合同；不是上下文越长、越短或缓存命中越高越好。

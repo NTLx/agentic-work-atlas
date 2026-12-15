@@ -4,7 +4,7 @@ title: "Context Engineering vs Knowledge Compilation"
 entity_a: "[[Context-Engineering]]"
 entity_b: "[[Knowledge-Compilation]]"
 created: 2026-05-24
-updated: 2026-11-28
+updated: 2026-12-15
 tags:
   - comparison
   - context-engineering
@@ -18,12 +18,17 @@ related_entities:
   - "[[Multi-Layer-Memory]]"
   - "[[RAG-vs-LLM-Wiki]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20260413-llm-wiki]]"
   - "[[一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统]]"
   - "[[深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”]]"
 ---
 
 # Context Engineering vs Knowledge Compilation
+
+## Context Drift：连接运行时与持久知识维护（2026-11）
+
+[[20261126-patrick-kelly-context-drift]] 的沙盒观察说明，即使上下文足够短，源文件自身的版本或语义冲突仍可能造成静默错误。[[Context-Drift]] 补充两类工作的反馈环：当次 Context Engineering 负责找到合适权威及必要证据、记录冲突；Knowledge Compilation 经独立核验修订持久综合页及依赖，保留历史和出处；执行政策约束高风险未决动作。不能把编译、检索、冲突上报、正确裁决与实际修复当同一成功指标。不是另建第三套事实库的理由。
 
 > [!summary] 对比概述
 > Context Engineering 解决“这一次任务应该让模型看到什么”；Knowledge Compilation 解决“原始材料如何被转化为以后可复用的知识中间层”。前者是运行时输入工程，后者是摄取时知识工程。

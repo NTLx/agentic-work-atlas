@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261126-patrick-kelly-context-drift.md": {
+      "archived_at": "2026-12-15T01:11:41.300Z",
+      "body_sha256": "9c41abefff8c52304240ad0ad9b0fd884c11468a4e9ba9111dccce0238e16237",
+      "canonical_url": "https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph",
+      "compiled_at": "2026-12-15T01:13:56.459Z",
+      "object_sha256": "07dc10b9ce5c57400bd76c8efb13bc1aabc105ad22fcd4c666c9d3ed9c3584ad",
+      "object_size": 7896,
+      "raw_file": "20261126-patrick-kelly-context-drift.md",
+      "raw_object_key": "raw/2026/11/20261126-patrick-kelly-context-drift/07dc10b9ce5c57400bd76c8efb13bc1aabc105ad22fcd4c666c9d3ed9c3584ad.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261126-patrick-kelly-context-drift.md",
+      "updated_at": "2026-12-15T01:13:56.459Z"
+    },
     "20261125-addy-osmani-claude-ship-guide.md": {
       "archived_at": "2026-12-15T00:21:08.677Z",
       "body_sha256": "ca1c3e2dd3491bb58c6ecb68556ccf731d2fbf9728fbf63b1049c717544aa75f",
@@ -8187,6 +8202,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-15T00:23:13.286Z",
+  "updated_at": "2026-12-15T01:13:56.459Z",
   "version": 1
 }

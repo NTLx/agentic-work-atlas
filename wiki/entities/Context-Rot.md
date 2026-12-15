@@ -6,7 +6,7 @@ aliases:
   - context rot
 definition: "在特定模型、任务和输入构成下，较长上下文或干扰信息可能降低检索、理解、指令保持或任务完成质量的经验现象；其幅度、曲线及缓解效果须实测。"
 created: 2026-06-10
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,6 +17,7 @@ related_entities:
   - "[[Context-Engineering]]"
   - "[[Token-Efficiency]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20260419-agent-harness-engineering]]"
   - "[[The Anatomy of an Agent Harness]]"
   - "[[20260702-anthropic-context-engineering]]"
@@ -28,6 +29,10 @@ source_raw:
 ---
 
 # Context Rot（上下文腐烂）
+
+## Context Drift：来源不同步不是单纯的长度退化（2026-11）
+
+[[20261126-patrick-kelly-context-drift]]（Context rot vs. context drift、What broke）自报 470 次编码任务中，50K 无关历史与一致重复规则条件无规则违例，分组分母及完整任务正确率未披露。冲突/陈旧来源则可在新会话第一轮导致静默选边；详见 [[Context-Drift]]。不能由此宣告长上下文退化消失。2025-07-14 [Chroma 报告](https://www.trychroma.com/research/context-rot) 在不同模型、固定问题及受控长度/干扰条件测得非均匀退化，两研究任务与指标不可直接比较。分别验证长度、干扰、来源版本/作用域与实际行为；两类失效可交互，重开会话不能纠正过时权威来源。
 
 > [!definition] 定义
 > 在给定模型、任务、上下文构成和生成配置下，随着输入变长、干扰增加或相关状态被替换，模型表现可能退化。上下文容量上限与任务有效上下文长度不同；长度效应、位置效应、信息干扰、摘要遗漏、指令失效与权限风险需要分别测量。

@@ -5,7 +5,7 @@ aliases:
   - AGENTS-md
 definition: "面向编码 Agent 的项目指引文件，提供仓库及目录范围的约定、操作入口和验证要求；发现、合并和优先级取决于具体客户端，不能替代权限或强制门禁"
 created: 2026-06-10
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -16,12 +16,17 @@ related_entities:
   - "[[Harness-Engineering]]"
   - "[[Skills-as-Products]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20260419-agent-harness-engineering]]"
   - "[[20260611-openai-harness-engineering]]"
   - "[[20260812-github-ai-first-contributors]]"
 ---
 
 # AGENTS.md
+
+## 根指引与任务 Skill 的冲突治理（2026-11）
+
+[[20261126-patrick-kelly-context-drift]]（What broke）自报 matching tasks 中任务 Skill 以 95%–100% 胜过根 AGENTS.md，即使后者用 MUST；该条件分母未给，不构成客户端正式层级或跨模型规律。应将同一规范维护在明确权威处，其他入口引用；显式作用域、合法例外及版本，验证客户端真实发现与加载。重复一致的索引/缓存不必全部去掉；对机器可判定的关键规则优先独立测试、lint 与资源端政策。冲突上报不授权 Agent 自行修改规则，参见 [[Context-Drift]]。
 
 > [!definition] 定义
 > **AGENTS.md** 是 Agentic Engineering 中的一种核心配置文件。它与 `CLAUDE.md` 等项目指引有相近用途，不是永久修复或强制执行边界。按实际客户端的加载规则管理作用域。

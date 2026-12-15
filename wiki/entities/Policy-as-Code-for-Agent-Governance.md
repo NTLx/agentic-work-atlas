@@ -22,6 +22,7 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Verifiable-Agent-Engineering]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20260602-ibm-agent-logic-scalable-ai-adoption]]"
   - "[[20260914-microsoft-ai-code-of-conduct]]"
@@ -31,6 +32,10 @@ source_raw:
 ---
 
 # Policy-as-Code for Agent Governance
+
+## Context Drift：冲突感知不是执行门禁（2026-11）
+
+[[20261126-patrick-kelly-context-drift]]（Giving the agent an escape hatch、Running it passively in practice）自报窄 MCP 报告工具在特定沙盒中记录 150/152 冲突，但未证实正确裁决或阻断；所谓 read-only 对源和业务对象而言，追加日志仍是受限写入。[[Context-Drift]] 的 Sensor/Resolver/Gate 为本库综合：低风险冲突按确认依据继续并记录；权限、计费、生产、敏感数据及不可逆动作的权威未决时阻断相关动作，升级 owner，允许安全只读分析。资源端依据受保护政策强制授权，不因报告工具不可见、故障或模型未报告而放宽。报告脱敏、限权，记录版本、作用域与处理结果，不自动修改 policy。
 
 ## Claude Approvals：观察策略、严格默认与资源端强制（2026-11）
 

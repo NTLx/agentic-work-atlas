@@ -5,7 +5,7 @@ aliases:
   - Knowledge Compilation
 definition: "LLM Wiki 的核心操作，将原始知识源通过 LLM 转化为结构化 Wiki，旨在支持知识的持久治理与可验证复用"
 created: 2026-04-13
-updated: 2026-12-01
+updated: 2026-12-15
 evidence_level: high
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - '[[Andrej-Karpathy]]'
   - "[[Shortification-of-Learning]]"
 source_raw:
+  - "[[20261126-patrick-kelly-context-drift]]"
   - '[[20260413-llm-wiki]]'
   - '[[一篇文章卖了20万，开源CC+Obsidian打造的LLM Wiki 内容创作3.0系统]]'
   - "[[20260602-karpathy-shortification-of-learning]]"
@@ -27,6 +28,10 @@ source_raw:
 ---
 
 # Knowledge Compilation
+
+## Context Drift：持久知识的修订与运行时反馈（2026-11）
+
+[[20261126-patrick-kelly-context-drift]]（Context rot vs. context drift、Running it passively in practice）给出文档/Skill/记忆与真实实现不同步的案例。知识编译需要持续维护而非只累积摘要：保留原始证据，将当前综合判断与历史观点、有效期及适用范围区分；真正的同域同时间冲突须核验来源/权威，修订稳定页与实质依赖并复验。来自任务中的 conflict/stale 记录仅是候选问题，不能自动成为事实或指令。结构 lint 通过不证明语义一致。[[Context-Drift]] 与 [[Context-Engineering]] 衔接知识维护和当次来源选择；无需为每条主张增加独立状态层。
 
 > **核心操作**：Raw → Wiki 的知识转化过程
 
