@@ -5,7 +5,7 @@ canonical_url: "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-
 raw_state: full
 raw_storage: r2
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 tags:
   - source-summary
   - AI
@@ -47,7 +47,7 @@ L83–118：先前新服务采用 Go 作为运行效率与开发者体验的折�
 
 ## 2. Great Leap Migration：重写范围与发布风险解耦
 
-L119–144、205–218：最初尝试逐块切出重写；随后工程师提出并行构建整体 Rust 版本。用薄 Python front door 将请求交给原系统，同时走 Rust shadow path，逐日定位差异并降低差异率。因不读取客户 prompt/completion，比较重点是推理入口之前的行为及返回 token counts；受访者称达到接近完美后逐步 rollout，错误时可回退 Python，最后去掉 front door。无具体差异率、覆盖、回退比例或新旧性能数字。
+L119–144、205–218：最初尝试逐块切出重写；随后工程师提出并行构建整体 Rust 版本。用薄 Python front door 将请求交给原系统，同时走 Rust shadow path，逐日定位差异并降低差异率。因不读取客户 prompt/completion，比较重点是推理入口之前的行为及返回 token counts；受访者称达到接近完美后逐步 rollout，错误时可回退 Python，最后去掉 front door。访谈未给具体差异率、覆盖、回退比例或新旧性能数字。补充核验：同项目官方工程报告 [[20261125-anthropic-migrating-api-to-rust]]（Fig. 5–9、15）明确只调用模型一次并 replay 同一输出，逐阶段精确比较输入输出而非仅 token counts；Fig. 6 生产输入匹配由约 24% 至约 99.6%（比较对象变化、六日排除，回复另比），Fig. 15 单区域每请求 CPU 约下降 70%、全生产每请求 memory 降幅超过 80%、Claude Code 客户请求 median TTFT 约下降 20%。这些口径不同，均为同项目厂商自报，不是独立复现或总成本指标。详见官方报告的三重验证循环及局限。
 
 此举不是一次性将未验证的新系统推到生产：实现可以大跨度并行，交付仍经影子验证与渐进切换。既有系统提供可观测参考，但参考也可能含历史缺陷；token count 相同不是语义相同，更不是形式化等价。随机模型输出不应被简单当作字节级等价 oracle。验证设计要按鉴权、计费、错误、流式协议、幂等性、限流、时序和安全不变量选择比较维度。
 

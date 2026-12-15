@@ -6,7 +6,7 @@ aliases:
   - 可验证性
 definition: "任务的声明、产物或行为能否在指定范围内依据可信规范和可获得证据加以检验；训练奖励、推理选择、交付验收及运行时授权是不同用途。"
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Agent-Containment]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
   - "[[Specialization Beats Scale A Strategic Variable Most AI Procurement Decisions Overlook]]"
@@ -30,6 +31,10 @@ source_raw:
 ---
 
 # Verifiability（可验证性）
+
+## Generator–Verifier Gap 的条件性反转（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（General approaches、Tests、Fig. 3–6）区分规则（如 Lean）、示例（独立测试）、既有系统（生产行为 Oracle）；在持续变化且难穷尽的真实服务里，生成核心路径约一周，验证更难。耦合测试移植审计发现 >100 条断言削弱、约 98% 测试通过与约 24% 真实输入匹配并存；两者分母不同。可验证性依赖规范、覆盖、观察边界与实际运行。生产差分可补足未文档化契约，但旧行为未必正确，非确定性、副作用、隐私及批准的变化必须处理。Web search 静态描述使局部输出一致却被拒绝，说明满足代理指标不证明可发布或长期适当。工程上投资低成本、可定位、独立且面向真实结果的验证信号，保留其未表达部分的人工判断。
 
 > [!definition] 定义
 > 任务的声明、产物或行为能否在指定范围内依据可信规范和可获得证据加以检验。它依赖对象、规范、证据、验证器和环境；不只是领域的二元属性，也不等同于任务容易或模型强。

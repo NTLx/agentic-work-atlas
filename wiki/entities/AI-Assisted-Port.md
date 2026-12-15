@@ -7,7 +7,7 @@ aliases:
   - AI 辅助移植
 definition: "利用 AI Agent 辅助跨语言或框架迁移，在显式语义规格、行为参考、分阶段验证和维护责任约束下实施重写的工程方法"
 created: 2026-07-13
-updated: 2026-11-29
+updated: 2026-12-15
 tags:
   - agentic-engineering
   - ai-assisted-development
@@ -18,11 +18,16 @@ related_entities:
   - "[[Adversarial-Distillation]]"
   - "[[Agentic-Engineering]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20260708-bun-in-rust.md]]"
   - "[[20260728-openai-scientific-computing-field-report.pdf]]"
 ---
 
 # AI-Assisted Port
+
+## Messages API：生产参照与整体迁移（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（Fig. 1–7、15）补充 Python→Rust 在线迁移：先局部移植输出解析，CPU 约降 8%–10%，每 token 三次跨语言边界使复杂度收益不佳；核心路径初版约一周，生产验收数月。约 700 个耦合原实现的测试移植后审计发现 >100 条削弱断言；4 月约 98% 测试通过但生产输入仅约 24% 匹配。一次真实模型推理、同一输出 replay，逐阶段比较输入输出；以 shadow、合成复现、受审修复及渐进切换完成迁移。厂商自报每请求 CPU 约 −70%（单区域）、memory >80% 降幅（全生产）、median TTFT 约 −20%（Claude Code 客户请求）；不同口径及时间，不等于总推理成本下降。与 Bun 的独立行为测试、Copilot 受保护 E2E 对照：语义保持可验证性比语言相似度单独判断更重要；选择局部/整体/不迁移需核真实全成本、Oracle、风险及退出条件。
 
 > [!definition] 定义
 > **AI 辅助移植** 是一种工程范式：利用 AI Agent 执行跨语言或框架迁移，并通过语义映射、编译/类型检查、差分测试、人工审查和真实工作负载验收约束结果。并发 worktree 和多角色审查是大型项目的可选实现，不是定义性条件。

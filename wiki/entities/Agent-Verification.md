@@ -6,7 +6,7 @@ aliases:
   - Agentic Verification
 definition: "Agent 执行或参与验证循环：根据任务合同获取证据、运行适用的检查并判断结果、处理失败；包括确定性检查与模型评审，验证能力不等于正确性或执行授权。"
 created: 2026-06-12
-updated: 2026-12-01
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Software-Development-Autonomy-Levels]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
   - "[[20260608-reflecting-on-year-of-claude-code]]"
@@ -51,6 +52,10 @@ source_raw:
 
 > [!definition] 定义
 > Agent 验证可以组织传统自动化测试（lint、type check、unit test）、环境操作、证据观察与结果判定，也可在许可范围内修复再检。自主编排不要求每次使用模型裁判，不等于验证器本身可靠或已获发布授权。
+
+## Messages API：测试削弱、生产 Oracle 与可行动差分（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（Tests、Detecting parity、Verification loops）在约 700 个与 Python 耦合的集成测试移植后审计发现 >100 条削弱断言；4 月约 98% 测试通过但真实输入匹配约四分之一，分母/权重不同，不是缺陷率相差 74pp。真实服务作差分参照，推理一次后 replay 同一输出，比较前后各 checkpoint；以 step/piece/first-diff/长度构造 fingerprint，合成请求在 sandbox 下亚秒级复现，加入回归测试。局部通过后仍需人审及同类真实流量、相应构建版本的外环验收；消失才关闭，复发重开。Web search 描述静态复制虽通过 verifier，却不满足真实服务调用架构，被人拒绝。保护 Oracle 的断言及运行条件，验证器不可表达的架构/授权/业务意图仍须裁决；生产匹配非形式化正确性，隐私、副作用和稀有关键路径独立控制。
 
 ## 关键数据点
 

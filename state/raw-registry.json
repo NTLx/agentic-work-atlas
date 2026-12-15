@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261125-anthropic-migrating-api-to-rust.md": {
+      "archived_at": "2026-12-15T01:20:58.741Z",
+      "body_sha256": "21c41ac3aff497f9548bfd6584ed2478b782dbdc445a16cec6a972d6b6292f86",
+      "canonical_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "compiled_at": "2026-12-15T01:24:21.608Z",
+      "object_sha256": "38c7a1eee7ad4cb7d8c9ac41c1211eab9f2fdaa2225247f7d43886904b308dd0",
+      "object_size": 34846,
+      "raw_file": "20261125-anthropic-migrating-api-to-rust.md",
+      "raw_object_key": "raw/2026/11/20261125-anthropic-migrating-api-to-rust/38c7a1eee7ad4cb7d8c9ac41c1211eab9f2fdaa2225247f7d43886904b308dd0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261125-anthropic-migrating-api-to-rust.md",
+      "updated_at": "2026-12-15T01:24:21.608Z"
+    },
     "20261126-patrick-kelly-context-drift.md": {
       "archived_at": "2026-12-15T01:11:41.300Z",
       "body_sha256": "9c41abefff8c52304240ad0ad9b0fd884c11468a4e9ba9111dccce0238e16237",
@@ -8202,6 +8217,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-15T01:13:56.459Z",
+  "updated_at": "2026-12-15T01:24:21.608Z",
   "version": 1
 }

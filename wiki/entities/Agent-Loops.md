@@ -7,7 +7,7 @@ aliases:
   - 时间驱动 Agent
 definition: "让 Agent 按时间或事件持续运行、检查状态、修复问题和汇总反馈的自动化编排模式"
 created: 2026-05-08
-updated: 2026-12-11
+updated: 2026-12-15
 tags:
   - AI-agent
   - claude-code
@@ -27,6 +27,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261112-openrouter-agent-infinite-loop]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260630-loop-engineering-andrew-ng]]"
@@ -44,6 +45,10 @@ source_raw:
 ---
 
 # Agent Loops（Agent 循环调度）
+
+## Anthropic 三层验证循环：快内环、慢外环、记忆环（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（Verification loops, Fig. 10–14）将单请求 diff 聚类，每 10–30 分钟仅对新类别分派 worker。Inner loop 在隔离 sandbox 用合成请求和 fake model 做亚秒级比较、复现和修复；人审接缝后 Outer loop 对相同请求类型和有/无修复版本的生产 fingerprint 频率复核，未消失返工，复发重开；Memory loop 保存人工纠正与理由、识别重复根因、搜索类似错误、晋升测试/lint/同步门禁。三者各自的反馈延迟、证据与关闭语义不同；不把 local pass、PR、部署、实际差异消失混同。不盲目复制多 Agent 数及轮询周期，按风险、频率、实际成本选择调度；有界预算跨重领保持，指纹非根因唯一 ID，零流量/日志缺失非修复证据。
 
 > [!definition] 定义
 > **Agent Loops** 是一种时间驱动的 Agent 自动化模式：让 Agent 以固定频率或持续监听方式运行，反复检查状态、执行修复、整理反馈、推进后台任务，并把结果交给人类或上层系统验收。

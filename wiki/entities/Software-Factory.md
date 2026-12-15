@@ -23,6 +23,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
@@ -41,6 +42,10 @@ source_raw:
 ---
 
 # Software-Factory（软件工厂）
+
+## Messages API：三重验证闭环与可执行知识代谢（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（Fig. 8–16）为五层软件工厂提供生产实践实例：生产 diff 的最小必要形状→聚类/分派→sandbox 合成复现与快速差分→人工审查接缝→真实环境按版本、请求特征复核→修复关闭或复发；记忆环保存纠正的 rationale，关联已知根因，搜索相似错误，将反复问题写为受保护测试/lint/merge check。约 60 条评论聚类产生规则草案由工程师编辑批准，双端新增功能需同步或授权豁免。验证器通过但静态复制工具描述的临时方案被拒，工厂不能自行以短期 parity 换长期架构目标。以真实确认修复、回归、总成本和用户结果计效，不以任务关闭、合入 changes 或 Agent 数代替；源于同一迁移项目，与 Lesse 访谈为互补而非独立样本。
 
 ## Claude Ship：Post-PR 职责分离及知识代谢（2026-11）
 

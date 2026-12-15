@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261116-claude-code-team-verification]]"
@@ -114,6 +115,10 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## Anthropic 官方迁移复盘：把真实系统转为诊断性 Oracle（2026-11）
+
+[[20261125-anthropic-migrating-api-to-rust]]（Fig. 3–15）细化此前 Lesse 访谈：并非只比较返回 token counts，而是一次模型推理后 replay 输出，逐 checkpoint 精确比较推理前后处理，避免重复推理与计费；仅记录差异位置/分片/长度等形状，聚类 fingerprint 并用合成数据在 sandbox 复现。审计 >100 条削弱断言、约 98% 测试通过 vs 约四分之一生产输入匹配说明受保护 Oracle 和真实负载验证互补（不同分母）。Fig. 6 从约 24%、最低 6.5% 至约 99.6%，比较对象随时间变化、六日排除、回复另比，非全行为正确率。Fig. 15 CPU/请求 −70% 单区域、memory/请求 >80% 降幅全生产、median TTFT −20% Claude Code 客户子集，非总成本。指纹形状仍可能敏感，旧系统非绝对权威，零事件需足够暴露与健康观测；人工裁决可发布架构及批准差异。局部 verifier 亚秒级→人工审查→生产按版本与请求类型复验→记忆规则、同类检索和机器门禁。
 
 ## Claude Ship：Observe → Enforce 与受保护的验收（2026-11）
 
