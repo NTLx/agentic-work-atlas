@@ -6,7 +6,7 @@ aliases:
   - Agent Pull Request Review
 definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-12-02
+updated: 2026-12-15
 tags:
   - Agentic-Engineering
   - code-review
@@ -21,6 +21,7 @@ related_entities:
   - "[[Stacked-PRs]]"
   - "[[Policy-as-Code-for-Agent-Governance]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
@@ -35,6 +36,10 @@ source_raw:
 ---
 
 # Agent-PR-Review（Agent PR 审查）
+
+## Claude Ship：审查、修复与批准分离（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（The post-PR process、On your own PRs、Across your team's PRs）将 Code Review 的发现与复核、PR Steward 的持续修复、Claude Approvals 的策略批准分离。Steward 不直接批准或合并；GitHub branch rules 才强制资源端合并条件。先本地审查及试点，再观察批准决策；最新 head、实际检查与授权必须对应。作者明确高风险及争议升级；三次同类推送停止属启发式。审查规则来自受保护版本，而非当前 PR 自证。角色隔离不证明模型错误独立；保留测试、scanner、独立人审，防止 CI gaming。厂商指南无独立质量及成本评估。
 
 > [!definition] 定义
 > 对Agent参与的代码变更进行需求意图、实际diff、验证器、运行结果、权限及维护成本的风险分层审查。Agent身份是需了解的上下文，不自动证明质量差或允许降低验收。

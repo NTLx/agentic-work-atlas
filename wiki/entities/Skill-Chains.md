@@ -7,7 +7,7 @@ aliases:
   - Macro Skill
 definition: "按任务依赖组合多个可复用技能的执行模式；顺序调用是常见实例，质量、自治与真实交付仍需分别核验。"
 created: 2026-06-23
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,11 +23,16 @@ related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Skills-as-Products]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20260608-become-ai-native-org]]"
   - "[[20260812-github-ai-first-contributors]]"
 ---
 
 # Skill-Chains（技能链）
+
+## Claude Ship：按消费方分流重复经验（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（In your repo）区分本地审查上下文 CLAUDE.md、受保护云审查 REVIEW.md、实际运行验证 skill 与 PR 维护 steward skill；本地 watch 读 checkout，云 Steward 读默认分支。不同消费方和信任边界不可混同。重复反馈先确认根因与复用价值，再选最小控制层；可机器判定的约束优先测试/类型/策略，方法性判断留在 Skill。至少两次重复是作者的规则晋升启发式，不排除单次高危问题的即时修复。规则变更需独立批准、回归和移除过时规则；不允许 Skill 修改自身授权。
 
 > [!definition] 定义
 > 将多个可复用技能按任务依赖组合成执行流程，LCA将顺序调用的组合称为macro skill。组合可以减少交接操作，但不保证自动发现、执行成功、降低幻觉或提高自治等级。

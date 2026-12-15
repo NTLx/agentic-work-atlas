@@ -8,7 +8,7 @@ aliases:
   - Agent 治理策略即代码
 definition: "把 Agent 权限、披露、合规规则和人工升级路径写成可执行策略，在运行时约束模型行动的治理方法"
 created: 2026-06-02
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Verifiable-Agent-Engineering]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20260602-ibm-agent-logic-scalable-ai-adoption]]"
   - "[[20260914-microsoft-ai-code-of-conduct]]"
   - "[[20260915-google-zero-trust-intent-governance]]"
@@ -30,6 +31,10 @@ source_raw:
 ---
 
 # Policy-as-Code for Agent Governance
+
+## Claude Approvals：观察策略、严格默认与资源端强制（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（Configure your first approval policy、Monitoring and transitioning to enforcement）提供版本化批准策略：observe 记录拟判决，不实际批准；advisory 信号可转为受控 override；关键路径使用不可由 classifier 放宽的强制人审，需核对嵌套继承及席位是否允许作者。官方 [classifiers](https://code.claude.com/docs/en/approvals-classifiers) 说明缺少可用分类结果时 override 保留基础 verdict，rule-level 条件失败语义不同。应保留严格默认、未知升级，并监测误放行而非仅通过率。模型信号可被 PR 文本影响且观察模式仍有费用；策略、GitHub approval 数量、required check 来源、bypass 与 auto-merge 组合决定实际权限。只有资源端强制且验证拒绝路径才构成控制；未实际配置测试。
 
 > [!definition] 定义
 > **Policy-as-Code for Agent Governance** 是把 Agent 权限、信息披露、合规规则和人工升级路径写成可执行策略，并在运行时约束模型行动的治理方法。

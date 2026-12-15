@@ -8,7 +8,7 @@ aliases:
   - Blast Radius Control
 definition: "通过执行环境、资源授权、身份凭据与网络边界约束Agent实际可达能力并限制潜在损害；环境控制与模型行为防御互补，隔离保证依赖完整实现及验证。"
 created: 2026-05-27
-updated: 2026-12-02
+updated: 2026-12-15
 tags:
   - agent-security
   - architecture
@@ -30,6 +30,7 @@ related_entities:
   - "[[Rogue-AI-Agent]]"
   - "[[Long-Lived-Credential-Risk]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261118-openai-inside-codex-sandbox]]"
   - "[[20261118-openai-managing-frontier-ai-risk]]"
   - "[[How we contain Claude across products]]"
@@ -40,6 +41,10 @@ source_raw:
 ---
 
 # Agent Containment（Agent 隔离与遏制）
+
+## 本地 PR Watch 的传递执行权限（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（Only run the watch on repos you trust）指出本地 watch 以用户身份合入 base branch 并运行测试等仓库程序，仓库写入者可间接影响本机执行；顶层 git/gh 限制不覆盖子进程、凭据滥用与 auto-merge。官方 [/ship 文档](https://code.claude.com/docs/en/ship-command) 确认无人值守 git 操作可不运行仓库 hooks，部分内部操作在普通 sandbox/hook 检查之外。按实际执行身份及资源权限评估 blast radius，隔离不可信测试、工作区、凭据与网络；将关键检查置于受保护 CI 和分支规则。机器人评论属于待核实输入，非授权；本地与云端 Steward 不共用信任假设。未实际验证产品沙箱。
 
 > [!definition] 定义
 > 通过执行环境、资源授权、身份凭据与网络边界约束Agent实际可达能力并限制潜在损害。与模型行为引导、检测和响应互补；约束只覆盖其实际控制的路径，不保证零事故。

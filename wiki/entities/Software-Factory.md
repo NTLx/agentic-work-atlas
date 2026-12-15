@@ -6,7 +6,7 @@ aliases:
   - 软件工厂
 definition: "Agent 驱动的软件生产系统：把可程序化、可验证的软件任务组织为可持续运行的 Agent 流水线，覆盖从问题输入到构建、测试、部署与维护的多个环节；人类角色从逐步操作转向目标定义、验证、风险决策与例外处理。"
 created: 2026-08-13
-updated: 2026-12-14
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Machine-Readable-Processes]]"
   - "[[Agent-Legibility]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
@@ -40,6 +41,10 @@ source_raw:
 ---
 
 # Software-Factory（软件工厂）
+
+## Claude Ship：Post-PR 职责分离及知识代谢（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（The post-PR process、In your repo、Across your team's PRs）补充 [[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]] 的实现实例：审查发现、持续修复、政策批准、资源端合并分离。以有界 watch 处理 CI/冲突/反馈，遇架构争议、未解决安全问题及持续失败升级。重复摩擦按适用职责沉淀 review rules、verify skill、steward skill 或可执行策略；默认分支保护规则，变更需独立授权并回归。作者建议重复至少两次才考虑规则，非普遍阈值；单次高危缺陷可立即修复强制控制。以真实净收益和失败率衡量工厂改进，不用 Agent 数、自动批准率代替结果。厂商产品指南非独立效果评估。
 
 ## Anthropic：风险分流、系统所有权与 Meta Work（2026-11）
 

@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-14
+updated: 2026-12-15
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20261120-runway-software-factory]]"
@@ -113,6 +114,10 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## Claude Ship：Observe → Enforce 与受保护的验收（2026-11）
+
+[[20261125-addy-osmani-claude-ship-guide]]（Monitoring and transitioning to enforcement、Repeat comments become review rules）提出先记录策略拟判决，再对照独立裁决，重点找出不应放行却判为允许的变更。观察模式不等于已经验证；测试高风险小 diff、未知/超时、最新版本、规则变更、冲突与间接 auto-merge。对于关键路径保留确定性人审底线，严格默认，不允许模型自行放宽；资源端 required check 和可信来源才能阻断。验证方法应实际运行并记录证据，修复 flaky 检查而非降低 oracle，保留独立测试/安全扫描。指南未披露实测误放行率；一至两周观察是建议而非通过门槛。
 
 ## Anthropic Rust 迁移：大范围实现与渐进式验收解耦（2026-11）
 

@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261125-addy-osmani-claude-ship-guide.md": {
+      "archived_at": "2026-12-15T00:21:08.677Z",
+      "body_sha256": "ca1c3e2dd3491bb58c6ecb68556ccf731d2fbf9728fbf63b1049c717544aa75f",
+      "canonical_url": "https://x.com/addyosmani/status/2125492213903978917",
+      "compiled_at": "2026-12-15T00:23:13.286Z",
+      "object_sha256": "3e06ba743b133055516ef93a753a676fd2b3288e7f2466c134dcf17515ea5c63",
+      "object_size": 25449,
+      "raw_file": "20261125-addy-osmani-claude-ship-guide.md",
+      "raw_object_key": "raw/2026/11/20261125-addy-osmani-claude-ship-guide/3e06ba743b133055516ef93a753a676fd2b3288e7f2466c134dcf17515ea5c63.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261125-addy-osmani-claude-ship-guide.md",
+      "updated_at": "2026-12-15T00:23:13.286Z"
+    },
     "20261126-pragmaticengineer-katelyn-lesse-anthropic-software.md": {
       "archived_at": "2026-12-14T10:25:46.395Z",
       "body_sha256": "085cadabdf60a75ee4eb7096109df2d716a31a9fb2864f35360bfe626b700ef8",
@@ -8172,6 +8187,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-14T10:42:29.140Z",
+  "updated_at": "2026-12-15T00:23:13.286Z",
   "version": 1
 }
