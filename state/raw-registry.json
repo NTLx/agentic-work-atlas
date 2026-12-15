@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261123-raymond-dillon-ai-assisted-programming-labor-demand.md": {
+      "archived_at": "2026-12-15T02:36:00.000Z",
+      "body_sha256": "691461f813e50b0edeca0f33dbfae00516526bf5ee0b988d532b54597277b7c8",
+      "canonical_url": "https://arxiv.org/abs/2611.31083",
+      "compiled_at": "2026-12-15T02:36:00.000Z",
+      "object_sha256": "87a040879618f8aed9f87898cb9cd024e12dc153b45415b1e8227747c5189ded",
+      "object_size": 169304,
+      "raw_file": "20261123-raymond-dillon-ai-assisted-programming-labor-demand.md",
+      "raw_object_key": "raw/2026/11/20261123-raymond-dillon-ai-assisted-programming-labor-demand/87a040879618f8aed9f87898cb9cd024e12dc153b45415b1e8227747c5189ded.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261123-raymond-dillon-ai-assisted-programming-labor-demand.md",
+      "updated_at": "2026-12-15T02:36:00.000Z"
+    },
     "20261125-anthropic-migrating-api-to-rust.md": {
       "archived_at": "2026-12-15T01:20:58.741Z",
       "body_sha256": "21c41ac3aff497f9548bfd6584ed2478b782dbdc445a16cec6a972d6b6292f86",
