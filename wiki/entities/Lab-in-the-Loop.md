@@ -8,7 +8,7 @@ aliases:
   - Replayable Physical Experience
 definition: "把真实实验或实验派生的可验证证据组织成 Agent 可连续提出假设、选择实验、接收反馈并修正策略的科学环境；既包括实时自动实验，也包括由预先测量数据构成的可重放物理经验。"
 created: 2026-10-18
-updated: 2026-12-08
+updated: 2026-12-17
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Continual-Learning]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
@@ -31,6 +32,10 @@ source_raw:
 ---
 
 # Lab-in-the-Loop（实验室闭环）
+
+## Dyno：实验信息密度、负结果与测量可信度（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（02:09–07:49、17:23–22:47、1:30:25–1:36:10）提出“生物学 GPU”的比喻：重设计测量范式与单项机械自动化是不同的扩展路径。公司自报 LEAP 在特定目标中利用既有数据省去部分高成本探索轮次，但仍进行独立物理验证。多重化观测与身份追溯有助于保留失败、识别异常及回流证据；不把读数数量当作独立样本数。**综合**：以有效测量、实验独立单位、QC、周转、全成本、决策价值及真实结果评价反馈系统；未测、技术失败、测量阴性和不确定性分别记录。Data Foundry 可组合采购与自建可信数据，新的证据必须改变后续判断并接受独立复验。与 Octant 的 program record / execution / decision 分层互补；非通用吞吐基准，未独立复现或验证人体转化。
 
 ## Octant：项目状态、真实执行和决策策略分层（2026-12）
 

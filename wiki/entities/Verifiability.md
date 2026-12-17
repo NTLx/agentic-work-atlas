@@ -6,7 +6,7 @@ aliases:
   - 可验证性
 definition: "任务的声明、产物或行为能否在指定范围内依据可信规范和可获得证据加以检验；训练奖励、推理选择、交付验收及运行时授权是不同用途。"
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-17
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Agent-Containment]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
@@ -31,6 +32,10 @@ source_raw:
 ---
 
 # Verifiability（可验证性）
+
+## 生物学代理测量与临床终点不可混同（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（14:50–17:15、22:47–26:49、31:15–39:59、40:08–51:21）将实验代理环境与患者目标的差异称为 alignment problem；不同体系适用性依目标、机制、产品与人群而定，不是固定保真度排序。模型、机制解释、真实实验、临床研究与长期效果属于不同证据层，较低成本的观测用于形成假说而不能解除更高风险门槛。受访者明确讨论中的现有蛋白壳在录制时尚未进入临床，后续人体应用属展望；FDA [免疫原性说明](https://www.fda.gov/vaccines-blood-biologics/science-research-biologics/immunogenicity-gene-therapy-products) 也提示治疗产品可存在免疫相关毒性或疗效损失。不得把预临床指标、模型准确率或天然病毒非致病性当成具体产品人体安全证明。
 
 ## Generator–Verifier Gap 的条件性反转（2026-11）
 

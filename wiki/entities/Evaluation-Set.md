@@ -7,7 +7,7 @@ aliases:
   - AI 评测集
 definition: "把真实业务判断、边界案例和验收规则显式化为可复用测试样本，用来评估、迭代和迁移 AI 系统行为的关键资产"
 created: 2026-05-23
-updated: 2026-12-05
+updated: 2026-12-17
 tags:
   - AI-evaluation
   - AI-deployment
@@ -24,6 +24,7 @@ related_entities:
   - "[[Specialized-Small-Models]]"
   - "[[Transparent-Tool-Handoff]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
   - "[[The Return of the Deployment Company]]"
@@ -39,6 +40,10 @@ source_raw:
 ---
 
 # Evaluation Set（评测集）
+
+## Dyno：领域专家任务、真实测量与安全评测（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（1:36:11–1:45:53）自报为前沿模型实验室提供领域评测，并回顾私有招聘模拟任务上模型相对历史应聘者的表现提升；测试分布、预算、样本、版本及控制未完全披露，不构成科研能力的全面超人证明。领域团队对任务真实性、难度、专家工时、真实证据与风险的判断是评测资产。**综合**：明确任务与测量对象、正负参照、数据来源/QC、版本及独立盲测；比较固定任务和资源下的模型/Harness 表现，区分模拟题、实际实验、真实决策与长期临床价值。专有业务任务与敏感科研评测必须按授权与风险隔离，不能把评测任务发布或通过当成执行权限。
 
 ## G2i：任务难度带、采购成本与评测集的专有价值（2026-11）
 

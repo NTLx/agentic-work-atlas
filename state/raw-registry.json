@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261216-latentspace-dyno-gpu-for-biology.md": {
+      "archived_at": "2026-12-17T03:34:08.563Z",
+      "body_sha256": "af7624e70538ade71399d97175f5e960628dbc593492637fbcdf073c8607b57f",
+      "canonical_url": "https://latent.space/p/dyno/",
+      "compiled_at": "2026-12-17T03:38:14.014Z",
+      "object_sha256": "6d821a2c2d764c3d381cdbaa0c06e689dd92194fea24a74b570391e8a3717837",
+      "object_size": 150158,
+      "raw_file": "20261216-latentspace-dyno-gpu-for-biology.md",
+      "raw_object_key": "raw/2026/12/20261216-latentspace-dyno-gpu-for-biology/6d821a2c2d764c3d381cdbaa0c06e689dd92194fea24a74b570391e8a3717837.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261216-latentspace-dyno-gpu-for-biology.md",
+      "updated_at": "2026-12-17T03:38:14.014Z"
+    },
     "20261123-raymond-dillon-ai-assisted-programming-labor-demand.md": {
       "archived_at": "2026-12-15T02:36:00.000Z",
       "body_sha256": "691461f813e50b0edeca0f33dbfae00516526bf5ee0b988d532b54597277b7c8",
@@ -8232,6 +8247,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-15T01:24:21.608Z",
+  "updated_at": "2026-12-17T03:38:14.014Z",
   "version": 1
 }

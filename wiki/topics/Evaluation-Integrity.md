@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-05
+updated: 2026-12-17
 evidence_level: high
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
@@ -44,6 +45,10 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Dyno：能力测试与现实证据、风险治理分层（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（1:36:11–1:45:53）讨论领域模型能力与风险评测的互补需求；主持人与嘉宾对特定私有模拟任务的模型表现、真实领域能力和安全的叙述属于访谈自报，未核原始日志。公司 [2026-03-18 技术文章](https://dynotx.substack.com/p/dyno-psi-phi-shaping-new-futures) 也提醒相似的过滤标准可能影响后续数据分布。综合：任务达标、观测有效、跨环境泛化、真实结果及风险分别验收；保留负结果和独立测试，区分未测、QC 失败及真阴性，避免循环选择同类证据放大偏差。能力改善不等于授权或安全，敏感任务按权限和伦理治理，不公布可操作的风险能力细节。
 
 ## Gemini 后训练与 FrontierCode：质量合同包含行为、资源和可合并性（2026-12）
 

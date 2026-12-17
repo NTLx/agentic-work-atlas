@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-12-08
+updated: 2026-12-17
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
@@ -43,6 +44,10 @@ source_raw:
 ---
 
 # Scientific Discovery AI（科学发现 AI）
+
+## Dyno LEAP：用节省的真实实验衡量模型价值（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（02:09–07:49、31:15–39:59、1:04:28–1:11:54）补充 Octant 的 oracle test：Dyno 声称特定昂贵探索实验可由已有数据与模型支持的候选选择部分替代，但仍须真实验证，历史案例与访谈同属公司自报。模型超出观测分布时，高预测分数可能产生昂贵失败；机制及独立观测有助于判断其局限，不能保证跨体系转化。通用推理 Agent、专业模型、领域数据和物理反馈互补，按真实问题、时间、全成本及风险选用；反 Bitter Lesson 是访谈假说，不是规模规律被推翻。科学发现、预临床测量、临床安全疗效、实际用户价值须独立验收。
 
 ## Oracle test：先确认预测的决策价值，再选择科学模型（2026-12）
 

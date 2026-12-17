@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-14
+updated: 2026-12-17
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
@@ -108,6 +109,10 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Dyno Psi-Phi：领域模型与科研协调层的互补（2026-12）
+
+[[20261216-latentspace-dyno-gpu-for-biology]]（51:23–56:36、1:01:56–1:11:54）及 [Dyno 2026 GTC 公告](https://www.dynotx.com/news/dyno-therapeutics-launches-dyno-psi-phi-an-agentic-ai-suite-for-protein-binder-design-at-nvidia-gtc-2026) 描述专业模型与 Agentic 协调层组合，使研究人员降低计算工具及跨专家沟通摩擦。公司认为专家可覆盖更多工作并提升招聘意愿，属经验而非劳动市场因果证据。研究项目状态、真实证据、工具/算力执行、领域模型及审批是不同职责；不能把模型调用成功当作实验成功或取消专家责任。对照 [[Lab-in-the-Loop]]，真实反馈可用于后续系统改进，但记录轨迹并不自动证明持续学习成功；外部数据、真实实验和高风险动作须经资质、授权及专业审查。
 
 ## Managed Agents：持久控制与按需执行解耦（2026-11）
 
