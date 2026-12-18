@@ -7,7 +7,7 @@ aliases:
   - 内化专长
 definition: "通过持续认知挣扎与渐进复杂度的真实实践而内化的深层领域知识、认知图式、诊断判断与模式识别——Lovett 强调持续实践；不能仅凭观察或辅助期表现证明已形成可独立运用的领域能力"
 created: 2026-08-13
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Tacit-Knowledge-Lock-In]]"
   - "[[Skill-Internalization]]"
 source_raw:
+  - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20260731-tragedy-cognitive-commons-ai-expertise]]"
 ---
 
@@ -48,6 +49,17 @@ source_raw:
 - 形成机制集合：Ericsson 刻意练习 + Mezirow 转化式学习 + Lave & Wenger 合法边缘参与
 - 消耗路径两条：直接岗位消除（可被劳动力数据测到）+ 无内化增强（劳动力数据盲区）
 - 概念来源：Lovett (2026)
+
+## 企业初级岗位入口：与内部化精通的证据边界（2026-11）
+
+[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] 发现 Copilot 企业采用后，招聘下降集中于 junior、code-intensive technical roles；experienced SWE 招聘数量大致稳定，但新聘者经验和研究生学历比例上升。这为“组织是否继续提供让新人积累经验的岗位入口”提供企业层招聘证据。
+
+**不能把这篇论文当作 Internalized Mastery 退化的直接证据**：
+- 研究测量企业 hires、separations、headcount、职位发布及新聘者可观察资格；
+- 没有测量新人在工作中的认知挣扎、导师反馈、独立判断、无 AI 表现、延迟保持、迁移或晋升；
+- 也没有识别 junior 岗位减少是否被其他任务、轮岗、模拟训练或新的 apprenticeship 机制补位。
+
+因此，它支持一个更窄的风险命题：**如果高编码强度的初级岗位长期收缩，传统企业内学习入口可能承压**。是否转化为能力再生不足，仍需把企业招聘与个人训练/能力纵向数据连接，不能从岗位流量直接推导技能存量下降。
 
 ## 前提与局限性
 

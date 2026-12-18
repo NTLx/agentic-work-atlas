@@ -5,7 +5,7 @@ aliases:
   - 劳动力市场影响
 definition: "一个跨来源劳动市场证据节点：整理 AI 对就业、招聘、工资、工作结构和技能形成的不同测量，但不把企业采用、职业暴露、个人使用、headcount/FTE、招聘流量、培训与独立能力压成单一因果效应。"
 created: 2026-06-30
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: high
 claim_type: mixed
 tags:
@@ -16,6 +16,7 @@ related_entities:
   - "[[Task-Crossover]]"
   - "[[Labor-AI-Empirical-Calibration]]"
 source_raw:
+  - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20260626-anthropic-economic-index-june-2026-report]]"
   - "[[20260702-ai-layoffs-reversed]]"
   - "[[the-ai-jobs-transition-framework-for-the-eu]]"
@@ -124,6 +125,19 @@ worker actually used AI
 详细字段契约见 [[Labor-AI-Empirical-Calibration]]。
 
 第二批进一步增加了 firm-level spending、posting demand 与 administrative early-career hires 三种连接。[[20260630-ramp-ai-jobs-firm-spending-workforce]] 中high-intensity adopters相对同最终强度较晚采用者的0–24月平均总/初级人数估计为正（非绝对增长或随机因果）；[[20260901-dallasfed-ai-automation-job-postings]] 与 [[20260428-census-youre-not-hired-ai-early-career]] 则在高 exposure 的 occupation / industry-state 层看到 posting 与 22–24 岁 hires/employment 走弱。这个组合强化的不是“AI 同时创造和消灭工作”的泛结论，而是一个更具体的测量边界：**firm stock expansion 与 exposed-entry contraction 可以并存，只有共同 firm × occupation × person key 才能判断它们是否发生在同一组织链上。**
+
+## GitHub Copilot 企业采用：初级高编码岗位招聘收缩（2026-11）
+
+[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] 提供了比职业 exposure 更接近企业实际采用的准实验：5,414 家既有 GitHub Enterprise 企业，利用 Copilot 上线前已安排的首个合同复审日期作为 adoption timing 的工具变量，连接 GitHub 许可证/CRM 与 Revelio 招聘、离职和 headcount。
+
+- **处理变量**：企业首次持有 Copilot 企业许可证，不是员工逐人实际使用量；对复审诱导提前采用的 compliers 估计局部效应。
+- **总体流量**：复审后 12 个月技术招聘 reduced form −0.079 log points（约 −7.6%，p<0.05）；技术离职 +0.029、不显著；技术 headcount −0.016、不显著。季度 Wald Q4 −0.340 log points（约 −29%），95% bootstrap CI [−0.948, 0.088]，较宽且跨 0。
+- **异质性**：招聘下降集中在 junior × code-intensive 交集。角色编码强度单独、junior 身份单独都不能解释；交互项显著。Junior SWE 的 Wald 点估计约 −40%，但区间仍跨 0，不能当作精确岗位降幅。
+- **构成**：Figure 9 的模型推算显示，junior technical hires 进入 code-intensive roles 的份额由 72% 降至 52%；这是用估计系数构造的反事实，不是直接观察到的 adoption 前后占比。
+- **资深招聘**：experienced SWE 数量大体稳定，但新聘者平均潜在经验约 +1.28 年、graduate-degree share +4.69pp，外部招聘约 −14% log，内部填补未显著变化。
+- **反事实边界**：Copilot 对 2022–2024 总技术招聘下降的估计贡献为 reduced form 约 10%、Wald compliers 约 19%；“所有 adopters 同等受影响”的 51% 是更强假设下的示意值，不是干净上界。
+
+**证据解释**：这是大企业、早期 Copilot、2023–2025 样本中的 firm-level hiring-flow 结果。它支持“企业入口岗位需求重配”，不等于普遍裁员、总 headcount 同幅下降、青年失业率变化或独立技能退化。识别依赖平行趋势、排除限制、单调性及 no-carryover；Wald 结果仅适用于复审时点诱导采用的企业。
 
 ## 版本校准（2026-11-28）
 

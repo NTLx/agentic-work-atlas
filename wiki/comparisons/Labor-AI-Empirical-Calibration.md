@@ -2,7 +2,7 @@
 type: comparison
 title: Labor AI Empirical Calibration
 created: 2026-09-19
-updated: 2026-12-03
+updated: 2026-12-15
 evidence_level: high
 claim_type: mixed
 tags:
@@ -10,6 +10,7 @@ tags:
   - ai-adoption
   - methodology
 source_raw:
+  - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20260901-nyfed-businesses-ai-transform-work-not-cut-jobs]]"
   - "[[20260324-atlanta-fed-firm-data-on-ai]]"
   - "[[20260624-prompting-change-denmark-ai-adoption]]"
@@ -28,7 +29,7 @@ source_raw:
 > [!summary] 核心用途
 > 本比较页不回答“AI 到底增加还是减少就业”这一单一问题，而是固定不同一手证据到底测量什么。企业采用、职业暴露、就业存量、招聘流量、职位发布、培训可得性和无 AI 独立能力属于不同 estimand，只有先保留各自单位、分母和时间窗，才可能进一步做联合判断。
 
-## 一张表看清当前 11 个来源
+## 一张表看清当前 12 个来源
 
 | 来源 | 观测单位 | 状态 | AI 变量 | 劳动/能力结果 | 关键数值 | 不能解释成 |
 |---|---|---|---|---|---|---|
@@ -43,6 +44,7 @@ source_raw:
 | [[20260901-dallasfed-ai-automation-job-postings]] | occupation-industry / firm postings | 劳动力需求观测 | automatable-task exposure | online job postings | 10pp exposure 差异：约 -5%（2023末）、-8%（2025Q1）；existing firms 到 2026初约 -8–9% | 实际 hire、employment 或 layoff |
 | [[20260428-census-youre-not-hired-ai-early-career]] | industry-state × employer-employee admin | 行政 hires/employment | industry-state AI exposure | 22–24 岁 hires / employment | most-exposed quintile 10 个季度后 employment 约 -12%，主要由 hires 驱动 | observed firm adoption、培训或技能结果 |
 | [[20260227-cui-three-field-experiments-ai-coding-productivity]] | 三家企业软件开发者（4,867人） | 现场 RCT（随机分配作 IV，估计 LATE） | AI 编码助手实际采用 | 每周完成任务/PR 数量与质量代理 | 合并每周 PR +26.08%（SE 10.3%）；敏感性 +21.34%（SE 9.92%） | 固定任务耗时、全员 ITT、端到端价值或长期就业因果 |
+| [[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] | 企业 × 月/季度（5,414 家 GitHub Enterprise 企业） | 预定采购复审时点 IV + staggered DiD | Copilot 企业许可证采用 | 技术 hires / separations / headcount、职位发布、角色×资历 | 12 月 RF hires −0.079 log（约 −7.6%）；Q4 Wald −0.340 log（约 −29%，CI 跨 0）；junior × 高编码强度集中 | 全体程序员裁员、所有 adopters 平均效应、长期技能/工资/总经济均衡 |
 
 ## 不能把“方向相反”当作相互证伪
 
@@ -135,6 +137,17 @@ first_job_flag
 ~~~
 
 不能用年龄自动补职级，也不能用新库初学者替代青年劳动者。
+
+## Copilot 企业采购准实验：入口岗位与个人能力是不同 estimand
+
+[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] 观察的是企业 license adoption 对招聘流量和岗位构成的影响，不是个人工具使用遥测，也不是无 AI 能力测试。预定合同复审时点使一年后的 adoption 概率提高约 19.3 个百分点；作者用 Borusyak–Jaravel–Spiess imputation estimator 与 horizon-specific Wald ratio 识别复审诱导提前采用的 compliers。
+
+- **主结果**：12 月技术招聘 reduced form −0.079 log points；季度 complier Wald −0.340 log points，95% bootstrap CI [−0.948, 0.088]。两种估计对象不同，不能把约 7.6% 和 29% 当成同一总体的两个精度版本。
+- **岗位异质性**：编码强度由 Claude Sonnet 4.6 对 2018–2022 职位描述打分；junior 是 Revelio levels 1–2，不等于 22–25 岁或首次就业。下降发生在 junior × code-intensive 交集，而不是 junior 全部岗位或高编码角色全部资历。
+- **资格变化**：experienced SWE hires 数量大致稳定，但学历、潜在经验与内部/外部来源结构变化；这与“资深需求完全不变”不同。
+- **因果边界**：识别依赖排除限制、单调性、平行趋势、无提前反应及 no-carryover；样本是大型成熟 GitHub Enterprise 客户，不能外推到全部企业或 agentic coding systems。
+
+这项研究补上了“企业采用 → 招聘流量 → 角色/资历构成”的链条，但仍没有把招聘入口与训练完成、独立能力、晋升或长期工资连接起来。不能将其与实验受试者的独立理解测验合并为一个“专业能力下降”估计。
 
 ## 培训链必须拆成多个阶段
 

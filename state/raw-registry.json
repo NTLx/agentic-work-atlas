@@ -31,19 +31,19 @@
       "updated_at": "2026-12-17T03:38:14.014Z"
     },
     "20261123-raymond-dillon-ai-assisted-programming-labor-demand.md": {
-      "archived_at": "2026-12-15T02:36:00.000Z",
-      "body_sha256": "691461f813e50b0edeca0f33dbfae00516526bf5ee0b988d532b54597277b7c8",
+      "archived_at": "2026-12-18T03:53:51.447Z",
+      "body_sha256": "b92dd027f8bfe271ba41ea2f684d3e5d756653056c6358c1c1abb46ef2bba3ea",
       "canonical_url": "https://arxiv.org/abs/2611.31083",
-      "compiled_at": "2026-12-15T02:36:00.000Z",
-      "object_sha256": "87a040879618f8aed9f87898cb9cd024e12dc153b45415b1e8227747c5189ded",
-      "object_size": 169304,
+      "compiled_at": "2026-12-18T03:53:51.447Z",
+      "object_sha256": "5a693dc0dbc73a573eaa092c492080a4a9542500c70e3a8e0d605ae6820328ab",
+      "object_size": 214938,
       "raw_file": "20261123-raymond-dillon-ai-assisted-programming-labor-demand.md",
-      "raw_object_key": "raw/2026/11/20261123-raymond-dillon-ai-assisted-programming-labor-demand/87a040879618f8aed9f87898cb9cd024e12dc153b45415b1e8227747c5189ded.md",
+      "raw_object_key": "raw/2026/11/20261123-raymond-dillon-ai-assisted-programming-labor-demand/5a693dc0dbc73a573eaa092c492080a4a9542500c70e3a8e0d605ae6820328ab.md",
       "raw_state": "full",
       "raw_storage": "r2",
       "status": "compiled",
       "summary_path": "wiki/sources/20261123-raymond-dillon-ai-assisted-programming-labor-demand.md",
-      "updated_at": "2026-12-15T02:36:00.000Z"
+      "updated_at": "2026-12-18T03:53:51.447Z"
     },
     "20261125-anthropic-migrating-api-to-rust.md": {
       "archived_at": "2026-12-15T01:20:58.741Z",

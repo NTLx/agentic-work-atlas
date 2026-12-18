@@ -3,7 +3,7 @@ type: topic
 title: AI Apprenticeship and Lehrwerkstatt (AI 学徒制与教学工坊)
 description: "探索在 AI 时代如何通过公开透明的交互、渗透式学习和 Agent 协作来重建组织内的学徒制和知识传承。"
 created: 2026-05-13
-updated: 2026-11-28
+updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Tacit-Knowledge-Lock-In]]"
   - "[[Adversarial-Distillation]]"
 source_raw:
+  - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[Learning on the Shop floor]]"
   - "[[What Is Code?]]"
   - '[[工程师抗拒被"蒸馏"，企业的Skills从何而来？五大招破局]]'
@@ -132,6 +133,20 @@ AI 学徒制不是"培训 + AI 工具"，而是学习机制本身的重构：
 - [[Code-as-Conceptual-Infrastructure]]讲词汇、模型和边界是 AI 时代的软件核心资产。
 - [[Agent-Knowledge-Management]]讲 Agent 如何获取和使用知识。
 - 本 Topic 聚焦学习机制：组织如何让这些判断被看见、被模仿、被沉淀。
+
+## 企业招聘入口：初级编码岗位收缩的风险信号（2026-11）
+
+[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] 在 5,414 家 GitHub Enterprise 企业中发现，Copilot 采用后招聘减速集中于 junior × code-intensive 技术岗位。Figure 9 的模型推算中，junior hires 进入 code-intensive roles 的份额由 72% 降至 52%；资深 SWE 招聘量相对稳定，但新聘者经验与学历门槛提高。
+
+这使学徒制讨论从“是否公开专家与 Agent 的工作过程”增加一个前置问题：**组织是否仍有足够的初级真实工作入口，让新人逐步获得领域经验和责任？**
+
+但该研究没有测量学习质量或能力形成，不能证明：
+- 初级岗位收缩必然导致技能内化下降；
+- AI 辅助岗位不可能形成新的学徒机制；
+- 所有企业/岗位都应保留传统 junior task；
+- 模拟、代码审查、任务轮岗或导师制不能替代部分原有练习。
+
+**设计含义（候选）**：企业在自动化 junior implementation work 时，应同时定义替代学习路径、逐步增加任务复杂度、独立验收机会与晋升证据；以延迟保持、迁移、无辅助诊断和真实接管能力验证，而不是仅用交付速度或招聘人数判断学徒制是否有效。
 
 ## 结论
 
