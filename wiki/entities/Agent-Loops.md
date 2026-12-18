@@ -7,7 +7,7 @@ aliases:
   - 时间驱动 Agent
 definition: "让 Agent 按时间或事件持续运行、检查状态、修复问题和汇总反馈的自动化编排模式"
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-18
 tags:
   - AI-agent
   - claude-code
@@ -27,6 +27,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261112-openrouter-agent-infinite-loop]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
@@ -45,6 +46,12 @@ source_raw:
 ---
 
 # Agent Loops（Agent 循环调度）
+
+## 持续目标与可学习反馈：调度频率并非成功标准（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（11:35–21:07、46:52–55:32）及 Chase [From tasks to goals](https://www.langchain.com/blog/from-tasks-to-goals)（2026-11-16）区分单次指定动作与长期责任：Agent 在边界内选择任务，保留跨 run 反馈。LangChain 转述 Actively 以可复用的专业流程反馈划分职责而非简单每个账户一个 Agent；无受控对照，且数据/权限及隔离边界仍须独立设计。
+
+**综合**：目标应明确真实结果、反馈归属、允许动作与不可违反条件、预算、触发、暂停/终止、等待澄清/批准状态及下一次唤醒依据；明确无法完成、无增量、已成功、等待外部结果等语义。主动提醒要按及时性、接受度、重要性、遗漏、误报、重复、打扰成本验收，允许无有效事项时静默。目标指标错配可能导致有害的表面最优，不能因目标长期存在自行扩展权限或无限重试。外环改进需关联实际业务结果、独立验收、经批准晋升记忆/规则；与 [[20260617-langchain-art-of-loop-engineering]] 的 hill climbing 及 [[Agent-Observability]] 相连。
 
 ## Anthropic 三层验证循环：快内环、慢外环、记忆环（2026-11）
 

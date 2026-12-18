@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-17
+updated: 2026-12-18
 evidence_level: high
 claim_type: mixed
 tags:
@@ -49,6 +49,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
@@ -109,6 +110,12 @@ source_raw:
 ---
 
 # Agent Harness
+
+## LangChain：共享 Harness 与按职责隔离的运行边界（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（05:31–08:51、29:07–38:16、1:03:41–1:07:28）将 Agent Engineering 的对象归为预期、观察、改进、受治理的行为。受访者考虑把 GTM、Robin、Content Studio 的共用运行能力统一，领域业务记录和审阅 UI 保留独立；同步交互的广域工具组合、人类实时提供 context 是通用入口的优势，后台重复职责则更依赖聚焦记忆及反馈。此为待验证架构假说，非已全面上线或普适最优。
+
+**综合**：交互入口、运行/调度单元、业务状态、知识作用域和身份授权是正交决策。统一 Harness 不意味着一个 Agent 实例、服务凭据或混合业务表。按任务质量、反馈延迟、共享/隔离风险、交接成本和恢复验证结构。持久目标需要调度/状态/审批能力但不意味着模型一直推理；成熟底座和企业拥有自身业务行为逻辑可并存。参见 [[Agent-Loops]]、[[Organization-as-Agent-Harness]]。
 
 ## Dyno Psi-Phi：领域模型与科研协调层的互补（2026-12）
 

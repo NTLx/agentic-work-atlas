@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261217-latentspace-langchain-state-of-agent-engineering.md": {
+      "archived_at": "2026-12-18T03:21:01.642Z",
+      "body_sha256": "509fb48fcf8df6a0d0973c7614b6bdb69fbba3b111b9a1162198596cc413412e",
+      "canonical_url": "https://latent.space/p/langchain-agents/",
+      "compiled_at": "2026-12-18T03:27:45.615Z",
+      "object_sha256": "a003a9d48ffd0d56a8266fabf59ebcd759dd91a66a54a8ab25e35f57badee721",
+      "object_size": 125446,
+      "raw_file": "20261217-latentspace-langchain-state-of-agent-engineering.md",
+      "raw_object_key": "raw/2026/12/20261217-latentspace-langchain-state-of-agent-engineering/a003a9d48ffd0d56a8266fabf59ebcd759dd91a66a54a8ab25e35f57badee721.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261217-latentspace-langchain-state-of-agent-engineering.md",
+      "updated_at": "2026-12-18T03:27:45.615Z"
+    },
     "20261216-latentspace-dyno-gpu-for-biology.md": {
       "archived_at": "2026-12-17T03:34:08.563Z",
       "body_sha256": "af7624e70538ade71399d97175f5e960628dbc593492637fbcdf073c8607b57f",

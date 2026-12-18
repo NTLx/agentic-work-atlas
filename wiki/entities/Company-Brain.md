@@ -9,7 +9,7 @@ aliases:
   - Organization Brain
 definition: "让获授权的人和Agent能够检索、理解、核验并适当更新组织知识的设计视角；按实际来源、权限、时效及反馈验收，不绑定特定存储。"
 created: 2026-06-23
-updated: 2026-11-28
+updated: 2026-12-18
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - "[[AI-Native-Engineering-Org]]"
   - "[[Agentic-Analytics]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20260608-become-ai-native-org]]"
   - "[[20260727-langchain-agent-data-stack]]"
   - "[[20260902-meta-organizational-second-brain]]"
@@ -48,6 +49,12 @@ source_raw:
 | Experience | 记录实际结果、纠正及待证假说；候选反馈可受控保存，晋升知识和规则需独立验证 |
 
 [[20260608-become-ai-native-org]]的原型与提案链只支持咨询方实例：约3–4min生成假想提案草稿，人工审核发送；未证明所有组织视野完整或客户价值增长。Capture/Curate/Store/Execute/Experience是组织描述，非必需每小时cron、全部痕迹永久回流或无差别共享。原始未审反馈可以隔离记录，不自动成为可信知识或操作指令。避免丢失有价值反例或泄露敏感信息。
+
+## LangChain GTM Agent：真实业务状态与可复用语义分离（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（22:24–29:07）进一步披露其内部 GTM Agent 集成客户对话、CRM、Slack、数仓，兼具问答与主动提醒；自述约 50 个 Skill、3 名全职工程人员，公司约 400 人，均为粗估。该实践建立在前置数据工程、dbt 语义及受控访问之上；与 [[20260727-langchain-agent-data-stack]] 同源互补，非独立效果验证。
+
+Skill 保留来源字段、口径及查询方式；快速变化的状态从权威系统按需读取，适合分析的源经授权进仓库，按数据新鲜度、权限、成本、查询模式混用，避免复制一切或缓存过期为真。将私有账户数据与可审核的业务流程经验分离；业务实际结果的外部反馈与 trace 关联后才能诊断，有效复用必须经过验证。共享知识不等于共享访问/写入权。内部产品需要实际 owner、维护及价值验收，但不能按该公司规模推导其他组织固定投入比例。
 
 ## 两种专业领域实现
 

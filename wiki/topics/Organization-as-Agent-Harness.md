@@ -3,7 +3,7 @@ type: topic
 title: Organization as Agent Harness
 description: "组织作为 Agent Harness：AI 时代的企业竞争力来自目标、流程、权限、学习回路能否被机器读取和持续改进"
 created: 2026-05-18
-updated: 2026-12-14
+updated: 2026-12-18
 evidence_level: high
 claim_type: mixed
 tags:
@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
@@ -73,6 +74,12 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## LangChain：把员工的自主使用沉淀为组织产品与行为反馈（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（15:22–17:11、22:24–38:16、44:23–46:52、57:08–1:00:26）提供内部 GTM、Robin 和 Content Studio 的经验：真实数据与语义是基础，有专职 owner 处理共同高价值工作，个体探索不能自动成为稳定服务；组织选择具共享反馈机制的持续目标，并尝试统一交互/Harness、保留领域业务记录及审阅面。由用户实际修订及业务终态回流，而非用 token、Agent 数、交付物或日志数量证明生产力。受访者称 GTM Agent 约 50 个 skills、3 名全职工程人员；粗估且未披露等质量对照、总成本和净收益，不推导行业配置率。背景目标、组织和个人记忆划分及横/纵向合并仍在探索。
+
+**综合判断**：企业 AI 能力的可复利部分是可治理的业务语义、经验、工具契约、真实反馈、版本与责任，不一定要拥有每个底层组件。把对业务价值/成本的早期假设、实际使用、独立验收、再投入/退出纳入产品维护。以反馈可归属为职责划分视角，不混淆数据访问边界或任务执行单位。可统一入口但不统一权限；先验证少量高价值闭环，从实际失败及未满足需求发现改进，治理仍由资源端强制。与 [[Company-Brain]]、[[Agent-Observability]]、[[Agent-Loops]] 相连。
 
 ## Anthropic：围绕 AI 重构角色、任务与公共底座（2026-11）
 

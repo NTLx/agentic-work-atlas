@@ -8,7 +8,7 @@ aliases:
   - 记忆系统
 definition: "管理LLM跨任务记忆的存储、检索、更新、授权与生命周期的工程架构；目标包括时效、正确性、可扩展性与安全。"
 created: 2026-06-06
-updated: 2026-12-01
+updated: 2026-12-18
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - "[[Personal-AI-Assistant]]"
   - "[[Structured-Agent-Memory]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261106-anthropic-components-of-agent-memory]]"
   - "[[20260604-openai-dreaming-memory]]"
   - "[[Agent Memory _ The 5-Layer Playbook]]"
@@ -44,6 +45,12 @@ source_raw:
 - **判断（综合）**：把记忆写入理解为对未来价值的假设。待检猜测不等于稳定规则；先以真实反馈校验，保留范围与证据；可直接读取的权威动态状态优先留指针。预载层少而可撤回，按需检索原始记录。内容选择可由强模型灵活判断，授权、冲突、并发写入和验收仍由治理合同约束。
 - **证据**：[[20261106-anthropic-components-of-agent-memory]] Figures 3–8、13–15。CL-Bench 单一数据库任务中 Opus 5 平均 reward .564→.828，Sonnet 4.6 .330→.364，后者加读记忆及检验假设指令达 .641；只记失败限制降低部分较强模型收益。Pokémon 两个不同模型单次运行记忆量与进度差异仅作 salience 例证。离线回查日志纠正 Mt. Moon 笔记后示例运行到达下一城市，未纠正及无记忆运行未到达。
 - **边界**：受任务、模型与反馈设计影响，非普遍效果；transcript 可能含错误推断、过时观测与恶意内容，须区分观察与推断并校验实际状态。Claude Code MEMORY.md 首 200 行或 25 KB 是文章所述产品实例，非通用约束。后台整理有计算代价及延迟，按访问、风险和时效设维护优先级；尚无独立最优频率证据。
+
+## 多人记忆、程序性经验及反馈晋升（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（37:29–44:23）中 LangChain 受访者指出 tool 级按用户或服务主体授权与 memory 访问控制是不同问题。其自述 Deep Agents 当时有用户级/Agent 级记忆，后者近似组织级，内容归属主要依赖提示词，承认这不足以处理多人安全。Skill 可表达程序性记忆，但事实、事件、偏好及程序仍需区别；即时召回时机和有效提醒具有独立价值。
+
+**综合**：按主体、租户、角色、用途、来源、有效期、授权及敏感等级落实写入、晋升、召回、衍生、撤销策略；默认个人反馈不直接成为组织规则。通用经验经 owner 审阅、证据/反例及独立回归后才晋升 Skill 或可执行控制，按当前权限取源数据。版本可迁移不意味着用户私有记忆可公开。对会议/设备采集先核对合法目的、知情授权、最小化和保留，摘要/转录也可能泄露原始隐私。参见 [[Shared-Memory-Contamination]] 与 [[Policy-as-Code-for-Agent-Governance]]；未验证 Deep Agents 具体安全实现。
 
 ## 核心设计维度
 

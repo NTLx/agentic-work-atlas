@@ -6,7 +6,7 @@ aliases:
   - AI Agent Observability
 definition: "本库对 Agent Observability 的综合定义：持续获得足以校准 Agent 行为预期、响应风险并核对外部效果的证据能力；其中 instrumentation、behavior assurance、effect reconciliation 与 intent inference 必须分层，不等同于传统 APM trace completeness。"
 created: 2026-07-15
-updated: 2026-11-28
+updated: 2026-12-18
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,6 +26,7 @@ topics:
   - "[[Agent-Security]]"
   - "[[Context-Engineering]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[2026-07-15]]"
   - "[[20260713-agentic-misalignment-summer-2026]]"
   - "[[20260919-otel-genai-agent-observability-main]]"
@@ -38,6 +39,14 @@ source_raw:
 ---
 
 # Agent Observability（Agent 可观测性）
+
+## 从 Trace 到业务终态：目标调查与轨迹模型（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（44:03–55:32、00:51–03:52）给出两个不同观测机制：邮件 Agent 自述加入收件人但实际未加入、Content Studio 制作成功而内容未发布；Engine Goals [公告](https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine)（2026-12-03）描述补接实际发布反馈后按目标发现修订导致整段重新生成的问题，建议局部改动并回归。厂商未公开可复核的前后效果、完整对照及因果识别；实际终态不能由 trace 或交付数量替代，结果关联也不是净收益归因。
+
+Raven-1 [技术文章](https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories)（2026-12-16）则以轻量按问题选择全轨迹片段、决策模型据片段判断并输出原记录指针来降低分析成本。厂商内部六 Agent、23,767 问答对，77.3 对 Opus 5.5 的 85.3，建模费用每千轨迹 1.14 对 497 美元，参考证据片段匹配 74.8%；非独立复演、绝对准确率或生产账单。长轨迹上限 5M 属两阶段系统而非决策模型窗口。
+
+**综合**：以业务系统独立结果标识对账，区分未观测、延迟、失败、成功；为不同目标分析低成本 trace，并保留无关目标的重要故障检测。轨迹评分和可定位证据有价值，但筛选可能遗漏跨片段依赖或反证，不能自动替代真实外部状态、高风险审查与权限门。比较召回/误报、真实结果、成本和人工复核；在授权边界内采集，防止把所有敏感轨迹默认送第三方。与 [[Evaluation-Integrity]] 相连。
 
 > 本页包含两层内容：OpenTelemetry / Google DeepMind / OpenAI 等来源提供的可观测、监控和披露事实，以及本库据此形成的“有穷观察者 / 四层 observability”综合框架。后者属于 synthesized model，不是这些来源共同证明的形式定理。
 

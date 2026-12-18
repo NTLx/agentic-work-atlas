@@ -8,7 +8,7 @@ aliases:
   - Agent 治理策略即代码
 definition: "把 Agent 权限、披露、合规规则和人工升级路径写成可执行策略，在运行时约束模型行动的治理方法"
 created: 2026-06-02
-updated: 2026-12-15
+updated: 2026-12-18
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Verifiable-Agent-Engineering]]"
 source_raw:
+  - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20260602-ibm-agent-logic-scalable-ai-adoption]]"
@@ -32,6 +33,12 @@ source_raw:
 ---
 
 # Policy-as-Code for Agent Governance
+
+## 持续目标、服务身份与多人记忆的治理边界（2026-12）
+
+[[20261217-latentspace-langchain-state-of-agent-engineering]]（06:35–08:51、18:19–21:07、37:29–39:27、1:17:19–1:18:10）指出持续目标使调用工具和行动时机更难预知，因此成本控制、用户/Agent 身份与授权重要性上升。清空代码库以满足零 bug 是思想实验而非事故；指标达到不等于真实目标合规实现。LangChain 自述工具可使用用户或服务凭据，记忆层仍未找到满意控制方法。
+
+**综合**：不因长期任务、角色泛化、低互动或降低成本目标扩大授权。独立记录代表谁、允许对象/动作、期限、业务约束、全程资源上限和待审批状态；服务身份不继承所有用户权限。记忆、索引及摘要的读写亦由受保护策略按主体和数据作用域强制，不能让 prompt 充当跨用户授权机制。检测、建议、部署、验收和政策修改不是同一能力，执行前的拒绝路径、跨 run 限额及撤销效果需要真实测试。
 
 ## Context Drift：冲突感知不是执行门禁（2026-11）
 
