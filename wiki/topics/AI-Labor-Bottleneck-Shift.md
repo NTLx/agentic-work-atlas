@@ -25,6 +25,7 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261123-anthropic-working-with-ai]]"
@@ -60,6 +61,12 @@ source_raw:
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
+
+## YC 2026：代码供给与 GTM 人力需求出现非对称变化（2026-12）
+
+[[20261221-latentspace-yc-jared-friedman]]（17:28–20:38、46:10–54:58）中，Friedman 描述 YC 多位管理层恢复亲自用 Coding Agent 构建软件，称少数新创公司以很小工程团队达到较高 ARR，却继续招聘销售与 GTM 员工；他观察到 AI coding 较强的人既有年轻的技术型创始人，也有善于组织工程团队的资深人员，对不具备传统编码能力的创始人的成功实例仍称观察较少。访谈里的“百倍/千倍工程师”、个别 ARR 与招聘比例属于未经独立测量的叙事，并非劳动生产率指标。
+
+**综合与边界**：代码实现成本下降后，客户沟通、销售、任务定义、验证、身份授权与真实交付可能成为约束，最终用工结构因销售模式与产品而异。不能从被投公司的高增长案例推出总体净就业、所有技术人员可被替换或所有销售工作都必须由人完成。应按固定质量、客户渠道、实际交付和总成本比较，辨认瓶颈是否真的从 Engineering 向 GTM 转移；AI 降低的是部分任务的成本，不自动完成最终市场匹配。
 
 ## Anthropic Platform：语言成本下降后的协调、验证与 Meta Work（2026-11）
 

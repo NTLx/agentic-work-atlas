@@ -40,6 +40,7 @@ related_entities:
   - "[[Alert-Closed-Loop]]"
   - "[[Human-Owns-Output]]"
 source_raw:
+  - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
@@ -74,6 +75,12 @@ source_raw:
 ---
 
 # Organization as Agent Harness（组织作为 Agent Harness）
+
+## YC：投资机构转型为创始人全生命周期的软件运行平台（2026-12）
+
+[[20261221-latentspace-yc-jared-friedman]]（00:59–23:35）中，Jared Friedman 描述 YC 从申请管理、Hacker News、Bookface、招聘/匹配/创业课程走向创始人的 CRM、销售、营销、客户研究、法务财务后台等完整工作界面。其强调 YC 2022 年把分散产品整合进 monorepo，2026 年在 AI coding 推动下以小型团队快速开发，并使多名 Partner 再次亲自构建软件、成为被投企业的真实客户。受访者提出的产品价值指标是**最新一届创业公司把工具作为该类任务主要工具的比例**，不是代码行数或功能数；4M+ 行代码是未经独立质量/成本审计的自述。
+
+**综合机制**：组织的产品化优势在于已有工作场景、长期用户关系、真实反馈与业务运营能力可被转化为共享软件；管理者自己构建增强对工具边界和客户痛点的认知，但与其他被投企业的反馈可能有投资关系偏差。YC 的免费工具由投资业务间接交叉补贴，这不是纯软件收费模型。法务/财务自动化和集中入口不能替代审批、合规、身份权限及真实完成验收。相较 LangChain 内部 GTM Agent 的公司数据/目标体系，这里展示了外部网络经营者用软件把服务、客户与反馈聚合成一个平台，仍需独立验证具体净收益。
 
 ## LangChain：把员工的自主使用沉淀为组织产品与行为反馈（2026-12）
 

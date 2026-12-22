@@ -25,6 +25,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Judgment]]"
 source_raw:
+  - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]"
@@ -36,6 +37,12 @@ source_raw:
 ---
 
 # AI Native Product Operating System（AI 原生产品操作系统）
+
+## YC：构建更便宜使产品边界扩张，但工作流份额才接近价值（2026-12）
+
+[[20261221-latentspace-yc-jared-friedman]]（06:42–17:28、46:10–49:42、59:14–61:45）解释 YC 将申请与创业起步支持、Bookface、招聘、CRM、后台法务金融操作做成一套供创业公司使用的软件。它既有 YC 投资业务对免费工具的交叉补贴，也有非常年轻公司被成熟 SaaS 忽略的具体场景。Friedman 将内部工具的成功口径描述为“一届公司中把它当主要工作方式的占比”；并称 AI 时代公司可以在三个月批次中尝试多次 pivot、部分达到约 200 万美元 ARR。这些均为投资人自述，尚缺可比 cohort、现金收入/毛利、续费与真实任务成功率；AI 本身不是增长的充分因果解释。
+
+**综合**：把“更容易做出东西”与“用户持续用它办成事”分开。早期公司极低的付费能力、YC 的用户关系和补贴机制解释了为何这些产品可能被免费提供，却不能照搬到一般 SaaS。为一次产品扩展固定用户任务、可观察终态、主要工作流份额、满意度、重复使用与维护成本；原型越便宜，越需要淘汰无价值实验。用户要的并非更多 CRM 界面，而是能完成真实销售与公司经营。所谓软件护城河在早期不可预知，不等于客户关系、可靠性和渠道可忽略。
 
 ## Jeff Patton：生产能力变便宜后，产品系统更要守住价值闭环（2026-12）
 

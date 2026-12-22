@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261221-latentspace-yc-jared-friedman.md": {
+      "archived_at": "2026-12-22T07:02:53.730Z",
+      "body_sha256": "924d3af9bc6da396926a21f16a7d397b959d4806002121131b27cf486a810d7f",
+      "canonical_url": "https://latent.space/p/yc-ai/",
+      "compiled_at": "2026-12-22T07:04:39.694Z",
+      "object_sha256": "695add1eeffced1e99fab2f4d6925d09314ff403c0a75eebc23b44a32187d536",
+      "object_size": 95546,
+      "raw_file": "20261221-latentspace-yc-jared-friedman.md",
+      "raw_object_key": "raw/2026/12/20261221-latentspace-yc-jared-friedman/695add1eeffced1e99fab2f4d6925d09314ff403c0a75eebc23b44a32187d536.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261221-latentspace-yc-jared-friedman.md",
+      "updated_at": "2026-12-22T07:04:39.694Z"
+    },
     "20261217-latentspace-langchain-state-of-agent-engineering.md": {
       "archived_at": "2026-12-18T03:21:01.642Z",
       "body_sha256": "509fb48fcf8df6a0d0973c7614b6bdb69fbba3b111b9a1162198596cc413412e",

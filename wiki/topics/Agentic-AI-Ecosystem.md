@@ -18,12 +18,19 @@ related_entities:
   - "[[Agent-Harness]]"
   - "[[Model-Context-Protocol-MCP]]"
 source_raw:
+  - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20260528-agentic-ai-2026-landscape]]"
 ---
 
 # Agentic AI 生态结构
 
 > 从 LLM 工具链到 Agentic AI 三层执行栈的生态演化。
+
+## YC：Agent 作为产品交互方，接口适配与法律责任仍属不同问题（2026-12）
+
+[[20261221-latentspace-yc-jared-friedman]]（54:59–59:14）给出 AgentMail 的 Agent 邮箱、AgentPhone 的号码、Supabase 易于通过文档/工具使用等商业叙事，作为“让 Agent 成为软件的一类实际使用者”的案例。受访者预测金融、身份或政府服务会出现 Agent-first 版本；这是市场假设，不意味着这些环节可以免除实名认证、反滥用、安全审批或法律责任。公司的增长和 Agent 使用归因未有独立对照证据。
+
+**可操作综合**：把 Agent-friendly 拆为三个独立要求：可委托且有身份/权限的调用接口，明确的任务状态/失败恢复/幂等机制，可审计的结果和撤销责任。模型可以选择使用某种接口，但 Agent 在执行中代表的人或组织仍需承担权限与合规义务。不要把“无机器人阻碍”误写成合理绕过访问控制；企业软件可以提供授权 Agent 专用入口与不同风险等级。
 
 ## 核心论点
 
