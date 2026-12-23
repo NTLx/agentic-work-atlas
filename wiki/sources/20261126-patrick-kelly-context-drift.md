@@ -5,7 +5,7 @@ canonical_url: "https://dev.to/googleai/how-context-drift-impacts-your-ai-agents
 raw_state: full
 raw_storage: r2
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-23
 tags:
   - source-summary
   - context-engineering
@@ -27,6 +27,8 @@ source_locator:
 > Patrick Kelly，2026-11-26，DEV Community / Google AI 专栏。[文章](https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph) 标注同日首发于[个人网站](https://www.patrickjohnkelly.com/posts/how-context-drift-impacts-your-ai-agents)，后者本轮外部访问失败，故不将两个 URL 当作独立证据。已完整读取 DEV 正文并私有归档，保留两张图的 alt text 与链接，未保存图像二进制、封面及评论。实验为作者自报，并非 Google 官方同行评审报告；未取得实验仓库、逐次日志、模型精确版本、各条件完整分母或独立复现。本轮补查 Chroma 2025 技术报告及 Reporails 指令冲突文章，后两者仅为补研证据，不新增来源记录。
 
 ## 1. Context Rot 与 Context Drift 是不同的诊断维度
+
+**2026-12-23 补充同源视频**：用户提供 Patrick Kelly 的 [YouTube 视频](https://www.youtube.com/watch?v=4uNCbApUPn8) 完整英文转录，另以独立 Source Summary [[20261223-patrick-kelly-context-drift-video]] 和 R2 原文存档，含 00:00:00–00:05:38 时间戳。它是**同一作者、同一组 470 次实验的第二种表达**，不是新的独立研究样本。视频口头把“思考 token 下降 19%”作为好处，而本文原文（Giving the agent an escape hatch）明确标注其处于正常波动范围，不能当成稳定的省 token 实验结论。复核 DEV 网页当前标示 Posted on Nov 25、Originally published Nov 25；本页历史记录写 Nov 26，日期口径需以出版方当前显示为准，但保留既有文件 stem 以维护引用稳定，不给缺失的 YouTube `publishDate` 填推断日期。
 
 原文把聊天提示、AGENTS.md、按需 Skill、共享文档、本地 Markdown、Harness 管理的记忆视为共同影响 Agent 的上下文来源。随着来源由不同人员、流程及时间维护，旧流程、事实、决策、指标会与新内容共存。退款政策 14 天与 30 天是示意，不是报告中的实际企业事件。
 

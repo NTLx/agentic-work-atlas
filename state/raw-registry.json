@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261223-patrick-kelly-context-drift-video.md": {
+      "archived_at": "2026-12-23T03:08:15.519Z",
+      "body_sha256": "5c62080ae992769cdedcf648eabb47e2f0c7ec7d03e7e97714b8a2554996af6b",
+      "canonical_url": "https://www.youtube.com/watch?v=4uNCbApUPn8",
+      "compiled_at": "2026-12-23T03:08:15.519Z",
+      "object_sha256": "f9ce26b4ffe41b5bf5a617ce75355ee72efa6c6dc79de2194b138adfcabc4663",
+      "object_size": 9208,
+      "raw_file": "20261223-patrick-kelly-context-drift-video.md",
+      "raw_object_key": "raw/2026/12/20261223-patrick-kelly-context-drift-video/f9ce26b4ffe41b5bf5a617ce75355ee72efa6c6dc79de2194b138adfcabc4663.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261223-patrick-kelly-context-drift-video.md",
+      "updated_at": "2026-12-23T03:08:15.519Z"
+    },
     "20261223-lenny-jack-brody-suno-creator-economy.md": {
       "archived_at": "2026-12-23T03:03:05.951Z",
       "body_sha256": "d9aaab9f377e3dbf5ebf358afcd53ee24100b6dc771b27da1c55b51f056eb5f7",
