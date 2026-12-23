@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-15
+updated: 2026-12-23
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
@@ -61,6 +62,12 @@ source_raw:
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
+
+## Suno：工程吞吐提高可能使产品判断成为约束（2026-12）
+
+[[20261223-lenny-jack-brody-suno-creator-economy]]（29:09–34:03、34:54–41:50）提供与 YC/GTM 互补的组织观察：Suno CPO Jack Brody 认为 PM 主要管理工程交付的 roadmap 和产品判断，而非管理工程师；AI 提高研发输出后，协调、机会识别、品味与质量选择可能相对紧缺。他提出 PM/Engineer 比例上升的假说，但“5 倍工程产出”和传统比例是解释性估计，他本人明确不按此比例扩招，未披露可比较的招聘、生产率或决策时延数据。
+
+**证据边界与综合**：一位高增长消费 AI 企业负责人的判断可提出瓶颈转移机制，不能替代 [[20261123-raymond-dillon-ai-assisted-programming-labor-demand]] 的特定样本因果识别，也不能推导整个行业 PM 净就业变化。若要验证，需同时衡量按质量调整的工程吞吐、PM 人均覆盖复杂度、AI 对 PM 的生产力影响、迭代后用户价值、决策等待与组织总成本。
 
 ## YC 2026：代码供给与 GTM 人力需求出现非对称变化（2026-12）
 

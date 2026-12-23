@@ -5,7 +5,7 @@ aliases:
   - Taste
 definition: "在不确定条件下做出独特判断的能力，表现为能注意到什么、拒绝什么，以及精确解释哪里感觉不对的能力"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-23
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - '[[Wisdom-Work]]'
   - '[[Friction-as-Design-Signal]]'
 source_raw:
+  - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - '[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]'
   - '[[Good Taste the Only Real Moat Left]]'
   - '[[Taste for Makers]]'
@@ -42,6 +43,12 @@ source_raw:
 
 > [!definition] 定义
 > **Taste** 是在缺乏明确规则或标准时，对"什么是好的"做出准确判断的能力。AI可改变生成与选择成本，但品味不是已证明的最后护城河。按任务目标、受众、质量标准及反馈评估选择能力。
+
+## Suno：个体 Taste 与总体偏好优化存在张力（2026-12）
+
+[[20261223-lenny-jack-brody-suno-creator-economy]]（20:32–23:08、34:54–37:22）记录 Suno 每次提供两个生成候选，使用户保留选择权，同时采集显性/隐性偏好数据推动模型训练。Brody 同时警告：若过度优化平均用户偏好，音乐模型容易朝主流 Pop 风格收敛，损害不同群体和风格的创作多样性。他认为优秀 Taste “一看便知”，但也承认难以形成客观的招聘判据；这一意见不能直接充当人事或训练验收标准。
+
+**综合**：对生成模型不能只看总体偏好胜率，需对创作风格、小众专业群体及非主流需求做分层评估；对设计师/PM 的 Taste 可用具体作品对照、受众目标、理由、用户反馈及长期结果校准。区分品味、个人偏好、通用流行度和实际任务质量，避免将偏好优化误当成全面提升。关联 [[Goodharts-Law]]、[[Judgment]]。
 
 ## Taste vs 个人偏好
 

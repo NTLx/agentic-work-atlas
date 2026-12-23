@@ -6,7 +6,7 @@ aliases:
   - AI 时代的产品经理
 definition: "AI 辅助产品开发中，PM 可从部分执行协调转向问题选择、目标与验收、共享上下文和反馈回路设计；需按组织、任务和风险配置职责"
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-23
 tags:
   - product-management
   - AI-era
@@ -23,6 +23,7 @@ related_entities:
   - "[[Boris-Cherny]]"
   - "[[Human-Agent-Teams]]"
 source_raw:
+  - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
   - "[[20261115-lenny-meta-muse-mona-sarantakos]]"
@@ -37,6 +38,12 @@ claim_type: mixed
 ---
 
 # PM in AI Era（AI 时代的产品经理）
+
+## Suno CPO：PM 负载与工程输出关联，不简单等于工程师人数（2026-12）
+
+[[20261223-lenny-jack-brody-suno-creator-economy]]（29:09–34:03、37:23–41:50）中 Jack Brody 认为工程师借助 AI 可显著增加可执行 roadmap，PM 需要处理更广泛的优先级、用户场景、协调与判断，因此**更高 PM/工程比例可能合理**；但他明确没有按“工程产能五倍”增招五倍 PM。访谈中的传统 1:8–10 比例与“8–10 人做 50 人工作”均为受访者举例，不是可核验的行业生产率或就业数据。其招聘偏好为积极好奇、快速适应、主动拓展职责，并询问候选人近期用 AI 做过的真实项目及以往跨角色案例。
+
+**综合与校准**：这里的因果假设是 `单位工程师可交付候选增加 → 产品决策与质量门负荷上升`；但 AI 也会提高 PM 的产能，工程、设计等角色亦可承担决策，因此**PM 职责重要性提高不等于 PM 岗位数量必然增加**。建议按实际任务上下文、决策延迟、返工、用户结果与风险分配人员，而非机械套用固定人头比例。与本页 Atlassian 的 decision velocity、Meta Muse 的 Taste，以及 Jeff Patton 的客户接近与结果验收形成互补。
 
 ## Jeff Patton：用户接近与结果验证仍是 PM 基本功（2026-12）
 

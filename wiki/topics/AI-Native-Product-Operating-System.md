@@ -3,7 +3,7 @@ type: topic
 title: AI Native Product Operating System
 description: "AI 原生产品操作系统：当模型能力先于产品界面出现，产品组织必须重写从能力发现、发布试探、反馈闭环到市场验证的整套工作方式"
 created: 2026-05-22
-updated: 2026-12-14
+updated: 2026-12-23
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Judgment]]"
 source_raw:
+  - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - "[[20261122-lenny-sherif-mansour-first-principles-pm]]"
@@ -37,6 +38,12 @@ source_raw:
 ---
 
 # AI Native Product Operating System（AI 原生产品操作系统）
+
+## Suno：Capability-first 与真实需求验证应是双向回路（2026-12）
+
+[[20261223-lenny-jack-brody-suno-creator-economy]]（02:20–08:43、17:52–23:08、41:51–55:41）说明 Foundation Model 的单一能力可同时服务普通消费者和专业用户，且模型训练结果有时会出现事先未知的能力，因此产品探索可从模型新能力触发，而不必永远坚持问题先行。Brody 同时强调仍须聚焦，Suno 的双结果交互兼顾用户选择、生成非确定性说明与偏好数据采集；其音乐创作—回访收听—再次创作的行为飞轮，与只生成一次生日歌的低频流量不同。
+
+**综合判断**：把 `能力测量 → 开放受控探索 → 观察涌现行为 → 场景验证 → 反馈/评测` 连为循环。宽模型能力不等于宽产品范围自动有效；专业/大众用户是否互相促进、偏好反馈是否导致模型提升、回访是否因作品创作而增加，都需用分群与实际任务数据验证。与本页的 YC 免费服务及 Jeff Patton 以用户结果约束交付并不冲突。**证据边界**：Suno CPO 的案例、留存相关机制和竞争优势未提供独立 A/B、模型分层评测及完整商业数据。
 
 ## YC：构建更便宜使产品边界扩张，但工作流份额才接近价值（2026-12）
 

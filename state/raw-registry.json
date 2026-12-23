@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261223-lenny-jack-brody-suno-creator-economy.md": {
+      "archived_at": "2026-12-23T03:03:05.951Z",
+      "body_sha256": "d9aaab9f377e3dbf5ebf358afcd53ee24100b6dc771b27da1c55b51f056eb5f7",
+      "canonical_url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+      "compiled_at": "2026-12-23T03:03:05.951Z",
+      "object_sha256": "1a9f9e0fb7bbfb95a1cf2ab27c9c29cea77d8a348240d37e467ecd76781b3c20",
+      "object_size": 90744,
+      "raw_file": "20261223-lenny-jack-brody-suno-creator-economy.md",
+      "raw_object_key": "raw/2026/12/20261223-lenny-jack-brody-suno-creator-economy/1a9f9e0fb7bbfb95a1cf2ab27c9c29cea77d8a348240d37e467ecd76781b3c20.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261223-lenny-jack-brody-suno-creator-economy.md",
+      "updated_at": "2026-12-23T03:03:05.951Z"
+    },
     "20261221-latentspace-yc-jared-friedman.md": {
       "archived_at": "2026-12-22T07:02:53.730Z",
       "body_sha256": "924d3af9bc6da396926a21f16a7d397b959d4806002121131b27cf486a810d7f",
