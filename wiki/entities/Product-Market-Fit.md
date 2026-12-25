@@ -7,7 +7,7 @@ aliases:
   - 产品-市场契合
 definition: "产品在特定用户群、使用情境与市场条件下持续创造可观察价值，表现为重复使用、支付或其他真实采用及推荐；没有普遍适用的单一认证阈值。"
 created: 2026-05-13
-updated: 2026-12-14
+updated: 2026-12-25
 tags:
   - Startup-Methodology
 related_entities:
@@ -17,6 +17,7 @@ related_entities:
   - "[[AI-Native-Shipping]]"
   - "[[Competent-Output]]"
 source_raw:
+  - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
   - "[[The-Founders-Playbook-05062026_v3]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
@@ -37,6 +38,12 @@ claim_type: mixed
 - [[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]] 第95轮核完整ASR：前约半年个人仅10%代码使用、2025-05 Opus4后增长为回顾；模型与产品各约50%为受访者估计，未给完整留存、交易或对照。不能证明Claude Code跳过需求验证或模型能力单因触发PMF。
 - [[20261011-lenny-google-labs-frontier-team]] 第96轮核镜像：早期原型观察前倾、兴趣，重视真实问题及愿付费；3–5次pivot为经验、非必要数；规模期转向转换及CPA等。将attention、持续问题、市场行为分开为本库综合，不把情绪反应、病毒传播或模型分数认定为PMF。
 - [[20261025-lenny-86-minute-guide-finding-pmf]] 本轮回读既有编译，PULL是Project、Unavoidable、List of options、Limitations；在具体个人当前项目中测试实际购买及相似用户重复需求，首购后看留存。原站transcript本轮不可访问，未重新核原访谈，不计该Source。框架为顾问经验，企业个人需求不等于组织预算、审批及部署完成。
+
+## Greptile：被客户意外创造的工作流提示新 PMF（2026-12）
+
+[[20261224-latentspace-greptile-daksh-gupta]]（12:01–22:48、73:28–75:21）回顾公司从“chat with your codebase”转向代码库 API，再发现用户自行用 API 开发 Code Review Bot，最终转为自动验证服务；创始人称真正明显的 PMF 约在 YC 批次结束后七个月至一年，且认为 PMF 是“租来的”，模型进步和客户工作方式变化可使价值消退。后来多个客户自行编写 Grep Loop Skill，团队将其产品化，形成 `primitive → emergent repeated workflow → native product` 的两次实例。
+
+**证据边界**：企业自述未给 cohort retention、用户渗透率、自然续费及净收入留存，不能由用户自建功能单独证明 PMF。需区分“用户愿试用、用户自发集成”与“产品长期承担价值/风险责任”；已安装组织数和融资估值更不能替代持续付费与任务完成。参见 [[AI-Native-Product-Operating-System]]。
 
 ## 融资 traction 与可持续采用不是同一证据（2026-12）
 

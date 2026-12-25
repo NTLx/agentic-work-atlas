@@ -7,7 +7,7 @@ aliases:
   - No Mistakes Pipeline
 definition: "把需求、实现、审查、测试、发布及生产反馈连接为有明确验收条件、独立检查、版本绑定与真实终态证据的交付过程。"
 created: 2026-06-22
-updated: 2026-11-28
+updated: 2026-12-25
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Captain-Mindset]]"
   - "[[Adversarial-Distillation]]"
 source_raw:
+  - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20260620-l8-principal-agentic-workflow]]"
   - "[[20260914-iouri-khramtsov-ai-code-quality]]"
 ---
@@ -29,6 +30,12 @@ source_raw:
 
 > [!definition] 定义
 > 将需求、实现、变更审查、运行测试、发布及生产反馈连接为可验证的交付过程。No Mistakes是作者的一种实现；不要求固定工具、人类不看diff或所有任务都以PR为终点。
+
+## Greptile：将验证器视为软件工厂的独立 Gate（2026-12）
+
+[[20261224-latentspace-greptile-daksh-gupta]]（05:23–11:58、40:44–44:08、49:39–53:06、58:51–63:06、73:28–79:02）提出 Reviewer 独立于 Writer、同时验证既有用户合同未被破坏、未来风险未升高、作者意图已实现。Greptile 自称把代码库理解缓存为跨文件/类/服务关系图减少重复推理，但这些语义缓存必须绑定实际 revision、验证未过期，不能替代行为测试。评测重视真实严重缺陷的 Recall、无效 finding 的 Precision、时延、单个真实完成结果的成本；固定风险子集与独立标签是对照前提。
+
+**本库综合**：受信需求与验收标准不来自待验代码或自我解释；Reviewer、自动修复器与代码托管 Gate 的权限分离不等于错误互不相关。合并结果绑定当次 commit/制品、CI/安全测试及策略，关键动作由资源端门禁强制。厂商 [Validation Bench](https://validationbench.com/) 的 69.8% 严重/关键缺陷检出属于 **Greptile 自建基准的自报结果**，不说明银行支付流程等高风险变更已达自动放行要求。Review→修复→复审可重复，但必须限制循环成本并防止 CI gaming。
 
 ## No Mistakes历史实现
 

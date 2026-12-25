@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261224-latentspace-greptile-daksh-gupta.md": {
+      "archived_at": "2026-12-25T03:24:33.957Z",
+      "body_sha256": "e51da2f86878945a9017ca214df0cf593264fe2f1f2bbde68f8cbcae3221d330",
+      "canonical_url": "https://latent.space/p/greptile/",
+      "compiled_at": "2026-12-25T03:24:33.957Z",
+      "object_sha256": "be4d97f5dc8d1516f376b9ea9a8b71f009926ae14090c5f8b6e4588e858b3973",
+      "object_size": 146633,
+      "raw_file": "20261224-latentspace-greptile-daksh-gupta.md",
+      "raw_object_key": "raw/2026/12/20261224-latentspace-greptile-daksh-gupta/be4d97f5dc8d1516f376b9ea9a8b71f009926ae14090c5f8b6e4588e858b3973.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261224-latentspace-greptile-daksh-gupta.md",
+      "updated_at": "2026-12-25T03:24:33.957Z"
+    },
     "20261223-patrick-kelly-context-drift-video.md": {
       "archived_at": "2026-12-23T03:08:15.519Z",
       "body_sha256": "5c62080ae992769cdedcf648eabb47e2f0c7ec7d03e7e97714b8a2554996af6b",

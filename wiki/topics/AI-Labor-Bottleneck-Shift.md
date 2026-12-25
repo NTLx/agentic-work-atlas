@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-23
+updated: 2026-12-25
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - "[[20261221-latentspace-yc-jared-friedman]]"
   - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
@@ -62,6 +63,12 @@ source_raw:
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
+
+## Greptile：生成吞吐提高将验证吞吐推向前台（2026-12）
+
+[[20261224-latentspace-greptile-daksh-gupta]]（03:57–11:58、32:29–44:08、58:51–63:06）记录 Greptile CEO 的判断：Coding Agent 批量产生代码后，人类逐行审核的时间预算成为瓶颈，独立的代码验证器、代码库语义上下文和基于风险的自动合并将更重要。该公司自述处理约 GitHub 日 PR 的 2%，但未披露平台 PR 分母、检测质量、不同任务分布或独立统计，不能把业务流量当成审查可靠性。
+
+**本库综合**：生成 → 验证 → 授权 → 生产恢复是不同吞吐环节；验证服务本身还引入新误报修复和治理工作。实际测按风险加权的严重漏放、误拒与人工介入比率、合并后回滚和修复成本，才能判断组织真实瓶颈。与 [[Agent-PR-Review]]、[[Validation-Pipeline]] 关联；不从单个厂商增长推断“人类审查已经死亡”。
 
 ## Suno：工程吞吐提高可能使产品判断成为约束（2026-12）
 

@@ -6,7 +6,7 @@ aliases:
   - Agent Pull Request Review
 definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-12-15
+updated: 2026-12-25
 tags:
   - Agentic-Engineering
   - code-review
@@ -21,6 +21,7 @@ related_entities:
   - "[[Stacked-PRs]]"
   - "[[Policy-as-Code-for-Agent-Governance]]"
 source_raw:
+  - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261119-pragmaticengineer-harjot-gill]]"
   - "[[20261116-claude-code-team-verification]]"
@@ -36,6 +37,12 @@ source_raw:
 ---
 
 # Agent-PR-Review（Agent PR 审查）
+
+## Greptile：低 Precision 在 Agent 自动修复环路会放大损害（2026-12）
+
+[[20261224-latentspace-greptile-daksh-gupta]]（05:23–11:58、58:51–63:06、73:28–79:02）强调审查不只是指出 Bug，而是对当前变更和风险分层合并权作独立评估。其创始人指出，人类可以忽略无价值评论，Coding Agent 可能逐条执行误报而引入冗余/防御性代码；因此审查器的 **precision、recall、严重性分类与验证后的代码质量**均须计入成本。Greptile 自述 Grep Loop 把“审查 → 修复 → 新 commit → 复审”产品化；两三轮达到无新评论并不保证功能正确，也不自动构成合并许可。
+
+**机制与边界（本库综合）**：构建 `PR intent/contract → independent finding → verify finding → bounded fix → new SHA → tests → risk gate`。测 `false positive → agent accepts → bad patch` 传播率、每个正确发现的净成本和实际部署结果，不只看评论数量。跨模型/不同 harness 不等于统计错误独立；受保护审核规则和 GitHub Rulesets 对 merge 权限有最终约束力。低风险 CSS/UI 可先 observe/试点，资金、账务、权限等高风险变更不能凭厂商一句“安全”自动合并。受访者自述和自建 Validation Bench 缺少独立盲测，不能推断该产品已消灭人工审查。
 
 ## Claude Ship：审查、修复与批准分离（2026-11）
 
