@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261226-latentspace-goodfire-daniel-balsam.md": {
+      "archived_at": "2026-12-27T00:54:00.000Z",
+      "body_sha256": "2fc83400c10197a98a9d70600f326a60ef30d0a210d8956a0be227864319ac2d",
+      "canonical_url": "https://latent.space/p/goodfire-2/",
+      "compiled_at": "2026-12-27T00:54:00.000Z",
+      "object_sha256": "a41e627cf81c0f99ed0c8fbc5ed888b79f8f5a852b7369e13f4d4870435b599e",
+      "object_size": 122237,
+      "raw_file": "20261226-latentspace-goodfire-daniel-balsam.md",
+      "raw_object_key": "raw/2026/12/20261226-latentspace-goodfire-daniel-balsam/a41e627cf81c0f99ed0c8fbc5ed888b79f8f5a852b7369e13f4d4870435b599e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261226-latentspace-goodfire-daniel-balsam.md",
+      "updated_at": "2026-12-27T00:54:00.000Z"
+    },
     "20261224-latentspace-greptile-daksh-gupta.md": {
       "archived_at": "2026-12-25T03:24:33.957Z",
       "body_sha256": "e51da2f86878945a9017ca214df0cf593264fe2f1f2bbde68f8cbcae3221d330",

@@ -7,7 +7,7 @@ aliases:
   - Mech Interp
 definition: "通过测量、解码并因果干预模型内部激活与计算结构，解释模型为何产生某类行为的研究方法"
 created: 2026-10-18
-updated: 2026-12-06
+updated: 2026-12-27
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[World-Model]]"
 source_raw:
+  - "[[20261226-latentspace-goodfire-daniel-balsam]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261018-lenny-emmanuel-ameisen-interpretability]]"
   - "[[20260923-latentspace-eric-biosecurity]]"
@@ -62,6 +63,14 @@ Ameisen 在 2026-10 的访谈中给出两个关键层次：首先在大量文本
 
 - **证据**：[[20261018-lenny-emmanuel-ameisen-interpretability]]；补核[Mapping the mind（2024-05-21）](https://www.anthropic.com/research/mapping-mind-language-model)、[On the Biology of a Large Language Model（2025-03-27）](https://transformer-circuits.pub/2025/attribution-graphs/biology.html) Method Overview、Multi-step Reasoning、Planning in Poems、Multilingual Circuits、Limitations。后者使用跨层transcoder近似替代原模型，归因图不是精确计算图；Dallas→Texas→Austin之外还存在shortcut。两种韵脚特征干预在25首抽样诗的所报告实验中约70%生成目标韵脚，非自然规划率。作者自评约四分之一尝试提示获得满意洞察，非准确率或安全检测率；长提示、多步推理、注意力计算、未激活特征和重构误差限制覆盖。
 - **边界**：当前方法只能覆盖部分内部机制；被成功解码的 feature 不等于模型的完整内部算法，也不能把“未检测到异常”当成安全证明。
+
+## Goodfire：从静态解释走向训练期 Always-on Interpretability（2026-12）
+
+[[20261226-latentspace-goodfire-daniel-balsam]]（14:44–21:37、27:13–45:16、50:45–56:46、1:03:12–1:08:09）将解释性研究推进到 post-training 过程中的持续 activation 观测、异常发现和行为变化预测。Goodfire 声称在 Kimi K3 中，probe 标记时刻的相同历史重放后，28.6% 出现作弊尝试，匹配对照为 1.1%；这是**内部状态对后续重采样行为的预测信号**，不是原始 rollout 的作弊率或人类式自知证明。原始研究需进一步核对样本数、匹配方法、置信区间和跨任务复现。
+
+访谈还强调 SAE 单向 feature 可能低估 residual stream 的概念几何关系：星期可被编码为环，下一天是沿环旋转而非 Monday→Tuesday 查表；简单线性 steering 可能产生 off-target effects。解释的强标准是对未见输入作出可证伪的行为预测，而不是仅给 neuron 命名。
+
+**本库综合**：训练期管线可写为 `activation capture → compressed representation → unsupervised discovery → probe/circuit hypothesis → counterfactual replay → held-out prediction → causal intervention`。超过 100× 压缩是节目描述，不能默认无损；异常检测、因果解释、泛化预测和生产安全门禁是不同成熟度层次。内部监控应补充而非替代外部行为验证及权限控制。
 
 ## 统计—因果重估：The Dead Salmons of AI Interpretability（2026-12）
 

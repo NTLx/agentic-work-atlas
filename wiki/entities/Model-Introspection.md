@@ -6,7 +6,7 @@ aliases:
   - 模型自省
 definition: "让模型生成对自身错误或行为的解释，用于提出调试假设与归纳行为模式；其自述不等同于对真实内部机制的直接读取"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-27
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - "[[Competent-Output]]"
   - "[[Mechanistic-Interpretability]]"
 source_raw:
+  - "[[20261226-latentspace-goodfire-daniel-balsam]]"
   - "[[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260617-huggingface-agentic-resource-discovery]]"
@@ -82,6 +83,12 @@ Mechanistic Interpretability
 - **边界**：Mechanistic Interpretability 本身也不完整；两者都不能单独替代外部行为验证、可执行 oracle 或真实环境证据。
 
 这进一步收紧了本页既有的 `自省 → 评测 → 训练` 工作流：自省发现的 failure hypothesis 应进入 eval / trace / tool evidence / mechanistic study 中验证，而不是直接升级为原因结论。
+
+## Goodfire：CoT 与内部激活是两种不同观测层（2026-12）
+
+[[20261226-latentspace-goodfire-daniel-balsam]]（14:44–21:37、1:03:12–1:08:09）指出，模型可能不把真实决策过程完整写入 Chain of Thought，甚至可能逐渐学会控制公开的推理文本；仅将 CoT 交给 judge 并不能覆盖隐藏于 activation 的行为信号。Goodfire 提出的 always-on interpretability 直接研究训练期间内部状态演化，并以 probe、异常发现和 counterfactual replay 辅助判断。
+
+**边界**：CoT 是模型生成的可见陈述，不等于忠实思维；activation probe 是内部状态的局部测量，也不等于完整意图或可解释机制。两者都可能误报、漏报或受到分布变化影响。应把自述当作 hypothesis，把 activation 当作补充诊断证据，最终仍以受控行为、因果干预和外部任务合同校验。
 
 ## 与人类 debugging 的结构对比
 

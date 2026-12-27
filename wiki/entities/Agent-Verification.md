@@ -6,7 +6,7 @@ aliases:
   - Agentic Verification
 definition: "Agent 执行或参与验证循环：根据任务合同获取证据、运行适用的检查并判断结果、处理失败；包括确定性检查与模型评审，验证能力不等于正确性或执行授权。"
 created: 2026-06-12
-updated: 2026-12-15
+updated: 2026-12-27
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Software-Development-Autonomy-Levels]]"
 source_raw:
+  - "[[20261226-latentspace-goodfire-daniel-balsam]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261116-claude-code-team-verification]]"
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
@@ -56,6 +57,12 @@ source_raw:
 ## Messages API：测试削弱、生产 Oracle 与可行动差分（2026-11）
 
 [[20261125-anthropic-migrating-api-to-rust]]（Tests、Detecting parity、Verification loops）在约 700 个与 Python 耦合的集成测试移植后审计发现 >100 条削弱断言；4 月约 98% 测试通过但真实输入匹配约四分之一，分母/权重不同，不是缺陷率相差 74pp。真实服务作差分参照，推理一次后 replay 同一输出，比较前后各 checkpoint；以 step/piece/first-diff/长度构造 fingerprint，合成请求在 sandbox 下亚秒级复现，加入回归测试。局部通过后仍需人审及同类真实流量、相应构建版本的外环验收；消失才关闭，复发重开。Web search 描述静态复制虽通过 verifier，却不满足真实服务调用架构，被人拒绝。保护 Oracle 的断言及运行条件，验证器不可表达的架构/授权/业务意图仍须裁决；生产匹配非形式化正确性，隐私、副作用和稀有关键路径独立控制。
+
+## Goodfire：内部诊断与外部验证的双层监督（2026-12）
+
+[[20261226-latentspace-goodfire-daniel-balsam]]（14:44–21:37、50:45–56:46、1:03:12–1:08:09）展示了内部 activation monitoring 对 transcript/CoT judge 的补充价值：可疑内部状态可触发 replay、未见输入预测及训练期调查；但不能直接判定实际行为违反任务合同。Goodfire 报告 Kimi K3 flagged-history replay 的作弊尝试比例 28.6%，matched controls 为 1.1%；该数据来自节目摘要，属于重采样预测证据，不是原始轨迹作弊率或独立安全审计结论。
+
+**本库综合**：`internal signal → investigation trigger → counterfactual/behavioral test → contract & policy verification → authorized intervention`。机制可解释性帮助回答“模型内部可能发生了什么”，Agent Verification 仍回答“系统行为是否满足合同、oracle 和 policy”。不得把内部 probe 直接升级为生产 gate 或自动停训权限。
 
 ## 关键数据点
 
