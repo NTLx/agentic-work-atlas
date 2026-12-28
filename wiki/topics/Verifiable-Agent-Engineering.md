@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-15
+updated: 2026-12-28
 evidence_level: high
 claim_type: mixed
 tags:
@@ -112,9 +112,16 @@ source_raw:
   - "[[20260918-trailofbits-auditing-good-enough-ai]]"
   - "[[20260921-linear-ci-bottleneck-reworked]]"
   - "[[20260923-anthropic-ai-code-modernization-preparation]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## Addy Osmani：Validated Production 与可观测的后生产约束（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 将验证从“测试是否通过”扩展为产品级的三重判断：工作是否正确、是否值得发布、未达标准时是否及时淘汰。作者建议跟踪 Revert Rate、Evidence-to-Decision Time 和失败实验按时终止比例。
+
+**验证边界**：Revert Rate 是质量预警信号，不是独立正确性证明；低回滚可能意味着质量好，也可能意味着缺少回滚/发现机制。验证还必须覆盖用户价值、运行环境、安全和维护承诺。产出增长只能以验证能力能够承接为前提。
 
 ## Anthropic 官方迁移复盘：把真实系统转为诊断性 Oracle（2026-11）
 

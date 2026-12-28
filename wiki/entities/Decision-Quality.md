@@ -5,7 +5,7 @@ aliases:
   - Decision Quality
 definition: "在不确定性下明确目标、备选、证据、约束、风险和责任并选择适当行动的能力；决策过程、速度、权限和结果分别评价。"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-28
 tags:
   - AI-Agent
   - Decision-Making
@@ -26,12 +26,19 @@ source_raw:
   - '[[Management as AI superpower]]'
   - '[[20260413-why-ai-first-strategy-wrong]]'
   - '[[Knowledge Work Is Dying—Here’s What Comes Next]]'
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # Decision Quality
 
 > [!definition] 定义
 > 在已知信息与不确定性下，明确目标、备选方案、证据、约束、风险和责任，选择并验证适当行动的能力。包括AI委托，但不限于人与模型的任务分配。决策过程质量、决策速度、授权及实际结果分别评价。
+
+## Agent 时代的决策瓶颈：从生成更多转向选择与淘汰（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 指出，构建成本下降后，组织的稀缺能力转向判断哪些结果值得发布、哪些实验应停止。Decision Quality 不只是“更快做决定”，而是让决定基于预先定义的指标、风险、用户证据和维护成本。
+
+建议追踪 Evidence-to-Decision Time，并为实验预先登记成功阈值、观察窗口和 Kill Date。未达阈值默认终止，避免低成本原型无意间变成永久维护承诺。
 
 ## 决策合同（本库综合）
 

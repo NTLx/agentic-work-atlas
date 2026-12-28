@@ -2,7 +2,7 @@
 type: topic
 title: Agent-First Process Redesign
 created: 2026-04-09
-updated: 2026-12-04
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -30,6 +30,7 @@ source_raw:
   - "[[20260601-stanford-enterprise-ai-playbook]]"
   - "[[20260825-enterprise-ai-workflow-redesign]]"
   - "[[20260911-github-marketing-ops-as-code]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # Agent-First Process Redesign（Agent-First 流程重构）
@@ -73,6 +74,12 @@ source_raw:
 [[20261203-latentspace-grok-bot-1-0]]（8:18–11:36、36:13–44:21）给出一条产品团队的非正式采用路径：先连接少数常用信息源并做自然语言问答；再把日常工作拆成可委托任务；随后让多个 Bot 分工或路由到专业 Agent；最后才考虑端到端工作流。Matt 特别指出，非工程人员常常不是缺少可自动化任务，而是不擅长把自己的日常工作表达成自动化流程；自然语言对话降低了这一步的门槛。
 
 **综合判断**：对话式入口降低任务表达成本，但不能替代流程建模。部署时应从低风险只读任务开始，明确任务 owner、输入来源、完成判据和人工升级点；证明实际收益后，再逐步开放有限写入、主动跟进和多 Agent 协作。该采用路径是访谈启发，不是普遍成熟度模型。
+
+## Addy Osmani：从更快执行旧流程到重设计工作系统（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 用电动机替换蒸汽机的历史类比说明：仅把 Agent 接入旧流程，相当于更换动力而保留旧厂房布局。要释放生产率，必须重新设计任务、协作、验证、决策和发布方式。
+
+工期估算除以 30 是一种反事实诊断练习，不是承诺日期。将阻碍分成旧生产成本假设、组织协调约束和缺失的验证能力，分别处理。Agent-First 重构必须同时建设常规自动执行路径与例外治理路径。
 
 ## 旧流程为什么不能直接接 Agent
 

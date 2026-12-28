@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261202-addyosmani-ambition-agent-bottleneck.md": {
+      "archived_at": "2026-12-28T08:42:00+08:00",
+      "body_sha256": "bbad500b37ab760ce9ba7907ed7ce0dbf15cc13822c4eec26781d2b3143036d5",
+      "canonical_url": "https://x.com/addyosmani/article/2128026328871952420",
+      "compiled_at": "2026-12-28T08:42:00+08:00",
+      "object_sha256": "5fff2799c5f470f289f648b884cd89e5f4982a35efb4d83223125ac914093f78",
+      "object_size": 24934,
+      "raw_file": "20261202-addyosmani-ambition-agent-bottleneck.md",
+      "raw_object_key": "raw/2026/12/20261202-addyosmani-ambition-agent-bottleneck/5fff2799c5f470f289f648b884cd89e5f4982a35efb4d83223125ac914093f78.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261202-addyosmani-ambition-agent-bottleneck.md",
+      "updated_at": "2026-12-28T08:42:00+08:00"
+    },
     "20261130-google-antigravity-varun-mohan-autonomous-agents.md": {
       "archived_at": "2026-12-28T07:00:00.000Z",
       "body_sha256": "98564fe392abcf7483a7ca6c29c87c728918acd95f7900f0563327a3ec215083",

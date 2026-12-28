@@ -3,7 +3,7 @@ type: topic
 title: AI Native Product Operating System
 description: "AI 原生产品操作系统：当模型能力先于产品界面出现，产品组织必须重写从能力发现、发布试探、反馈闭环到市场验证的整套工作方式"
 created: 2026-05-22
-updated: 2026-12-23
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -35,6 +35,7 @@ source_raw:
   - "[[How Anthropic’s product team moves faster than anyone else - Cat Wu (Head of Product, Claude Code)]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[The-Founders-Playbook-05062026_v3]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # AI Native Product Operating System（AI 原生产品操作系统）
@@ -108,6 +109,12 @@ source_raw:
 
 > [!summary] 核心洞察
 > AI 原生产品系统不是“更快写功能”，而是把产品工作重构为一套操作系统：识别模型能力溢出，降低发布承诺，压缩反馈闭环，重组 PM/工程/设计边界，并用验证纪律防止伪 PMF 和范围蔓延。
+
+## Addy Osmani：产品团队从排期交付转向实验与淘汰系统（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 提出四种产品雄心：清理已承诺 Backlog；用原型与分层测试替代长时间争论；低成本构建未知需求以获得证据；用 Agent 原生的小团队原型探索下一代产品或业务。
+
+产品经理的杠杆从规格撰写和排期，转向设计实验漏斗、成功阈值、Kill Date、Cohort 和用户反馈。原型可以成为规格的重要载体，Learning Log 可以成为 PRD 的证据层，但不能替代长期方向、维护承诺和业务责任。
 
 ## 为什么这是一个独立 Topic
 

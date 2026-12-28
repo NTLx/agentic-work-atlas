@@ -2,7 +2,7 @@
 type: topic
 title: AI 时代的品味与判断力
 created: 2026-04-09
-updated: 2026-12-11
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ source_raw:
   - '[[Why I Don’t Vibe Code]]'
   - '[[20260806-why-you-should-almost-never-use-ai-to-write-anything-substantive]]'
   - '[[20261210-latentspace-lovable-fabian-hedin-engineering-software-factory]]'
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # AI 时代的品味与判断力
@@ -33,6 +34,12 @@ source_raw:
 > AI 可降低部分候选生成成本，品味与质量选择的价值取决于任务、反馈、选择成本及实际效果。但品味本身不是最终答案——真正的优势来自将判断力与上下文、利害关系和建设意愿结合。
 
 ---
+
+## Addy Osmani：判断与淘汰成为产品团队的稀缺能力（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 强调，Agent 可以低成本构建更多候选方案，但“便宜的构建”不等于“便宜的维护”。产品判断体现在选择值得发布的方案、为实验预设成功标准，以及在证据不足或未达阈值时及时终止。
+
+当实现不再是主要约束，品味不只是审美偏好，而是对用户价值、复杂度、维护成本、风险和机会成本的综合取舍。
 
 ## 核心论点
 

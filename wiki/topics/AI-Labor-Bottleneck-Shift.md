@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-25
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -60,6 +60,7 @@ source_raw:
   - "[[20260929-pragmatic-shopify-native-mobile]]"
   - "[[20261014-google-deep-review]]"
   - "[[20261022-latentspace-moshi]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
@@ -133,6 +134,12 @@ source_raw:
 
 - **与本 Topic 的关系**：局部生成成本降低后，企业可能调整岗位组合、任务边界和人才入口；这与审核、集成、方向等瓶颈讨论相连，但不是这些新瓶颈的直接测量。
 - **边界**：结果限于大型 GitHub Enterprise 客户和早期 Copilot（2023–mid-2025），处理变量是企业 license adoption，不是逐人实际使用；不能外推为普遍裁员、总就业下降或 agentic coding 的最终影响。
+
+## Addy Osmani：产能扩张将瓶颈推向验证、决策与淘汰（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 将 Agent 时代的后生产约束拆为三类：Verification（结果能否证明正确）、Decision（证据能否及时转成取舍）、Killing（失败实验能否按时终止）。作者建议分别观察 Revert Rate、Evidence-to-Decision Time 和未达阈值实验按时终止率。
+
+**综合判断**：Agent 增加的是潜在生产吞吐，不等于组织拥有同等的审查、决策和用户吸收容量。若生产队列扩张而验证与决策队列没有同步改善，组织将积累大量未发布库存。上述信号是诊断候选，不是可直接横向比较的行业 KPI。
 
 ## 生产不再是默认瓶颈
 

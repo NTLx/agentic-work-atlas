@@ -63,6 +63,7 @@ source_raw:
   - "[[20260620-l8-principal-agentic-workflow]]"
   - "[[20260916-github-copilot-runtime-rust-migration]]"
   - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 ## 核心范式演进
@@ -125,6 +126,12 @@ Agent 软件：
 [[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 将 Coding Assistant 的演进描述为从单轮补全、单文件交互，转向跨仓库的长任务委派。工程师的工作重心上移到任务定义、架构判断、问题拆解和经过验证的结果审查；Remote Agents 进一步把执行变成可异步监控的工作。
 
 关键变化不是“工程师不再编码”，而是控制点从逐行操作转向目标、上下文、权限、反馈回路与验收条件。Agent 能力越强，任务契约和可验证交付越重要。
+
+## Ambition：任务范围决定 Agent 能力的探索上限（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 指出，团队长期只交付小任务，会把 Agent 的已观察能力限制在小任务范围内。应给出更大的目标、Guardrails 和 Definition of Done，让 Agent 探索实现路径；但任务雄心必须与验证能力同步增长。
+
+从蒸汽机到电动机的工厂类比说明：只把新动力装进旧流程，不会自动带来生产率跃迁。Agentic Engineering 的杠杆来自重新设计任务、实验、验证和发布，而不只是更快完成旧计划。
 
 ## 核心实践
 

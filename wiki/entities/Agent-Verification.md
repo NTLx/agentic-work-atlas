@@ -51,6 +51,7 @@ source_raw:
   - "[[20261014-google-deep-review]]"
   - "[[20261025-prime-agent-rust-rewrite]]"
   - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
+  - "[[20261202-addyosmani-ambition-agent-bottleneck.md]]"
 ---
 
 > [!definition] 定义
@@ -65,6 +66,12 @@ source_raw:
 [[20261226-latentspace-goodfire-daniel-balsam]]（14:44–21:37、50:45–56:46、1:03:12–1:08:09）展示了内部 activation monitoring 对 transcript/CoT judge 的补充价值：可疑内部状态可触发 replay、未见输入预测及训练期调查；但不能直接判定实际行为违反任务合同。Goodfire 报告 Kimi K3 flagged-history replay 的作弊尝试比例 28.6%，matched controls 为 1.1%；该数据来自节目摘要，属于重采样预测证据，不是原始轨迹作弊率或独立安全审计结论。
 
 **本库综合**：`internal signal → investigation trigger → counterfactual/behavioral test → contract & policy verification → authorized intervention`。机制可解释性帮助回答“模型内部可能发生了什么”，Agent Verification 仍回答“系统行为是否满足合同、oracle 和 policy”。不得把内部 probe 直接升级为生产 gate 或自动停训权限。
+
+## 生产扩张后的验证、决策与淘汰（2026-12）
+
+[[20261202-addyosmani-ambition-agent-bottleneck.md]] 将 Agent 时代的有效产出定义为 **Validated Production**，而非生成量。生成成本下降会同步降低 Slop 的生产成本；当产出增加时，必须同步增强规格、测试、真实环境验证和独立审查。
+
+作者提出三个后生产约束及候选信号：Verification 对应 Revert Rate；Decision 对应 Evidence-to-Decision Time；Killing 对应未达阈值实验的按时终止比例。Revert Rate 可作为质量预警，但需结合变更风险、回滚原因、发布量和漏检情况解释，不能单独代表质量。
 
 ## 关键数据点
 
