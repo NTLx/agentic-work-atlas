@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261201-x-philipp-schmid-agent-swarms.md": {
+      "archived_at": "2026-12-28T06:45:00.000Z",
+      "body_sha256": "e2810434ff5b2877c2fb3e70272a93b3a9f5e1098d377dfd76d1dc1f5e3fdcdc",
+      "canonical_url": "https://x.com/_philschmid/article/2127436989637251123",
+      "compiled_at": "2026-12-28T06:45:00.000Z",
+      "object_sha256": "e9e6c5ef60510e168a21c1c593d4f6ac4941c10868944a05d3116df6bd71a5a5",
+      "object_size": 8572,
+      "raw_file": "20261201-x-philipp-schmid-agent-swarms.md",
+      "raw_object_key": "raw/2026/12/20261201-x-philipp-schmid-agent-swarms/e9e6c5ef60510e168a21c1c593d4f6ac4941c10868944a05d3116df6bd71a5a5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261201-x-philipp-schmid-agent-swarms.md",
+      "updated_at": "2026-12-28T06:45:00.000Z"
+    },
     "20261127-n8n-fault-tolerance.md": {
       "archived_at": "2026-12-28T03:10:00.000Z",
       "body_sha256": "8ea94ee8c463087476989b32d94e2ef8c36aa014331152c0553dc31f79fef00c",

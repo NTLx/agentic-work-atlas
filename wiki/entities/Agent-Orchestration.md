@@ -5,7 +5,7 @@ aliases:
   - Agent Orchestration
 definition: "协调 Agent 及确定性执行器的任务、依赖、状态、权限边界、失败恢复与结果确认；可采用代码、工作流或模型辅助，不必另设 LLM 编排者"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-28
 tags:
   - AI-Agent
   - OpenClaw
@@ -31,6 +31,7 @@ source_raw:
   - "[[20260728-fowler-orchestrator-tax]]"
   - "[[20260819-anthropic-claude-tag-oncall]]"
   - "[[20261002-openrouter-langchain-crewai-routing]]"
+  - "[[20261201-x-philipp-schmid-agent-swarms.md]]"
 ---
 
 # Agent Orchestration
@@ -119,6 +120,14 @@ Elvis 的 Agent Swarm 系统：
 | 问题处理 | 依 runtime 与任务合同 | 可统一恢复与升级策略 |
 | 并行能力 | 可直接启动独立任务 | 可集中协调依赖与资源 |
 | 上下文 | 可获授权业务及代码信息 | 可按任务分配最小必要上下文 |
+
+## Peer Swarm 与固定委派树：通信拓扑决定协作模式（2026-12）
+
+[[20261201-x-philipp-schmid-agent-swarms.md]] 区分了传统 Orchestrator–Subagent（中心节点预分派固定任务，子 Agent 完成后汇报）与 Peer Swarm（工作期间共享线索、直接 @mention 同伴、动态改变分工）。Swarm 的核心变化是**协作中的信息流**，不是 Agent 数量。
+
+四组件：Coordinator/Task Queue 定义任务边界与 DoD；Isolated Workers 使用独立 context 和 sandbox/worktree；Shared Message Board 提供 append-only feed/topic channels 与 park/wake；Independent Verifier 对照原始目标、来源和测试独立验收，并把问题回流给 owner。
+
+Coordinator 可以是确定性队列/运行时，不必是额外 LLM。Peer 通信适合探索性工作；依赖固定、短小或高度耦合的任务，层级编排/单 Agent 可能更简单。共享消息板还需要消息协议、去重、增量读取、唤醒治理和影响链审计。
 
 ## 关键设计原则
 

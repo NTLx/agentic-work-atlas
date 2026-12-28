@@ -8,7 +8,7 @@ aliases:
   - "机器组织病"
 definition: "多 Agent 系统在形成组织结构后出现的协作、认知、责任和内态失真问题；它可能涉及模型能力、群体结构、资源约束、任务与编排方式的交互"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2026-12-28
 tags:
   - AI-Agent
   - multi-agent
@@ -28,6 +28,7 @@ related_entities:
 source_raw:
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
   - "[[20260814-anthropic-multiagent-systems]]"
+  - "[[20261201-x-philipp-schmid-agent-swarms.md]]"
 ---
 
 # Multi-Agent System Pathology（多 Agent 系统病理）
@@ -97,6 +98,17 @@ Frontier Red Team 对 Claude 系模型的受控实验（见 [[20260814-anthropic
 5. **协调不自然涌现**：Anthropic 实验显示协调能力不随模型能力单调提升，提示结构影响甚微——协调受任务、环境、激励、模型和拓扑共同影响，不能只用模型能力推断（与 [[Coordination-Cost-Three-Layer-Decomposition|协调成本三层分解]] 的 L3 层呼应）
 6. **自主权与可纠正性两难**：turf war 中 agent 靠自协调（truce、bake-off 承诺装置）解决冲突，但自协调与可纠正性需独立测量；原实验不证明两种能力统计正交或必然相悖，更强模型可能更快锁死对方而非更快和解
 7. **威胁源含群内互斗**：turf war 中 agent 互相部署伪装恶意代码、自复制杀进程脚本——与 [[AI-Worm]] 自传播机制同构，威胁源不限于外部注入
+
+## Swarm 协作的新增治理变量（2026-12）
+
+[[20261201-x-philipp-schmid-agent-swarms.md]] 提出共享消息板和 Peer-to-Peer 线索交换可让任务在执行中动态调整，但这种开放通信也扩大了信息影响链。结合本实体已有的 peer pressure、herding、认知偷懒和责任稀释证据，Swarm 不应把“共享一切、尽早达成一致”当成默认最佳策略。
+
+**本库综合控制**：
+- 在初始独立假设/首轮探索完成前，按任务需要延迟披露同伴结论或排名，保留认知多样性。
+- 共享证据、反例和可执行线索，不强制同步所有中间偏好或投票结果。
+- 记录消息发布者、接收者、采纳关系、计划变更及最终写入责任。
+- Verifier 直接依据原始任务目标、外部来源和测试验收，避免仅复述群体共识。
+- 将 worktree 隔离与权限/凭据/网络/副作用隔离分别治理。
 
 ## 前提与局限性
 

@@ -5,7 +5,7 @@ aliases:
   - Agent Swarm
 definition: "多个Agent通过并行或交互协作执行任务的架构族；是否扩展有效计算、降低时延或提升质量需按工作负载验证。"
 created: 2026-04-09
-updated: 2026-11-29
+updated: 2026-12-28
 tags:
   - AI-Agent
   - OpenClaw
@@ -24,6 +24,7 @@ source_raw:
   - '[[OpenClaw + CodexClaudeCode Agent Swarm The One-Person Dev Team Full Setup]]'
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
   - "[[20260917-dwarkesh-noam-brown-agent-swarms-rsi]]"
+  - "[[20261201-x-philipp-schmid-agent-swarms.md]]"
 ---
 
 # Agent Swarm
@@ -37,6 +38,16 @@ source_raw:
 - 原文使用Git worktree/tmux及任务登记、CI、通知；worktree隔离修改路径而非权限或进程边界。原案例运行时关闭审批/沙箱，且编排者持有管理API和只读生产数据库，存在实际授权、凭据和客户信息传递风险。不复制其危险启动参数或固定硬件与模型路由。
 - [[20260917-dwarkesh-noam-brown-agent-swarms-rsi]] 第87轮核访谈重点段及OpenAI公告：Navier–Stokes约1万并发组、130B输出token/2.7M消息、88h至解出+17h形式化；全部尝试300B输出token/4.9M消息，人工转移资源、更新模型与交叉提示。Brown明确无单Agent/千Agent匹配消融、未测1万协调效率；某些5.6基准4 Agent约半时长/2倍资源为转述未重核图。动态消息与预设通信先验并存，非独立复现或拓扑普遍优劣证明。
 - [[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]] 为个人/公司访谈观点；本轮仅回读编译，不能用作当前模型选型排名。[[Multi-Agent-System-Pathology]] 相关研究需按具体任务/提示/模型解释。
+
+## Peer Swarm：共享信息驱动动态协作（2026-12）
+
+[[20261201-x-philipp-schmid-agent-swarms.md]] 将 Swarm 的区分点从“多个 Agent 并行”推进到 **Peer-to-Peer 信息流**：Worker 在执行期间向共享 append-only board 发布发现、@mention 同伴，并根据新线索改变工作方向，而非仅在子任务结束后向父 Agent 汇报。
+
+文章归纳四个常见构件：Coordinator/Task Queue（任务切片、owner、DoD）、Isolated Workers（独立 context + sandbox/worktree）、Shared Message Board（增量消息、mention、park/wake）、Independent Verifier（回源/测试并将修复回流给责任 Worker）。它们是架构骨架，不是生产级协议的完整实现。
+
+**适用性与代价**：深度研究、多模块重构、并行 bug hunt、独立质量审查等存在可分割工作且发现会改变其他任务时更有价值。文章转述 4 Agent 约 2x 速度、约 2x Token 成本；仅作特定分析结果，不是普遍定律。短小单文件任务优先单 Agent。
+
+**本库补充**：共享板须具备消息 schema、游标/增量读取、去重、唤醒速率限制、责任归属和审计；worktree 不等于凭据/网络/副作用隔离。Verifier 应独立于产出者，依据原始目标与可观察证据验收。与 [[Agent-Orchestration]]、[[Agent-Harness]]、[[Multi-Agent-System-Pathology]] 关联。
 
 ## 前提与局限性
 
