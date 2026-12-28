@@ -5,7 +5,7 @@ aliases:
   - Agent Workflow Patterns
 definition: "构建Agentic系统的可组合控制流模式；按任务选择固定流程、动态委派及自主执行，不是必须逐级升级的成熟度阶梯。"
 created: 2026-04-10
-updated: 2026-12-01
+updated: 2026-12-28
 tags:
   - AI-Agent
   - architecture
@@ -15,6 +15,7 @@ related_entities:
   - '[[Coding-Agents]]'
   - '[[ACI-Agent-Computer-Interface]]'
 source_raw:
+  - "[[20261127-n8n-fault-tolerance]]"
   - "[[20261108-n8n-turbodocx-contract-workflow]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
   - '[[building-effective-agents-complete]]'
@@ -61,6 +62,18 @@ Google 从优秀参赛作品中提炼出四个工作流模式的工程化变体�
 | 分层路由 | regex/廉价分类先处理可判定请求，再升级复杂任务 | 路由误判可能挡住需要深推理的请求 |
 
 这些模式来自Google匿名优秀参赛作品的观察总结，非排名因果或统一性能比较；同一质量门仍可能共享盲区。双向MCP指应用同时承担client/server角色，不是协议权限扩展。工作流设计应安排状态、并发、降级及验证，使所有路径满足实际授权与验收契约。
+
+## 容错与恢复工作流：从失败路由到业务终态（2026-11）
+
+[[20261127-n8n-fault-tolerance]] 将重试、熔断、checkpoint、fallback、bulkhead 与人工升级视为不同故障的专用模式，而非统一的“失败重试”开关。Agent 流程还需处理成功返回但业务结果错误的 silent/semantic failure。
+
+- Retry：只对可恢复且可安全重试的错误使用；有最大次数、总 deadline、退避和 jitter。
+- Circuit breaker：依赖持续失败时停止新请求，明确排队、拒绝或 fallback 去向。
+- Checkpoint：只保存已验证的进度、action ID 与外部回执；恢复前重新核验权威状态。
+- Fallback：备用模型和主模型共享同一验收门；模型切换不等于质量保证。
+- Human escalation：对副作用不确定、不可逆或业务校验失败的操作预设人工路径。
+
+本库补充：把执行状态、外部副作用状态和业务验收状态分离；timeout 进入 outcome-unknown，先对账，不直接重复写。多模型共识不等于独立验证。参见 [[Agent-Observability]]、[[Agent-Verification]]。
 
 ## 定义
 

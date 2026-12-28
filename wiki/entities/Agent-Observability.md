@@ -6,7 +6,7 @@ aliases:
   - AI Agent Observability
 definition: "本库对 Agent Observability 的综合定义：持续获得足以校准 Agent 行为预期、响应风险并核对外部效果的证据能力；其中 instrumentation、behavior assurance、effect reconciliation 与 intent inference 必须分层，不等同于传统 APM trace completeness。"
 created: 2026-07-15
-updated: 2026-12-18
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,6 +26,7 @@ topics:
   - "[[Agent-Security]]"
   - "[[Context-Engineering]]"
 source_raw:
+  - "[[20261127-n8n-fault-tolerance]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[2026-07-15]]"
   - "[[20260713-agentic-misalignment-summer-2026]]"
@@ -49,6 +50,16 @@ Raven-1 [技术文章](https://www.langchain.com/blog/how-we-built-raven-1-milli
 **综合**：以业务系统独立结果标识对账，区分未观测、延迟、失败、成功；为不同目标分析低成本 trace，并保留无关目标的重要故障检测。轨迹评分和可定位证据有价值，但筛选可能遗漏跨片段依赖或反证，不能自动替代真实外部状态、高风险审查与权限门。比较召回/误报、真实结果、成本和人工复核；在授权边界内采集，防止把所有敏感轨迹默认送第三方。与 [[Evaluation-Integrity]] 相连。
 
 > 本页包含两层内容：OpenTelemetry / Google DeepMind / OpenAI 等来源提供的可观测、监控和披露事实，以及本库据此形成的“有穷观察者 / 四层 observability”综合框架。后者属于 synthesized model，不是这些来源共同证明的形式定理。
+
+## 从执行轨迹到业务终态：容错必须观测静默失败（2026-11）
+
+[[20261127-n8n-fault-tolerance]] 明确指出，API timeout 是显式执行错误，而模型返回错误客户 ID 可能在技术上成功；工具也可能先完成外部写入再超时。因此观测至少要关联三类独立证据：
+
+- **Execution result**：节点/工作流是否完成、失败或超时。
+- **Effect result**：外部系统是否发生副作用、对象/操作 ID 和权威回执。
+- **Business result**：实际终态是否符合目标、权限和业务不变量。
+
+Trace 与 execution history 有助于定位，但不能证明业务终态正确；外部状态回读和独立验收不可省略。对 outcome-unknown 应先 reconciliation，不以重放执行代替对账。与 [[Agent-Workflow-Patterns]]、[[Agent-Verification]] 相连。
 
 ## 定义层：不同的观察对象
 

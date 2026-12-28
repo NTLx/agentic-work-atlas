@@ -7,7 +7,7 @@ aliases:
   - Agent 工作单元
 definition: "组织愿意交给 Agent 处理的任务单元——其大小、覆盖范围、交接准备、返回值检查和边界约束构成了 Agent delegation 的核心控制参数。Kief Morris (2026) 发现这是跨团队、跨场景反复出现的同一组选择。"
 created: 2026-07-14
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[AI-Era-Career-Skills]]"
 source_raw:
+  - "[[20261127-n8n-fault-tolerance]]"
   - "[[20260713-martin-fowler-fragments-july-2026]]"
 ---
 
@@ -27,6 +28,15 @@ source_raw:
 
 > [!definition] 定义
 > **Agent Unit of Work** 是组织愿意交给 Agent 处理的任务单元——其大小、覆盖范围、交接准备、返回值检查和边界约束构成了 Agent delegation 的核心控制参数。Kief Morris (2026) 在 Thoughtworks FOSE retreat 跨多个 session 发现：**"people were making the same handful of choices over and over about a single thing: the unit of work they were prepared to hand to an agent."**
+
+## 恢复边界与副作用对账（2026-11）
+
+[[20261127-n8n-fault-tolerance]] 补充了 Unit of Work 的恢复合同：工作单元不只要有输入、权限和验收条件，还要记录已完成 action IDs、外部回执、下一个安全步骤与预算。恢复时先核验已发生的副作用，再决定继续、重试或升级。
+
+- 工具调用超时不代表远端没有执行；幂等 key 应稳定绑定同一业务动作。
+- 无幂等 API 需先回读权威状态；无法确认且动作不可逆时，停止自动重放。
+- Checkpoint 只保存经过验证的状态，并绑定 schema/version 与工作单元身份。
+- Execution 完成、Effect 确认、Business 验收是不同条件，不能压缩成一个 success 标志。
 
 ## 五个控制参数
 
