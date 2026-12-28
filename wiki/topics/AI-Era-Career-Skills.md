@@ -2,7 +2,7 @@
 type: topic
 title: AI-Era Career Skills
 created: 2026-04-09
-updated: 2026-12-14
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -38,6 +38,7 @@ source_raw:
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone]]"
   - "[[20260730-lenny-anthropic-first-technical-pm-dianne-penn]]"
+  - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---
 
 # AI-Era Career Skills
@@ -58,6 +59,12 @@ Twelve Shots 是非对称机会的启发式：让失败尝试仍保留知识、�
 
 > [!info] 主题概述
 > 本主题探讨 AI 时代职业技能的演化——从 Prompt 到 Skill，从知识积累到智慧工作，以及如何利用 AI 工具重构工作流程。
+
+## Anthropic：AI 使用主动性、增强感与能力感（2026-12）
+
+[[20261202-anthropic-wellbeing-ai-use]] 在 2,192 名 Claude.ai 用户中发现，AI 使用主动性与自我认知（r=.36）、关系（r=.29）、能力感（r=.21）和生活满意度（r=.17）呈正相关；主动性较高也与年龄较大相关。报告中的技能改善、新技能习得与更高能力感相关（+0.33 / +0.27 SD）；自述技能弱化与较弱关系得分相关（-0.34 SD），但能力感差异不显著。感到 AI 增强自身能力者的 Wellbeing 得分较高，感到无奈接受者得分较低。
+
+**职业技能含义（本库综合）**：不能用 AI 辅助产出或主观能力感替代独立技能与迁移能力评估。将辅助绩效、主观能力感、无 AI 表现和延迟保持分别测量；研究本身为观察性设计，不能证明使用方式导致这些结果。
 
 ## 核心概念
 

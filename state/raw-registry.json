@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261202-anthropic-wellbeing-ai-use.md": {
+      "archived_at": "2026-12-28T09:20:00+08:00",
+      "body_sha256": "e1a3abc4f264269aecc3967bbf5e6d09ad74768b7bd559b6afb493e57a001eed",
+      "canonical_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "compiled_at": "2026-12-28T09:20:00+08:00",
+      "object_sha256": "5e7488907b580daadb22ef7bcb2a2b840b0bc6c7de5224986a39dd9512fe2f96",
+      "object_size": 42233,
+      "raw_file": "20261202-anthropic-wellbeing-ai-use.md",
+      "raw_object_key": "raw/2026/12/20261202-anthropic-wellbeing-ai-use/5e7488907b580daadb22ef7bcb2a2b840b0bc6c7de5224986a39dd9512fe2f96.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261202-anthropic-wellbeing-ai-use.md",
+      "updated_at": "2026-12-28T09:20:00+08:00"
+    },
     "20261202-addyosmani-ambition-agent-bottleneck.md": {
       "archived_at": "2026-12-28T08:42:00+08:00",
       "body_sha256": "bbad500b37ab760ce9ba7907ed7ce0dbf15cc13822c4eec26781d2b3143036d5",

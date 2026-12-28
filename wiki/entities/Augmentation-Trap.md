@@ -7,7 +7,7 @@ aliases:
   - AI 增强陷阱
 definition: "本库提出的条件性工作假设：AI 辅助绩效可能掩盖独立判断、技能获得或主体性的风险，特别是在主动练习与独立反馈被替代时；不可自察性和具体因果机制尚待实证"
 created: 2026-07-16
-updated: 2026-11-28
+updated: 2026-12-28
 tags:
   - ai-safety
   - human-agency
@@ -23,6 +23,7 @@ related_entities:
   - "[[Cognitive-Debt]]"
   - "[[Judgment]]"
   - "[[AI-Perception-Survey]]"
+  - "[[AI-Use-Intentionality]]"
 topics:
   - "[[Skill-Atrophy-and-Knowledge-Debt]]"
 source_raw:
@@ -30,6 +31,7 @@ source_raw:
   - "[[20260730-lenny-tech-workers-ai-sentiment-noam-segal]]"
   - "[[20260626-anthropic-economic-index-june-2026-report]]"
   - "[[20260201-how-ai-impacts-skill-formation]]"
+  - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---
 
 # Augmentation Trap（增强陷阱）
@@ -154,6 +156,12 @@ Augmentation Trap 的逻辑底部是"有穷性自我取消"（07-10 存在论）
 **分层设计原则**（Ariely）：退化抵抗力越高的层承载越关键的对抗功能。物理层承载底线，同伴层承载日常，规则层承载灵活性，目标层承载方向（但知道它最脆弱）。
 
 **二阶增强陷阱**：对抗制度设计者的判断力也在退化 → 任何"人维护"的制度都可能腐化。解法 = 跨领域+代际"外部"（不同退化生态的人参与规则制定）+ 物理锚点（物体不需要维护——无WiFi房间不会被"说服"自己装上WiFi）。
+
+## Anthropic 2,192 名 Claude 用户研究：不能从使用量推断技能退化（2026-12）
+
+[[20261202-anthropic-wellbeing-ai-use]] 发现 Claude.ai 使用时长、活跃天数、对话数量和使用时长与 Wellbeing 几乎没有明显关联；自述将技能交给 AI（offloading）本身也未与 Wellbeing 指标显示明确关联。自述技能弱化者更常报告较低的关系得分和较低的 AI 使用主动性，但能力感差异不显著。研究未进行客观无 AI 技能测验，且为观察性样本。
+
+**裁决**：该研究不证明 Augmentation Trap，也不证明 AI 使用量导致依赖或能力退化。它为本实体提供边界校准：辅助产出、主观增强感、独立能力、主动性和人际关系是不同变量，应分开测量。不能从高使用量、任务外包或自述技能变化单独推断陷阱发生。
 
 ## 关键数据点
 

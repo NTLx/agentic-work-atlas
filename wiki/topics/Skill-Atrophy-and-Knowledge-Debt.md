@@ -2,7 +2,7 @@
 type: topic
 title: "技能退化与知识债务"
 created: 2026-07-09
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -32,6 +32,7 @@ source_raw:
   - "[[20260901-nyfed-businesses-ai-transform-work-not-cut-jobs]]"
   - "[[20260414-nyfed-genai-training-access]]"
   - "[[20260201-how-ai-impacts-skill-formation]]"
+  - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---
 
 # 技能退化与知识债务
@@ -45,6 +46,12 @@ source_raw:
 - **边界**：本文不能证明初级律师整体技能下降，观察窗口仅 90 天、领域是专利法且参与律所数量有限；需要继续研究训练机制。
 
 
+
+## Anthropic：主观技能变化与独立能力不能混为一谈（2026-12）
+
+[[20261202-anthropic-wellbeing-ai-use]] 对 2,192 名 Claude.ai 用户开展付费观察性调查，并追踪其中 624 人六个月。整体能力感从 4.21 降至 4.12（五分量表，-0.09）；18–24 岁组下降 0.27。研究没有发现 Claude 使用变化能够解释这一下降，不能将其归因于 AI。自述某项技能弱化者的关系得分较低（-0.34 SD）、使用主动性也较低（-0.47 SD）；但其能力感差异并不显著（-0.17 SD，p=.20）。将技能交给 AI（offloading）本身未与 Wellbeing 指标显示明确关联。
+
+**证据校准**：本研究测量的是自我报告技能变化与主观 Wellbeing，没有客观无 AI 技能测试、随机分配或非 Claude 对照组。它支持将 AI-assisted performance、perceived capability、unaided performance 与 skill retention 分开测量的问题框架，但不能作为长期技能退化的因果证据。
 
 ## 主题概述
 

@@ -5,7 +5,7 @@ aliases:
   - AI 感知调查
 definition: "直接询问用户对 AI 能力、工作影响和未来期望的调查方法"
 created: 2026-06-30
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: high
 claim_type: extracted
 tags:
@@ -15,6 +15,7 @@ related_entities:
   - "[[AI-Autonomy]]"
 source_raw:
   - "[[20260626-anthropic-economic-index-june-2026-report]]"
+  - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---
 
 # AI-Perception-Survey
@@ -39,6 +40,12 @@ source_raw:
 - 链接调查回复与使用数据（隐私保护）。
 - 每人随机抽样最多20个会话。
 - 排除少于5个会话的受访者。
+
+## Anthropic Wellbeing 研究：从 AI 态度扩展到使用主动性与生活指标（2026-12）
+
+[[20261202-anthropic-wellbeing-ai-use]] 将用户调查与 AI 辅助访谈、个人 Claude.ai / Claude Code 使用数据结合，测量生活满意度、能力感、自我认知、关系和 AI 使用主动性。主动性与四项 Wellbeing 指标呈正相关，但自我认知和关系的关联在回答风格偏差检查后更稳健；能力感和生活满意度相关性较不稳健。研究团队自建题项，内部一致性有限，且样本仅为自愿参加的活跃 Claude 用户。
+
+该研究说明主观感知、行为遥测和生活结果是不同测量层次；调查结果不能替代客观技能评估，也不能据此推断因果或推广到全体 AI 用户。
 
 ## 前提与局限性
 
