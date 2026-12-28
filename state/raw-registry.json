@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261128-x-mustafa-suleyman-ai-containment-10-practical-steps.md": {
+      "archived_at": "2026-12-28T02:50:00.000Z",
+      "body_sha256": "309dc94605be8b0827946dbfee9d7ba39c2ca18317eba0f06d5d7566cb292e8b",
+      "canonical_url": "https://x.com/mustafasuleyman/article/2126412600816943385",
+      "compiled_at": "2026-12-28T02:50:00.000Z",
+      "object_sha256": "bf17897843059dcf40cf4199b1e34c0e1f4df20d52e8c599bfa0031841fda58a",
+      "object_size": 6892,
+      "raw_file": "20261128-x-mustafa-suleyman-ai-containment-10-practical-steps.md",
+      "raw_object_key": "raw/2026/11/20261128-x-mustafa-suleyman-ai-containment-10-practical-steps/bf17897843059dcf40cf4199b1e34c0e1f4df20d52e8c599bfa0031841fda58a.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261128-x-mustafa-suleyman-ai-containment-10-practical-steps.md",
+      "updated_at": "2026-12-28T02:50:00.000Z"
+    },
     "20261226-latentspace-goodfire-daniel-balsam.md": {
       "archived_at": "2026-12-27T00:54:00.000Z",
       "body_sha256": "2fc83400c10197a98a9d70600f326a60ef30d0a210d8956a0be227864319ac2d",

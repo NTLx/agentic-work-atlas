@@ -6,7 +6,7 @@ aliases:
   - 可验证性
 definition: "任务的声明、产物或行为能否在指定范围内依据可信规范和可获得证据加以检验；训练奖励、推理选择、交付验收及运行时授权是不同用途。"
 created: 2026-05-08
-updated: 2026-12-17
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Taste]]"
   - "[[Agent-Containment]]"
 source_raw:
+  - "[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]"
@@ -57,6 +58,19 @@ source_raw:
 [[20261213-latentspace-jessy-huang-silicon-valley-reward-hacking]]（26:41–31:48）提出三条启发式曲线：God 表示多次探索中至少一次突破；Prod 表示长程实际任务可靠执行、保持意图与状态、处理误报/漏报及恢复；Plot 表示把可靠能力嵌入真实行业流程并捕获可持续价值。三者不是已测量曲线或严格顺序，最佳样本、真实任务成功率和产品/业务结果必须分别验收。纯数学例子：若 100 个必要步骤独立、每步成功概率 99%、失败不可恢复，则全链成功率约 36.6%；不是 Agent 实测，现实任务相关性、检查点、异质难度和回退机制会改变结果。
 
 嘉宾称在研究以形式化验证同时检查软件正确性并提供训练奖励信号，但未披露规范、实现、评测或训练结果。形式化仅证明给定规范、环境假设和可信计算基下的性质；不能证明需求本身正确、所有外部行为安全或用户价值。训练奖励与独立交付验收仍应隔离，防止优化压力侵蚀信号。参见 [[Agent-Verification]]、[[Reward-Hacking]]、[[Verifiable-Agent-Engineering]]；垂直盈利及模型商品化属于预测而非技术定理。
+
+## AI Containment：不同证明对象不能相互替代（2026-11）
+
+[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]] 将可验证性拆成多个对象：形式化规格与接口性质、实际运行工作负载身份、追加式审计记录、信息出口覆盖、监控器性能、硬件计算环境以及红队测试结果。
+
+**关键边界**：
+- 证明接口性质，不等于证明策略本身正确；
+- attestation 证明运行测量状态，不等于证明模型行为安全；
+- 防篡改日志不等于完整日志；
+- monitor 的低误报率不等于低漏报率，更不等于零风险；
+- 红队未发现逃逸不等于所有路径已封闭。
+
+因此，containment 应以明确威胁模型和规格为起点，逐项验证覆盖、独立性、响应时延与恢复；alignment 仍是并行问题。与 [[Agent-Containment]]、[[Agent-Verification]] 关联。
 
 ## 前提与局限性
 

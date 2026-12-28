@@ -6,7 +6,7 @@ aliases:
   - Agentic Verification
 definition: "Agent 执行或参与验证循环：根据任务合同获取证据、运行适用的检查并判断结果、处理失败；包括确定性检查与模型评审，验证能力不等于正确性或执行授权。"
 created: 2026-06-12
-updated: 2026-12-27
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Software-Development-Autonomy-Levels]]"
 source_raw:
+  - "[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]]"
   - "[[20261226-latentspace-goodfire-daniel-balsam]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261116-claude-code-team-verification]]"
@@ -87,6 +88,19 @@ source_raw:
 
 - **证据**：[[20261116-claude-code-team-verification]]（“Not all tests are created equal”至“Turn misses into rules”）。文章报告 Claude Code 团队约 90% 代码由 Claude 编写并审查；结构化文件生成内部测试的最高约 10 points 增益不是通用 coding success 增益。
 - **边界**：39 项清单、3–10 项触发、三轮升级、90% 代码比例及规则提炼流程均为团队自述，未披露长期误报/漏报率、独立审计或成本对照。E2E、Property、Differential 各自仍依赖正确 Oracle；属性定义错误或旧系统已有缺陷都会污染结论。
+
+## AI Containment：证明边界、运行身份与独立监控（2026-11）
+
+[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]] 将 verification 从“测试通过”扩展到对执行边界和运行状态的持续证明：形式化接口需覆盖所有动作路径；签名 BOM/attestation 绑定模型、代码、配置、工具和数据；追加式日志支持审计；外部 monitor 只允许收紧权限；硬件证明核对实际运行环境；规格本身须版本化、审查和压力测试。
+
+**验证边界**：
+- 形式化证明是“给定规格与假设下性质成立”，不是证明规格符合人类意图，也不覆盖未纳入模型的路径。
+- Attestation 证明测量状态与声明相符，不自动证明模型、监控器或供应链无缺陷。
+- Tamper-evident log 证明已记录内容难以被静默修改，不证明所有事件都被记录。
+- Monitor 指标应分别报告 FNR/FPR、测试分布、检测延迟、阻断/关闭延迟及覆盖范围；监控器本身需要独立评估。
+- 红队测试提供反例和覆盖证据，不以“未发现逃逸”作为安全证明。
+
+**本库综合**：把内部诊断、运行时监控、外部行为验证、规格证明和授权恢复分开。验证器不应由被验证对象静默修改；监控器不能成为新的权限授予者。参见 [[Agent-Containment]]。
 
 ## 保护 Oracle：验证基线不能被同一变更者静默改写（09-20 编译新增）
 

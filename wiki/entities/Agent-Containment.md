@@ -8,7 +8,7 @@ aliases:
   - Blast Radius Control
 definition: "通过执行环境、资源授权、身份凭据与网络边界约束Agent实际可达能力并限制潜在损害；环境控制与模型行为防御互补，隔离保证依赖完整实现及验证。"
 created: 2026-05-27
-updated: 2026-12-15
+updated: 2026-12-28
 tags:
   - agent-security
   - architecture
@@ -30,6 +30,7 @@ related_entities:
   - "[[Rogue-AI-Agent]]"
   - "[[Long-Lived-Credential-Risk]]"
 source_raw:
+  - "[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261118-openai-inside-codex-sandbox]]"
   - "[[20261118-openai-managing-frontier-ai-risk]]"
@@ -80,6 +81,19 @@ source_raw:
 macOS Seatbelt、Linux bubblewrap/seccomp 与 Windows 兼容设备上的 MXC 是文章所述实现，Windows 正处于迁移阶段。不同平台的本地资源访问、路径和动态匹配规则存在差异，Linux/MXC deny glob 启动时展开也不保证新文件动态覆盖。统一 API 不等价于统一隔离证明。按实际版本、正常任务、拒绝路径、独立工具入口和异常状态验收；不要用配置声明或 Git diff 代替效果证据。未运行实机安全测试。
 
 [[20261118-openai-managing-frontier-ai-risk]] 的四层防护和生命周期分阶段准入表明，限制资源访问与对齐、动作阻断、监控响应是不同控制层。Control Room 的外部推理停止为任务内退出提供独立约束，但模型输出停止不自动撤销外部效果。详见 [[Agent-Security]]。
+
+## Suleyman：十项 AI Containment 工程措施（2026-11）
+
+[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]] 将 containment 组织为三层：Seal the box（形式化执行边界、运行身份、追加式审计、统一信息出口）；Watch the box（外部监控只收紧权限、独立校准监控器）；Open and verify（公开规格与 BOM、硬件计算证明、规格治理、红队逃逸演练）。
+
+**关键增量**：
+- containment 应覆盖 OS、hypervisor、文件、网络、遥测、模型输出和管理面；不能只把网络代理当作完整边界。
+- 运行身份绑定模型、代码、配置、工具和数据。任一关键组件改变，旧 attestation 与授权应失效并重新验证；启动时通过不代表持续可信。
+- 监控器应具备单向权限：可告警、拒绝、撤销或停止，不得向模型授予权限；关键任务在监控信号失联时可 fail-closed，重启由授权人负责。
+- 日志不可篡改不等于日志完整或真实；硬件 attestation 证明被测量的运行状态，不证明行为安全或规格正确。
+- 形式化证明仅对明确规格、假设和可信计算基成立；治理目标仍需人类确定。红队未发现逃逸不等于不存在逃逸路径。
+
+**本库综合**：将 containment 验收拆为四种独立结果：拒绝未来新调用、停止既有在途操作、核实/收敛已产生的外部副作用、经授权恢复运行。不要把撤销凭据或控制面返回成功当作完整 containment。与 [[Agent-Verification]]、[[Least-Agency]]、[[Verifiability]] 关联。
 
 ## 刹车、遗漏与恢复
 

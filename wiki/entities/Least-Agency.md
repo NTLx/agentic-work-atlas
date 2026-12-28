@@ -6,7 +6,7 @@ aliases:
   - least-agency
 definition: "将Agent可用工具、功能、权限、操作对象、时间和累积行为限制到任务所需最小范围的安全原则；与Least Privilege互补，强调限制自主行动及工具组合的副作用。"
 created: 2026-05-28
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Harness]]"
   - "[[Verifiable-Agent-Engineering]]"
 source_raw:
+  - "[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]]"
   - "[[20260518-zero-trust-for-ai-agents]]"
 ---
 
@@ -32,6 +33,12 @@ source_raw:
 - 与 Least Privilege 的区分：Least Privilege是授权原则，RBAC只是实现之一；Least Agency把授权与可用能力、动作预算、状态、资源范围和自主审批结合
 - Anthropic指南的三层权限作用域建议（非强制成熟度标准）：Foundation（静态 least-privilege roles）→ Enterprise（动态 privilege adjustment）→ Advanced（JIT/JEA + automatic expiration）
 - "Impossible, not tedious" 设计测试：优先移除不必要能力；硬件绑定凭证和过期token只阻止特定滥用路径，并非所有攻击不可能。限速降低吞吐并争取响应时间；原子累计预算/拒绝门禁可约束总副作用，不等于普通限速。
+
+## AI Containment：将最小代理权落实到完整中介（2026-11）
+
+[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]] 的 One control channel、Monitors only tighten 与 Prove the box，为 Least Agency 提供了执行层补充：工具、文件、网络、遥测、输出及管理动作都应经过默认拒绝的策略控制点；外部监控可收紧权限但不能授予权限；撤销后还需验证既有连接、异步任务和派生 Agent 的状态。
+
+**本库综合**：Least Agency 不只是给模型少一些工具，而是限制实际可达图、动作预算、凭据生命周期和累计副作用。工具列表隐藏、提示词约束或启动时授权均不能替代服务端/宿主侧 enforcement。与 [[Agent-Containment]] 的边界完整性、[[Agent-Verification]] 的独立验收共同使用。
 
 ## 前提与局限性
 
