@@ -8,7 +8,7 @@ aliases:
   - Agent-driven retrieval
 definition: "由 Agent 或编排器根据查询、已获取证据及任务状态选择、组合或迭代检索策略的架构；单次 LLM 路由是其中一种实现，不是定义所要求的唯一机制。"
 created: 2026-08-20
-updated: 2026-11-28
+updated: 2026-12-28
 tags:
   - retrieval
   - agentic-engineering
@@ -18,18 +18,24 @@ claim_type: mixed
 related_entities:
   - "[[GraphRAG]]"
   - "[[Knowledge-Graph]]"
+  - "[[Cache-Augmented-Generation]]"
   - "[[Skills-as-Products]]"
   - "[[Rubric-Based-Evaluation]]"
   - "[[Decision-Centric-Architecture]]"
 source_raw:
   - "[[20260820-bytebytego-graphrag.md]]"
   - "[[20260902-bytebytego-rag-translator-model]]"
+  - "[[20261202-openrouter-rag-vs-cag]]"
 ---
 
 # Agentic RAG（Agent 驱动检索）
 
 > [!definition] 定义
 > **Agentic RAG** 在此指检索策略可根据任务与证据动态调整的系统；包括单次路由、问题分解、多路并行、证据不足时重试或改路。ByteByteGo 举例为 LLM classifier 与两层路由，其产品实现描述未核当前 LlamaIndex 版本。策略选择引入新的延迟、成本、权限与错误面。
+
+## OpenRouter：多跳检索与全局查询不能混为一类（2026-12）
+
+[[20261202-openrouter-rag-vs-cag]] 的合成目录实验显示，单轮 Hybrid RAG 在大目录 12 道 two-hop 题中仅答对 1/0（GPT-6 Luna / DeepSeek V4.1 Flash），CAG 答对 11/12。此结果揭示单轮 top-k 的结构性限制，而不是 RAG 无法处理多跳：可通过问题分解、实体解析、迭代检索和证据链校验扩展为 Agentic RAG。全目录计数则应交给查询工具，而非不断增加检索轮数。
 
 ## 核心动机
 

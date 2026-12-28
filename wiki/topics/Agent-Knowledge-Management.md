@@ -2,7 +2,7 @@
 type: topic
 title: "Agent 知识管理与自进化"
 created: 2026-05-13
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - "[[Einstein-Test]]"
   - "[[Shortification-of-Learning]]"
   - "[[Agentic-Analytics]]"
+  - "[[Cache-Augmented-Generation]]"
 source_raw:
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-ai2-novelty-bench]]"
@@ -44,6 +45,7 @@ source_raw:
   - "[[20260603-anthropic-self-service-data-analytics]]"
   - "[[20260902-bytebytego-rag-translator-model]]"
   - "[[20260902-meta-organizational-second-brain]]"
+  - "[[20261202-openrouter-rag-vs-cag]]"
 ---
 
 # Agent 知识管理与自进化
@@ -90,6 +92,10 @@ source_raw:
 
 > [!summary] 主题概述
 > 持久知识编译、运行时检索、经验学习与模型训练是不同设计维度。LLM Wiki、Obsidian-Wiki、GBrain 是不同实现实例，不构成完整分类或性能排序。
+
+## RAG、CAG 与确定性工具查询：按问题结构选择上下文路径（2026-12）
+
+[[20261202-openrouter-rag-vs-cag]] 对 80、600、3,000 商品合成目录的测试表明，CAG 更容易回答跨文档 two-hop 问题；Hybrid RAG 在大目录上保持较低且稳定的每千题成本，并通过 BM25 补足 SKU 精确匹配；全目录计数则需要结构化查询工具。对知识库系统而言，这不是三选一：小而稳定的局部语料可尝试 CAG，大型动态语料使用 Hybrid RAG，多跳问题采用 Agentic / iterative retrieval，精确筛选与聚合交给 SQL 或文件/元数据工具。本文实验数据不能直接外推到本 Wiki 的成本或准确率。
 
 ## 运行时检索与持久知识治理
 

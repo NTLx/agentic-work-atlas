@@ -5,7 +5,7 @@ aliases:
   - Context Engineering
 definition: "设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制，使任务质量、权限、成本与连续性满足实际合同。"
 created: 2026-04-09
-updated: 2026-12-15
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -29,6 +29,7 @@ related_entities:
   - "[[Context-Minimalism]]"
   - "[[Company-Brain]]"
   - "[[Retrieval-as-a-Subagent]]"
+  - "[[Cache-Augmented-Generation]]"
   - "[[Compaction]]"
   - "[[Inference-Engineering]]"
   - "[[Recursive-Self-Improvement]]"
@@ -53,6 +54,7 @@ source_raw:
   - "[[20260924-claude-opus-5-5-context-cost]]"
   - "[[20261014-langchain-deep-agents-context-memory]]"
   - "[[20261123-gemini-api-file-slicing]]"
+  - "[[20261202-openrouter-rag-vs-cag]]"
 ---
 
 # Context Engineering（上下文工程）
@@ -79,6 +81,10 @@ source_raw:
 ## 文档的旅行照片效应（2026-12）
 
 [[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]（附件 L812–842）提醒：共同经历者可由简短记录唤起大量隐含情境，而新成员和跨会话 Agent 不一定能重建同样理解。上下文交接应区分供熟悉参与者唤回记忆的简洁提示与供陌生参与者重建任务模型的证据、决策理由、术语及反例。以场景复述和可观察行动核验，不以文档数量或长度替代共同理解。参见 [[Shared-Understanding]]。这是对访谈类比的工程推论，并非实测。
+
+## CAG：固定上下文前缀与缓存路由（2026-12）
+
+[[20261202-openrouter-rag-vs-cag]] 将 Cache-Augmented Generation（CAG）作为工程策略：把稳定语料按固定顺序放在 prompt 前缀，并利用 provider prompt cache 降低重复输入成本。其成本仍随上下文规模增长，且缓存命中受 provider 路由、session_id 和前缀一致性影响。DeepSeek 大目录实验中默认分流 11 家 provider、缓存输入 75%；固定 session_id 后集中到 1 家 provider、缓存输入 97%。缓存优化不降低 output token 推理成本，也不保证长上下文聚合准确。
 
 ## 关键数据点
 

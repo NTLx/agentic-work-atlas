@@ -6,7 +6,7 @@ aliases:
   - deterministic retrieval
 definition: "在 Agent 工作流中，通过专门设计的工具层、结构化查询和领域规则约束数据获取路径，以提高检索的可重复性、可验证性和领域一致性；确定性机制本身不保证数据或查询结果 100% 正确。"
 created: 2026-06-10
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ source_raw:
   - "[[20260608-paving-the-way-for-agents-in-biology]]"
   - "[[20260728-bytebytego-llm-search-integration-depth]]"
   - "[[20260902-bytebytego-rag-translator-model]]"
+  - "[[20261202-openrouter-rag-vs-cag]]"
 ---
 
 # Deterministic Retrieval（确定性检索）
@@ -31,6 +32,10 @@ source_raw:
 ## 关键数据点
 - VirBench作者报告六个系统无专用工具的平均准确率16.9%–91.3%，加工具后各系统超过90%、GPT-5.5最高99.7%。不同系统范围端点不是同一模型的配对增益；参见[官方正文](https://www.anthropic.com/research/agents-in-biology)（2026-11-28核对）。
 - **生成侧镜像：DoorDash RAG 倒置（07-29）**：DoorDash 搜索把 RAG 用作 guardrail 而非 generator——ANN 检索 top-100 taxonomy 概念，LLM 从列表选取而非生成（"RAG defines the entire output space"），系统只产出设计已知的概念，热门菜品 carousel 触发率约 +30%（[[20260728-bytebytego-llm-search-integration-depth]]）。确定性检索约束"取什么"（输入端），RAG 倒置约束"输出什么"（输出端）——同属"把 LLM 关进无聊可靠的空间"设计家族。
+
+## OpenRouter：精确标识符与全局聚合的确定性路径（2026-12）
+
+[[20261202-openrouter-rag-vs-cag]] 在 3,000 商品合成目录中，Plain RAG 的向量召回无法命中 8 道 SKU 查询；BM25 将正确页面排在首位，Hybrid RAG 因而答对全部 16 道单事实题。另一方面，CAG 在大目录只能答对 4–5/12 道全目录计数题，而 lookup/filter/sort 工具查询在两种模型上答对 40/40。该结果支持按查询类型选择检索：精确 ID/元数据使用关键词或确定性查询，全局聚合使用结构化工具；语义召回不应承担精确数据库查询的全部责任。
 
 ## 概率检索的边界
 

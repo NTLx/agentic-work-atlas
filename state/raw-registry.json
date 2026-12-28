@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261202-openrouter-rag-vs-cag.md": {
+      "archived_at": "2026-12-28T10:00:00+08:00",
+      "body_sha256": "54f23399103204be1a1ecb4db11257bac025f1e7e9c3ae7e99deee784e54fbaa",
+      "canonical_url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+      "compiled_at": "2026-12-28T10:00:00+08:00",
+      "object_sha256": "54f23399103204be1a1ecb4db11257bac025f1e7e9c3ae7e99deee784e54fbaa",
+      "object_size": 19451,
+      "raw_file": "20261202-openrouter-rag-vs-cag.md",
+      "raw_object_key": "raw/2026/12/20261202-openrouter-rag-vs-cag/54f23399103204be1a1ecb4db11257bac025f1e7e9c3ae7e99deee784e54fbaa.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261202-openrouter-rag-vs-cag.md",
+      "updated_at": "2026-12-28T10:00:00+08:00"
+    },
     "20261202-anthropic-wellbeing-ai-use.md": {
       "archived_at": "2026-12-28T09:20:00+08:00",
       "body_sha256": "e1a3abc4f264269aecc3967bbf5e6d09ad74768b7bd559b6afb493e57a001eed",
