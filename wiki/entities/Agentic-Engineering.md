@@ -7,7 +7,7 @@ aliases:
   - 代理式工程
 definition: "用 coding agents 辅助开发软件的工程实践；Simon Willison 系统化了 code execution、测试和反模式等实践，Karpathy 则将其与 Vibe Coding 区分为保持专业质量上限的严肃工程纪律"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2026-12-28
 evidence_level: high
 claim_type: mixed
 tags:
@@ -62,6 +62,7 @@ source_raw:
   - "[[20260613-coding-agent-organizational-engineering]]"
   - "[[20260620-l8-principal-agentic-workflow]]"
   - "[[20260916-github-copilot-runtime-rust-migration]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 ## 核心范式演进
@@ -118,6 +119,12 @@ Agent 软件：
 
 > [!warning] 保持区分
 > Vibe Coding 应保持原意：**未经审查、原型质量的 LLM 生成代码**，与已提升到生产标准的代码区分开来。
+
+## Agent-First Software Engineering：任务级委派与结果验收（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 将 Coding Assistant 的演进描述为从单轮补全、单文件交互，转向跨仓库的长任务委派。工程师的工作重心上移到任务定义、架构判断、问题拆解和经过验证的结果审查；Remote Agents 进一步把执行变成可异步监控的工作。
+
+关键变化不是“工程师不再编码”，而是控制点从逐行操作转向目标、上下文、权限、反馈回路与验收条件。Agent 能力越强，任务契约和可验证交付越重要。
 
 ## 核心实践
 

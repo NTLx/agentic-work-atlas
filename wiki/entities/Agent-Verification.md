@@ -50,6 +50,7 @@ source_raw:
   - "[[20260930-openrouter-agent-regression-testing]]"
   - "[[20261014-google-deep-review]]"
   - "[[20261025-prime-agent-rust-rewrite]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 > [!definition] 定义
@@ -176,6 +177,12 @@ Lean kernel soundness bug #14576 事后分析（[[20260801-lean-kernel-soundness
 1. **实现及版本分别检查**：该反例通过两处不同实现缺陷；nanoda 相关缺陷早已修复。旧检查器仍可能提供部分有效检查，但不能据此保证发现目标缺陷；新版本也不天然无错。版本跟踪与独立性是不同验收对象。
 2. **bug 独立性可能被信息渠道侵蚀**：无法排除 AI 模型见过 nanoda 的公开 bug 报告后定向构造 exploit。这是作者保留的可能性，不证明模型实际利用报告或共同适应机制。
 3. **enforcement point 必须独立于不可信组件**："健全性不能依赖不可信组件拒绝构造坏项，kernel 必须在自己的进程内独立拒绝 ill-typed 声明"——与 agent 域"containment 不能依赖模型自我克制、护栏必须由 [[Agent-Harness]] 独立执行"是同一条信任边界原则。应按可信基、实际实现及可达旁路验证该约束；不同领域的信任边界只是设计类比。
+
+## Agent-Ready Codebase：反馈速度与 Oracle 可信度（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 将快速确定性测试、清晰编译/Lint 信号、隔离环境和 Living Specs 视为 Agent 自我纠错的基础。测试周期过长或环境脆弱，会降低长任务中的修正效率。
+
+**验证边界**：测试快速通过不等于系统正确。测试覆盖可能不足，规范可能过期，Oracle 也可能与实现一起漂移。应保护验收基线，组合行为保持、跨模块契约、安全/副作用审查和独立 Verifier；对高影响发布保留人类签收。
 
 ## 前提与局限性
 

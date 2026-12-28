@@ -5,7 +5,7 @@ aliases:
   - Coding Agents
 definition: "具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体；实际自主程度、任务成功、权限及交付质量需要独立验证。"
 created: 2026-04-10
-updated: 2026-11-29
+updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -34,12 +34,19 @@ source_raw:
   - "[[20260617-anthropic-claude-code-expertise]]"
   - "[[20260615-normaltech-ai-hasnt-replaced-software-engineers]]"
   - "[[20260816-earendil-pi-compaction]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 # Coding Agents（编码智能体）
 
 > [!definition] 定义
 > 具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体。与逐步补全相比，区别主要在控制流及多步执行，而非品牌、代码质量或是否有人参与。能够提出PR不等于可靠完成所有编程任务。
+
+## 从单文件 Copilot 到仓库级任务代理（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 记录了 Coding Agent 的工作单位变化：从单轮补全和短对话，转向跨整个仓库的长任务委派。Subagents 承担多步骤工作，Remote Agents 在云端环境异步执行，最终以测试结果和 PR 作为可审查交付。
+
+这要求代码库具备快速确定性测试、明确编译/Lint 信号、隔离环境和可复用仓库上下文。工程师的核心职责更集中于架构、产品判断、任务拆解与验证结果审查，而不是简单地减少编码参与。
 
 ## 关键数据点
 

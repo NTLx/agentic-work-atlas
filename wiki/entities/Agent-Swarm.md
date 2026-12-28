@@ -25,6 +25,7 @@ source_raw:
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
   - "[[20260917-dwarkesh-noam-brown-agent-swarms-rsi]]"
   - "[[20261201-x-philipp-schmid-agent-swarms.md]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 # Agent Swarm
@@ -48,6 +49,12 @@ source_raw:
 **适用性与代价**：深度研究、多模块重构、并行 bug hunt、独立质量审查等存在可分割工作且发现会改变其他任务时更有价值。文章转述 4 Agent 约 2x 速度、约 2x Token 成本；仅作特定分析结果，不是普遍定律。短小单文件任务优先单 Agent。
 
 **本库补充**：共享板须具备消息 schema、游标/增量读取、去重、唤醒速率限制、责任归属和审计；worktree 不等于凭据/网络/副作用隔离。Verifier 应独立于产出者，依据原始目标与可观察证据验收。与 [[Agent-Orchestration]]、[[Agent-Harness]]、[[Multi-Agent-System-Pathology]] 关联。
+
+## Google Antigravity：可观察、可干预的 Swarm 产品化（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 补充了 Swarm 的运行时控制面：隔离工作区中的并行 Agent、独立 Verifier，以及包含实时消息板、Agent roster 和交互式 trajectory graph 的 UI。用户可检查并引导 Agent，而不是面对不可见的并行执行黑盒。
+
+与 [[20261201-x-philipp-schmid-agent-swarms.md]] 互补：前者提供 Peer Swarm 的概念骨架和四组件；本文提供真实产品化线索、复杂迁移/根因调查的内部试验背景，以及人工观察和干预机制。UI 可见性不能替代消息协议、权限隔离和独立验收。
 
 ## 前提与局限性
 

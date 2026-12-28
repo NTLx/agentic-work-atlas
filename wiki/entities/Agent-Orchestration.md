@@ -32,6 +32,7 @@ source_raw:
   - "[[20260819-anthropic-claude-tag-oncall]]"
   - "[[20261002-openrouter-langchain-crewai-routing]]"
   - "[[20261201-x-philipp-schmid-agent-swarms.md]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 # Agent Orchestration
@@ -128,6 +129,12 @@ Elvis 的 Agent Swarm 系统：
 四组件：Coordinator/Task Queue 定义任务边界与 DoD；Isolated Workers 使用独立 context 和 sandbox/worktree；Shared Message Board 提供 append-only feed/topic channels 与 park/wake；Independent Verifier 对照原始目标、来源和测试独立验收，并把问题回流给 owner。
 
 Coordinator 可以是确定性队列/运行时，不必是额外 LLM。Peer 通信适合探索性工作；依赖固定、短小或高度耦合的任务，层级编排/单 Agent 可能更简单。共享消息板还需要消息协议、去重、增量读取、唤醒治理和影响链审计。
+
+## 动态模型路由：任务复杂度在执行过程中变化（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 介绍 Antigravity Orchestrator 在同一长任务中动态切换模型：强推理模型先做架构梳理与规划，快速模型执行编码、依赖更新和测试；遇到意外摩擦时再升级介入。其反对只在首轮预测难度并锁定整个 Session 的静态路由。
+
+**工程含义**：路由可由阶段状态、连续测试失败、依赖复杂度上升、计划偏离或风险信号触发。应同时设定升级条件、预算上限和回退路径。Google 所述 Terminal-Bench 4.0 的速度/配额优势属于厂商自述，不能外推为通用收益。
 
 ## 关键设计原则
 

@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261130-google-antigravity-varun-mohan-autonomous-agents.md": {
+      "archived_at": "2026-12-28T07:00:00.000Z",
+      "body_sha256": "98564fe392abcf7483a7ca6c29c87c728918acd95f7900f0563327a3ec215083",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "compiled_at": "2026-12-28T07:00:00.000Z",
+      "object_sha256": "59fe9cdef5b95388bc3b3ae65eabc68ea71de21f99557d9e1c554e7ae87c3ab4",
+      "object_size": 6814,
+      "raw_file": "20261130-google-antigravity-varun-mohan-autonomous-agents.md",
+      "raw_object_key": "raw/2026/11/20261130-google-antigravity-varun-mohan-autonomous-agents/59fe9cdef5b95388bc3b3ae65eabc68ea71de21f99557d9e1c554e7ae87c3ab4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261130-google-antigravity-varun-mohan-autonomous-agents.md",
+      "updated_at": "2026-12-28T07:00:00.000Z"
+    },
     "20261201-x-philipp-schmid-agent-swarms.md": {
       "archived_at": "2026-12-28T06:45:00.000Z",
       "body_sha256": "e2810434ff5b2877c2fb3e70272a93b3a9f5e1098d377dfd76d1dc1f5e3fdcdc",

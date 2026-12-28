@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-18
+updated: 2026-12-28
 evidence_level: high
 claim_type: mixed
 tags:
@@ -107,9 +107,16 @@ source_raw:
   - "[[20260507-zhang-harness-aware-agent-evaluation]]"
   - "[[20261025-prime-agent-rust-rewrite]]"
   - "[[20261027-latent-space-anthropic-brain-hands]]"
+  - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
 ---
 
 # Agent Harness
+
+## Google Antigravity：代码库可验证性是 Agent 自我纠错的基础（2026-11）
+
+[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 强调，Agent 可靠性取决于反馈回路：测试过慢或本地环境脆弱，会直接削弱 Agent 的自我纠错能力。Agent-ready codebase 应具备快速确定性测试、清晰的 Compiler/Lint 信号、隔离测试环境、可复用 Skills 和持续更新的 Living Specs。
+
+**本库补充**：测试通过只证明当前实现满足当前 Oracle，不自动证明业务意图正确。需保护测试基线，防止实现与验收依据同步漂移；高风险行为仍需要独立验证与人工审查。代码库质量应同时衡量人类可维护性和 Agent 可理解、可执行、可验证性。
 
 ## LangChain：共享 Harness 与按职责隔离的运行边界（2026-12）
 
