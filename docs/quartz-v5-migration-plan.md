@@ -1,6 +1,6 @@
 # Quartz v5 migration — audit and implementation plan
 
-Status: design baseline; production unchanged.
+Status: implementation validated in PR CI; production unchanged.
 Base commit: `a11fa4a56d3326a4936a0c490f5c1e08884fbb3c`.
 Target: Quartz v5.6.0 pinned, native plugins and configuration, existing self-hosted fonts retained.
 
