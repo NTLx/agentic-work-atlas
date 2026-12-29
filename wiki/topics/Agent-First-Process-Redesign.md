@@ -2,7 +2,7 @@
 type: topic
 title: Agent-First Process Redesign
 created: 2026-04-09
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - "[[Escalation-Based-Human-Oversight]]"
   - "[[AI-Deployment-Valley-of-Death]]"
 source_raw:
+  - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[20261113-anthropic-building-always-on-agents]]"
@@ -34,6 +35,13 @@ source_raw:
 ---
 
 # Agent-First Process Redesign（Agent-First 流程重构）
+
+## FDE 设计顺序：先重新定义流程，再决定 Agent、MCP 和人审边界（2026-12）
+
+[[20261207-anthropic-fde-agent-production-playbook]] 步骤 01/03/04 明确：必须先排除 deterministic code、传统预测模型、优化 solver 或简单 API call 能更好完成的工作，再把真实 SOP、边缘案例、触发/输入/终态及人类责任拆到目标流程里。**不要把旧人工环节逐条翻译为 Agent 对话或强行增加多 Agent**；应该先决定哪些步骤取消、哪些补充、哪里人工复核及异常升级，最后才设计编排、工具和 subagents。
+
+步骤 10 生产 Shadow Mode 表明「真实环境接入」与「真实业务动作授权」应分离：只读候选可在真实数据下验证集成/质量/成本，但不能直接写回或触发不可逆副作用。步骤 12/13 将上线后监督覆盖、风险分层、操作权、在途 case cutover、回滚与 SOP/评测同步写入运行合约。**本库综合**：将意图/案例 → 受限执行 → 独立业务验证 → 人类最终授权 → 真实回执/异常恢复作为可持续流程最小闭环。文章没有实测证明所有企业都需要按完全相同十三步实施，不宜据此增设无意义组织审批和工程层次。
+
 
 ## Linear：Agent 创建 Issue 的指标不应替代实际完成结果（2026-11）
 

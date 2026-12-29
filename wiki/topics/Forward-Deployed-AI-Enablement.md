@@ -3,7 +3,7 @@ type: topic
 title: Forward Deployed AI Enablement
 description: "FDE 式 AI 赋能：通过嵌入真实组织现场，发现黄金用例、穿越集成之墙，并把一次性部署沉淀为可复用的平台能力和组织能力"
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -33,6 +33,7 @@ related_entities:
   - "[[Transparent-Tool-Handoff]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
   - "[[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？]]"
@@ -58,6 +59,15 @@ source_raw:
 ---
 
 # Forward Deployed AI Enablement（FDE 式 AI 赋能）
+
+## Anthropic FDE 的可复制交付法：Agent-shaped × readiness 双门槛（2026-12）
+
+[[20261207-anthropic-fde-agent-production-playbook]] 提供 Anthropic FDE 的**五阶段十三步**单 Agent 企业交付流程，而非全行业强制标准。首先区分「是否值得用 Agent」（多步骤判断、可验证输出、明确 trigger/input/done、商业价值及错误耐受）与「是否已准备开工」（系统/API 准入、SOP 和边界案例、带时间预算的 SME、能裁决争议的业务 DRI、测试/生产数据、风险合规审批路径）。**不是 Agent-shaped 的任务应先考虑纯代码、OR 求解器、ML 或单次 API；价值高但 readiness 不够应 Delay，而不是先建 Demo**。
+
+关键产物是 **Agent Requirement Document (ARD)**，涵盖业务问题/当前流程/Agent 范围/人审与护栏/评测与成功标准/治理/角色风险时间。文中建议先从真实案例设计运行平台，后续在业务单元复用 MCP、runtime、session state 和 observability；工具按 Agent 任务编排而非镜像底层 API。生产前**用真实代表性数据建立 Evals，先与审批方约定验收标准，再以生产 Shadow Mode 与人工流程平行对照**，最后由指定 owner 持续回归、SOP 同步、审查与回滚。作者未披露这套流程前后配对的交付时长、错误率或 ROI，不可把「构建不是最长路径」泛化成实测行业定律。
+
+**本库综合**：FDE 的长期资产是可移交的 ARD、case/ground truth/rationale、eval/release contract、runtime permissions、runbook 和 owner，不要求客户永久依赖驻场工程师；与 [[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]] 的标准化产品、无长期驻场 FDE 路线可并存。对低风险试点压缩手续，对高风险流程保留不可代替的审批与权限门禁。
+
 
 ## 反例边界：Linear 在无长期 FDE 下获得企业客户（2026-11）
 

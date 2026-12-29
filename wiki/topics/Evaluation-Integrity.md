@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261201-latentspace-gemini4-post-training-harness]]"
@@ -47,6 +48,15 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Anthropic FDE：评测集应代表生产输入，验收门槛在生产测试前冻结（2026-12）
+
+[[20261207-anthropic-fde-agent-production-playbook]]（步骤 05、07、08、10、11）将评测闭环写成：先定义业务/安全/错误类别与验收条件，尽可能采集**生产系统时间窗口的完整快照**作为 golden dataset（而非 SME 挑选的过度干净样本）；保存输入原貌、类别比例、决策理由与 policy version，冻结当前测试版本并留 held-out 数据防过拟合。由确定性代码 grader 与按 SME rubric 的模型 grader 分工，SME 抽查；Trace 失败先聚类再修 prompt、skills、tools，全量回归后再进入生产 Shadow Mode，人与 Agent 以同一 rubric 评判。高风险错误必须单列非补偿门槛，不能只汇总平均分。
+
+**需要保留两条反例/安全边界**：（1）按真实发生率抽样会遗漏低频高后果案例，应额外建立风险强化集并单列结果，不能冒充自然基线；（2）生产快照包含隐私与凭证风险，必须在访问、脱敏、用途、保留、删除及隔离条件下做评测，不可将“原汁原味”解释为无限复制敏感数据。原文强调可校正错误 ground truth，例如政策变更后旧人工 approve 参考已失效；但必须保存变更版本、证据和理由，防止为提升模型得分而改标签。作者**允许早期阈值随实验调整，但要求在生产测试前冻结**；不等于研究一开始绝不调整，也不允许看生产成绩后移动门槛。
+
+本文为厂商交付流程的经验建议，未给出从该 eval 设计到实际伤害率降低的定量因果测试；可执行的质量/安全结论仍须实际运行、独立审阅和准确引用结果。
+
 
 ## Fireworks SII：专业评测不能消除异构基准与风险指标混淆（2026-12）
 
