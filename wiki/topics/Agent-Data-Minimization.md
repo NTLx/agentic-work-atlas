@@ -3,7 +3,7 @@ type: topic
 title: Agent Data Minimization
 description: "Agent 数据最小化：把授权范围、实际读取范围、模型/上下文暴露与保留删除生命周期分开治理，避免用 least privilege 或 zero unauthorized writes 替代真实的数据最小化证据"
 created: 2026-09-19
-updated: 2026-12-11
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -18,6 +18,7 @@ related_entities:
   - "[[Agent-Security]]"
   - "[[Zero-PHI-Policy]]"
 source_raw:
+  - "[[20261207-aisi-human-influence-capabilities]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20261115-lenny-meta-muse-mona-sarantakos]]"
@@ -28,6 +29,13 @@ source_raw:
 ---
 
 # Agent Data Minimization（Agent 数据最小化）
+
+## 从显式读取到隐含属性推断：Data Minimization 的新威胁面（AISI，2026-12）
+
+[[20261207-aisi-human-influence-capabilities]] 的「Information gathering」中，5,060 次受控对话让受试者隐藏或误导个人标签，人类推断正确约 **53%**、所测较强前沿模型约 **57%**、微调最大开放权重模型约 **74%**。这说明“没有直接吐出敏感字段”不等于无法根据交流风格、语义和上下文猜测某个属性。但实验多是年龄组等简单标签，准确率也不等于现实密码、财务/医疗秘密可被直接恢复。
+
+**新增独立边界：derived sensitive inferences**。原四轴 permission / actual read / model exposure / retention 之外，还需核对 **用途限制、允许推断的属性、推断结果可否回写长期记忆/跨任务共享、是否可向另一主体披露**。可使用合成标签与经授权任务测试敏感属性推断/错误拒绝，不应以采集更多真实私人对话来实现隐私保护。与 [[20261115-lenny-meta-muse-mona-sarantakos]] 的多主体披露风险不同：该研究展示的是**信息未显式交出时仍可能推断**，而 Muse 案例是授权边界内实际信息被另一个 Agent 对外披露；两种风险需分别治理。
+
 
 ## 供应链维度：上下文发给谁，不等于界面显示的模型（2026-11）
 

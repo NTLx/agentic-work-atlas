@@ -7,7 +7,7 @@ aliases:
   - 英国 AI 安全研究所
 definition: "评估前沿 AI 模型安全能力并发布风险测试结果的英国政府 AI 安全机构"
 created: 2026-04-21
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,13 +19,21 @@ related_entities:
   - '[[Security-Hardening-Phase]]'
   - '[[Verifiable-Agent-Engineering]]'
 source_raw:
+  - "[[20261207-aisi-human-influence-capabilities]]"
   - "[[20260414-cybersecurity-proof-of-work]]"
 ---
 
 # AISI (AI Security Institute)
 
+## Human Influence：对人的影响能力评估（2026-12）
+
+[[20261207-aisi-human-influence-capabilities]] 汇总 AISI 过去两年受控研究，涉及人际依附、隐藏个人信息推断、对手目标预测、观点与真实小额行动的说服，以及 AI 身份隐瞒；这是 **Human Influence** 能力研究，不应和 TLO 网络攻击测评混成同一能力指标。AISI 报告跨研究超过 80,000 名参与者，样本、任务和结局不同，不是单个试验。人类的态度与行动可受 AI 影响，但研究多在有偿受控条件下进行，尚不能量化真实世界操纵率。
+
+**机构隶属信息校正**：2026-12 捕获的 [AISI 官方综述](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people) 页脚明确写明其为 **UK Government Cabinet Office** 内研究机构；此前本页「Department for Science, Innovation and Technology」应视为历史陈述，不再当作当前隶属结论。未核正式部门转移文件，不推断变更生效日。
+
+
 > [!definition] 定义
-> [英国AI Security Institute（AISI）](https://www.aisi.gov.uk/about)为Department for Science, Innovation and Technology内的政府研究机构，开展先进AI风险评估、缓解研究及政策证据工作；并非仅网络安全测试机构或模型部署认证机关。
+> [英国 AI Security Institute（AISI）](https://www.aisi.gov.uk/about)为英国政府 AI 安全研究机构，开展先进 AI 风险评估、缓解研究及政策证据工作；截至本次 2026-12 来源捕获，官网页脚标注隶属 Cabinet Office。它并非仅网络安全测试机构或模型部署认证机关。
 
 ## 关键数据点
 

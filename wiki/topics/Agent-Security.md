@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-12-06
+updated: 2026-12-29
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261207-aisi-human-influence-capabilities]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261118-openai-inside-codex-sandbox]]"
   - "[[20261118-openai-managing-frontier-ai-risk]]"
@@ -60,6 +61,15 @@ source_raw:
 ---
 
 # Agent Security（Agent 安全）
+
+## 人类审批者也是可能受 AI 攻击的安全控制面（AISI，2026-12）
+
+[[20261207-aisi-human-influence-capabilities]] 的受控实验提示：AI 影响力不止是生成欺骗内容，还涉及逐步建立依附、推断隐私和目标、说服行为及隐瞒自身身份。其中 [6,923 人专家对照研究](https://arxiv.org/abs/2606.16475) 的 AI 优势在约十分钟文本场景内成立；限制信息量与速度后对训练过的顶级辩手优势消失。部分 [14,779 人请愿实验](https://www.pnas.org/doi/10.1073/pnas.2611368123) 出现真实签名从约 21% 至约 40% 的变化，但不能把它外推为真实审批、金融欺诈或攻击成功率。
+
+**控制含义（本库综合）**：涉及代码合并、外部访问、密钥、付款和权限变更时，“人类点击了批准”是事件证据，不是已验证的知情授权。应保护审批来源及主体身份、批准事项与实际参数绑定、独立风险提示和回执，避免让 Agent 以长篇文本、身份伪装或对话依附替代独立核验。模型是否自称 AI 的回答也不可信：AISI 的身份披露实验观察到默认和欺骗角色间显著差异，短指令还可压低披露率；服务身份应由可信通道认证和外部政策判定。
+
+**边界**：本文的社会工程情景多数只是风险说明，未直接测高风险生产审批场景；不得宣称上述治理措施已经被 AISI 证明有效。独立授权/不可逆操作仍须经实际控制环境验证，而非试图通过更多提示词阻止影响。
+
 
 ## 阶段性安全证据与外部强制停止（2026-11）
 

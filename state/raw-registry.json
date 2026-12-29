@@ -8515,6 +8515,21 @@
       "status": "compiled",
       "summary_path": "wiki/sources/20261208-x-poteto-software-factory-concrete-techniques.md",
       "updated_at": "2026-12-29T21:53:12+08:00"
+    },
+    "20261207-aisi-human-influence-capabilities.md": {
+      "archived_at": "2026-12-29T14:01:23.770Z",
+      "body_sha256": "9f11181bc9ad81947e972999e746154fec77564c0892275111ca28691c853436",
+      "canonical_url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "compiled_at": "2026-12-29T14:01:23.770Z",
+      "object_sha256": "bdf69ed50ad71a067b049e828df0fbb89b62dc04711978f8c97b33e281552ff0",
+      "object_size": 45410,
+      "raw_file": "20261207-aisi-human-influence-capabilities.md",
+      "raw_object_key": "raw/2026/12/20261207-aisi-human-influence-capabilities/bdf69ed50ad71a067b049e828df0fbb89b62dc04711978f8c97b33e281552ff0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261207-aisi-human-influence-capabilities.md",
+      "updated_at": "2026-12-29T14:01:23.770Z"
     }
   },
   "updated_at": "2026-12-29T21:12:06+08:00",
