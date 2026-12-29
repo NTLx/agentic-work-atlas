@@ -43,9 +43,16 @@ source_raw:
   - "[[20260826-openai-hf-incident-road-ahead]]"
   - "[[20260727-hf-agent-intrusion-technical-timeline]]"
   - "[[20261204-x-poteto-agent-instructions-ablation]]"
+  - "[[20261203-fireworks-specialized-intelligence-index-open-models]]"
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Fireworks SII：专业评测不能消除异构基准与风险指标混淆（2026-12）
+
+[[20261203-fireworks-specialized-intelligence-index-open-models]] 汇总 87 合作伙伴、20 领域、134 项 Benchmark，展示模型/Harness/训练配置跨领域的表现差异；这不是一组统一受控实验。Phylo BiomniBench-DA V2 中 Kimi K3.1 Pro 0.718 vs Gemini 4 Carbon 0.719，但 Align WHBench 在总评分接近的情况下 unsafe answer 比例为 6.4% vs 15–16%；工程设计 PED-Bench 的开放模型得分仅约 6%，远低于最高模型 39%。同一“接近”可能在不同业务风险下意义完全不同。
+
+**本库裁决**：保存指标分母、样本和任务类型；区分单次调用与完整 Agent 运行、通过率与相对通过率、工具成功与模型自述、人工复核成本与 Token 费用。针对安全、越权、临床风险使用独立非补偿门禁，不能用综合榜单或价格来抵消。该报告是 Fireworks 的商业平台与合作伙伴汇总，不能视为独立跨行业统计。
 
 ## Agent 指令消融：预注册、盲评和工具能力混杂（2026-12）
 

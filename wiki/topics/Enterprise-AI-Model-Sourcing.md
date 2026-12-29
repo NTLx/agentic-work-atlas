@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Model Sourcing
 description: "企业 AI 模型采购不应默认等于买最大 frontier API，而应按任务分布、评测证据、成本曲线、部署约束和组织能力分层选择"
 created: 2026-05-24
-updated: 2026-12-11
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -33,6 +33,7 @@ source_raw:
   - "[[20260825-openrouter-choose-best-ai-model]]"
   - "[[20260831-the-price-of-entry-to-the-frontier]]"
   - "[[20260926-latentspace-openrouter]]"
+  - "[[20261203-fireworks-specialized-intelligence-index-open-models]]"
 ---
 
 # Enterprise AI Model Sourcing（企业 AI 模型采购）
@@ -45,6 +46,12 @@ source_raw:
 - **判断（综合）**：领域模型的竞争力不仅来自参数或训练，还来自原生状态表示、操作工具、真实任务分布和独立验收；路由可将高频局部编辑与开放探索分配给不同模型。
   - **证据**：[[20261029-figma-fluent-editing-model]]，未发布的 Qwen 3.8 27B 后训练编辑模型 v3 在 Figma 内部编辑评测为 77.8%，Sol 6.1 为 76.9%；实际产品组合使用自有模型与第三方模型。
   - **边界**：内部任务、样本量和统计区间未公开，不能确认差异显著或推广到其他任务；GA 产品指标由模型、工具和 Harness 共同变化产生，不能单独归因于后训练。应实测质量、延迟、路由失误及全生命周期成本。
+
+## Fireworks SII：按真实工作流比较模型与系统全成本（2026-12）
+
+[[20261203-fireworks-specialized-intelligence-index-open-models]] 汇总 Fireworks Specialized Intelligence Index 扩充后的 134 项、20 个领域 Benchmark：部分开放模型在检索增强、工具可达或领域微调后接近甚至超过领先闭源模型，但结果依赖任务、Harness、评分与成本口径。Taktile KYBench 的中位数模型 Token 仅占总筛查费用约 4%（纳入人工复核）；Surf Finance 报告 DeepSeek V4.1 Flash 与 Fable 5.2 在其评分中处于统计相近档，但费用约 1/32。工程设计 PED-Bench 开放模型仍仅约 6%，显示不能全域替代。
+
+**采购综合**：比较对象应是 `Model × Harness × Data × Budget × Evaluator`；按真实任务抽样，分别检查成功率、越权/伤害、耗时、重试、人工审核、部署权和全成本。不要把合作伙伴单次 Benchmark 的模型排名当作生产选择。该报告由提供开放模型推理服务的 Fireworks 发布，有商业利益且各 Benchmark 异构。
 
 ## 为什么这是模型采购问题
 

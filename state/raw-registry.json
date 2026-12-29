@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261203-fireworks-specialized-intelligence-index-open-models.md": {
+      "archived_at": "2026-12-29T01:12:49.882Z",
+      "body_sha256": "a90c81894a131396c2562c94e259b4fc4dc380f10e17a1608ea3ff05ef523549",
+      "canonical_url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
+      "compiled_at": "2026-12-29T01:12:49.882Z",
+      "object_sha256": "3542b1c99bbfeb7911b2f7fed6872a3c3ec4e4bc3d8ed1fbd3f110b146f1cda4",
+      "object_size": 27569,
+      "raw_file": "20261203-fireworks-specialized-intelligence-index-open-models.md",
+      "raw_object_key": "raw/2026/12/20261203-fireworks-specialized-intelligence-index-open-models/3542b1c99bbfeb7911b2f7fed6872a3c3ec4e4bc3d8ed1fbd3f110b146f1cda4.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261203-fireworks-specialized-intelligence-index-open-models.md",
+      "updated_at": "2026-12-29T01:12:49.882Z"
+    },
     "20261204-x-poteto-agent-instructions-ablation.md": {
       "archived_at": "2026-12-29T08:28:00+08:00",
       "body_sha256": "31ecac4d41392b557d39b3195ec6db0662a0122807a4a52cd67383d0d30eb9c3",

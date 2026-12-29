@@ -6,7 +6,7 @@ aliases:
   - 推理工程
 definition: "在明确模型、硬件、工作负载与质量约束下，设计、优化及运营模型推理服务，使真实任务延迟、可靠性、容量与全成本满足合同。"
 created: 2026-08-13
-updated: 2026-12-06
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
 source_raw:
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20260803-latent-space-inference-engineering-baseten]]"
+  - "[[20261203-fireworks-specialized-intelligence-index-open-models]]"
 ---
 
 # Inference-Engineering（推理工程）
@@ -53,6 +54,12 @@ source_raw:
 - **DSpark**：将半自回归 draft 与 confidence-scheduled verification 结合，根据前缀存活概率和推理引擎吞吐调整验证长度。作者在 DeepSeek-V4 serving 设置中报告，相对 MTP-1，在匹配吞吐下每用户生成速度提升 60–85%。这不是总吞吐提升 60–85%，也不能替代对尾延迟、goodput 和单位成本的测量。[原论文](https://arxiv.org/abs/2607.05147)
 
 **工程判断**：Agent 能生成更好的候选 kernel 或 draft，并不意味着自动获得端到端收益。必须在目标 GPU、目标模型、请求长度分布、并发、排队和质量约束下，分别测正确性、TTFT、ITL、每用户速度、总 goodput、失败率及总成本。
+
+## Fireworks SII：任务成本与推理档位非单调（2026-12）
+
+[[20261203-fireworks-specialized-intelligence-index-open-models]] 提供生产任务计费的多个反例：Taktile KYBench 在将分析师 \$70/小时的误报/漏报复核计入后，中位数模型的 Token 费用只占总成本约 4%；Compound PE-Bench 中 Opus 5.5 从普通到最大推理档，平均完成时长 21→51 分钟，超时率 2%→23%；Incident Arena 中从 low 到 max 推理通过率 39.2%→43.8%（误差内），费用增至 2.3 倍。
+
+**工程边界**：Token 单价、每次尝试、每次完成、每次独立验收成功和含人工审核的总成本是不同度量。设置可观察的预算/超时/失败重试并计入完整成本，而不是假设更大模型、更高 reasoning effort 必然改进交付。
 
 ## 前提与局限性
 

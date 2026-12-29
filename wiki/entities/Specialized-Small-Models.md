@@ -8,7 +8,7 @@ aliases:
   - 领域小模型
 definition: "面向明确任务或领域优化的相对小参数模型；可能在目标工作负载上取得较好质量成本折衷，不等于任意小模型或本地模型。"
 created: 2026-05-24
-updated: 2026-11-29
+updated: 2026-12-29
 tags:
   - enterprise-AI
   - model-selection
@@ -31,6 +31,7 @@ source_raw:
   - "[[20260606-the-minimill-of-ai]]"
   - "[[20260606-thousand-token-wood]]"
   - "[[20260915-intelligent-artifact-code-review-model-routing]]"
+  - "[[20261203-fireworks-specialized-intelligence-index-open-models]]"
 ---
 
 # Specialized Small Models（专门化小模型）
@@ -45,6 +46,12 @@ source_raw:
 - [[20260606-the-minimill-of-ai]]：Tunguz 2026-06-05个人系统自报过去7天78%工作由本地处理、单日峰值88%；吞吐约+25%、平均任务时长47→19秒、queue age 73→4秒。官网导语称吞吐三倍，与正文冲突，采用正文并保留歧义。未给任务数、质量、硬件细节或对照；不能推出专业训练或本地部署单独因果。
 - [[20260606-thousand-token-wood]]：Lester Leong hackathon的Qwen2.5-3B模拟，5角色、15轮代表性运行75/75有效JSON；作者指出语义决策仍弱，使用规则、示例、计算短缺清单及解析修复。未与其他模型对照，未证明模型经过专门微调或有实测成本优势。
 - [[20260915-intelligent-artifact-code-review-model-routing]]（第81轮核本地Raw与公开二手整理，厂商原报告不可访问）：50 PR植入缺陷加额外发现、参赛模型参与核验、非完整真值；不是小参数或专业微调的直接对照，不引用具体倍率。[[Improving token efficiency in GitHub Agentic Workflows]] 已核编译只支持具体工作流降本观察，不证明专业化训练。
+
+## Fireworks SII：专业小模型在窄任务上有实际竞争窗口（2026-12）
+
+[[20261203-fireworks-specialized-intelligence-index-open-models]] 报告 Taktile 将 Qwen3.5-4B 微调用于银行流水标注，准确率 97.2%，高于 Gemini 4 Argon 的 95.6%，推理成本低约 96%；Cribl 4B 遥测决策模型在 4,806 题中达到 86.5%，距前代 27B 仅 0.7 分，延迟约为 1/7；Straiker 训练 Qwen 3.8 27B，使特定越权测试的比例从 54% 降至 8%。这些属于不同评测任务，不能拼成统一小模型胜率，也不表示自动获得可信权限边界。
+
+**本库综合**：高频、界限清楚、可验收的任务适合探索专业化；训练、数据维护、分布漂移、推理服务和风险处理成本必须同等计入。商业平台与合作伙伴案例需要独立复现和真实企业任务对照。
 
 ## 前提与局限性
 
