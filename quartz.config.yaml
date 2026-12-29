@@ -22,7 +22,12 @@ plugins:
     enabled: false
   - source: "@quartz-community/og-image"
     enabled: false
+  - source: "@quartz-community/canvas-page"
+    enabled: false
+  - source: "@quartz-community/bases-page"
+    enabled: false
   - source: "@quartz-community/footer"
     options:
       links:
         GitHub: https://github.com/NTLx/agentic-work-atlas
+        Discord Community: null
