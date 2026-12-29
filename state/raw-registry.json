@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261207-openrouter-deepseek-vs-claude.md": {
+      "archived_at": "2026-12-29T14:24:41.468Z",
+      "body_sha256": "2e6442e73a8d87d812697930d46bc398e64551faf92e5e3362b586ad3135cb9c",
+      "canonical_url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "compiled_at": "2026-12-29T14:24:41.468Z",
+      "object_sha256": "145535c0a9b0aee32806fb00988a077a79b84efc562d9cb4b7f1f816f0744a70",
+      "object_size": 14575,
+      "raw_file": "20261207-openrouter-deepseek-vs-claude.md",
+      "raw_object_key": "raw/2026/12/20261207-openrouter-deepseek-vs-claude/145535c0a9b0aee32806fb00988a077a79b84efc562d9cb4b7f1f816f0744a70.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261207-openrouter-deepseek-vs-claude.md",
+      "updated_at": "2026-12-29T14:24:41.468Z"
+    },
     "20261204-openrouter-ai-coding-agents-usage-cost.md": {
       "archived_at": "2026-12-29T21:12:06+08:00",
       "body_sha256": "d592478a45e595be9731c045cf64368ffea9a12916098a365ec917ca07fc5514",

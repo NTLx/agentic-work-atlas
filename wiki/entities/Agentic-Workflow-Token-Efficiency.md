@@ -26,6 +26,7 @@ related_entities:
   - "[[Code-Cleanliness-Agent-Footprint]]"
   - "[[Minimal-Pair-Evaluation]]"
 source_raw:
+  - "[[20261207-openrouter-deepseek-vs-claude]]"
   - "[[Improving token efficiency in GitHub Agentic Workflows]]"
   - "[[20260902-github-ai-coding-cost-efficiency]]"
   - "[[20260530-cursor-developer-habits-report]]"
@@ -41,6 +42,13 @@ source_raw:
 ---
 
 # Agentic-Workflow-Token-Efficiency（Agentic Workflow Token 效率）
+
+### OpenRouter：会话中位成本与固定任务真实运行价并非同一个 estimand（2026-12）
+
+[[20261207-openrouter-deepseek-vs-claude]] 在 OpenRouter 的 Claude Code 10–49 turns 付费会话（截至 2026-11-01 的 30 天）报告中位模型费：DeepSeek Flash 1017 **0.027 美元**、Claude Haiku 5.5 **0.043**、Sonnet 5.5 **0.53**、Opus 5.5 **1.33**。但固定 ledger 任务、Claude Code 2.1.294、每模型两次 10/10 hidden tests 时，**Haiku 反而比 DeepSeek 官方峰值价便宜**（Haiku 0.012/0.016，Flash 0.019/0.020 美元）；Flash 在官方非峰值价格下可改变排序。这不是数据冲突：前者为**不同用户自选任务**的中位数，后者是**同一规格任务**的两次样本；缓存读价、prompt 长度、输出、峰谷价及工具协议决定实际计费。文章记录 Flash 官方 cache-read 0.006 美元/M，而 Haiku 为 0.01 美元/M；仅比较 input/output 标价会遗漏主要机制。
+
+另需防止把这篇与 [[20261204-openrouter-ai-coding-agents-usage-cost]] 的 0.027/0.043/0.534/1.331 看成独立重复实验：**平台、窗口和 Claude Code 成本系列高度重合**。会话成本差约 20/49 倍并不代表单位合格任务节省对应倍数。以匹配任务的可验结果和全成本为主指标，包括失败/重跑、人工与实际供应商账单；只有两次通过的任务不足以推断尾部风险。历史价格不得当作今日的报价。
+
 
 > [!definition] 定义
 > 在满足任务质量、权限和可靠性约束下，测量并减少Agent完成有效工作所需的推理、上下文、工具及其他运行成本。原始token、价格加权成本、成功交付成本和业务价值是不同指标。

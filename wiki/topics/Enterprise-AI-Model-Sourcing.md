@@ -23,6 +23,7 @@ related_entities:
   - "[[Closed-Frontier-Models-vs-Open-Model-Economy]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261207-openrouter-deepseek-vs-claude]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
   - "[[20261029-figma-fluent-editing-model]]"
@@ -37,6 +38,15 @@ source_raw:
 ---
 
 # Enterprise AI Model Sourcing（企业 AI 模型采购）
+
+## OpenRouter DeepSeek vs Claude：低价、能力、实际采用与验收分成四本账（2026-12）
+
+[[20261207-openrouter-deepseek-vs-claude]] 给出特定历史截面：2026-11-04 厂商端点 DeepSeek V4.1 Flash 1017 的输入/输出价为每百万 0.30/1.20 美元，Claude Sonnet 5.5 为 2/10 美元；但 Claude Haiku 5.5 仅 0.10/0.50 美元，说明**不能笼统说 DeepSeek 比所有 Claude 便宜**。DeepSeek 官方端点部分时段半价，第三方 provider 的相同开放权重模型报价另有差异。AA Intelligence Index 最高 reasoning 档 Flash 为 28.6、Sonnet 为 54.5、Opus 为 59.1，这是综合评分，不是每任务成功率倍数。
+
+**受控实验边界**：OpenRouter 在同一 Claude Code v2.1.294 账本规格任务上五个模型各跑两次，全部 10/10 hidden tests；峰值价下 Haiku 两次 0.012/0.016 美元，Flash 两次 0.019/0.020 美元。单一清晰任务不足以检验复杂模糊任务、生产可靠性与风险。文章按更高综合基准建议复杂任务选 Claude，属于**尚未在该 coding 实验验证的推断**。
+
+**采购判定**：在允许的数据处理方/地区与必要安全策略内，按同一真实任务、相同 Harness 与可独立验收的 Oracle，对比首次通过率、审查返工、缓存读写账单、工具费、延迟、失败重试与 fallback；再决定模型分层。文章的“2026-11-24 有 30/35 个 Flash endpoint 的**供应商**在中国以外”不是推理物理位置证据；provider selection、ZDR、In-Region Routing 是三个不同控制，不能相互代替。作者兼营路由平台，平台表现与价格数据尚缺外部冻结历史快照复核。参见 [[Agent-Data-Minimization]]、[[20261204-openrouter-ai-coding-agents-usage-cost]]。
+
 
 > [!summary] 核心洞察
 > 企业 AI 采购的默认问题不应是“哪家 frontier API 最强”，而应是“这个工作流需要哪种模型来源、哪种部署形态、哪种评测证据和哪种组织能力”。最大模型仍然重要，但在可验证、高频、分布清楚的任务中，专门化小模型可能改写质量、成本和稳定性的排序。

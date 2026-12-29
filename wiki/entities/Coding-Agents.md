@@ -21,6 +21,7 @@ related_entities:
   - '[[Decision-Quality]]'
   - '[[Founder-Mode]]'
 source_raw:
+  - "[[20261207-openrouter-deepseek-vs-claude]]"
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - '[[What is agentic engineering? - Agentic Engineering Patterns]]'
   - '[[building-effective-agents-complete]]'
@@ -38,6 +39,13 @@ source_raw:
 ---
 
 # Coding Agents（编码智能体）
+
+## 同一 Harness × 不同模型：单个通过任务不能替代任务分布（OpenRouter，2026-12）
+
+[[20261207-openrouter-deepseek-vs-claude]] 固定 Claude Code **v2.1.294** 与同一个多币种账本规格，改变模型 slug，让 DeepSeek Flash/Pro 与 Claude Haiku/Sonnet/Opus 各跑两次，均通过 **10/10 隐藏测试**。在这项清晰、可验证任务，模型间更有区分力的是成本、轮次、延迟与缓存：Opus 只用 4 turns 但不比 Sonnet 运行时间短；DeepSeek V4 Pro 两次成本 0.095/0.88 美元、第二次输入 640,934 未缓存 tokens；Haiku 缓存读取 210,630–233,016 tokens，显示账单依赖协议和 cache。
+
+**可重复利用的经验**：给 Coding Agent 的 Benchmark 需要真实任务族和失败场景（含需求歧义、依赖变更、工具/权限失败、长期维护、隐藏测试之外的安全质量），区分通过率、任务成功的全成本、P95/失败分布、人工审核和稳定性。原文 Claude Code 集成**正式仅支持 Anthropic 模型**，经 OpenRouter 切换非 Anthropic slug 的可用性不构成官方兼容承诺。本文只证明该单任务中的可行性；Claude 在复杂推理的优势来自另一套 AA 综合基准，不能借“10/10”证明或推翻。与 [[20261204-openrouter-ai-coding-agents-usage-cost]] 的平台工具使用量排名分开计量。
+
 
 > [!definition] 定义
 > 具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体。与逐步补全相比，区别主要在控制流及多步执行，而非品牌、代码质量或是否有人参与。能够提出PR不等于可靠完成所有编程任务。
