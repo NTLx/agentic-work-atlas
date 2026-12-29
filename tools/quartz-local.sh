@@ -7,7 +7,7 @@ engine="${QUARTZ_DIR:-${TMPDIR:-/tmp}/agentic-work-atlas-quartz-v5}"
 if [[ ! -d "$engine/.git" ]]; then
   git clone --depth 1 --branch v5.6.0 https://github.com/jackyzha0/quartz "$engine"
 fi
-[[ "$(git -C "$engine" describe --tags --exact-match HEAD)" == v5.6.0 ]]
+[[ "$(git -C "$engine" rev-parse HEAD)" == "c133b7950103698a4fdeb8262f14642c1523d9da" ]]
 stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
 python3 "$root/tools/quartz-stage.py" "$stage/content"
