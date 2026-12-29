@@ -4,6 +4,7 @@ configuration:
   locale: zh-CN
   baseUrl: ntlx.github.io/agentic-work-atlas
   analytics: null
+  publishAssets: referenced
   theme:
     fontOrigin: local
     typography:
