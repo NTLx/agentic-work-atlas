@@ -6960,7 +6960,7 @@
       "summary_path": "wiki/sources/20261119-latentspace-linear-cristina-cordova-gtm-100m-arr.md",
       "updated_at": "2026-11-20T11:09:39+08:00"
     },
-    "20261120-runway-software-factory.md":     {
+    "20261120-runway-software-factory.md": {
       "raw_file": "20261120-runway-software-factory.md",
       "body_sha256": "1238d9a94e8518b850f12e2df5c5fa059adb7d577b85809e9ec5110215b2eb78",
       "canonical_url": "https://runway.com/news/engineering/building-a-software-factory",
@@ -6975,7 +6975,7 @@
       "raw_storage": "r2",
       "status": "compiled"
     },
-    "20261120-mit-mathocalypse-mathematicians-future.md":     {
+    "20261120-mit-mathocalypse-mathematicians-future.md": {
       "raw_file": "20261120-mit-mathocalypse-mathematicians-future.md",
       "body_sha256": "9e27ac8a97e489aeedd47e21d02b9e817c0e7ef2ad5664661d5b2370c20410be",
       "canonical_url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
@@ -6990,7 +6990,7 @@
       "raw_storage": "r2",
       "status": "compiled"
     },
-    "20261120-browser-use-browser-use-1-0.md":     {
+    "20261120-browser-use-browser-use-1-0.md": {
       "raw_file": "20261120-browser-use-browser-use-1-0.md",
       "body_sha256": "99d956ca7675c6523656760bfc33cc28445551dd66c76de2efa1f05f65792006",
       "canonical_url": "https://browser-use.com/posts/browser-use-1-0",
@@ -8500,6 +8500,21 @@
       "status": "compiled",
       "summary_path": "wiki/sources/用Agent评测思路管理AI Coding —— 31万行代码AI重构的实践.md",
       "updated_at": "2026-12-02T16:39:22+08:00"
+    },
+    "20261208-x-poteto-software-factory-concrete-techniques.md": {
+      "archived_at": "2026-12-29T21:53:12+08:00",
+      "body_sha256": "c4277f308a750291667e1673c0a87d21ccc52d8593f55196cfd17b0a26d06f1f",
+      "canonical_url": "https://x.com/poteto/status/2130046873268334977",
+      "compiled_at": "2026-12-29T21:53:12+08:00",
+      "object_sha256": "23520226a8198e4c0b09b97adb5cf7666c410ad729b7d0173bf2910039a62d96",
+      "object_size": 3509,
+      "raw_file": "20261208-x-poteto-software-factory-concrete-techniques.md",
+      "raw_object_key": "raw/2026/12/20261208-x-poteto-software-factory-concrete-techniques/23520226a8198e4c0b09b97adb5cf7666c410ad729b7d0173bf2910039a62d96.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-x-poteto-software-factory-concrete-techniques.md",
+      "updated_at": "2026-12-29T21:53:12+08:00"
     }
   },
   "updated_at": "2026-12-29T21:12:06+08:00",

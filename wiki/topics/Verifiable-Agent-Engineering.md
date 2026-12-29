@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Evaluator-Miscalibration]]"
 source_raw:
+  - "[[20261208-x-poteto-software-factory-concrete-techniques]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
@@ -116,6 +117,15 @@ source_raw:
 ---
 
 # Verifiable Agent Engineering（可验证 Agent 工程）
+
+## 从语言规则到可执行约束：验证也要验证规格（2026-12）
+
+[[20261208-x-poteto-software-factory-concrete-techniques]] 列举七层技术，从类型/模块边界、AST codemod 和静态分析，到 E2E、Property、Differential、Mutation Testing、TLA+/Lean/Coq/Z3、运行时不变量、确定性模拟与回放、CI/沙箱及剩余 Agent judgment。它补充了 [[20261204-x-poteto-agent-instructions-ablation]] 的“把机械规则移入代码，消融验证剩余文字”的建议。
+
+- **可执行检查 ≠ 验证完整**：类型与 Lint 检查约束表达，测试检查样例/性质，形式工具检查选定规格与假设，生产观测检查实际运行；任何一层都不自动证明用户意图、授权、外部副作用和被遗漏的需求。
+- **反馈可信边界**：新建规则先用正反例证明生效；不可让变更主体在同一受测 PR 中静默改写验收 Oracle、权限和 CI required checks。高风险外部效果需独立状态回执与可回滚策略。
+- **成本与收益尚待测量**：作者认为确定性化改善结果及 Token 效率，但原帖没有实验数据。应按真实任务对照质量、违规/误拒、Token、工具延迟、维护成本和回归风险；Formal Methods 不应成为每个仓库的默认技术清单。
+
 
 ## Addy Osmani：Validated Production 与可观测的后生产约束（2026-12）
 

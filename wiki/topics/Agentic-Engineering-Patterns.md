@@ -3,7 +3,7 @@ type: topic
 title: Agentic Engineering Patterns
 description: "Simon Willison 的 Agentic Engineering 指南系列，定义 AI 编程代理时代的工程范式"
 created: 2026-04-10
-updated: 2026-11-30
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -39,6 +39,7 @@ related_entities:
   - "[[ALIGN-Framework]]"
   - "[[Agent-Environment-Misalignment]]"
 source_raw:
+  - "[[20261208-x-poteto-software-factory-concrete-techniques]]"
   - "[[20261129-lenny-simon-willison-coding-is-solved]]"
   - "[[20261108-latentspace-stanford-ai-native-engineering-mihail-eric]]"
   - "[[20261015-meta-forum-ai-native-engineering]]"
@@ -70,6 +71,13 @@ source_raw:
 ---
 
 # Agentic Engineering Patterns
+
+## Lauren：把 Software Factory 标签还原成七层可执行工程机制（2026-12）
+
+[[20261208-x-poteto-software-factory-concrete-techniques]] 将 Agent 开发环境拆成 **Codebase shape → Static analysis → Testing → Formal methods → Runtime verification → Feedback loop → Agent judgment**。工程师应让不合法状态难以表达、过期模式难以复制、机器可判定故障可重跑和拒绝；剩余不可机械判定的目标、例外和审查用规则/Skills 交给 Agent，但要实证评测。对应 12 月 4 日的 [[20261204-x-poteto-agent-instructions-ablation]]，这篇补足了代码结构、AST codemod、形式化方法、生产模拟/回放、mutation testing 等具体工具，而不是第二份独立的性能实验证据。
+
+**判断（综合）**：将反复提醒 Agent 的规则迁入由代码仓库或可信运行环境执行的约束，是改善可复现性的一条工程路径；把规则写进代码不等于规则正确。应先复现失败、定义受保护的不变量及负例，再做最小可执行检查，并以 CI、真实环境和独立验收检验。**证据边界**：作者声称改善 Token 效率和避免 vendor lock-in，但原帖没有给出对照基准；系统总成本、误报率、规则维护和安全独立性必须另测。“less unit tests”只是作者主张，不代表单元测试应普遍弱化。
+
 
 ## 从代码生成到可观测闭环：Willison 的个人实践（2026-11）
 
