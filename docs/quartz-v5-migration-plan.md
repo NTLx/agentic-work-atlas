@@ -19,7 +19,7 @@ Target: Quartz v5.6.0 pinned, native plugins and configuration, existing self-ho
 - Local script clones floating `v4`, does not ensure matching commit.
 - v4 explorer custom callbacks implement folder-first sort, lint-report and tag hiding; v5 Explorer already defaults to folder-first natural sort and hides tags.
 - v4 has Graph/Search/Backlinks/TOC, Darkmode, ReaderMode, breadcrumbs; v5 default config ships native equivalents.
-- v5 uses YAML and plugin lockfile; needs Node >=22.22.
+- v5 uses YAML, Node >=22.22 and plugin dependency pinning; the stock plugins ship in the engine's npm lockfile.
 - v5 slug normalization lowercases file paths; AliasRedirects provides case redirects. Heading IDs differ.
 - v5 default analytics is Plausible; explicitly disable. v5 defaults to emitting all assets; prefer `publishAssets: referenced`.
 - Static `static/fonts` and custom font-face SCSS are carried in repo. v5 action supports `quartz/static` and `quartz/styles/custom.scss`.
@@ -29,19 +29,19 @@ Target: Quartz v5.6.0 pinned, native plugins and configuration, existing self-ho
 
 1. Use `extends: default`, override page title, locale, base URL, publish exclusions, analytics null, referenced assets, font origin local and font family names; use native plugin defaults for structure.
 2. Keep only necessary plugins; disable unused optional processing if it creates unwanted content/attack surface (encryption, Bases, Canvas), after checking actual source use.
-3. Remove bespoke TS `quartz.layout.ts` and Quartz v4 SCSS-copy coupling; move fonts to the official v5 action paths, preserving the files and font-face declarations. Avoid custom CSS except declarations necessary for font loading.
+3. Remove bespoke TS `quartz.layout.ts`; stage the existing local fonts under the native engine static/style paths during a build without duplicating font binaries in Git. Avoid custom CSS except declarations necessary for font loading.
 4. Prefer official `quartz-community/action` pinned to a release, provided a pre-artifact output inspection gate can be implemented. Otherwise retain explicit checkout/build steps with pinned Quartz version and plugin lock, so security verification precedes publication.
 5. Add PR CI for build, lint/tests, security and output validation without deploying; production deployment stays on `main`.
 6. Avoid altering wiki content, filenames, and existing links solely to suit the renderer.
-7. Keep plugin lockfile versioned; do not auto-upgrade on every deployment.
+7. Use the upstream Quartz v5.6.0 commit SHA and its npm lockfile to pin all stock plugins; a separate `quartz.lock.json` is not needed without additional external plugins.
 
 ## Validation gate
 
-- Lint and tests green.
-- Quartz plugin doctor and full site build green.
+- Lint and tests green, including staging allowlist regression coverage.
+- All stock plugins installed from the pinned engine, Quartz full build green and GitHub Pages upload artifact accepted on PR.
 - Content page set compared against v4 baseline; no missing public knowledge except documented intentional changes.
 - Sitemap, RSS, search index, output paths, image/font assets, and generated HTML inspected for leaks; no raw, schema, state, credentials, or excluded paths.
-- Real browser smoke of desktop/mobile/dark mode, Chinese text, fonts, Search, Graph, backlinks, headings, old links, redirects, 404.
+- Real browser smoke of desktop/mobile/dark mode, Chinese text, fonts, Search, Graph, backlinks, headings, old links, redirects, 404 (production after merge or a live preview, not inferable from CI).
 - Compare build time, artifact size and peak memory when feasible (not hard performance gates).
 - Merge PR only after required checks and visible production-preview evidence; verify deployment and rollback route.
 
