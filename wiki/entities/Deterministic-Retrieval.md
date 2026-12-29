@@ -6,7 +6,7 @@ aliases:
   - deterministic retrieval
 definition: "在 Agent 工作流中，通过专门设计的工具层、结构化查询和领域规则约束数据获取路径，以提高检索的可重复性、可验证性和领域一致性；确定性机制本身不保证数据或查询结果 100% 正确。"
 created: 2026-06-10
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ source_raw:
   - "[[20260728-bytebytego-llm-search-integration-depth]]"
   - "[[20260902-bytebytego-rag-translator-model]]"
   - "[[20261202-openrouter-rag-vs-cag]]"
+  - "[[20261204-openrouter-agent-memory-designs]]"
 ---
 
 # Deterministic Retrieval（确定性检索）
@@ -36,6 +37,10 @@ source_raw:
 ## OpenRouter：精确标识符与全局聚合的确定性路径（2026-12）
 
 [[20261202-openrouter-rag-vs-cag]] 在 3,000 商品合成目录中，Plain RAG 的向量召回无法命中 8 道 SKU 查询；BM25 将正确页面排在首位，Hybrid RAG 因而答对全部 16 道单事实题。另一方面，CAG 在大目录只能答对 4–5/12 道全目录计数题，而 lookup/filter/sort 工具查询在两种模型上答对 40/40。该结果支持按查询类型选择检索：精确 ID/元数据使用关键词或确定性查询，全局聚合使用结构化工具；语义召回不应承担精确数据库查询的全部责任。
+
+## 跨会话事件计数：同一发布方的第二组证据（2026-12）
+
+[[20261204-openrouter-agent-memory-designs]] 把问题从文档聚合推进到跨会话记忆：12 个合成编码会话植入 3 次 staging OOM 失败，同时布置 production 失败与 staging 成功等干扰事件。模型对“staging 部署失败过几次”的回答暴露了确定性查询缺位的两种失败路径——长上下文/向量检索把 production 失败误并入计数（答 4），摘要笔记则丢失数字只留“有过 OOM 失败”（答 unknown）。改用 LLM 维护 append-only JSON 事件日志后，事件措辞跨会话不一致、条数膨胀至 24–79 条，计数反而仅 2/6 正确、总分降至 43/48。作者因此建议由应用代码把可计数事件写入数据库表，Agent 通过查询工具获取计数。该结果与上文 RAG/CAG 目录聚合同向（同属 OpenRouter 实验，非外部独立复现）；前提是“可计数事件”能在写入侧被代码明确识别并去重，查询时才不必靠模型从散文中重算。
 
 ## 概率检索的边界
 

@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261204-openrouter-agent-memory-designs.md": {
+      "archived_at": "2026-12-29T16:58:46+08:00",
+      "body_sha256": "56f131ec2c72b9ec8545c33321d7d7c59b9d44f83155222586eaa04eeeb870e5",
+      "canonical_url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+      "compiled_at": "2026-12-29T16:58:46+08:00",
+      "object_sha256": "79c231e0058cc7e62354c82227b62fe522992a4e47519b803c8ce6ed16b00940",
+      "object_size": 17790,
+      "raw_file": "20261204-openrouter-agent-memory-designs.md",
+      "raw_object_key": "raw/2026/12/20261204-openrouter-agent-memory-designs/79c231e0058cc7e62354c82227b62fe522992a4e47519b803c8ce6ed16b00940.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261204-openrouter-agent-memory-designs.md",
+      "updated_at": "2026-12-29T16:58:46+08:00"
+    },
     "20261203-fireworks-specialized-intelligence-index-open-models.md": {
       "archived_at": "2026-12-29T01:12:49.882Z",
       "body_sha256": "a90c81894a131396c2562c94e259b4fc4dc380f10e17a1608ea3ff05ef523549",
@@ -8472,6 +8487,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-17T03:38:14.014Z",
+  "updated_at": "2026-12-29T16:58:46+08:00",
   "version": 1
 }

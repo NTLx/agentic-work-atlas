@@ -8,7 +8,7 @@ aliases:
   - 记忆系统
 definition: "管理LLM跨任务记忆的存储、检索、更新、授权与生命周期的工程架构；目标包括时效、正确性、可扩展性与安全。"
 created: 2026-06-06
-updated: 2026-12-18
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -27,6 +27,7 @@ related_entities:
   - "[[Personal-AI-Assistant]]"
   - "[[Structured-Agent-Memory]]"
 source_raw:
+  - "[[20261204-openrouter-agent-memory-designs]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261106-anthropic-components-of-agent-memory]]"
   - "[[20260604-openai-dreaming-memory]]"
@@ -51,6 +52,15 @@ source_raw:
 [[20261217-latentspace-langchain-state-of-agent-engineering]]（37:29–44:23）中 LangChain 受访者指出 tool 级按用户或服务主体授权与 memory 访问控制是不同问题。其自述 Deep Agents 当时有用户级/Agent 级记忆，后者近似组织级，内容归属主要依赖提示词，承认这不足以处理多人安全。Skill 可表达程序性记忆，但事实、事件、偏好及程序仍需区别；即时召回时机和有效提醒具有独立价值。
 
 **综合**：按主体、租户、角色、用途、来源、有效期、授权及敏感等级落实写入、晋升、召回、衍生、撤销策略；默认个人反馈不直接成为组织规则。通用经验经 owner 审阅、证据/反例及独立回归后才晋升 Skill 或可执行控制，按当前权限取源数据。版本可迁移不意味着用户私有记忆可公开。对会议/设备采集先核对合法目的、知情授权、最小化和保留，摘要/转录也可能泄露原始隐私。参见 [[Shared-Memory-Contamination]] 与 [[Policy-as-Code-for-Agent-Governance]]；未验证 Deep Agents 具体安全实现。
+
+## 跨会话注入机制的四种基线对照（2026-12）
+
+[[20261204-openrouter-agent-memory-designs]]（OpenRouter 合成实验，12 会话 × 2 seeds × 3 模型、每设计 48 个精确匹配答案）在同一任务上比较 Full history、Summary notes、Retrieval 与 Notes plus retrieval：三种非全量回放设计（Summary notes、Retrieval、Notes plus retrieval）均得 47/48，Full history 得 46/48（作者明确称 1 题差为噪声）；但 Full history 中位 prompt 为 97,341 tokens，Summary notes 仅 639（约 0.66%）。这支持把“跨会话默认注入”与“按需回取原文”分开：摘要文件提供小而稳定的语义/规则工作集，检索在追问精确主机名、ID、错误串或日期时补回原始证据；单次运行的断点恢复状态（如会话 checkpoint）不应等同于跨会话记忆反复回放。
+
+- **更新的替换而非并存**：其 Summary notes 提示词明确要求新值替换旧值，Jest→Vitest、Lisbon→Berlin 两类更新各设计全对；Retrieval 侧则靠给消息标注 session 编号帮助模型选最新值。但软字数上限（<250 words，实际 170–340）未被模型稳定遵守。
+- **计数与总额不是散文记忆的本职**：跨会话 staging 失败计数在记忆运行中表现最差（四种设计逐项失误相加为 20/24；含追加 JSON 设计才合为 22/30）。摘要提示词要求保留 counts 仍写出无数字的事件描述；LLM 维护 append-only JSON 事件日志总分反降至 43/48、计数仅 2/6。结论与 [[Deterministic-Retrieval]] 一致：可计数业务事件由代码落库、Agent 调工具查询，模型只维护当前值与叙事上下文。
+- **信任通道边界**：原文提醒检索回取的旧 transcript 须作为不可信 user/context 数据隔离；本库补充，重写自不可信历史的 Summary notes 若直接注入 system prompt，同样存在把旧工具/外部文本指令“洗”进高信任通道的风险，notes 需来源与写入约束治理（关联 [[Shared-Memory-Contamination]]）。
+- **边界**：厂商合成小样本、无公开数据/脚本，成本对比未交代 prompt cache 命中口径；不同模型既写笔记又答题，记录者与读者角色未解耦。来源页对 22/30 分母与“19 项植入”列举口径作了独立核算。
 
 ## 核心设计维度
 
