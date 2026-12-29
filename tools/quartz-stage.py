@@ -37,7 +37,7 @@ def stage(root, destination):
     if not (destination / "index.md").is_file():
         raise ValueError("Missing public index")
     # Keep Git history accessible for created/modified date resolution without
-    # copying any additional knowledge files into the published content stage.
+    # copying additional knowledge files into the published content stage.
     gitdir = subprocess.check_output(
         ["git", "rev-parse", "--absolute-git-dir"], cwd=root, text=True
     ).strip()
