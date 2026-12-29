@@ -47,7 +47,9 @@ PDF 提取使用 uv run python tools/pdf-extract.py，按 --help 获取实际参
 
 ## Obsidian / Quartz
 
-Obsidian 知识语法见 schema/knowledge.md。当前 quartz.config.ts 使用 ObsidianFlavoredMarkdown、shortest 链接解析、搜索索引与 RemoveDrafts；quartz.layout.ts 保留 Explorer、Search、Graph、Backlinks、TOC、主题切换。不要为了维护改动改变 UI 配置。raw/、schema/、docs/、state/、工具、Research 日志等不属于网站发布面。对新增目录检查 ignorePatterns；在可运行 Quartz 的环境使用 npm run build 和实际页面复核链接/Backlinks/Graph，构建成功不能证明排除目录未被发布，另检查输出范围。
+Obsidian 知识语法见 schema/knowledge.md。Markdown/Git 是知识源，Quartz v5 是独立的静态网站发布适配器。构建前执行 tools/quartz-stage.py 仅复制允许公开的 index.md 和 wiki/ 正式 Markdown；raw/、schema/、docs/、state/、research-logs 及其他运行数据不会复制到公开内容目录。内容授权由知识收录规则决定，构建通过不代替公开授权审查。
+
+统一执行 bash tools/quartz-local.sh build（或 serve），Quartz v5.6.0 引擎使用 quartz.config.yaml 继承默认配置，Search、Graph、Backlinks、Explorer、TOC、Darkmode 使用原生插件；仅自托管字体保留 SCSS 与字体文件。PR 执行 lint、测试、构建及页面/资源/发布边界检查，只有 main 分支发布 GitHub Pages。应实际检查页面、兼容重定向、索引、字体和内容边界，不把派生网站文件写回仓库。
 
 ## 联网与排障
 

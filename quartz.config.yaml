@@ -1,0 +1,34 @@
+extends: default
+configuration:
+  pageTitle: Agentic Work Atlas
+  locale: zh-CN
+  baseUrl: ntlx.github.io/agentic-work-atlas
+  analytics: null
+  publishAssets: referenced
+  theme:
+    fontOrigin: local
+    typography:
+      header: LXGW WenKai Screen
+      body: LXGW WenKai Screen
+      code: Fira Code
+plugins:
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      strictLineBreaks: true
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/encrypted-pages"
+    enabled: false
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/canvas-page"
+    enabled: false
+  - source: "@quartz-community/bases-page"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/NTLx/agentic-work-atlas
+        Discord Community: null

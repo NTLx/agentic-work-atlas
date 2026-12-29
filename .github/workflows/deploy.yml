@@ -5,14 +5,17 @@ on:
     branches:
       - main
 
+  pull_request:
+    branches: [main]
+
 permissions:
   contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: true
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -24,16 +27,9 @@ jobs:
           fetch-depth: 0
           path: atlas
 
-      - name: Checkout Quartz
-        uses: actions/checkout@v5
-        with:
-          repository: jackyzha0/quartz
-          ref: d25a6eabf96751ffca56f8a8139272def7a65041
-          path: quartz
-
       - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
 
       - uses: astral-sh/setup-uv@v10.0.1
         with:
@@ -55,23 +51,14 @@ jobs:
         working-directory: atlas
         run: uv run --with pytest pytest -q
 
-      - name: Install Quartz Dependencies
-        working-directory: quartz
-        run: npm ci
+      - name: Build Quartz v5
+        env:
+          QUARTZ_DIR: ${{ github.workspace }}/quartz
+        run: bash atlas/tools/quartz-local.sh build
 
-      - name: Setup Quartz Configuration
-        run: |
-          cp atlas/quartz.config.ts quartz/
-          cp atlas/quartz.layout.ts quartz/
-          if [ -d atlas/quartz-overrides/styles ]; then
-            cp atlas/quartz-overrides/styles/*.scss quartz/quartz/styles/
-          fi
-
-      - name: Build Quartz (方案 C：直接使用仓库根目录)
+      - name: Verify publication boundary
         working-directory: quartz
         run: |
-          npx quartz build -d ../atlas
-
           # Publication boundary:
           # Quartz public 只能包含正式公开知识面，
           # 不能泄露 Raw Evidence、Schema、运行状态、Agent Runtime 或研究日志。
@@ -93,12 +80,25 @@ jobs:
             fi
           done
 
+      - name: Verify expected public pages and generated indexes
+        working-directory: quartz
+        run: |
+          test -f public/wiki/entities/agentic-engineering.html
+          test -f public/index.html
+          test -f public/index.xml
+          test -f public/sitemap.xml
+          test -f public/static/contentIndex.json
+          test -d public/static/fonts/lxgw
+          test -d public/static/fonts/fira-code
+          test -f public/wiki/entities/Agentic-Engineering.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: quartz/public
 
   deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: build
     environment:
       name: github-pages
