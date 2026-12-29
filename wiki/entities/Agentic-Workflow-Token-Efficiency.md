@@ -6,7 +6,7 @@ aliases:
   - Token Efficiency
 definition: "在满足任务质量、权限和可靠性约束下，测量并减少Agent完成有效工作所需的推理、上下文、工具及其他运行成本；Token是成本信号而非价值指标。"
 created: 2026-05-09
-updated: 2026-12-05
+updated: 2026-12-29
 tags:
   - Agentic-Engineering
   - cost-optimization
@@ -37,6 +37,7 @@ source_raw:
   - "[[20260828-uber-software-factory]]"
   - "[[20260924-claude-opus-5-5-context-cost]]"
   - "[[20261123-gemini-api-file-slicing]]"
+  - "[[20261204-openrouter-ai-coding-agents-usage-cost]]"
 ---
 
 # Agentic-Workflow-Token-Efficiency（Agentic Workflow Token 效率）
@@ -66,6 +67,14 @@ source_raw:
 - [[Code-Cleanliness-Agent-Footprint]]（第78轮核原文）：特定660次试验中，过滤后input−7.1%、output−8.5%、回访−33.8%，隐藏测试比例非成功率、差异不证明等效。未测账单与长期ROI；非固定第四杠杆。
 - [[Designing the hf CLI as an agent-optimized way to work with the Hub]]（第80轮核原文）：特定Hub任务中底层API/SDK聚合token为CLI的1.3–1.8倍，多步个案最高6倍，简单读取亦有更低消耗反例；skill减少约三成命令但token相近或略升。[[20260606-the-minimill-of-ai]]（第80轮核原文）：个人系统双队列正文报告吞吐+25%，官网导语称三倍，口径未解；无独立质量/成本对照。[[20260813-pl-tokens-token-efficiency]]（第83轮核原文及MirrorCode v1 §3.2/Table5）：Zstd/Pandoc未显示静动态语言普遍优势；MirrorCode已解决任务中Opus4.7/GPT-5.5语言token倍率最大最小比1.64/1.63，条件化成功且任务/模型特定。短源码不等于低总成本，也不证明语言无关；需核真实质量、安全、维护及全部尝试成本。[[20260530-cursor-developer-habits-report]]、[[20260528-corporate-america-ai-rationing]] 保留来源入口，不以旧9倍/7倍建立通用排序。Vercel历史67%降幅本轮未复访，原链接保留为待核入口：https://vercel.com/changelog/vercel-agent-sessions-now-cost-67-percent-less 。
 - [[20261123-gemini-api-file-slicing]]（Provider-specific 多模态上下文预算策略，已核[Google 2026-11-23 官方原文](https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/)）：以服务端按页码、工作表/单元格、时间区间、内容层与分辨率/fps 切片并复用 Files API URI，替代一次性全文件摄入或客户端沙箱渲染（详细接口与参数见 [[Context-Engineering]]）。应采取“先低成本文本/转录/低分辨率定位，再局部高精度读取”的两段式策略，并与全文件或 golden set 共同核验内容覆盖、关键信息召回、答案正确性及总 token/费用/延迟，避免只压低 token 而漏读关键信息；文中引述的早期合作方降幅（如文本抽取 skimming 比整页渲染少用 14× token）属首发公告引述且仅限 Gemini API 特定环境，不得外推至其他模型平台或任务。
+
+### OpenRouter：真实流量会话成本横截面与标价失真（2026-12 补充）
+
+[[20261204-openrouter-ai-coding-agents-usage-cost]]（OpenRouter 2026-12-04 博文，成本窗口至 2026-11-01，627 个已发布 agent×model×轮次档格子，每格 ≥200 会话且 ≥50 用户、每用户最多计 5 会话、排除 BYOK）：
+
+- **换模型的典型杠杆大于换 Harness，但非线性**：10–49 轮会话在 Claude Code 中从 Claude Opus 5.5 换到 GPT-6 Luna 中位成本由 \$1.331 降至 \$0.024（55.5x）；同模型下 Hermes/Codex/Kilo 相对 Claude Code 的整体比为 0.90x/1.08x/1.26x，9/10 模型的四家最高最低比 <2x，但 Haiku 5.5 达 4.07x（\$0.118 vs \$0.029）。单模型组合上 Codex 在 50+ 轮 GLM 5.3 比另三家便宜 64%–74%（\$0.452 vs \$1.252–\$1.736），在 10–49 轮 Opus 5.5 反而最贵（\$2.364 vs \$1.331）——Harness 成本与模型/provider 缓存及协议链路存在交互。
+- **会话成本 ≠ 标价 × 简单比例**：同为 \$2.00/\$10.00 标价的 Sol、Sonnet 5.5、Argon，Claude Code 会话中位成本分别为 \$0.426、\$0.534、\$1.246（最高/最低 2.92x）；同为 \$0.10/\$0.50 的 Luna 与 Haiku 5.5 成本可差 1.26x–3.47x；GLM 5.3 Flash 标价仅为 Luna 的 0.30x/0.16x，却在 4 家中的 3 家会话中位成本高于 Luna。原文未披露 cache-read/cache-write 价格与命中率、推理 token 量与 effort，故标价列解释力有限；同时各 app 自行定义 session，跨 app 比较默认了口径可通约，且跨用户中位数混合了任务自选择偏差。
+- **成本对比不含质量与返工**：原文明确只统计模型推理费、不含 web search/文件工具费，未测同任务代码质量或成功率；会话中位成本低不等于单位成功任务成本低。两个数据集 API 于 2026-12-29 实测匿名访问均返回 401（需 cookie 登录或 Bearer token），且滚动窗口不可回溯复核历史月份快照。
 
 ## 前提与局限性
 

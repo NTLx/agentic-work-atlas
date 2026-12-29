@@ -34,6 +34,7 @@ source_raw:
   - "[[20260615-normaltech-ai-hasnt-replaced-software-engineers]]"
   - "[[20260816-earendil-pi-compaction]]"
   - "[[20261130-google-antigravity-varun-mohan-autonomous-agents.md]]"
+  - "[[20261204-openrouter-ai-coding-agents-usage-cost]]"
 ---
 
 # Coding Agents（编码智能体）
@@ -46,6 +47,13 @@ source_raw:
 [[20261130-google-antigravity-varun-mohan-autonomous-agents.md]] 记录了 Coding Agent 的工作单位变化：从单轮补全和短对话，转向跨整个仓库的长任务委派。Subagents 承担多步骤工作，Remote Agents 在云端环境异步执行，最终以测试结果和 PR 作为可审查交付。
 
 这要求代码库具备快速确定性测试、明确编译/Lint 信号、隔离环境和可复用仓库上下文。工程师的核心职责更集中于架构、产品判断、任务拆解与验证结果审查，而不是简单地减少编码参与。
+
+## 网关侧采用度与跨模型组合（2026-12 补充）
+
+[[20261204-openrouter-ai-coding-agents-usage-cost]] 提供 OpenRouter 网关 2026-10-04 至 11-02 的实际推理流量横截面（衡量采用量而非代码质量）：CLI Agent 约消耗 200T tokens，其中专用编码第一为 Claude Code（44.69T，22.3%，环比 +74%），Kilo Code（23.59T）、pi（16.58T）、Codex（13.20T）随后，Cline 逆势 -37%；通用 Agent Hermes Agent 总量最高（52.54T）但含大量非编码任务。前 7 个专用编码 Agent 合计约占总 CLI token 的 60.7%（本库按表加总）。
+
+- **Harness 与模型供应商解耦可观测**：Claude Code 在 OpenRouter 上可跑 44 个有成本数据的模型（不只 Anthropic），OpenAI 的 Codex 也有 23 个模型的成本数据（含 Claude Opus 5.5、Gemini 4 Argon、GLM 5.3）。这类数据度量的是 Harness 在开放 API 市场上的跨模型吸引力，不覆盖 Anthropic 订阅版 Claude Code 或 Cursor 自有通道，不能当作整体市场份额。
+- **采用量与单位成本分开看**：网关 token 排名受会话数、上下文长度与非编码流量共同影响；成本侧同模型跨 Harness 差异通常较小但特定模型组合可达数倍，详见 [[Agentic-Workflow-Token-Efficiency]]。
 
 ## 关键数据点
 

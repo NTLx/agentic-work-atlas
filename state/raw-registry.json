@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261204-openrouter-ai-coding-agents-usage-cost.md": {
+      "archived_at": "2026-12-29T21:12:06+08:00",
+      "body_sha256": "d592478a45e595be9731c045cf64368ffea9a12916098a365ec917ca07fc5514",
+      "canonical_url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "compiled_at": "2026-12-29T21:12:06+08:00",
+      "object_sha256": "e61d05448a290d6a1d62ee3c9123e2c94dea1b9686d381e3ca5d365743decfd5",
+      "object_size": 16636,
+      "raw_file": "20261204-openrouter-ai-coding-agents-usage-cost.md",
+      "raw_object_key": "raw/2026/12/20261204-openrouter-ai-coding-agents-usage-cost/e61d05448a290d6a1d62ee3c9123e2c94dea1b9686d381e3ca5d365743decfd5.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261204-openrouter-ai-coding-agents-usage-cost.md",
+      "updated_at": "2026-12-29T21:12:06+08:00"
+    },
     "20261204-openrouter-agent-memory-designs.md": {
       "archived_at": "2026-12-29T16:58:46+08:00",
       "body_sha256": "56f131ec2c72b9ec8545c33321d7d7c59b9d44f83155222586eaa04eeeb870e5",
@@ -8487,6 +8502,6 @@
       "updated_at": "2026-12-02T16:39:22+08:00"
     }
   },
-  "updated_at": "2026-12-29T16:58:46+08:00",
+  "updated_at": "2026-12-29T21:12:06+08:00",
   "version": 1
 }

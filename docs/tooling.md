@@ -26,7 +26,7 @@ Raw 采用 Git + 私有 R2 双存储，Registry 是唯一索引。旧 Git 记录
 
 Cloudflare MCP `execute` 直连 R2 实测要点（2026-12-29 核验）：
 - REST Upload Object 路径 `/accounts/{account_id}/r2/buckets/llm-wiki-raw/objects/{key}`（`object_key` 用原始斜杠拼接，不要整体 `encodeURIComponent`）**未强制执行 `If-None-Match: *`**：同字节第二次 PUT 仍返回 200 并生成新 version UUID。因此并发安全完全依赖内容寻址 key（SHA-256 决定不同内容不会落到同一 key）加上 PUT 前先 GET 确认 404，且只允许字节相同的内容重试；无法保证这一点时改用 `raw_archive.py` CLI（S3 `IfNoneMatch="*"`）。写前必须先在 `execute` 内用 `crypto.subtle` 核对完整字节 SHA-256 与长度，哈希不符直接中止、不发 PUT。
-- `execute` 每次调用都在全新 isolate 运行，`globalThis` 不在调用间共享，不能跨调用暂存分片。长原文不要手工拼接超长单条 base64（易出现单字节偏差）：按章节切分成若干段 base64，各自附带本地算好的分段 SHA-256 和字节长度，在一次调用内逐段 `atob` 解码校验全部通过后再拼接成 `Uint8Array` 上传。
+- `execute` 每次调用都在全新 isolate 运行，`globalThis` 不在调用间共享，不能跨调用暂存分片。长原文不要手工拼接超长单条 base64（易出现单字节偏差）：按章节切分成若干段 base64，各自附带本地算好的分段 SHA-256 和字节长度，在一次调用内逐段 `atob` 解码校验全部通过后再拼接成 `Uint8Array` 上传。2026-12-29 复测补充：约 4 KB/段的长 base64 仍会在 Agent 转写中发生字符漂移，改为约 700 字节（如 696 字节）一段、20–25 段一次传入最稳；校验失败时让 `execute` 原样回传失败段的 `gotB64` 供本地 diff 定位修正，全部段哈希通过后才 PUT。
 - 认证回读 `GET` 在 `execute` 内返回解码后的字符串（`typeof === 'string'`），用 `new TextEncoder().encode(got)` 还原字节后算 SHA-256，再分块转 base64 带回本地与私有 Raw 文件做精确字节/双哈希核对；`execute` 返回大结果需显式 `truncate: false` 防截断。Registry 若用脚本修改，注意原文件 `items` 是插入顺序而 `compile_registry.save_registry` 会 `sort_keys=True` 重排全部键；最小改动应保留原文本顺序只插入新条目并更新顶层 `updated_at`，写前做 revision/字节哈希检查。
 
 恢复旧 index 时先核对 Git 历史与历史哈希、来源身份和版本；登记哈希为摘录的要据真实原文重新研究，不冒充历史同一版本。先更新 Summary 为 R2 形式再 archive，完成后同步 index；现有 full Git 来源不自动迁移或重写历史。不同对象版本使用新的可识别 stem，原版本保留。失败时保留原文私有暂存，恢复或完成未提交 Summary；对象已写但 Registry 未登记可按同一内容重试，不自动删除孤立对象。已私有归档的 index 恢复出不同的完整版本时使用新的可识别 stem，保留旧捕获，不覆盖。已登记 R2 的删除/退役、历史公开 Git 去除、密钥轮换须单独授权。本工具不提供删除。存储私有不等于备份，后续按需做独立备份/抽查。
