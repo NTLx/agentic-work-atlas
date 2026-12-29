@@ -6,7 +6,7 @@ aliases:
   - Adversarial Distillation
 definition: "组织知识沉淀中的激励冲突：本库旧称员工抵抗式知识外化；朱少民原文同名词专指企业自动观察、提炼Skill草案再由工程师审核的方案。两种用法主体不同。"
 created: 2026-04-21
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -18,7 +18,6 @@ related_entities:
   - '[[Knowledge-Compilation]]'
   - '[[Thin-Harness-Fat-Skills]]'
   - '[[Organizational-Self-Awareness]]'
-  - '[[朱少民]]'
 source_raw:
   - '[[工程师抗拒被"蒸馏"，企业的Skills从何而来？五大招破局]]'
 ---
@@ -122,7 +121,7 @@ source summary 明确指出，原文提供的是制度设计草案，不是已�
 - [[Thin-Harness-Fat-Skills]] - Skills 层越厚，蒸馏质量和治理越关键
 - [[Organizational-Self-Awareness]] - 组织要先理解真实工作流，才能合理沉淀 Skills
 - [[Model-Distillation]] - ML模型压缩/知识迁移的技术术语，与本页组织激励问题不同
-- [[朱少民]] - 概念提出者
+- 朱少民 - 概念提出者
 
 ## 来源
 

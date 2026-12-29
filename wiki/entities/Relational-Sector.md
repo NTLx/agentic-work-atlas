@@ -7,7 +7,7 @@ aliases:
   - 关系溢价
 definition: "人类参与本身构成消费者价值的一类商品或服务，溢价及市场规模取决于偏好、替代品与收入等条件"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -15,9 +15,6 @@ tags:
   - labor
   - AI-economy
 related_entities:
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
-  - "[[Dwarkesh-Patel]]"
   - "[[Messy-Middle]]"
   - "[[AGI-Economics]]"
   - "[[Allocation-Economy]]"
@@ -49,6 +46,6 @@ Imas在[What will be scarce?](https://aleximas.substack.com/p/what-will-be-scarc
 
 ## 关联概念
 
-- [[Alex-Imas]]、[[Phil-Trammell]]、[[Dwarkesh-Patel]]
+- Alex Imas、Phil Trammell、Dwarkesh Patel
 - [[AGI-Economics]]、[[Messy-Middle]]、[[Allocation-Economy]]
 - [[AI-Era-Career-Skills]]、[[Always-On-Economy]] — 候选关联而非必然结果

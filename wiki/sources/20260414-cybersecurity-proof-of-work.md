@@ -2,7 +2,7 @@
 type: source-summary
 title: "Cybersecurity Looks Like Proof of Work Now"
 created: 2026-05-24
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - source-summary
 raw_state: full
@@ -39,7 +39,7 @@ canonical_url: "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-wo
 ### 概念更新建议
 
 - **新增 Entity**: [[Cybersecurity-Proof-of-Work]]（安全搜索预算的经济学类比，待实证）
-- **新增 Entity**: [[Drew-Breunig]]（作者）
+- **作者**: Drew Breunig
 - **新增 Entity**: [[Mythos]]（Anthropic 安全专用模型）
 - **新增 Entity**: [[Security-Hardening-Phase]]（agentic coding 第三阶段）
 - **更新 [[Agentic-Engineering]]**: 补充三阶段模型（开发/审查/硬化）
@@ -50,7 +50,7 @@ canonical_url: "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-wo
 
 ## 关联概念
 
-- [[Drew-Breunig]]
+- Drew Breunig
 - [[Cybersecurity-Proof-of-Work]]
 - [[Mythos]]
 - [[Security-Hardening-Phase]]

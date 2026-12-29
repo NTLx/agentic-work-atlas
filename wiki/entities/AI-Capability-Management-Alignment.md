@@ -7,7 +7,7 @@ aliases:
   - 能力-管理匹配
 definition: "任务表现、风险和可逆性与委派粒度的候选匹配原则；管理人和Agent共享目标及反馈等结构，但不是同构的职级或能力体系。"
 created: 2026-06-22
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - AI-management
   - capability-tiers
@@ -19,7 +19,6 @@ related_entities:
   - "[[AI-Capability-Gap]]"
   - "[[Judgment]]"
   - "[[Wisdom-Work]]"
-  - "[[Digital-Life-Kazke|数字生命卡兹克]]"
 source_raw:
   - "[[AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。]]"
 ---

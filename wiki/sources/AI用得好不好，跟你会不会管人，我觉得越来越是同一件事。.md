@@ -2,7 +2,7 @@
 type: source-summary
 title: "AI用得好不好，跟你会不会管人，我觉得越来越是同一件事"
 created: 2026-06-22
-updated: 2026-11-29
+updated: 2026-12-29
 tags:
   - source-summary
   - AI-management
@@ -53,4 +53,4 @@ canonical_url: "https://mp.weixin.qq.com/s/kZ4_d6xqyzgrM699d4rIvw"
 - [[Wisdom-Work]]
 - [[Judgment]]
 - [[Taste]]
-- [[Digital-Life-Kazke|数字生命卡兹克]]
+- 数字生命卡兹克

@@ -7,7 +7,7 @@ aliases:
   - 代理式工程
 definition: "用 coding agents 辅助开发软件的工程实践；Simon Willison 系统化了 code execution、测试和反模式等实践，Karpathy 则将其与 Vibe Coding 区分为保持专业质量上限的严肃工程纪律"
 created: 2026-04-09
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -38,7 +38,6 @@ related_entities:
   - "[[Captain-Mindset]]"
   - "[[Agent-Ergonomics]]"
   - "[[Validation-Pipeline]]"
-  - "[[Kun-Chen]]"
 source_raw:
   - "[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]"
   - "[[Using Git with coding agents - Agentic Engineering Patterns]]"
@@ -181,7 +180,7 @@ GitHub Copilot runtime 的 Rust 迁移把这一范式压力测试到 80 万行�
 
 ### 船长模型（Kun Chen, 2026）
 
-[[Kun-Chen]] 将 Agentic Engineering 的人机协作推向更极端的形态——[[Captain-Mindset]]。核心主张：人类角色应从"审 diff 的 reviewer"转为"规划需求 + 看证据做判断的船长"。
+Kun Chen 将 Agentic Engineering 的人机协作推向更极端的形态——[[Captain-Mindset]]。核心主张：人类角色应从"审 diff 的 reviewer"转为"规划需求 + 看证据做判断的船长"。
 
 实现路径依赖三层工具：
 - **规划层**：交互式 artifact（如 Lavish）替代 text wall 的需求讨论
@@ -266,7 +265,7 @@ Drew Breunig 提出扩展的三阶段 Agentic Coding 模型：
 - [[Captain-Mindset]] — 人从 sailor 到 captain 的角色转型
 - [[Agent-Ergonomics]] — Agent-first 工具设计标准
 - [[Validation-Pipeline]] — 自动化验证管线
-- [[Kun-Chen]] — 船长模型与 AXI 工具链
+- Kun Chen — 船长模型与 AXI 工具链
 
 ## 来源
 

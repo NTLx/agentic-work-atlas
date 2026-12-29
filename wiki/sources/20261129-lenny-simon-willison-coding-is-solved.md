@@ -5,7 +5,7 @@ canonical_url: "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-w
 raw_state: full
 raw_storage: r2
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-29
 tags:
   - source-summary
   - agentic-engineering
@@ -55,7 +55,7 @@ claim_type: mixed
 
 ### 关联概念
 
-- [[Simon-Willison]]、[[Lenny-Rachitsky]]
+- [[Simon-Willison]]、Lenny Rachitsky
 - [[Agentic-Engineering-Patterns]]、[[Agentic-Engineering]]、[[Agent-Verification]]
 - [[AI-Era-Career-Skills]]、[[AI-Era-Taste-and-Judgment]]、[[AI-Labor-Bottleneck-Shift]]
 - [[Agent-Security]]、[[Software-Democratization]]

@@ -9,13 +9,11 @@ definition: "丹麦计算机科学家（1928–2016），2005年图灵奖得主�
 validated_source: "https://www.nsf.gov/cise/turing-awardees"
 validated_at: "2026-11-29"
 created: "2026-08-19"
-updated: "2026-11-29"
+updated: 2026-12-29
 tags:
   - author
   - software-philosophy
 related_entities:
-  - "[[Joshua-Barretto]]"
-  - "[[Horn]]"
   - "[[Taste]]"
   - "[[Judgment]]"
 source_raw:
@@ -42,7 +40,7 @@ source_raw:
 
 ## AI时代的再解释与工程应用
 
-“code is an input to the software development process and not an output”出自[[Joshua-Barretto]]的2026年文章（本地Raw），不是Naur原文。Naur未研究现代LLM，不能由此证明AI永远不能参与理论构建，也不能证明生成代码必然损害理解。
+“code is an input to the software development process and not an output”出自Joshua Barretto的2026年文章（本地Raw），不是Naur原文。Naur未研究现代LLM，不能由此证明AI永远不能参与理论构建，也不能证明生成代码必然损害理解。
 
 本库综合：将设计理由、需求映射、反例、约束、变更契约及实际运行证据作为可移交资产；用新需求的独立修改、解释、故障定位与验收衡量理解，而非代码行、文档量或模型自述。文本、可执行测试、导师实践与实际结果互补，不能假设任何一种载体完备。与[[Lehrwerkstatt]]和[[Context-Advantage]]相关，但不是同义概念；理论构建也不等于[[Theory-of-Mind]]。
 
@@ -54,7 +52,7 @@ source_raw:
 
 ## 关联概念
 
-- [[Joshua-Barretto]]、[[Horn]] — 后来的AI时代解读
+- Joshua Barretto、David Horn — 后来的AI时代解读
 - [[Taste]]、[[Judgment]] — 与情境判断相关，非等同理论构建
 - [[Mythical-Man-Month]] — 软件工程的另一经典视角
 - [[Software-Development-Autonomy-Levels]] — 不同自治范围下如何验收理解和维护能力

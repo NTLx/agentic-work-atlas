@@ -7,7 +7,7 @@ aliases:
   - 系统思维
 definition: "界定系统目标和边界，分析依赖、信息流、反馈及整体行为，据此选择和验证干预"
 created: "2026-08-17"
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,7 +17,6 @@ tags:
 related_entities:
   - "[[Harness-Engineering]]"
   - "[[Just-Do-Less]]"
-  - "[[Ian-Silber]]"
 source_raw:
   - "[[20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone]]"
   - "[[20260816-openai-head-of-design-best-time]]"

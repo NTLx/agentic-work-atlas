@@ -5,7 +5,7 @@ aliases:
   - Paul Graham
 definition: "程序员、作者、投资人，Viaweb及Y Combinator联合创始人；本库关联其设计品味与Founder Mode观点"
 created: 2026-04-10
-updated: 2026-11-29
+updated: 2026-12-29
 tags:
   - person
   - entrepreneurship
@@ -17,7 +17,6 @@ related_entities:
   - "[[Specificity]]"
   - "[[Refusal]]"
   - "[[Founder-Mode]]"
-  - "[[Guillermo-Rauch]]"
 source_raw:
   - "[[Taste for Makers]]"
   - "[[Good Taste the Only Real Moat Left]]"
@@ -45,5 +44,5 @@ validated_at: "2026-11-29"
 ## 关联概念
 
 - [[Taste]]、[[Judgment]]、[[Refusal]]、[[AI-Era-Taste-and-Judgment]]
-- [[Founder-Mode]]、[[CEO-Hands-On-AI]]、[[Guillermo-Rauch]]
+- [[Founder-Mode]]、[[CEO-Hands-On-AI]]、Guillermo Rauch
 - [[AI-Apprenticeship-and-Lehrwerkstatt]]

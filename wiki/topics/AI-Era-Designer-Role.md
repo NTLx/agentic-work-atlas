@@ -2,7 +2,7 @@
 type: topic
 title: AI 时代设计师角色演化
 created: "2026-08-17"
-updated: "2026-12-11"
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -11,11 +11,9 @@ tags:
   - ai-era
   - role-evolution
 related_entities:
-  - "[[Ian-Silber]]"
   - "[[Just-Do-Less]]"
   - "[[Capability-Overhang]]"
   - "[[OpenAI-Design-Team]]"
-  - "[[Lenny-Rachitsky]]"
 source_raw:
   - "[[20261120-figma-workflow-lab-specs-figma-agent]]"
   - "[[20260816-openai-head-of-design-best-time]]"
@@ -152,8 +150,8 @@ T 型（深度 + 协作）               T 型 + AI literacy + 跨产品形态�
 
 ## 关联概念
 
-- [[Ian-Silber]] — 主要发言人
-- [[Lenny-Rachitsky]] — workforce survey 数据来源
+- Ian Silber — 主要发言人
+- Lenny Rachitsky — workforce survey 数据来源
 - [[OpenAI-Design-Team]] — 一手观察来源
 - [[Just-Do-Less]] — 核心方法论
 - [[Capability-Overhang]] — 产品设计哲学

@@ -5,7 +5,7 @@ aliases:
   - Coding Agents
 definition: "具备目标导向工具循环及代码读取、编辑、执行与反馈能力的智能体；实际自主程度、任务成功、权限及交付质量需要独立验证。"
 created: 2026-04-10
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,7 +19,6 @@ related_entities:
   - '[[Vibe-Coding]]'
   - '[[Harness-Engineering]]'
   - '[[Decision-Quality]]'
-  - '[[Guillermo-Rauch]]'
   - '[[Founder-Mode]]'
 source_raw:
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"

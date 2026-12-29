@@ -7,7 +7,7 @@ aliases:
   - 需求坍缩
 definition: "AI提升潜在供给时，收入分配与消费、投资反应可能导致有效需求不足和实际产出收缩的条件情景"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -15,8 +15,6 @@ tags:
   - labor
 related_entities:
   - "[[AGI-Economics]]"
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
   - "[[Allocation-Economy]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
@@ -43,5 +41,5 @@ Imas在2026-06-04对谈30:02段讨论Citrini情景中特定的负增长机制：
 ## 关联概念
 
 - [[AGI-Economics]] — 情景条件
-- [[Alex-Imas]]、[[Phil-Trammell]] — 对谈参与者
+- Alex Imas、Phil Trammell — 对谈参与者
 - [[Allocation-Economy]]、[[Messy-Middle]]、[[Drip-Scenario]]

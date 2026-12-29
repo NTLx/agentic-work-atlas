@@ -2,7 +2,7 @@
 type: source-summary
 title: "How I run multiple `$10K` MRR companies on a `$20`/month tech stack"
 created: 2026-05-24
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - source-summary
   - indie-developer
@@ -53,5 +53,5 @@ canonical_url: "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-
 - [[Constraint-Driven-Engineering]]
 - B2B-Nurture-C-Model
 - Time-Moat
-- [[Steve-Hanov]]
+- Steve Hanov
 - [[Vibe-Coding]]

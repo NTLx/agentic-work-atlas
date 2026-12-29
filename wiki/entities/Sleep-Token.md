@@ -6,7 +6,7 @@ aliases:
   - 睡后 Token
 definition: "在用户离线期间执行预授权、有界任务并生成候选结果，按约定验收与结算；目标是减少同步协调负荷而非最大化 Token 消耗。"
 created: 2026-06-13
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -53,4 +53,4 @@ source_raw:
 ## 关联概念
 
 - [[Coding-Agents]]、[[Agentic-Engineering]] — 可验证的异步工程委派。
-- [[Captain-Mindset]]、[[Kun-Chen]] — 相关个人实践，不代表普遍最佳组织方式。
+- [[Captain-Mindset]]、Kun Chen — 相关个人实践，不代表普遍最佳组织方式。

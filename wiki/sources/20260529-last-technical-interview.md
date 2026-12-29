@@ -2,7 +2,7 @@
 type: source-summary
 title: "The Last Technical Interview"
 created: 2026-05-31
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -45,6 +45,6 @@ canonical_url: "https://steve-yegge.medium.com/the-last-technical-interview-bc13
 ### 关联概念
 
 - [[Campfire-Hiring]]
-- [[Steve-Yegge]]
+- Steve Yegge
 - [[Signal-Problem-in-Hiring]]
 - [[Agentic-Engineering]]

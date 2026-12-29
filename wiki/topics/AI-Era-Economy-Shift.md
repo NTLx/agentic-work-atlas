@@ -3,7 +3,7 @@ type: topic
 title: AI Era Economy Shift
 description: "AI 改变生成、委托、验证及资源配置成本；需求、就业及价值分配的变化需分别检验"
 created: 2026-04-10
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -15,7 +15,6 @@ related_entities:
   - '[[Always-On-Economy]]'
   - '[[Ethan-Mollick]]'
   - '[[Jevons-Paradox-for-Knowledge-Work]]'
-  - '[[Konstantine-Buhler]]'
   - '[[Alignment-Tax]]'
   - '[[Input-Output-Outcome]]'
   - '[[Model-Manager]]'
@@ -196,7 +195,7 @@ Ethan Mollick 的委托决策公式：
 
 - Aaron-Levie - Box CEO，Agent Economy 观点
 - [[Ethan-Mollick]] - Wharton 教授，Delegation Equation 提出者
-- [[Konstantine-Buhler]] - Sequoia 合伙人，Agent Economy 投资视角
+- Konstantine Buhler - Sequoia 合伙人，Agent Economy 投资视角
 
 ---
 

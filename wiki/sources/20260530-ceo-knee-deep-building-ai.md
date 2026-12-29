@@ -2,7 +2,7 @@
 type: source-summary
 title: "CEO 回归亲手构建：Paul Graham 与 Guillermo Rauch 论高管与 AI 的关系"
 created: 2026-06-01
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -35,7 +35,7 @@ canonical_url: "https://x.com/paulg/status/2060835696298856528"
 ### 关联概念
 
 - [[Paul-Graham]] - 原帖作者，Y Combinator 联合创始人
-- [[Guillermo-Rauch]] - 引用帖作者，Vercel CEO，coding agents 的积极推动者
+- Guillermo Rauch - 引用帖作者，Vercel CEO，coding agents 的积极推动者
 - [[Vibe-Coding]] - CEO 亲手用 AI 编码的实践，存在"原型质量 vs 生产级"的张力
 - [[Founder-Mode]] - Graham的管理观点，可与高管技术参与比较；不要求CEO必须直接写代码
 - [[Coding-Agents]] - 使 CEO 回归编码成为可能的技术基础
@@ -57,7 +57,7 @@ canonical_url: "https://x.com/paulg/status/2060835696298856528"
 ## 本文使用的 Wiki 页面
 
 - [[Paul-Graham]] - 核心作者
-- [[Guillermo-Rauch]] - 核心作者（新创建）
+- Guillermo Rauch - 原文作者
 - [[Vibe-Coding]] - 核心概念，需更新
 - [[Coding-Agents]] - 核心概念，需更新
 - [[Forward-Deployed-Engineer]] - 补充视角

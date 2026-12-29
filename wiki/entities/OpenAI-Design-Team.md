@@ -9,7 +9,7 @@ definition: "OpenAI产品设计团队；2026年8月Silber访谈所述历史实�
 validated_source: "https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the"
 validated_at: "2026-11-29"
 created: "2026-08-17"
-updated: "2026-11-29"
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,7 +17,6 @@ tags:
   - design
   - openai
 related_entities:
-  - "[[Ian-Silber]]"
   - "[[Just-Do-Less]]"
   - "[[Capability-Overhang]]"
 source_raw:
@@ -26,7 +25,7 @@ source_raw:
 
 # OpenAI Design Team
 
-OpenAI产品设计团队。本页记录Ian Silber于2026年8月访谈所述的历史组织实践，而非当前完整组织结构或招聘政策。其9月21日离职自述见[[Ian-Silber]]；现任负责人及内部调整尚未核实。
+OpenAI产品设计团队。本页记录Ian Silber于2026年8月访谈所述的历史组织实践，而非当前完整组织结构或招聘政策。其9月21日离职自述见Ian Silber；现任负责人及内部调整尚未核实。
 
 ## 历史实践与候选方法
 
@@ -47,5 +46,5 @@ OpenAI产品设计团队。本页记录Ian Silber于2026年8月访谈所述的�
 
 ## 关联概念
 
-- [[Ian-Silber]]、[[Just-Do-Less]]、[[Capability-Overhang]]
+- Ian Silber、[[Just-Do-Less]]、[[Capability-Overhang]]
 - [[Systems-Thinking]]、[[OpenAI]]、[[Model-Manager]]

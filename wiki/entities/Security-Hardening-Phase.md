@@ -7,7 +7,7 @@ aliases:
   - Hardening Phase
 definition: "在软件生命周期中按风险持续验证安全控制、发现缺陷、修复和复验的工程活动；可包含独立的发布前硬化阶段与预算约束的自动化检查"
 created: 2026-04-21
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - agentic-engineering
   - cybersecurity
@@ -17,7 +17,6 @@ claim_type: mixed
 related_entities:
   - '[[Cybersecurity-Proof-of-Work]]'
   - '[[Agentic-Engineering]]'
-  - '[[Drew-Breunig]]'
   - '[[AISI]]'
   - '[[Mythos]]'
   - '[[Verifiable-Agent-Engineering]]'
@@ -70,7 +69,7 @@ source_raw:
 
 - [[Cybersecurity-Proof-of-Work]] — 硬化阶段的核心博弈
 - [[Agentic-Engineering]] — 扩展为三阶段模型
-- [[Drew-Breunig]] — 提出者
+- Drew Breunig — 提出者
 - [[AISI]] — 提供高预算网络攻击评测证据
 - [[Mythos]] — 安全硬化阶段的代表性模型能力
 - [[Verifiable-Agent-Engineering]] — 安全硬化是生产 Agent 的独立验证阶段

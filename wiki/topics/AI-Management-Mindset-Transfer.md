@@ -3,7 +3,7 @@ type: topic
 title: AI 时代的管理思维迁移
 description: "管理经验在AI任务委派中的有限迁移、组织学习、任务授权与验收，以及能力和责任边界"
 created: 2026-06-22
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -16,9 +16,7 @@ related_entities:
   - "[[Wisdom-Work]]"
   - "[[Judgment]]"
   - "[[Taste]]"
-  - "[[Digital-Life-Kazke|数字生命卡兹克]]"
   - "[[Mythical-Man-Month]]"
-  - "[[Horn]]"
 source_raw:
   - "[[20261007-stanford-hai-job-enrichment-adoption]]"
   - "[[AI用得好不好，跟你会不会管人，我觉得越来越是同一件事。]]"

@@ -7,7 +7,7 @@ aliases:
   - Anthropic Mythos
 definition: "Anthropic的受限前沿模型家族：2026-04的Mythos Preview是通用前沿模型，后续版本面向网络安全与生命科学等高能力任务；须区分底层模型、访问政策、安全限制和评测配置"
 created: 2026-04-21
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - cybersecurity
   - anthropic
@@ -16,7 +16,6 @@ claim_type: mixed
 related_entities:
   - '[[Cybersecurity-Proof-of-Work]]'
   - '[[Cybersecurity-Openness]]'
-  - '[[Drew-Breunig]]'
   - '[[AISI]]'
   - '[[Security-Hardening-Phase]]'
   - '[[Verifiable-Agent-Engineering]]'
@@ -76,7 +75,7 @@ Mythos 的真正意义不在单一模型名称，而在一个系统级配方：
 
 - [[Cybersecurity-Proof-of-Work]] — 模型能力支撑的概念
 - [[AISI]] — 测试机构（英国 AI 安全研究所）
-- [[Drew-Breunig]] — 分析者
+- Drew Breunig — 分析者
 - [[Security-Hardening-Phase]] — Mythos 代表安全硬化阶段的高预算 Agent
 - [[Verifiable-Agent-Engineering]] — Mythos 的风险需要通过受控评测和行为证据理解
 

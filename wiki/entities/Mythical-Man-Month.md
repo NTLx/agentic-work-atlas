@@ -10,14 +10,13 @@ definition: "Fred Brooks 1975 年软件工程论文集；Brooks 法则为有条�
 validated_source: "https://www.pearson.com/en-us/subject-catalog/p/Brooks-Mythical-Man-Month-The-Essays-on-Software-Engineering-Anniversary-Edition-2nd-Edition/P200000000149/9780201835953"
 validated_at: "2026-11-28"
 created: "2026-08-19"
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
   - entity
   - software-engineering
 related_entities:
-  - "[[Horn]]"
   - "[[Harness-Engineering]]"
   - "[[Multi-Agent-System]]"
 source_raw:
@@ -41,6 +40,6 @@ source_raw:
 
 ## 关联概念
 
-- [[Horn]]、[[Essential-Complexity]] — 历史观点与设计困难。
+- David Horn、[[Essential-Complexity]] — 历史观点与设计困难。
 - [[Harness-Engineering]]、[[Agent-Orchestration]]、[[Multi-Agent-System-Pathology]]、[[Orchestrators-Tax]] — 协调与运行时成本。
 - [[Peter-Naur]]、[[Software-Development-Autonomy-Levels]] — 相邻工程问题。

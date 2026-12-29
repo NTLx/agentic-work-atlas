@@ -6,7 +6,7 @@ raw_state: full
 raw_storage: r2
 source_locator: "Lenny’s Podcast Ian Silber 访谈：Preview / Transcript 中定位工程师 10–100× 产出、设计反馈与对齐环节的时间约束、user understanding / novelty / point of view、Just do less 与 systems thinking。"
 created: "2026-08-17"
-updated: "2026-11-29"
+updated: 2026-12-29
 tags:
   - source-summary
   - design
@@ -41,7 +41,7 @@ claim_type: mixed
 
 ## 回核
 
-2026-11-29核[官方节目页](https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the) L38–53及[同节目第三方完整转录页面](https://podcastshelf.com/en/podcasts/lennys-podcast/openais-head-of-design-this-is-the/transcript) L86–93、108–167、171–201、220–244、292–314主要论述，核上述调查L150–162。官方带showTranscript参数访问失败，第三方转录存在人名等识别误差，未重新听音频或逐字比对历史Raw。9月离职更新见[[Ian-Silber]]，不倒写8月节目身份。medium→low/mixed，未核内部调查、发布记录、全样本统计或独立效果；保留索引hash，新增调查待晋升。本轮完成主要论述校准，官方全文及原始音频未恢复。
+2026-11-29核[官方节目页](https://www.lennysnewsletter.com/p/openais-head-of-design-this-is-the) L38–53及[同节目第三方完整转录页面](https://podcastshelf.com/en/podcasts/lennys-podcast/openais-head-of-design-this-is-the/transcript) L86–93、108–167、171–201、220–244、292–314主要论述，核上述调查L150–162。官方带showTranscript参数访问失败，第三方转录存在人名等识别误差，未重新听音频或逐字比对历史Raw。9月离职更新见Ian Silber，不倒写8月节目身份。medium→low/mixed，未核内部调查、发布记录、全样本统计或独立效果；保留索引hash，新增调查待晋升。本轮完成主要论述校准，官方全文及原始音频未恢复。
 
 ### 待验证研究问题
 
@@ -49,7 +49,7 @@ claim_type: mixed
 
 ### 关联概念
 
-- [[Ian-Silber]]、[[Lenny-Rachitsky]]、[[OpenAI-Design-Team]]
+- Ian Silber、Lenny Rachitsky、[[OpenAI-Design-Team]]
 - [[Just-Do-Less]]、[[Capability-Overhang]]、[[Systems-Thinking]]
 - [[Harness-Engineering]]、[[Build-First-Business-Ontology]]、[[Model-Manager]]
 

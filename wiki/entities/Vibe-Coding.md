@@ -5,7 +5,7 @@ aliases:
   - Vibe Coding
 definition: "Karpathy提出的直觉驱动、以自然语言和运行反馈生成及调整软件的实践；狭义指不深入审查代码的原型式开发，不能以AI生成比例判断生产质量。"
 created: 2026-04-10
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -26,7 +26,6 @@ related_entities:
   - "[[Friction-as-Design-Signal]]"
   - "[[Ownership]]"
   - "[[Founder-Mode]]"
-  - "[[Guillermo-Rauch]]"
 source_raw:
   - '[[Andrej Karpathy: From Vibe Coding to Agentic Engineering]]'
   - '[[What is agentic engineering? - Agentic Engineering Patterns]]'

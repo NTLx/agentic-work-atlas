@@ -6,7 +6,7 @@ aliases:
   - Agent Harness Engineering
 definition: "设计、维护和评估模型之外的执行环境、上下文、工具、状态、权限与反馈验证机制，使 Agent 在给定任务和风险约束下可靠工作；模型、环境、输入及验收器均可能是失败原因。Agent = Model + Harness 是系统构成的简写，不是因果归因公式。"
 created: 2026-04-16
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - AI-Agent
   - Software-Engineering
@@ -147,7 +147,7 @@ CREAO 作者报告其团队中部分初级工程师适应较快；未进行匹�
 
 ## 管理能力层级视角
 
-[[Digital-Life-Kazke|数字生命卡兹克]]（2026）用人类管理粒度类比AI交互。2026-11-28回读Raw纠正：Fable 5半天是反事实设想，非同任务对照。Prompt、Harness和自主执行可组合，不按固定拟人职级排列；根据任务、权限、风险和结果实测选择，详见 [[AI-Capability-Management-Alignment]]。
+数字生命卡兹克（2026）用人类管理粒度类比AI交互。2026-11-28回读Raw纠正：Fable 5半天是反事实设想，非同任务对照。Prompt、Harness和自主执行可组合，不按固定拟人职级排列；根据任务、权限、风险和结果实测选择，详见 [[AI-Capability-Management-Alignment]]。
 
 ## 术语演化速度（2026-07 补充）
 

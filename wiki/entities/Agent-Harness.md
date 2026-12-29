@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-28
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -37,7 +37,6 @@ related_entities:
   - "[[Deterministic-Retrieval]]"
   - "[[NLAH]]"
   - "[[Agent-Ergonomics]]"
-  - "[[Kun-Chen]]"
   - "[[Retrieval-as-a-Subagent]]"
   - "[[Rubric-Based-Evaluation]]"
   - "[[Distinct-Principal-Identity]]"

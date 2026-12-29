@@ -5,7 +5,7 @@ aliases:
   - Agent Orchestration
 definition: "协调 Agent 及确定性执行器的任务、依赖、状态、权限边界、失败恢复与结果确认；可采用代码、工作流或模型辅助，不必另设 LLM 编排者"
 created: 2026-04-09
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - AI-Agent
   - OpenClaw
@@ -20,7 +20,6 @@ related_entities:
   - "[[Invisible-Orchestrator]]"
   - "[[Multi-Agent-System-Pathology]]"
   - "[[Captain-Mindset]]"
-  - "[[Kun-Chen]]"
 source_raw:
   - "[[20261019-meta-thin-orchestrator-data-agents]]"
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
@@ -176,7 +175,7 @@ OpenRouter（2026-10）把多模型系统拆成三个需分别设计的层：工
 - [[Invisible-Orchestrator]] — 编排层隐藏权力和信息改写时的风险结构
 - [[Multi-Agent-System-Pathology]] — 多 Agent 编排成功后暴露的组织病理
 - [[Captain-Mindset]] — First Mate 作为 meta-orchestrator 的船长编排模式
-- [[Kun-Chen]] — First Mate / Treehouse 并行 worktree 编排工具链
+- Kun Chen — First Mate / Treehouse 并行 worktree 编排工具链
 - [[Orchestrators-Tax]] — 编排核心问题从"跑几个 agent"转为"什么配进入 orchestrator 上下文"
 
 ## 来源

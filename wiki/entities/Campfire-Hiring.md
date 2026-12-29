@@ -7,7 +7,7 @@ aliases:
   - Campfire Model
 definition: "用付费短期真实工作替代传统技术面试的招聘模式，通过实际协作而非模拟评估来筛选工程师"
 created: 2026-05-31
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -16,7 +16,6 @@ tags:
   - work-evolution
 related_entities:
   - "[[Signal-Problem-in-Hiring]]"
-  - "[[Steve-Yegge]]"
   - "[[Agentic-Engineering]]"
   - "[[AI-Era-Career-Skills]]"
 source_raw:
@@ -88,6 +87,6 @@ Cursor 招聘负责人描述的是相邻的工作样本评估实践，而非对�
 ## 关联概念
 
 - [[Signal-Problem-in-Hiring]] — Campfire Hiring 解决的核心问题：面试信号差
-- [[Steve-Yegge]] — 概念提出者，35 年面试经验
+- Steve Yegge — 概念提出者，35 年面试经验
 - [[Agentic-Engineering]] — AI 时代工程师角色变化，评估方式需要相应变化
 - [[AI-Era-Career-Skills]] — AI 时代工作评估标准的变化

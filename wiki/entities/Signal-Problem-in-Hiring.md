@@ -7,7 +7,7 @@ aliases:
   - Interview Signal Problem
 definition: "在有限、可能有偏的观测下预测未来岗位表现的招聘测量问题"
 created: 2026-05-31
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -16,7 +16,6 @@ tags:
   - decision-making
 related_entities:
   - "[[Campfire-Hiring]]"
-  - "[[Steve-Yegge]]"
   - "[[Decision-Quality]]"
 source_raw:
   - "[[20260529-last-technical-interview]]"
@@ -70,5 +69,5 @@ Ward 描述部分岗位采用较长现场项目，同时让候选人观察团队
 ## 关联概念
 
 - [[Campfire-Hiring]] — 候选解决方案，需比较净效用
-- [[Steve-Yegge]] — 问题识别者
+- Steve Yegge — 问题识别者
 - [[Decision-Quality]] — 更广泛的决策质量问题：如何在有限信息下做出高质量决策

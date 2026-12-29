@@ -7,7 +7,7 @@ aliases:
   - Post-AGI Economy
 definition: "研究高度自动化或假设AGI条件下的稀缺性、生产、要素收入、分配及制度变化的主题标签"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 tags:
   - AGI
   - labor
@@ -20,8 +20,6 @@ related_entities:
   - "[[Drip-Scenario]]"
   - "[[O-Ring-Effect]]"
   - "[[Intrinsic-Wealth-Accumulation]]"
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
   - "[[Google-DeepMind]]"
   - "[[Epoch-AI]]"
   - "[[Allocation-Economy]]"
@@ -62,6 +60,6 @@ source_raw:
 
 ## 关联概念
 
-- [[Alex-Imas]]、[[Phil-Trammell]]、[[Dwarkesh-Patel]]、[[Epoch-AI]]、[[Google-DeepMind]]
+- Alex Imas、Phil Trammell、Dwarkesh Patel、[[Epoch-AI]]、[[Google-DeepMind]]
 - [[Allocation-Economy]]、[[AI-Labor-Bottleneck-Shift]]、[[Always-On-Economy]] — 相邻问题，非必然继承
 - [[Relational-Sector]]、[[Demand-Collapse]]、[[O-Ring-Effect]]、[[Intrinsic-Wealth-Accumulation]]

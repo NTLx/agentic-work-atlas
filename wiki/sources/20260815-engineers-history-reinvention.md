@@ -2,7 +2,7 @@
 type: source-summary
 title: "Engineers will do anything to avoid learning from history"
 created: "2026-08-19"
-updated: "2026-11-28"
+updated: 2026-12-29
 tags:
   - source-summary
   - software-history
@@ -42,7 +42,7 @@ canonical_url: "https://horn.gg/blog/engineers-will-do-anything-to-avoid-learnin
 
 ### 关联概念
 
-- [[Horn]]
+- David Horn
 - [[Mythical-Man-Month]]
 - [[Harness-Engineering]]
 - [[Agent-Orchestration]]

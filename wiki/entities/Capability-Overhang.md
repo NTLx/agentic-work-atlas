@@ -7,7 +7,7 @@ aliases:
   - Capability overhang
 definition: "给定模型、工具、环境、成本及验收条件下可实现任务能力与实际采用的候选落差，不代表统一使用率定律"
 created: "2026-08-17"
-updated: "2026-11-29"
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -15,7 +15,6 @@ tags:
   - ai-era
   - openai
 related_entities:
-  - "[[Ian-Silber]]"
   - "[[OpenAI-Design-Team]]"
   - "Broad-Spectrum-User（forward reference，单源待建）"
   - "[[Just-Do-Less]]"
@@ -50,6 +49,6 @@ source_raw:
 
 ## 关联概念
 
-- [[Ian-Silber]]、[[OpenAI-Design-Team]]、[[Just-Do-Less]]
+- Ian Silber、[[OpenAI-Design-Team]]、[[Just-Do-Less]]
 - [[Systems-Thinking]]、[[Model-Manager]]、[[Taste]]
 - [[AI-Adoption-Barbell]]、[[Vibe-Coding]] — 候选关联，非共同统计规律

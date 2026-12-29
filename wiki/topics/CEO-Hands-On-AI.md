@@ -3,7 +3,7 @@ type: topic
 title: CEO 亲手用 AI
 description: "高管直接AI实践、组织学习、原型治理与生产验收之间的候选关系及证据边界"
 created: 2026-06-01
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -13,7 +13,6 @@ tags:
   - vibe-coding
 related_entities:
   - "[[Paul-Graham]]"
-  - "[[Guillermo-Rauch]]"
   - "[[Founder-Mode]]"
   - "[[Vibe-Coding]]"
   - "[[Coding-Agents]]"

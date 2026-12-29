@@ -5,7 +5,7 @@ aliases:
   - Lean Stack
 definition: "按产品实际约束降低持续技术与运营成本的最小充分技术栈；SQLite+Go+单机 VPS 是个人实践案例，不是固定定义"
 created: 2026-04-15
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -13,7 +13,6 @@ tags:
   - bootstrap
   - indie-developer
 related_entities:
-  - '[[Steve-Hanov]]'
   - '[[Specialized-Small-Models]]'
   - '[[Token-Supply-Chain]]'
 
@@ -87,4 +86,4 @@ Tomasz Tunguz 的 “minimill” 案例把 Lean-Stack 从低成本软件栈扩�
 - Anti-Enterprise-Mindset — 不买"万一"的账
 - Runway-Math — 低成本的数学逻辑
 - [[Constraint-Driven-Engineering]] — 约束决定技术选择
-- [[Steve-Hanov]] — 实践者
+- Steve Hanov — 实践者

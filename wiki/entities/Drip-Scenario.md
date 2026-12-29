@@ -7,7 +7,7 @@ aliases:
   - Drip Displacement
 definition: "Alex Imas 在 Dwarkesh 对谈中提出的情景假说：劳动者持续向较低薪岗位迁移，累计损失可能不易被政治系统及时识别；不等于持续失业，也不是对未来时长或损失规模的估计。"
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,7 +17,6 @@ related_entities:
   - "[[Messy-Middle]]"
   - "[[Relational-Sector]]"
   - "[[AGI-Economics]]"
-  - "[[Alex-Imas]]"
   - "[[AI-Labor-Bottleneck-Shift]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
@@ -47,4 +46,4 @@ source_raw:
 - [[AGI-Economics]] — 自动化后的稀缺与分配问题
 - [[Relational-Sector]] — 人类参与偏好可能影响替代路径
 - [[AI-Labor-Bottleneck-Shift]] — 劳动力需求与任务变化
-- [[Alex-Imas]] — 对谈提出者
+- Alex Imas — 对谈提出者

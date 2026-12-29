@@ -7,7 +7,7 @@ aliases:
   - 前线部署工程师
 definition: "嵌入客户实际环境，结合平台、数据、工具与业务流程解决生产问题，并在适用时将现场经验沉淀为可复用能力的工程角色；不限生成式AI"
 created: 2026-05-18
-updated: 2026-12-07
+updated: 2026-12-29
 tags:
   - career
   - AI-industry
@@ -26,7 +26,6 @@ related_entities:
   - "[[Evaluation-Set]]"
   - "[[Tacit-Knowledge-Lock-In]]"
   - "[[Layered-AI-Sourcing]]"
-  - "[[Guillermo-Rauch]]"
   - "[[Founder-Mode]]"
 source_raw:
   - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
@@ -149,7 +148,7 @@ Carlos E. Perez 在回应 [[Paul-Graham]] 的"CEO 必须亲手用 AI"帖子时�
 
 这是Perez经历史聚合转引的组织配置建议，非所有CEO必须配FDE的证据；可作为CEO获得专业支持的候选方式——不是替代 CEO 亲自使用 AI（[[Founder-Mode]]），而是帮助非技术背景的高管理解和有效使用 AI 工具。
 
-与 [[Guillermo-Rauch]] 的"CEO 回归编码"形成互补：CEO 亲手 vibe coding 提高对 AI 能力边界的理解，FDE 帮助 CEO 把这种理解转化为生产级决策。
+与 Guillermo Rauch 的"CEO 回归编码"形成互补：CEO 亲手 vibe coding 提高对 AI 能力边界的理解，FDE 帮助 CEO 把这种理解转化为生产级决策。
 
 ## 关联概念
 

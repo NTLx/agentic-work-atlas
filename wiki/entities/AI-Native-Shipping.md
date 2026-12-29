@@ -6,7 +6,7 @@ aliases:
   - AI 原生发布
 definition: "用研究预览、轻量协作和工程师自主发布压缩产品迭代周期的 AI 原生交付模式"
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-29
 tags:
   - AI
   - product-management
@@ -14,7 +14,6 @@ tags:
 related_entities:
   - "[[User-Story-Mapping]]"
   - "[[Shared-Understanding]]"
-  - "[[Cat-Wu]]"
   - "[[Research-Preview]]"
   - "[[PM-in-AI-Era]]"
   - "[[Claude-Code-CLI]]"

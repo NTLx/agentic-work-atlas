@@ -2,7 +2,7 @@
 type: source-summary
 title: "AGI 之后什么仍然稀缺？Imas 与 Trammell 在 Dwarkesh 上的对谈"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -50,6 +50,6 @@ canonical_url: "https://www.dwarkesh.com/p/alex-imas-phil-trammell"
 
 - [[Relational-Sector]]、[[Messy-Middle]]、[[AGI-Economics]]、[[Drip-Scenario]]
 - [[O-Ring-Effect]]、[[Demand-Collapse]]、[[Intrinsic-Wealth-Accumulation]]
-- [[Alex-Imas]]、[[Phil-Trammell]]、[[Dwarkesh-Patel]]、[[Google-DeepMind]]、[[Epoch-AI]]
+- Alex Imas、Phil Trammell、Dwarkesh Patel、[[Google-DeepMind]]、[[Epoch-AI]]
 - [[Allocation-Economy]]、[[Always-On-Economy]]、[[Jevons-Paradox-for-Knowledge-Work]]、[[AI-Labor-Bottleneck-Shift]]
 - [[Input-Output-Outcome]]、[[Alignment-Tax]]、[[AI-Era-Career-Skills]]、[[Forward-Deployed-Engineer]]

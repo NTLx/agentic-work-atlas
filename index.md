@@ -17,7 +17,7 @@ tags:
 
 | 指标 | 数值 |
 |-----|------|
-| Entity 页面 | 430 个 |
+| Entity 页面 | 413 个 |
 | Topic 页面 | 38 个 |
 | Comparison 页面 | 21 个 |
 | Raw 文章 | 422 个 |
@@ -117,7 +117,6 @@ tags:
 | [[GraphRAG\|GraphRAG]] | knowledge graph + 预生成 community reports 解决 global query blind spot | ByteByteGo 2026-08 |
 | [[Agentic-RAG\|Agentic RAG]] | 用 LLM classifier 按 query 类型路由到不同 retrieval strategy | ByteByteGo 2026-08 |
 | [[Citizens-Agents-Experts-Framework\|Citizens Agents Experts Framework]] | Citizens 任何能 build 的人 + Agents 执行 + Experts 治理 | Rachel Laycock 2026-08 |
-| [[Rachel-Laycock\|Rachel Laycock]] | Thoughtworks CTO，AI 时代 engineering judgment 是真正稀缺 | Rachel Laycock 2026-08 |
 
 #### 组织与变革
 | Entity | 定义 | 来源 |
@@ -132,7 +131,6 @@ tags:
 | [[wiki/entities/AI-Capability-Management-Alignment\|AI Capability-Management Alignment（AI 能力-管理对齐）]] | 不同能力层级的 AI 需要不同管理方式，与管理人的能力-委派匹配模型同构 | 数字生命卡兹克 |
 | [[wiki/entities/Agent-Adoption-Curve\|Agent Adoption Curve（智能体采纳曲线）]] | 智能体工具采纳的典型模式：开发者先采用，随后非开发者增速反超 | OpenAI Economic Research |
 | [[wiki/entities/Context-Advantage\|Context Advantage（上下文优势）]] | Andrew Ng 提出：人类在 AI 时代的不可替代性源于信息不对称而非品味 | Loop Engineering |
-| [[wiki/entities/Kun-Chen\|Kun Chen]] | 前 L8 Principal Engineer，AXI / No Mistakes / First Mate 工具链作者 | L8 Principal Agentic Workflow |
 | [[wiki/entities/Pro-Worker-AI\|Pro-Worker AI（亲劳动者 AI）]] | 使人类专业知识更有价值而非更不必要的 AI 方向，核心机制是新任务创建 | Hamilton Project |
 | [[wiki/entities/Task-Framework\|Task Framework（任务框架）]] | Acemoglu/Autor 的技术变革五分类——以任务为分析单元区分自动化与新任务创建 | Hamilton Project |
 | [[wiki/entities/Task-Crossover\|Task Crossover（任务跨界）]] | 历史上属于某职业的任务大量出现在其他职业从业者的 AI 使用中——分工重组先于职位描述变化 | OpenAI Work at the Frontier |

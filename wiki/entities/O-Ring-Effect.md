@@ -7,7 +7,7 @@ aliases:
   - Task Bottleneck Inversion
 definition: "任务质量共同影响产出的互补型生产模型；局部自动化可能改变剩余任务的边际价值，但就业与工资结果依赖质量、成本及需求"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,8 +17,6 @@ related_entities:
   - "[[Relational-Sector]]"
   - "[[AGI-Economics]]"
   - "[[AI-Labor-Bottleneck-Shift]]"
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
 ---
@@ -56,4 +54,4 @@ Imas在2026-06-04对谈L319–322说明，自动化九项任务、保留一项�
 
 - [[AGI-Economics]]、[[Relational-Sector]]
 - [[AI-Labor-Bottleneck-Shift]]、[[Task-Horizon]]、[[Allocation-Economy]]
-- [[Alex-Imas]]、[[Phil-Trammell]]
+- Alex Imas、Phil Trammell

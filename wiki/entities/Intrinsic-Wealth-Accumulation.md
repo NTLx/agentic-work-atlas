@@ -7,7 +7,7 @@ aliases:
   - Unsatiated Capital Accumulation
 definition: "持续积累资源的内在或工具性偏好，在持久净积累优势及制度条件下可能导致财富集中"
 created: 2026-06-06
-updated: 2026-11-29
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -15,9 +15,6 @@ tags:
   - capital-share
 related_entities:
   - "[[AGI-Economics]]"
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
-  - "[[Dwarkesh-Patel]]"
   - "[[Allocation-Economy]]"
   - "[[AI-Labor-Bottleneck-Shift]]"
 source_raw:
@@ -45,5 +42,5 @@ source_raw:
 
 ## 关联概念
 
-- [[AGI-Economics]]、[[Alex-Imas]]、[[Phil-Trammell]]、[[Dwarkesh-Patel]]
+- [[AGI-Economics]]、Alex Imas、Phil Trammell、Dwarkesh Patel
 - [[Allocation-Economy]]、[[Messy-Middle]]、[[Relational-Sector]]

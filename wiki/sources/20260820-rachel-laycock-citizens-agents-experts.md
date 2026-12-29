@@ -2,7 +2,7 @@
 type: source-summary
 title: "Citizens Build, Agents Execute, Experts Govern"
 created: 2026-08-20
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - source-summary
   - engineering-judgment
@@ -57,7 +57,7 @@ canonical_url: "https://martinfowler.com/rachels-ramblings/citizens-agents-exper
 ## 关联概念
 
 - [[Citizens-Agents-Experts-Framework]]（新建）— 三分法本身
-- [[Rachel-Laycock]]（新建）— Thoughtworks CTO
+- Rachel Laycock（文章作者）— Thoughtworks CTO
 - [[AI-Era-Career-Skills]]（已有）— engineer skill 转型
 - [[Captain-Mindset]]（已有）— experts 角色对应
 - [[AI-Native-Engineering-Org]]（已有）— 组织形态调整

@@ -6,7 +6,7 @@ aliases:
   - AI 时代的产品经理
 definition: "AI 辅助产品开发中，PM 可从部分执行协调转向问题选择、目标与验收、共享上下文和反馈回路设计；需按组织、任务和风险配置职责"
 created: 2026-05-08
-updated: 2026-12-23
+updated: 2026-12-29
 tags:
   - product-management
   - AI-era
@@ -14,7 +14,6 @@ tags:
 related_entities:
   - "[[Shared-Understanding]]"
   - "[[User-Story-Mapping]]"
-  - "[[Cat-Wu]]"
   - "[[AI-Native-Shipping]]"
   - "[[Cross-Disciplinary-Generalist]]"
   - "[[Taste]]"

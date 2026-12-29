@@ -7,14 +7,13 @@ aliases:
   - Security as Proof of Work
 definition: "Drew Breunig提出的安全经济学类比：自动化搜索预算可能影响攻防，但安全结果还依攻击面、验证、修复、控制和实际部署；非计算量决定安全性的定律"
 created: 2026-04-21
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - cybersecurity
   - ai-security
 evidence_level: medium
 claim_type: mixed
 related_entities:
-  - '[[Drew-Breunig]]'
   - '[[Mythos]]'
   - '[[Security-Hardening-Phase]]'
   - '[[Agentic-Engineering]]'
@@ -68,7 +67,7 @@ Anil Madhavapeddy 记录的 cohttp 修复显示，防御侧风险分析还需考
 
 ## 关联概念
 
-- [[Drew-Breunig]] — 提出者
+- Drew Breunig — 提出者
 - [[Mythos]] — Anthropic通用前沿模型及后续受限模型家族
 - [[Security-Hardening-Phase]] — 作者建议的安全硬化阶段，非强制顺序
 - [[Agentic-Engineering]] — 受影响的编程范式

@@ -6,13 +6,12 @@ aliases:
   - 模型自省
 definition: "让模型生成对自身错误或行为的解释，用于提出调试假设与归纳行为模式；其自述不等同于对真实内部机制的直接读取"
 created: 2026-05-08
-updated: 2026-12-27
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
   - AI
 related_entities:
-  - "[[Cat-Wu]]"
   - "[[Jagged-Intelligence]]"
   - "[[AI-Psychosis]]"
   - "[[Product-Overhang]]"

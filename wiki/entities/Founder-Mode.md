@@ -6,14 +6,13 @@ aliases:
   - 创始人模式
 definition: "Paul Graham 2024年提出的创始人深度参与管理的观点，质疑CEO只能通过直接下属了解公司；不是经验证的统一管理模式。"
 created: 2026-06-01
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - management
   - entrepreneurship
   - startup
 related_entities:
   - "[[Paul-Graham]]"
-  - "[[Guillermo-Rauch]]"
   - "[[Vibe-Coding]]"
   - "[[Coding-Agents]]"
 source_raw:
@@ -78,7 +77,7 @@ Founder Mode 在 AI 时代面临一个核心张力：CEO 应该亲手使用 AI�
 ## 关联概念
 
 - [[Paul-Graham]] - 概念提出者
-- [[Guillermo-Rauch]] - AI 时代的 Founder Mode 实践者
+- Guillermo Rauch - AI 时代的 Founder Mode 实践者
 - [[Vibe-Coding]] - CEO 亲手用 AI 编码的实践
 - [[Coding-Agents]] - 使 CEO 回归编码成为可能的技术基础
 - [[Forward-Deployed-Engineer]] - 可以作为 CEO 的 AI 能力补充

@@ -7,7 +7,7 @@ aliases:
   - Do Less
 definition: "Ian Silber提出的克制设计原则：先确认需求，适当复用或扩展现有功能，按成熟度及后果分配设计投入"
 created: "2026-08-17"
-updated: "2026-11-29"
+updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
@@ -16,7 +16,6 @@ tags:
   - method
   - openai
 related_entities:
-  - "[[Ian-Silber]]"
   - "[[OpenAI-Design-Team]]"
   - "[[Systems-Thinking]]"
   - "[[Capability-Overhang]]"
@@ -51,5 +50,5 @@ source_raw:
 
 ## 关联概念
 
-- [[Ian-Silber]]、[[OpenAI-Design-Team]]、[[Systems-Thinking]]
+- Ian Silber、[[OpenAI-Design-Team]]、[[Systems-Thinking]]
 - [[Capability-Overhang]]、[[Build-First-Business-Ontology]]、[[Taste]]

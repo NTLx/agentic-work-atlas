@@ -8,7 +8,7 @@ aliases:
   - 三分法
 definition: "Rachel Laycock (Thoughtworks CTO, 2026-08) 提出的 AI 时代价值流动框架——Citizens 任何能 turn ideas into working software 的人 + Agents 执行（write/refactor/test/fix/iterate）+ Experts 治理（架构/安全/韧性/operability/compliance/cost）；作者提出的价值流动视角，不是岗位分类；共享治理机制可能放大专家决策影响，未量化效果"
 created: 2026-08-20
-updated: 2026-12-14
+updated: 2026-12-29
 tags:
   - organization
   - engineering-judgment
@@ -17,7 +17,6 @@ tags:
 evidence_level: medium
 claim_type: mixed
 related_entities:
-  - "[[Rachel-Laycock]]"
   - "[[AI-Era-Career-Skills]]"
   - "[[Captain-Mindset]]"
   - "[[AI-Native-Engineering-Org]]"
@@ -131,7 +130,7 @@ Rachel 自陈："I'm not convinced that was ever the real scarcity, but that's p
 
 ## 关联概念
 
-- [[Rachel-Laycock]] — 框架提出者
+- Rachel Laycock — 框架提出者
 - [[AI-Era-Career-Skills]] — skill 转型展开
 - [[Captain-Mindset]] — experts 对应 captain
 - [[AI-Native-Engineering-Org]] — 组织形态调整

@@ -6,14 +6,13 @@ aliases:
   - 研究预览
 definition: "将发布从重型承诺降维为轻量试探的产品策略——功能以\"早期实验版本\"上线，收集反馈，不保证长期支持"
 created: 2026-05-08
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
   - product-management
   - AI
 related_entities:
-  - "[[Cat-Wu]]"
   - "[[AI-Native-Shipping]]"
   - "[[Product-Overhang]]"
   - "[[PM-in-AI-Era]]"

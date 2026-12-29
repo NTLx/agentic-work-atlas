@@ -2,7 +2,7 @@
 type: source-summary
 title: "Why I remain a skeptic"
 created: "2026-08-19"
-updated: "2026-12-03"
+updated: 2026-12-29
 tags:
   - source-summary
   - ai-skepticism
@@ -41,7 +41,7 @@ canonical_url: "https://blog.jsbarretto.com/post/i-remain-a-skeptic"
 
 ## 关联概念
 
-- [[Joshua-Barretto]]、[[Peter-Naur]]
+- Joshua Barretto、[[Peter-Naur]]
 - [[Generation-Verification-Asymmetry]]、[[Jevons-Paradox-for-Knowledge-Work]]
 - [[Taste]]、[[Specificity]]
 - [[20250710-metr-early-2025-ai-experienced-os-dev-study]]、[[20260227-cui-three-field-experiments-ai-coding-productivity]]

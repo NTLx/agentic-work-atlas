@@ -7,7 +7,7 @@ aliases:
   - AGI 转型中间期
 definition: "Imas 与 Trammell 对谈讨论的转型风险情景：AI 替代岗位，但新增财富不足以轻松支持受影响劳动者；并非固定持续时间、失业率或新增岗位阈值。"
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -17,9 +17,6 @@ related_entities:
   - "[[Drip-Scenario]]"
   - "[[Relational-Sector]]"
   - "[[AGI-Economics]]"
-  - "[[Alex-Imas]]"
-  - "[[Phil-Trammell]]"
-  - "[[Dwarkesh-Patel]]"
   - "[[AI-Labor-Bottleneck-Shift]]"
 source_raw:
   - "[[20260604-dwarkesh-agi-scarcity]]"
@@ -61,6 +58,6 @@ Messy Middle 关注资源与分配缺口，Drip Scenario 关注工资/岗位损�
 | [[AI-Era-Career-Skills]] | drip 期间能力迁移成为关键 |
 
 ## 关联概念
-- [[Alex-Imas]] — 主张 drip 比 shock 更政治危险
-- [[Phil-Trammell]] — 主张大冲击 case 是窄概率
-- [[Dwarkesh-Patel]] — 主持播客
+- Alex Imas — 主张 drip 比 shock 更政治危险
+- Phil Trammell — 主张大冲击 case 是窄概率
+- Dwarkesh Patel — 主持播客
