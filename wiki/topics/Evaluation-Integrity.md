@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-17
+updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
@@ -42,9 +42,16 @@ source_raw:
   - "[[20260804-openai-third-party-cyber-evaluation-boundaries]]"
   - "[[20260826-openai-hf-incident-road-ahead]]"
   - "[[20260727-hf-agent-intrusion-technical-timeline]]"
+  - "[[20261204-x-poteto-agent-instructions-ablation]]"
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Agent 指令消融：预注册、盲评和工具能力混杂（2026-12）
+
+[[20261204-x-poteto-agent-instructions-ablation]] 是一条**未实际给出消融结果**的实验方法帖。作者提出按真实任务和预设评分标准对 A（全部 Instructions/Skills）、B（领域指令）、C（最小根指令）各运行 3 次新鲜隔离试验，并去除分支名/SHAs 等标识，对 diff 和构建产物进行盲评；还需审计文件是否实际读取，避免把存在于提示词与执行时检索混淆。
+
+**本库方法审查**：1–2 任务与每组 3 次重复的样本规模极小；移除含工具、脚本的 Skill 会同时改变能力和上下文，混杂因果归因。完整测量需锁定模型/运行环境/权限/成本，保护安全与业务硬门禁，设置独立持留测试和回滚路径；不可因聚合分数不显著或文件未被打开就盲目删除必要规则。
 
 ## Dyno：能力测试与现实证据、风险治理分层（2026-12）
 

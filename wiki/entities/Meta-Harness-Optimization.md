@@ -9,7 +9,7 @@ aliases:
   - Harness-as-Optimization-Target
 definition: "把包裹模型的 harness 本身作为优化目标、由 Meta-Harness Optimizer 在外层反馈环中根据 rollout 证据递归改写 harness 代码的范式——模型参数 θ 在整个过程中保持固定。这是相对 [[Recursive-Self-Improvement|模型层 RSI]] 的镜像层：前者优化模型，后者优化系统"
 created: 2026-08-16
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - AI-Agent
   - harness-engineering
@@ -29,6 +29,7 @@ source_raw:
   - "[[20261027-ai2-novelty-bench]]"
   - "[[20261113-oreilly-what-makes-agent-self-evolving]]"
   - "[[20260815-autodesign-meta-harness-optimization]]"
+  - "[[20261204-x-poteto-agent-instructions-ablation]]"
 ---
 
 # Meta-Harness Optimization
@@ -53,6 +54,12 @@ source_raw:
 
 > [!definition] 定义
 > **Meta-Harness Optimization** 是把包裹模型的 harness H 本身作为优化目标、由 Meta-Harness Optimizer P 在外层反馈环中根据 rollout 证据递归改写 harness 代码的范式——模型参数 π_θ 在整个过程中保持固定。AutoDesign (Luo et al., 2026) 是学术海报任务的实验实例（不主张首创或工业规模验证）：用 224 subagent 调用 + ≥123 递归迭代 + 54 harness updates，在 7 天内演化出 paper-to-poster 的 DesignHarness。
+
+## poteto：规则迁移与盲法消融的外层控制（2026-12）
+
+[[20261204-x-poteto-agent-instructions-ablation]] 给出面向既有 AGENTS.md、Skills、Cursor Rules 的四步建议：逐条盘点并分类 → 将强制规则迁入代码/类型/CI → 在固定仓库、预算、工具与验收合同下对完整/领域/最小指令进行隔离盲法 A/B/C → 用预注册规则决定去留，并将复发故障固化为 Lint/Test。
+
+**与 Meta-Harness Optimization 的关系**：这是简化控制面的候选实验设计，不是已运行的优化案例。每条件仅 3 次、任务 1–2 个不足以支持稳定的普遍性能断言；更大规模实验应保护独立 holdout、安全不变量、评分者盲法及任务代表性，避免多个文件同时变化带来的归因混淆。
 
 ## 关键数据点
 

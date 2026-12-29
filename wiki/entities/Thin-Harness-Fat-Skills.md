@@ -5,7 +5,7 @@ aliases:
   - Thin Harness Fat Skills
 definition: "一种 Agent 架构取向：把领域知识和可复用工作方法尽量封装为 Skills，同时让 Harness 聚焦跨任务的上下文、权限、工具、验证与运行时控制；‘薄/厚’是复杂度放置的权衡，不是普遍定律。"
 created: 2026-05-13
-updated: 2026-11-28
+updated: 2026-12-29
 tags:
   - AI
   - agent
@@ -25,6 +25,7 @@ source_raw:
   - "[[The Anatomy of an Agent Harness]]"
   - "[[20260803-google-agent-skills-build-test-scale]]"
   - "[[2608.19880-envharness-agent-learning]]"
+  - "[[20261204-x-poteto-agent-instructions-ablation]]"
 ---
 
 # Thin-Harness-Fat-Skills
@@ -39,6 +40,12 @@ source_raw:
 - [[GBrain]] 与知识系统案例提供这种设计取向；不证明知识覆盖必然是最大瓶颈或新增Skill的边际价值必然高于平台优化。
 - [[20260803-google-agent-skills-build-test-scale]] 描述Google内部OWNERS、EVAL、lint、链接及提交/每周评测。维护责任转移而非消失；这些内部约定不是所有Skill的通用格式。已回查 [Agent Skills specification](https://agentskills.io/specification)：SKILL.md必需，脚本/参考材料/资产可选，allowed-tools仍为实验性字段。声明不等于运行时强制权限。
 - [[2608.19880-envharness-agent-learning]] 讨论通过环境包装及阶段/契约改变交互条件；只支持 Harness 有必要承载跨任务控制的可能性，不证明某种厚度普遍最佳。
+
+## Skill 是否真正带来质量增量，应与其文字长度分开测量（2026-12）
+
+[[20261204-x-poteto-agent-instructions-ablation]] 将 Agent-facing 文本分为：重复代码事实、可用编译器/Lint/Test 强制执行的规则、不可机械化的判断。作者建议先把可执行项搬到可信控制层，再通过匿名化的 A/B/C 指令消融评测 Skill/规则的增量，而不是假设 Skills 越多越有效。
+
+**本库综合**：Skill 可以同时包含提示词、脚本、引用和工具入口；移除整个 Skill 可能改变可用能力，不能被称为“只删文字”。应保持工具/环境/执行权限和安全门禁不变，先实验性关闭明确的文字层，再依据真实质量、成本、失败路径和关键不变量决定保留或撤回。原帖未报告可复现性能数据。
 
 ## 前提与局限性
 

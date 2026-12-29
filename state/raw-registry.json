@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261204-x-poteto-agent-instructions-ablation.md": {
+      "archived_at": "2026-12-29T08:28:00+08:00",
+      "body_sha256": "31ecac4d41392b557d39b3195ec6db0662a0122807a4a52cd67383d0d30eb9c3",
+      "canonical_url": "https://x.com/poteto/status/2128595523787431957",
+      "compiled_at": "2026-12-29T08:28:00+08:00",
+      "object_sha256": "889b36095d93e80492e2300d5dcc3b2d4926b0000b7099dec026604118f2b39b",
+      "object_size": 2299,
+      "raw_file": "20261204-x-poteto-agent-instructions-ablation.md",
+      "raw_object_key": "raw/2026/12/20261204-x-poteto-agent-instructions-ablation/889b36095d93e80492e2300d5dcc3b2d4926b0000b7099dec026604118f2b39b.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261204-x-poteto-agent-instructions-ablation.md",
+      "updated_at": "2026-12-29T08:28:00+08:00"
+    },
     "20261202-openrouter-rag-vs-cag.md": {
       "archived_at": "2026-12-28T10:00:00+08:00",
       "body_sha256": "54f23399103204be1a1ecb4db11257bac025f1e7e9c3ae7e99deee784e54fbaa",
