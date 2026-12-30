@@ -1,5 +1,35 @@
 {
   "items": {
+    "20261230-anthropic-your-thoughts-on-ai.md": {
+      "archived_at": "2026-12-30T13:24:21.750Z",
+      "body_sha256": "55c1a67983789c388bf30b2cfd8047558c95386a1d17a1366c01094c991f432f",
+      "canonical_url": "https://www.anthropic.com/institute/your-thoughts-on-ai/",
+      "compiled_at": "2026-12-30T13:24:21.750Z",
+      "object_sha256": "3f6a6be160cea332067c52d2544b1e93c5c6b51a2c7db8cbbb3ccf9ca59942fc",
+      "object_size": 26817,
+      "raw_file": "20261230-anthropic-your-thoughts-on-ai.md",
+      "raw_object_key": "raw/2026/12/20261230-anthropic-your-thoughts-on-ai/3f6a6be160cea332067c52d2544b1e93c5c6b51a2c7db8cbbb3ccf9ca59942fc.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261230-anthropic-your-thoughts-on-ai.md",
+      "updated_at": "2026-12-30T13:24:21.750Z"
+    },
+    "20261210-openai-cryoanalysisbench-molecular-structures.md": {
+      "archived_at": "2026-12-30T13:24:21.750Z",
+      "body_sha256": "6021c026e601f97c25e28fce102c395158a42270279e3f6dc267d1f63fc64c65",
+      "canonical_url": "https://openai.com/zh-Hans-CN/index/reconstructing-molecular-structures-with-ai/",
+      "compiled_at": "2026-12-30T13:24:21.750Z",
+      "object_sha256": "04c7e57b8594fbb60f4fd589597651203654f52c78c801274fe54aa91e012ba7",
+      "object_size": 13443,
+      "raw_file": "20261210-openai-cryoanalysisbench-molecular-structures.md",
+      "raw_object_key": "raw/2026/12/20261210-openai-cryoanalysisbench-molecular-structures/04c7e57b8594fbb60f4fd589597651203654f52c78c801274fe54aa91e012ba7.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261210-openai-cryoanalysisbench-molecular-structures.md",
+      "updated_at": "2026-12-30T13:24:21.750Z"
+    },
     "20261209-anthropic-political-economy-multi-agent-governance.md": {
       "archived_at": "2026-12-30T07:49:58.353Z",
       "body_sha256": "b5d6c1bf21b1aba3702fb4dde83158a789f59855a54840495be407726e559f8e",

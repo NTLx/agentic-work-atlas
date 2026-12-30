@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261210-openai-cryoanalysisbench-molecular-structures]]"
   - "[[20261209-transluce-eu-ai-office-harmful-manipulation]]"
   - "[[20261209-openai-mazda-astra-automotive-design]]"
   - "[[20261208-factory-enterprise-intelligence-index]]"
@@ -53,6 +54,13 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Cryo-EM 科研评测：分辨率、主链相似、原子几何、真实功能是不同 Oracle（2026-12）
+
+[[20261210-openai-cryoanalysisbench-molecular-structures]]（OpenAI “深入了解 CryoAnalysisBench”“结果”）显示在 **100 项异构任务**中应严格区分 `density-map reconstruction`、`atomic model building`、`end-to-end pipeline` 和 `local resolution refinement`。作者报告部分样本 **1.50–3.17 Å** 的 half-map 分辨率，以及超过 **80% 复合物**的 Cα 主链 **lDDT≥0.85**；这两个量分别测 map 分辨率和 Cα 几何近似，不能解释成真实蛋白功能/治疗安全或全部原子位置准确。原文对 MAVS 的 **FSC=0.5** 与多数密度图的 **FSC=0.143** 必须独立标识；不同示意运行的 20S **2.2 Å** 和结果列示 **2.03 Å** 也应保持原试验条件与来源位置。
+
+需要核验的潜在偏差是 reference structure 训练污染、半图独立性与 mask、模型/工具链参数、原子模型与 map 的过拟合、盲测 holdout、负例、不同复合物难度及算力/人员成本；这是本库提出的 QA 清单，**非研究已确认存在作弊或泄漏的证据**。OpenAI 的完整预印本本轮因 PDF 超限未阅读，因此以上是官方文章层面的边界分析，不把厂家单项分辨率等同于 CryoAnalysisBench 的全范围专家替代能力。与 [[20261208-factory-enterprise-intelligence-index]] 的评分器正确性、[[20261209-openai-mazda-astra-automotive-design]] 的局部指标反转共同构成“终端目标与可测代理的分离”原则。
+
 
 ## 欧盟有害操纵评测：评测真实性、运行时真实性与真实用户伤害之间的三层证据（2026-12）
 

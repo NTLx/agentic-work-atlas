@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Continual-Learning]]"
 source_raw:
+  - "[[20261210-openai-cryoanalysisbench-molecular-structures]]"
   - "[[20261209-openai-mazda-astra-automotive-design]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
@@ -33,6 +34,11 @@ source_raw:
 ---
 
 # Lab-in-the-Loop（实验室闭环）
+
+## CryoAnalysisBench：已采集实验数据的可重放科学流程，不是自主开展物理实验（2026-12）
+
+[[20261210-openai-cryoanalysisbench-molecular-structures]]（“利用 GPT‑6.2 Astra 智能体开展冷冻电镜分析”“结果”）让 Astra 处理 cryo-EM 已采集的原始 movie frames、构建密度图及原子模型，在有或无 RELION/Coot 的离线沙箱中迭代 QC。基准共 **100 项不同层级任务**，可对照存档专家结构做计算验收；部分重构结果接近专家分辨率，但初始颗粒/对称性决策错误会带入最终结构。这与此前 Mazda 的物理仿真、Dyno 的真实实验节省和 Leash 的 replay answer key 形成**反馈可信度分层**：测量数据可以是真实的，**其重处理/重建只是算法层新证据，并不会自动生成独立物理实验**。严谨闭环需记录原始 movie ID/版本、运动校正与挑选参数、half-map FSC、原子模型交叉验证、独立 QA 和数据使用边界。作者的无专用软件速度比较缺充足公开硬件/统计数据，且完整 PDF 本次超限未复核，不能因此默认生产实践应废弃成熟软件。
+
 
 ## Mazda Astra：物理仿真闭环与 Surrogate 优化的适用域（2026-12）
 

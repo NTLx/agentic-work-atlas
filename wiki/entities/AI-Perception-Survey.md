@@ -5,7 +5,7 @@ aliases:
   - AI 感知调查
 definition: "直接询问用户对 AI 能力、工作影响和未来期望的调查方法"
 created: 2026-06-30
-updated: 2026-12-28
+updated: 2026-12-30
 evidence_level: high
 claim_type: extracted
 tags:
@@ -14,11 +14,19 @@ related_entities:
   - "[[Labor-Market-Impact]]"
   - "[[AI-Autonomy]]"
 source_raw:
+  - "[[20261230-anthropic-your-thoughts-on-ai]]"
   - "[[20260626-anthropic-economic-index-june-2026-report]]"
   - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---
 
 # AI-Perception-Survey
+
+## Anthropic 49 万人访谈：规模大，但不等于总体代表性（2026-12）
+
+[[20261230-anthropic-your-thoughts-on-ai]]（主展示页 01–04；[官方分析](https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/)；[方法与局限](https://www.anthropic.com/institute/your-thoughts-on-ai/about/)）记录 2026-09-29 至 10-07 的 **490,074 份访谈、180 国**，其中截至 12-10 **187,098 份**经过同意和筛选公开。对象是注册至少两周的 Claude.ai、Claude Code 自愿参与用户，约 15 分钟、九个主问题及自适应追问；不具备对所有社会人群的随机抽样代表性。Claude 从 19,100 份访谈形成分类并由研究人员修订，随后为全部访谈自动标注；抽查有限、可以多标签、非英语有自动翻译噪声。公开子集 315 标签的 **97%** 与全量差异低于 **2pp**，仍有地区 Top 1 改变，公开样本本身存在额外选择偏差。
+
+**关键分母**：样本中就公司期待而言更安全 AI 为 **32%**、更易获取为 **27%**（多标签可重叠），高收入地区安全优先、较低收入地区付费/可达优先。在**谈及自身经济变化**的人中 **76%** 说变好、**24%** 说变差，而对身边其他人的有关叙述 **超过 80%** 是负面；这些都不是 490k 全体用户的就业结果、更不是实际工资/失业因果。工作、友谊、艺术是人们更愿意保留的空间，教育、工作、政府服务是更希望改善的领域，二者并不矛盾。**本库综合**：必须显式区分 `interview sample`、`conditional responding subset`、`Claude category tagging`、`actual labor outcome`；有偏的生活体验信号适合设计新需求和追踪反例，不宜直接制定“全国 AI 净收益率”或区域普及 KPI。与 [[20261202-anthropic-wellbeing-ai-use]] 对读，幸福感、感知和行为仍是不同测量层级。
+
 
 > [!warning] 证据身份与边界
 > 本页提取的是 Anthropic Economic Index 约 9,700 名 Claude 用户的调查结果与方法，不是对全体 AI 用户或劳动力市场的代表性测量；主观预期与遥测暴露度的差异也不构成因果证据。

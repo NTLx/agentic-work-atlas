@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261210-openai-cryoanalysisbench-molecular-structures]]"
   - "[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
@@ -45,6 +46,13 @@ source_raw:
 ---
 
 # Scientific Discovery AI（科学发现 AI）
+
+## CryoAnalysisBench：科学 Agent 从原始冷冻电镜数据到分子结构（2026-12）
+
+[[20261210-openai-cryoanalysisbench-molecular-structures]]（“CryoAnalysisBench 简介”“深入了解”“结果”）介绍 OpenAI 与 Ligo Biosciences 的 **100 项 cryo-EM** 基准：**50 密度图重构、30 原子模型构建、10 原始图像至模型端到端、10 局部分辨率改善**。数据涵盖 40 kDa–3.4 MDa 复合物与多种对称性/膜蛋白；GPT-6.2 Astra 在无网络的 Codex 沙箱中分析测量数据，某些无 RELION/Coot 软件条件下自行编写 GPU 运动校正、颗粒分类及精修代码。**脱铁铁蛋白 1.50 Å、β-半乳糖苷酶 1.76 Å、20S 蛋白酶体 2.03 Å** 是具体样本的校正半图分辨率，不是全 100 题的统计平均。作者称超过 **80% 复合物**的主链 **Cα lDDT≥0.85**，不等于全部原子模型完美、实验功能证实或高通量药物发现成功。
+
+**最重要的方法增量**是 `raw movies → motion correction → picking/classification → map reconstruction → atomic model → expert/geometry QC` 的可执行科研流程：Agent 的科学判断真正影响中间可观测 artifact，且早期错误可能累积污染最后答案。这是**真实已采集实验数据上的计算重放与软件开发**，不等于 live 实验闭环、实验室安全控制或无条件临床转化。参考已存档密度图的 FSC 与 Cα lDDT/MolProbity 是不同 Oracle；模型训练污染、masked FSC、数据拆分、GPU 成本与专家 QA 仍需验证。配套 [完整预印本](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) 本次因超出网页提取 50 MiB 限额未读，不宣称独立复现或完整方法核验。与 [[Lab-in-the-Loop]]、[[Evaluation-Integrity]]、[[20261209-openai-mazda-astra-automotive-design]] 互证：科学 Agent 的最终目标不应由单个代理指标代替。
+
 
 ## 公开天文数据中的 TNO 候选体：科研 Agent 的证据链是跨年代与留出观测（2026-12）
 
