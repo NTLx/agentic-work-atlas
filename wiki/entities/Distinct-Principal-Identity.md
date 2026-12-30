@@ -8,7 +8,7 @@ aliases:
   - Agent Principal
 definition: "AI Agent 使用独立身份而非继承用户凭证，实现清晰归因、受限权限和组织级审计追踪。从技术安全模式（service account）到企业组织集成（目录条目、角色分配、邮箱）的完整光谱。"
 created: 2026-07-13
-updated: 2026-11-28
+updated: 2026-12-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -23,11 +23,19 @@ related_entities:
   - "[[Policy-as-Code-for-Agent-Governance]]"
   - "[[Forward-Deployed-AI-Enablement]]"
 source_raw:
+  - "[[20261208-claude-workload-authorization-grant-agent-access]]"
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
   - "[[20260708-vercel-agent.md]]"
 ---
 
 # Distinct Principal Identity
+
+## WAG：稳定发行人＋工作负载身份，而非共享 Service Account（2026-12）
+
+[[20261208-claude-workload-authorization-grant-agent-access]] 补强独立 Agent Principal 的**跨系统可实现协议**：IETF [WAG v02](https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant) 将工作负载标识为受信 **WIdP issuer + opaque `sub`**，`sub` 在同一 issuer 下唯一、不可重新赋给其他 Agent；`nickname` 仅用于界面，**不得用于身份或授权**。WIdP 可以向目标 AS 声明角色/可选 scope，但 AS 必须执行自己的 scope/tenant policy，并由资源服务器验证派生的 access token。这个信任关系允许新 Agent 在无需逐个 OAuth client registration 的情况下申请权限，但**Agent 的可追踪身份不等于已批准的用户意图或越权动作**。
+
+Anthropic 公告称 Claude Tag 有 public beta、Managed Agents 有 private beta，Datadog/PostHog MCP 支持、Defakto 支持而 Okta 建设中，属于**公告所述时间点的厂商状态**，没有本库的跨系统实测。草案只处理 Agent **acting on their own behalf**；替用户执行需另设计 delegated principal/actor、approval 和审计链，不可把短期 Agent 令牌误当用户同意。详见 [[Workload-Identity-Federation]]、[[Policy-as-Code-for-Agent-Governance]]。
+
 
 > [!definition] 定义
 > **Distinct Principal Identity** 是 AI Agent 使用独立身份而非继承用户凭证来访问系统资源的架构模式。从技术安全层（service account、权限隔离）到企业组织集成层（目录条目、角色分配、邮箱、经理汇报线），形成完整光谱。

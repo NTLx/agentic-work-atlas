@@ -8,7 +8,7 @@ aliases:
   - OIDC Federation
 definition: "通过预配置的信任关系将工作负载身份换取目标服务的受限凭据；OIDC 是常见实现，可减少静态长期密钥依赖，但不等于消除短期凭据泄漏风险。"
 created: 2026-08-01
-updated: 2026-11-28
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,10 +21,18 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261208-claude-workload-authorization-grant-agent-access]]"
   - "[[20260801-tailscale-hugging-face-ai-agent-intrusion]]"
 ---
 
 # Workload Identity Federation
+
+## WAG：平台一次信任、每 Agent 新身份、OAuth 受限令牌交换（2026-12）
+
+[[20261208-claude-workload-authorization-grant-agent-access]]（公告“Agents need their own credentials”“Built as an open standard”“Getting started”）描述一个适用于 Agent 的 WIF 特定模式：平台发行人 WIdP 为每个 Agent 签发短期签名 JWT，目标 OAuth Authorization Server（AS）预先一次性登记**平台 issuer/公钥与 tenant/scope policy**，不逐 Agent 注册客户端，AS 经验证后**自行裁决**所发 access token 的资源与权限。已核 [IETF `draft-carleton-workload-authz-grant-02`](https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant) 仍是 **2026-11-02 个人 Internet-Draft**，非正式 RFC。其 `sub` 在 issuer 内唯一且不可再指派，AS 按 issuer + sub 索引身份；WAG 的 `typ` 为 `oauth-wag+jwt`，OAuth `grant_type` 仍为 JWT bearer grant，`aud` 必须匹配授权服务器，不是直接用于访问 MCP 资源的 bearer token。AS MUST NOT 发 refresh token，资源端强制访问限制仍不可省。
+
+[MCP ext-auth experimental WIF 文档](https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx) 将 WAG 作为 Agent **以自己身份**访问 MCP 的候选标准化路径，不要求 MCP RS 直接验证 WAG，MCP Server 继续验证 AS access token。它并非用户委托 OAuth 的通用替代品：OAuth 代表用户或其他主体的代理授权**明确超出当前 WAG 草案范围**。安全开放问题包括 bearer 断言重放、PoP/实例绑定、共享 issuer 多租户的授权错配、密钥/DNS 根信任、可首次接受任意新 Agent 的状态压力，以及 revoke 已签访问令牌的有效传播。不能说“无需预注册”就等于无需管理员定义平台授权策略；不能从草案推断既有 MCP 服务已兼容。
+
 
 > [!definition] 定义
 > **Workload Identity Federation** 通过预配置的跨信任域身份关系，将工作负载的可信身份换取目标服务的受限凭据。OIDC 是常见实现，而非唯一身份机制。减少长期静态密钥不等于消除可复制凭据、重放或工作负载失陷风险。

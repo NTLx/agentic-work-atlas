@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261208-claude-workload-authorization-grant-agent-access.md": {
+      "archived_at": "2026-12-30T02:58:36.285Z",
+      "body_sha256": "ce171c98ad43d081ad653d762ce20f4822198eb3d8dc0cf4b6c8febd01c278c7",
+      "canonical_url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "compiled_at": "2026-12-30T02:58:36.285Z",
+      "object_sha256": "4f2d54c30e4d6808d867072eb00cae8ad2049c58b002109c4fff96d0f59a628e",
+      "object_size": 5254,
+      "raw_file": "20261208-claude-workload-authorization-grant-agent-access.md",
+      "raw_object_key": "raw/2026/12/20261208-claude-workload-authorization-grant-agent-access/4f2d54c30e4d6808d867072eb00cae8ad2049c58b002109c4fff96d0f59a628e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-claude-workload-authorization-grant-agent-access.md",
+      "updated_at": "2026-12-30T02:58:36.285Z"
+    },
     "20261208-claude-dev-unhobbling-agent-harnesses.md": {
       "archived_at": "2026-12-30T02:25:59.445Z",
       "body_sha256": "3aac07904691ddbdff3b575ef744b41ff4f85f2eab04ce9729b6903b2b154f2c",

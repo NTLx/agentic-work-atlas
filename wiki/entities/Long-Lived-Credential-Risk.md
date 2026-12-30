@@ -8,7 +8,7 @@ aliases:
   - Long-Lived Secret Risk
 definition: "长有效期、可导出的凭据与过宽的读取或执行权限可能扩大泄漏后的可利用窗口和影响范围；实际风险取决于范围、绑定、续期、撤销、检测及外部效果。"
 created: 2026-08-01
-updated: 2026-11-28
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,10 +22,18 @@ related_entities:
   - "[[Agent-Harness]]"
   - "[[Zero-PHI-Policy]]"
 source_raw:
+  - "[[20261208-claude-workload-authorization-grant-agent-access]]"
   - "[[20260801-tailscale-hugging-face-ai-agent-intrusion]]"
 ---
 
 # Long-Lived Credential Risk（长生命周期凭据风险）
+
+## WAG：替换共享 API Key 仍须控制签名发行人与派生凭据（2026-12）
+
+[[20261208-claude-workload-authorization-grant-agent-access]]（“Agents need their own credentials”）聚焦多个 Agent 共用长期 API Key/service account 的三项损害：审计无法归因单个 Agent、权限常超需、吊销时牵连其他部署。WAG 借 WIdP 签名 JWT 换取 AS 局部策略下的短期 access token，使每 Agent 按 **issuer + sub** 归因，降低共享密钥连带风险。但 [IETF WAG v02 §9–10](https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant) 明列：WAG 是**可复制 bearer assertion**，并未默认防重放或 proof-of-possession；PoP、`jti` 单次性等仍是开放议题。issuer 签名键或 DNS 被控制会影响所有信任该发行人的资源，多租户 issuer/tenant 映射不严可造成跨租户授权。
+
+因此不能把短期 WAG 叙述成“没有任何 token 可泄露”，也不能把独立撤销说成已证明**立即收回所有已签发 access tokens、现存会话、在途操作或外部状态**。凭据治理仍须单独验收签发、有效期、目标 audience、token exchange、issuer 轮换、局部策略、资源端拒绝和事故后补偿；多 Agent 共享发行人只是将一部分长期共享密钥风险移到集中信任与策略面，不是零风险。
+
 
 > [!definition] 定义
 > 可导出的长效凭据在泄漏后可能长期被滥用；若同一主体还能批量读取秘密或拥有高影响权限，影响范围可能扩大。该风险模式不是 Agent 特有，也不能从单一事故推断其优先级必然高于所有其他风险。
