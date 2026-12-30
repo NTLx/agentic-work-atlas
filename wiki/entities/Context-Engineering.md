@@ -5,7 +5,7 @@ aliases:
   - Context Engineering
 definition: "设计并维护每次模型推理实际可见的信息集合、来源、加载、压缩及恢复机制，使任务质量、权限、成本与连续性满足实际合同。"
 created: 2026-04-09
-updated: 2026-12-28
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -34,6 +34,7 @@ related_entities:
   - "[[Inference-Engineering]]"
   - "[[Recursive-Self-Improvement]]"
 source_raw:
+  - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20261213-lenny-jeff-patton-grounding-conversation-ai-not-changing-full-transcript]]"
   - '[[OpenClaw + 6 个 Agent 运转半个月，从聊天到干活的完整工程实践]]'
@@ -58,6 +59,13 @@ source_raw:
 ---
 
 # Context Engineering（上下文工程）
+
+## 实时交谈的 Context Engineering：非阻塞压缩与非文本状态（2026-12）
+
+[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]（**37:03–39:35、46:02–48:31、1:07:24–1:08:06**）提示上下文工程不仅是文本检索与压缩：Voice Agent 必须在**不中断人类对话**时完成长上下文压缩、后台推理与多模型状态共享。嘉宾以早年 Claude Code 同步 compaction 阻塞用户输入作对比，称语音系统已采用非阻塞压缩；这是**特定历史 UI 版本的轶事**，不证明今天 Claude Code 的压缩仍阻塞。
+
+更关键的反例是救护车声音：**Transcript 可能正确，但用户没有听到回复，ASR 置信度也可能下降**。仅把语音转为文字存入 memory，可能遗失用户是否听见、打断发生点、重叠话语、环境噪声和话轮状态。应在权限受控、数据最小化下维护音频事件、时间/信心、来源及上下文版本，并在异步压缩期间防止过期状态覆盖后续消息或用户改变的意图。该事件驱动版本处理属于本库推导，未由访谈实验量化。外部新标准 RCS 被描述为研制中的跨模型共享方案，不能因概念合理而跳过 Schema/可靠性核验。
+
 
 ## Context Drift：可用上下文也必须有正确的权威与版本（2026-11）
 

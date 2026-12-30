@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-29
+updated: 2026-12-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
@@ -48,6 +49,13 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Voice Agent 的质量得分可能掩盖不可接受的延迟与听觉失败（2026-12）
+
+[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]（**19:39–20:30、27:43–33:16、1:07:24–1:08:06**）讨论一个会议语音 concierge：约 30+ turns、知识库和工具调用，受访者设定 **P95 time to first answer *text token* 1,500ms** 目标。模型可在准确性评测接近满分却因尾延迟不满足服务体验；**首文本 token 也不是首声音/用户真正听到的时间**。节目不含完整可公开复算的对照统计，1.5s 是该任务的设计目标，不能写作普遍 SLA 或已达成结果。
+
+另一个反例：救护车经过时，字幕/ASR 输出看似正确，实际听者可能没有听到回复；单独 WER、文本正确率无法证明音频被送达与用户完成任务。嘉宾还指出全栈声音模拟评测容易变成“测模拟呼叫者而非待测模型”；需要分离 transport、话轮与打断、语义工具调用、TTS/可听度、真实端到端恢复与人审。**本库建议**冻结样本与环境噪声条件，对真实电话/模拟器分层报告质量、P50/P95、成本与失败；此为方法推导，不是访谈已经量化的改进效果。与 [[20261207-anthropic-fde-agent-production-playbook]] 的产线 Golden Dataset + Shadow Mode 互补，后者的真实输入分布也需扩展到音频场景。
+
 
 ## Anthropic FDE：评测集应代表生产输入，验收门槛在生产测试前冻结（2026-12）
 

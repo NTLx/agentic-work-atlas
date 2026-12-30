@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261229-latentspace-kwindla-daily-deepgram-pipecat.md": {
+      "archived_at": "2026-12-30T00:51:53.851Z",
+      "body_sha256": "c080e501ddc74683d7d97c0c30b3a10ceb998d6ae337749cb561b6cf89022a64",
+      "canonical_url": "https://latent.space/p/dailygram/",
+      "compiled_at": "2026-12-30T00:51:53.851Z",
+      "object_sha256": "e3969988be536caac8cc4ecccfed45e973059e0cd0733ef4ccc1b5f2cc44483e",
+      "object_size": 109786,
+      "raw_file": "20261229-latentspace-kwindla-daily-deepgram-pipecat.md",
+      "raw_object_key": "raw/2026/12/20261229-latentspace-kwindla-daily-deepgram-pipecat/e3969988be536caac8cc4ecccfed45e973059e0cd0733ef4ccc1b5f2cc44483e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261229-latentspace-kwindla-daily-deepgram-pipecat.md",
+      "updated_at": "2026-12-30T00:51:53.851Z"
+    },
     "20261207-anthropic-fde-agent-production-playbook.md": {
       "archived_at": "2026-12-29T14:31:16.484Z",
       "body_sha256": "a6ec0f8efa1e6dcf6bbc56895db0eab2d4e45ba49394c64527d86c17b8357b21",

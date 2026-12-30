@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-29
+updated: 2026-12-30
 evidence_level: high
 claim_type: mixed
 tags:
@@ -48,6 +48,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
@@ -110,6 +111,13 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Pipecat：实时 Agent 的主会话回路必须与慢推理回路解耦（2026-12）
+
+[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]（**22:15–25:31、27:43–39:35、46:02–49:26**）由 Daily/Pipecat 负责人解释实时交互为何需要不同于异步 Coding Agent 的 Harness 合同：**fast voice loop** 负责低延迟首答案、语音打断/轮次检测和交谈连续性，后台同时运行深思考 LLM、规则分类器、外部工具、长上下文压缩与跨模型状态同步。STT→LLM→TTS 和原生 speech-to-speech 只代表前台回路的两种实现，均不足以描述全部编排。访谈称 Pipecat 的 vendor-neutral runtime、RTVI client-server messaging 和正在推进的 Real-Time Context Standard（RCS）关注实时事件与不同模型之间的语义/事件上下文；RCS **不是本库已验证的成熟标准**，不能从受访者自述推论其兼容性。
+
+**跨域机制**：在 deadline-sensitive Agent 中，吞吐最大化不等于用户体验；调度应优先兑现首句/打断时间预算，允许后台任务降优先级，保护会话状态版本与多来源权限。受访者 **1:03:33–1:07:15** 自述 DGX Spark demo 将 CPU TTS 与 GPU 推理调度分开，给第一句话预填充优先级，但未公开可复现量化基准。对不需要实时人的异步 Agent，不必照搬音频运行时。Pipecat 开源治理方面，其团队于 2026-10-29 公告独立基金会筹建，访谈 **1:13:09–1:13:59** 补述多厂商委员会；法律独立性/治理成果仍须以实际章程、许可证与贡献记录核验。
+
 
 ## Google Antigravity：代码库可验证性是 Agent 自我纠错的基础（2026-11）
 
