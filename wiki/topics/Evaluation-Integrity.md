@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]"
   - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
@@ -49,6 +50,15 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## TNO 候选搜索：大量轨迹试验后的外部观测比内部检出分数更重要（2026-12）
+
+[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]（“How Claude searched”“One paper, two independent discoveries”）给出**多重比较 + 留出外部观测**在科研 Agent 中的具体实例：Claude 在恒星密集的 TESS 图像中执行每片天区最多 25,000 条轨迹的 shift-and-stack，对真实图像注入模拟假天体以调试背景扣除。如此多次假设检验必然产生高显著度的偶然/恒星残影，单次“发现高亮点”不构成真阳性；后续跨年份 TESS/ZTF、Pan-STARRS 运动位置恢复提供时间约束，**未用于轨道拟合的 Subaru 2019 图像**验证预测位置则提供更强的 out-of-fit evidence。
+
+[MIT 论文摘要](https://arxiv.org/abs/2611.18452) 自述恢复 314 个已知 TNO/Centaur，在特定星等 `V=21.6`、quality cuts 前经验恢复率 50%；这是**搜索灵敏度**而非新目标的发现精度、false-discovery rate 或“Claude 50% 成功率”。作者另称增加 5 个观测使拟合轨道精度约四倍，但本轮未核论文正文和原始协方差，不能量化独立结论。
+
+**跨域裁决**：大量候选筛选要分离注入基准的召回、已知对象恢复、空白区域假阳性率、跨时间运动一致性、真正未参与调参的仪器级 holdout；汇报搜索次数/selection bias、误报成本、后续确认结果。反复用同一验证集修改模型，会污染其独立性。该示例是天文轨道受物理定律强约束的特殊问题，不自动代表医学生物发现已可在无新实验下确定因果。
+
 
 ## Voice Agent 的质量得分可能掩盖不可接受的延迟与听觉失败（2026-12）
 

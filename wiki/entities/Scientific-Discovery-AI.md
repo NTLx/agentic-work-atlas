@@ -6,7 +6,7 @@ aliases:
   - 科学发现 AI
 definition: "把模型、科学表示、搜索/模拟/工具与可验证实验反馈结合起来，用 AI 提出、执行和筛选科学假设，并把结果回流到后续决策的系统形态"
 created: 2026-05-08
-updated: 2026-12-17
+updated: 2026-12-30
 tags:
   - AI
   - science
@@ -24,6 +24,7 @@ related_entities:
   - "[[Lab-in-the-Loop]]"
   - "[[AI-in-Mathematics]]"
 source_raw:
+  - "[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
@@ -44,6 +45,13 @@ source_raw:
 ---
 
 # Scientific Discovery AI（科学发现 AI）
+
+## 公开天文数据中的 TNO 候选体：科研 Agent 的证据链是跨年代与留出观测（2026-12）
+
+[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]（“Two searches in parallel”“How Claude searched”“One paper, two independent discoveries”）提供比一般 Agent 自报成功更可审计的科研发现路径：多年的 TESS 原始影像中，Claude 根据研究者设定的 Planet Nine／明亮矮行星**候选**目标，编写 shift-and-stack 代码，反复消除高密度恒星背景、用真实图像里的模拟目标检验算法，并在银河系恒星密集区每片天空测试最多 25,000 条运动假设。候选从 TESS 2019 延伸到 2022/2023 与 ZTF、Pan-STARRS 2010–2014，再由**未参与此前轨道拟合**的 Subaru 影像对预报位置做异源留出验证；研究者咨询专家并向 Minor Planet Center 报告。与 MIT 团队事前未知彼此的盲搜结果对齐（暂称 **TESS TNO-2**）；[Han et al. 2026 摘要](https://arxiv.org/abs/2611.18452) 记载 11 个新 TNO 有独立地面影像恢复、另有 8 个未充分恢复候选。约 700–900 km 是基于亮度、反照率的直径估计，**不是确证 IAU 矮行星或 Planet Nine**。
+
+**方法学增量**：把科研 Agent 的“候选生成／发现集定位→跨时间恢复→未拟合过的外部仪器验证→专家记录和独立团队复查”作为可复用机制。跨队列生物数据中也需区分自我验证、独立 cohort/平台、下游真实测量；对成千上万假设搜索应控制 look-elsewhere effect 和潜在背景系统误差。已用过的观测重新参与拟合后不能再次记为留出集。作者称约 5 小时获候选、5 个新地面观测令轨道精度提高约 4 倍，但未公开所有运行日志、误报/计算成本或可复算的协方差；**单次成功案例不等于无监督自主科研的成功率**。具体轨道和数据口径以原始论文表格/天文台档案进一步核实。
+
 
 ## Dyno LEAP：用节省的真实实验衡量模型价值（2026-12）
 

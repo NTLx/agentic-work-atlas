@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2.md": {
+      "archived_at": "2026-12-30T02:19:55.025Z",
+      "body_sha256": "7832da669cdd1bfd9487bbd1745c534c1236358c6ad0b1e60a269a173bb6b760",
+      "canonical_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "compiled_at": "2026-12-30T02:19:55.025Z",
+      "object_sha256": "82323cecb03e945dc293cf17a5ba60bbbdf45df0dded25526433026136006966",
+      "object_size": 17591,
+      "raw_file": "20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2.md",
+      "raw_object_key": "raw/2026/12/20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2/82323cecb03e945dc293cf17a5ba60bbbdf45df0dded25526433026136006966.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2.md",
+      "updated_at": "2026-12-30T02:19:55.025Z"
+    },
     "20261208-claude-dev-pr-approval-outcomes-outer-loop.md": {
       "archived_at": "2026-12-30T02:02:25.328Z",
       "body_sha256": "9edd180dcd7483fc79dcd8645d493d034f91e6043493c5b2866cbdc5d6d48937",
