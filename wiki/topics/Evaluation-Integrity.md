@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]"
   - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261207-anthropic-fde-agent-production-playbook]]"
@@ -50,6 +51,13 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## Factory FEII：真假通过同时出错时，模型排名可能被评分器颠倒（2026-12）
+
+[[20261208-factory-enterprise-intelligence-index]]（“Finding faulty tasks”、Figs 4–6）提出一套 **四门任务 QA**：退役饱和或有问题的 suite → static/container 检查 → no-op 和 reference solution 验证 → 按运行轨迹分组的人审。Factory 自报在筛选后的 210 条候选中 **123 条通过**（DeepSWE 17/40、SkillsBench 12/27、DevOps-Gym 94/143），这些是**预筛选后的子集，不是对应 benchmark 的全样本缺陷率**。其企业任务池虽由匿名生产活动指导，但最终 61 个公开 benchmark 任务仍缺 Code Review/Documentation 等有效覆盖，因此不能宣称完全反映实际业务分布。
+
+最强反例是 **Prometheus 锁死修复任务**：在 `GOMAXPROCS=1` 环境下，并发锁交错没有被触发，保留原始死锁的错误修改可以通过（false positive）；正确修复者添加回归测试 `series_test.go` 后，又可能与 hidden grader 的同名 patch 冲突，使 `git apply` 在真正执行 `go test` 前失败（false negative）。另一个 `sglang-qwen-burst` 把服务器级 streaming 需求错测为 parser 空字符串 drain，导致正确服务器修改评分偏低。**本库综合**：评测可信度是 `task contract × environment × reachable execution path × patch compatibility × independent verifier`；必须测 no-op 能否通过、reference 能否通过、资源限制是否相同、评分是否覆盖真正目标。对“高努力效果反常下降”先排查评分器，再归因模型能力。该案例来自 Factory 自家 trace，未独立复现；详见 [[Evaluation-Set]]、[[Harness-Engineering]]。
+
 
 ## TNO 候选搜索：大量轨迹试验后的外部观测比内部检出分数更重要（2026-12）
 

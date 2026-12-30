@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261208-factory-enterprise-intelligence-index.md": {
+      "archived_at": "2026-12-30T03:36:05.594Z",
+      "body_sha256": "d4c941b2c46e6d382b48e13f894cc5e242f17e6ae53e9e40be40a9888a5dcd78",
+      "canonical_url": "https://factory.com/news/factory-enterprise-intelligence-index",
+      "compiled_at": "2026-12-30T03:36:05.594Z",
+      "object_sha256": "e02a904fb93cb7ed261f75a32b0962f9e5b518196690beccc4c3d073a4e818fc",
+      "object_size": 25582,
+      "raw_file": "20261208-factory-enterprise-intelligence-index.md",
+      "raw_object_key": "raw/2026/12/20261208-factory-enterprise-intelligence-index/e02a904fb93cb7ed261f75a32b0962f9e5b518196690beccc4c3d073a4e818fc.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-factory-enterprise-intelligence-index.md",
+      "updated_at": "2026-12-30T03:36:05.594Z"
+    },
     "20261208-claude-workload-authorization-grant-agent-access.md": {
       "archived_at": "2026-12-30T02:58:36.285Z",
       "body_sha256": "ce171c98ad43d081ad653d762ce20f4822198eb3d8dc0cf4b6c8febd01c278c7",

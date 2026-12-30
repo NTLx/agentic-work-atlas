@@ -31,6 +31,7 @@ related_entities:
   - '[[Agent-Unit-of-Work]]'
   - '[[Self-Hosted-Models]]'
 source_raw:
+  - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[20261208-claude-dev-unhobbling-agent-harnesses]]"
   - '[[20260713-microsoft-ships-ai-agents-enterprise-scale]]'
   - '[[20260713-martin-fowler-fragments-july-2026]]'
@@ -54,6 +55,13 @@ source_raw:
 ---
 
 # Harness Engineering（驾驭工程）
+
+## Factory FEII：固定 Harness 也要审计 Runner 与 Oracle 的版本（2026-12）
+
+[[20261208-factory-enterprise-intelligence-index]]（“Methodology / Harness and scoring”、Figs 1、5–10）固定 Factory Harness 来对比模型与 effort，但表示每种新模型预期使用与其一同发布的 **Harness binary**；因此不同时间的 Harness 版本并未完全冻结，模型分数不能被看作模型独立因果。每题每 effort **K=3** 次单独运行，报告 `avg@3` 和 `lo..hi`，**不是 pass@3、置信区间或最终线上成功率**；基础设施/sandbox/verifier/provider 错误作为 unmeasured 排除分母，Agent timeout、context/output limit、安全拒答与实际未通过继续计 fail。错误分类和分母是评分合同的一部分。
+
+最有用的反面教材是 `sglang-qwen-burst` 服务器级 streaming 修复被仅检查 parser drain 的 verifier 错判，以及 `Prometheus` 并发测试环境与 hidden patch 共存的相反假阴/阳问题。Harness 的**可验证执行路径**、patch 隔离、CPU/thread 条件、模型/effort/预算、故障类型和运行二进制须作为同一评测合同版本化。Factory 是厂商自评且没有本库的真实重跑；不能从其排行选择部署模型。将 [[20261208-claude-dev-unhobbling-agent-harnesses]] 的冗余 Harness 规则审计与 FEII 的**评测系统自身审计**合并考虑：删掉无收益过程控制但保留真实验收，不增加不必要的多层评估角色。
+
 
 ## 结构减法也应是 Harness Engineering 的常规能力（2026-12）
 

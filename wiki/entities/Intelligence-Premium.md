@@ -7,7 +7,7 @@ aliases:
   - Frontier Intelligence Premium
 definition: "在高杠杆、复杂、可验证或高价值知识工作中，用户愿意为更强模型的边际智能支付显著溢价的经济现象"
 created: 2026-06-05
-updated: 2026-11-28
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,10 +20,18 @@ related_entities:
   - "[[Developer-Acceleration]]"
   - "[[Open-Source-Operational-AI-Framework]]"
 source_raw:
+  - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[Open and closed models are on different exponentials]]"
 ---
 
 # Intelligence Premium（智能溢价）
+
+## FEII：边际智能的成本要把“失败的贵、努力过度的贵”分开核算（2026-12）
+
+[[20261208-factory-enterprise-intelligence-index]]（“Optimizing enterprise credits”、Figs 7–10）用同一 Factory Harness 61 题对比 pass rate 与 Factory credits，报告在各模型最佳 effort 下，**52–80% 总 credits 花在失败 trial**，失败 trial 平均耗费是成功 trial 的 **1.10–1.91 倍**。在 `vllm-deepseek-streaming` 的 Kimi K3.1 Pro 小样本九次实验（各 effort 3 次），`low/high/max` 分别 **3/3、2/3、1/3**；失败 trial 为给本可无状态处理的流式 parser 加入多余 buffer，而非 timeout，揭示任务特定的 **over-engineering tax**。这不是更高 effort 普遍有害的证明。
+
+作者通过**复用已有运行结果的离线配对模拟**，比较 `low → best on verifier failure` 与 `best → best`，十模型中节省 **26–47% Factory credits**，但只有五模型可匹配/超越两次高努力通过率，其余折损 **1–7pp**。该结论要求可信的验证器、可重试任务、真实成本和可测量外部效果；不是新生产环境里已部署的自适应路由效果。企业购买“智能溢价”要看 **预期可接受完成成本**（包含失败、重试、检查、人工接管和高风险错误），而非只看最高 pass、单 token 标价或供应商自有 credits。与 [[Evaluation-Integrity]] 的 grader 可信性、[[Harness-Engineering]] 的可变 Runner/effort 合同共同约束。
+
 
 > [!definition] 定义
 > **Intelligence Premium** 是在高杠杆、复杂、可验证或高价值知识工作中，用户愿意为更强模型的边际智能支付显著溢价的经济现象。这是支付意愿与边际任务价值的候选机制，不是闭源高毛利或开放低毛利的测量；两类均可获得溢价或低价扩散。

@@ -7,7 +7,7 @@ aliases:
   - AI 评测集
 definition: "把真实业务判断、边界案例和验收规则显式化为可复用测试样本，用来评估、迭代和迁移 AI 系统行为的关键资产"
 created: 2026-05-23
-updated: 2026-12-17
+updated: 2026-12-30
 tags:
   - AI-evaluation
   - AI-deployment
@@ -24,6 +24,7 @@ related_entities:
   - "[[Specialized-Small-Models]]"
   - "[[Transparent-Tool-Handoff]]"
 source_raw:
+  - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
   - "[[20261109-latentspace-handshake-frontier-labs-data]]"
@@ -40,6 +41,13 @@ source_raw:
 ---
 
 # Evaluation Set（评测集）
+
+## FEII：企业任务评测池应同时用业务频次与资源消耗加权（2026-12）
+
+[[20261208-factory-enterprise-intelligence-index]]（“Grounding evaluation in real engineering work”“Production telemetry”“Task selection and QA”）公布匿名外部客户工程活动的分布：**Feature implementation 占 19.6% sessions、42.8% Factory credits**；**超过 100 assistant turns 的会话少于 10%，却占 62.4% credits**。这说明按每类会话数量做等权评测可能低估长程工程的成本和故障。作者 61 题按 Terminal-Bench 4.1 **26**、DeepSWE 1.1 **14**、DevOps-Gym **6**、SlopCodeBench **10**、SkillsBench 1.1 **5** 组配，筛选了 30+ 个公开套件并做静态、no-op/reference、rollout 审核。
+
+**关键限制**：这些数据源于 Factory 生态、跨多周滚动窗口但未披露原始客户/数据量；其目标分类中 PR feedback 和 Documentation 实际**未找到适合的公共题**，所以 61 题既不是全企业任务的代表样本，更不是其他行业的自然基准。**本库综合**：自身业务的 Eval Set 应分别维护 `case frequency`、`execution cost`、`business risk`、`verifier trust`，将经验证可解的难题与实际常见题分层，稳定版本并保留独立 holdout，而不把供应商 credits 直接换算为 API 美元或人力成本。跨模型比较应同时锁定 Harness/运行版本与模型 effort。参见 [[Evaluation-Integrity]]。
+
 
 ## Dyno：领域专家任务、真实测量与安全评测（2026-12）
 
