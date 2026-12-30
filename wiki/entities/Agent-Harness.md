@@ -48,6 +48,7 @@ related_entities:
   - "[[Meta-Harness-Optimization]]"
   - "[[Recursive-Language-Model]]"
 source_raw:
+  - "[[20261208-claude-dev-unhobbling-agent-harnesses]]"
   - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
@@ -111,6 +112,13 @@ source_raw:
 ---
 
 # Agent Harness
+
+## Unhobbling：模型升级之后，Harness 应主动移除失效的补丁（2026-12）
+
+[[20261208-claude-dev-unhobbling-agent-harnesses]]（“Patching a gap”“Telling Claude how to solve problems”“Hiding or distorting resource signals”，Figs 1–10）强调 **Goldilocks zone（适度结构）会随模型能力变化**：较弱模型需要的 review ritual、固定步骤、外显推理模板和专用工具，可能在强模型上只增加成本甚至使其选择较差路径。官方自建客服台玩具任务的单项对照：退款/升级后固定再次查询订单约 **+23% cost（1.59¢→1.95¢，44 tickets）**；每个工具调用强制 review **+89%（1.81¢→3.42¢）**；必须交由 specialist 查询 **+55%（1.63¢→2.52¢）**；“be extra careful” **+11%（1.59¢→1.77¢）**，没有可推广的跨任务质量收益。不同基准不可叠加。
+
+**重要的责任分离**：删除冗余的 prompt ceremony 不等于移除依赖真实失败状态的事务对账、资源端授权、外部不可逆动作前审批或最终验收。Claude Code 删除超过 80% system prompt 而编码评测未见可测量退化是特定厂商/版本经验，不能转为任意 Agent 都该按比例删除规则。FLT 案例中的自主 SQL+git 组织也同时更换模型、复用先前证明进度；输出 token 用量约原来的三分之一**不支持单独归因工具/角色改变**。应在新模型、真实任务、恒定执行环境中逐项 A/B，保留有效硬约束与可验证结果，参见 [[Harness-Engineering]] 和 [[Agent-Ergonomics]]。
+
 
 ## Pipecat：实时 Agent 的主会话回路必须与慢推理回路解耦（2026-12）
 

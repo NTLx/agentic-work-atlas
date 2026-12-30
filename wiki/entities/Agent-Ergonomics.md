@@ -7,7 +7,7 @@ aliases:
   - AXI
 definition: "面向Agent实际任务和控制循环优化工具接口、发现、输出、错误、授权及可核验终态的设计视角；AXI为其中一个作者提出的CLI设计指南。"
 created: 2026-06-22
-updated: 2026-12-11
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Agentic-Workflow-Token-Efficiency]]"
 source_raw:
+  - "[[20261208-claude-dev-unhobbling-agent-harnesses]]"
   - "[[20261208-latentspace-jan-curn-apify-state-of-agentic-commerce]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
@@ -29,6 +30,13 @@ source_raw:
 ---
 
 # Agent Ergonomics（Agent 易用性）
+
+## 模型能力升级后的工具表达能力与真实资源信号（2026-12）
+
+[[20261208-claude-dev-unhobbling-agent-harnesses]]（“Narrow tools”“Undersized token budgets”“No sense of time”）提示，过多重叠单用途工具限制模型组合动作，通用原语（例如有清晰权限界限的 SQL/CLI）可让模型自主配置协作；但涉及特权、安全、可靠的领域算法仍应有受限专用工具。更易遗漏的是 Agent 所见的资源信号本身：作者对 18 个客服班次中每班最后五个 ticket 的比较，显示 **6,000-token 可见倒数**仅解决 **37/90（41%）**，而 **40,000-token 倒数**解决 **90/90（100%）**；倒数仅作提示、没有实际硬截断，Agent 因感知预算不足而提前写下无人接管的 handoff。真实 elapsed time 与 deadline 能帮助调度和收尾，虚构/过小的预算却会诱发提前停止。
+
+**本库综合**：把真实上限、是否可以续办/交接和系统失败原因作为 Agent 可读取的状态信号；使用预算/耗时、最终业务动作是否执行、下游是否消费交接、验证是否通过一起衡量 AX。不要据此取消防资源滥用的硬配额或把 toy 任务的 59pp 提升外推所有场景。
+
 
 > [!definition] 定义
 > 面向Agent实际任务优化接口的可发现性、可理解性、可授权执行、效率与终态验收。应兼顾人类复核、权限和兼容性，不要求放弃面向人的界面。AXI（Agent eXperience Interface）是Kun Chen提出的具体设计指南，不是整个领域的同义词或通用标准。

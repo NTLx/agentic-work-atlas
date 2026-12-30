@@ -6,7 +6,7 @@ aliases:
   - Agent Harness Engineering
 definition: "设计、维护和评估模型之外的执行环境、上下文、工具、状态、权限与反馈验证机制，使 Agent 在给定任务和风险约束下可靠工作；模型、环境、输入及验收器均可能是失败原因。Agent = Model + Harness 是系统构成的简写，不是因果归因公式。"
 created: 2026-04-16
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - AI-Agent
   - Software-Engineering
@@ -31,6 +31,7 @@ related_entities:
   - '[[Agent-Unit-of-Work]]'
   - '[[Self-Hosted-Models]]'
 source_raw:
+  - "[[20261208-claude-dev-unhobbling-agent-harnesses]]"
   - '[[20260713-microsoft-ships-ai-agents-enterprise-scale]]'
   - '[[20260713-martin-fowler-fragments-july-2026]]'
   - '[[20260413-why-ai-first-strategy-wrong]]'
@@ -53,6 +54,13 @@ source_raw:
 ---
 
 # Harness Engineering（驾驭工程）
+
+## 结构减法也应是 Harness Engineering 的常规能力（2026-12）
+
+[[20261208-claude-dev-unhobbling-agent-harnesses]] 给既有“用控制缓解模型缺口”的工程模式加上反方向：**模型变强以后，原有固定步骤、重复复查、reviewer-per-tool、强制子 Agent 分工和可见但过小的预算，可能成为新的性能瓶颈**。作者自建 toy support-desk 的独立注入实验报告平均审计前后成本 2.23¢→1.72¢（约 −23%）、准确率 99.1%→99.9%（+0.8pp）；但 **8 个反模式分别注入、分别测量、再对结果取平均**，不是某个生产 Harness 同时修复 8 项后的真实提升；作者自设错误使审计命中率有偏。不可直接推断所有系统应拆除 23% 成本。
+
+**可复用原则**：保留真实资源端约束（权限、隔离、事务、完成条件、可恢复的 deadline），减少无独立增益的行为劝导。用同一任务、同一模型/effort、相同数据、可复核的完整终态与成本对照每项规则；先进行 `observe → ablation → regression → adopt/revert`，模型更新后定期重审。一些窄工具是确定性能力和最小权限边界，仍值得保留。未在本库实际执行官方 `/claude-api prompt-audit`、`harness-audit`，这是知识性编译而非当前 n8n/Coding Agent 的配置变更。
+
 
 > [!definition] 定义
 > **Harness Engineering** 是设计、维护和评估模型之外的执行环境、上下文、工具、状态、权限与反馈验证机制，使 Agent 在给定任务和风险约束下可靠工作；模型、环境、输入及验收器均可能是失败原因。Agent = Model + Harness 是系统构成的简写，不是因果归因公式。
