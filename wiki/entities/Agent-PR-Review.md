@@ -6,7 +6,7 @@ aliases:
   - Agent Pull Request Review
 definition: "对Agent参与的代码变更进行意图、实际diff、验证器、运行结果、权限与维护成本的风险分层审查，保障可追溯、可核验的交付。"
 created: 2026-05-09
-updated: 2026-12-25
+updated: 2026-12-30
 tags:
   - Agentic-Engineering
   - code-review
@@ -21,6 +21,7 @@ related_entities:
   - "[[Stacked-PRs]]"
   - "[[Policy-as-Code-for-Agent-Governance]]"
 source_raw:
+  - "[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]"
   - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
   - "[[20261119-pragmaticengineer-harjot-gill]]"
@@ -37,6 +38,15 @@ source_raw:
 ---
 
 # Agent-PR-Review（Agent PR 审查）
+
+## Anthropic：从 Review 检出率走向按风险分层的批准决策（2026-12）
+
+[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]（“Making PR approval tunable” 至 “The outer loop”，Fig B–E）提供了与已有 Claude Code 评审规则不同的**生产治理证据**。团队过去 12 个月用用户影响 incident、热门公开 bug、revert、fix-forward 与阻止 CLI Canary 晋升的变更构造 outcome dataset；作者称至 9 月底 Code Review 在内部已知事故评测集上命中接近 **80%**，**不等于绿色 PR 有 80% 的概率无缺陷**。原先多维度风险判别的 precision 低（把过多安全 PR 判为危险），遂改用产品形态、失败成本与风险区域提示的分类器，再交给确定性的 Approvals 策略决定需 2 人、1 人或可允许 0 人审核。分类器用历史案例和 held-out 测试校准，但未披露完整误放/误拒率与模型细节。
+
+**本库工程裁决**：评审器检测、风险分类器、资源端批准策略和 Git provider merge 权限是四种职责。可以在既有 approval intent/shape 范围内**避免修复后重复人审**，但必须重新绑定最新 commit 的 CI/安全/权限检查，不可把一次批准推广到后续任何 push。作者的 PR Steward 只修测试/冲突并等待坏掉的 main 恢复，**不会自行批准或合并**。生产结果每日回流决定是否收紧低风险免人审策略；对账单、凭据、认证、用户数据、安全与合规变化保持强制人审并检查源端 Rulesets，不能仅凭“green”或模型自评放行。
+
+**结果与边界**：2026-06→10 每千 merged changes 的 revert 率 4.9→1.6（fix-forwards 不计），月 merged changes 13,362→100,788；到 11 月初约 96% 变更涉及 1 人或更少、约三分之一没有人工 review。多项流程/软件改进同时发生，无独立对照，不能推断取消人审使事故下降 67%。补充 [[20261125-addy-osmani-claude-ship-guide]] 与 [[20261116-claude-code-team-verification]]，不视同源内容为独立复现。
+
 
 ## Greptile：低 Precision 在 Agent 自动修复环路会放大损害（2026-12）
 

@@ -8,7 +8,7 @@ aliases:
   - Agent 治理策略即代码
 definition: "把 Agent 权限、披露、合规规则和人工升级路径写成可执行策略，在运行时约束模型行动的治理方法"
 created: 2026-06-02
-updated: 2026-12-18
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Verifiable-Agent-Engineering]]"
 source_raw:
+  - "[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
   - "[[20261126-patrick-kelly-context-drift]]"
   - "[[20261125-addy-osmani-claude-ship-guide]]"
@@ -33,6 +34,13 @@ source_raw:
 ---
 
 # Policy-as-Code for Agent Governance
+
+## Anthropic Approvals：风险模型的信号输入与资源端强制门禁必须分离（2026-12）
+
+[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]（“Making PR approval tunable”“Deciding what needs human review”“Letting teams write their own policies”）披露：原先多向量决策树 recall 尚可，但 precision 不足导致低风险 PR 大量被误阻；改成基于产品风险与失败成本的**分类模型信号**，再由**确定性批准策略**执行 2/1/0 人审核分流。默认组织策略与团队/目录嵌套 override 共存；本地分类器可识别风险、架构不变量、需人做的决策及事故修复 break-glass。更深层收益来自收缩高危代码路径：CLI 启动链过度依赖其他模块使普通异常也能阻断启动，因而通过架构隔离缩小真正必须严审的区域。
+
+**边界（本库综合）**：模型预测不是确定性授权。组织强制底线、分类失败升级、受保护策略来源、Git 资源端 required checks/审批与最终 SHA 校验应由独立程序强制，不能允许 PR 自行修改放行条件。事故期 break-glass 应有权限边界、身份、过期时间、留痕与事后审查；仅属于本文提到的策略类别，未验证具体落地授权机制。将**风险分类误放/误阻**与真实生产 reverts/incidents/fix-forwards/canary failure 和服务可用性持续对比，保留警报和恢复路径；这比以“AI 审批占比”单一 KPI 衡量治理更有依据。作者没有披露策略代码或统计对照，适用结论为经验性建议。
+
 
 ## 持续目标、服务身份与多人记忆的治理边界（2026-12）
 

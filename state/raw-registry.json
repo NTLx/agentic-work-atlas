@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261208-claude-dev-pr-approval-outcomes-outer-loop.md": {
+      "archived_at": "2026-12-30T02:02:25.328Z",
+      "body_sha256": "9edd180dcd7483fc79dcd8645d493d034f91e6043493c5b2866cbdc5d6d48937",
+      "canonical_url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "compiled_at": "2026-12-30T02:02:25.328Z",
+      "object_sha256": "35982abb8999e6c4ad59bec334430bce735467b0c08e013f7daa4a15cee246f0",
+      "object_size": 20489,
+      "raw_file": "20261208-claude-dev-pr-approval-outcomes-outer-loop.md",
+      "raw_object_key": "raw/2026/12/20261208-claude-dev-pr-approval-outcomes-outer-loop/35982abb8999e6c4ad59bec334430bce735467b0c08e013f7daa4a15cee246f0.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261208-claude-dev-pr-approval-outcomes-outer-loop.md",
+      "updated_at": "2026-12-30T02:02:25.328Z"
+    },
     "20261229-latentspace-kwindla-daily-deepgram-pipecat.md": {
       "archived_at": "2026-12-30T00:51:53.851Z",
       "body_sha256": "c080e501ddc74683d7d97c0c30b3a10ceb998d6ae337749cb561b6cf89022a64",

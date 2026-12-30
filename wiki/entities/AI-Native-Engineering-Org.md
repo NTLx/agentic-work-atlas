@@ -7,7 +7,7 @@ aliases:
   - AI 原生工程组织
 definition: "将Agent作为适用工程工作的基础设施，按实际瓶颈调整计划、执行、验证、安全与责任分工的组织模式；不要求统一工具或全面自治"
 created: 2026-06-05
-updated: 2026-12-14
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,7 @@ related_entities:
   - "[[Skill-Chains]]"
   - "[[Captain-Mindset]]"
 source_raw:
+  - "[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20261123-anthropic-working-with-ai]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
@@ -39,6 +40,13 @@ source_raw:
 ---
 
 # AI-Native Engineering Org（AI 原生工程组织）
+
+## Anthropic：PR 吞吐扩张后，用生产结果校准审核人力（2026-12）
+
+[[20261208-claude-dev-pr-approval-outcomes-outer-loop]]（Fig A–E、Developer Experience 表）给出 Claude Code CLI 与 Web/Desktop/Mobile 自报观察：2026-06 到 10 月 merged changes 由 13,362→100,788（**7.54×**），每 1,000 merged changes 的 revert 率由 4.9→1.6（下降约 **67.3%**，**不含 fix-forwards**）；11 月初约 96% 变更只有 1 位或更少人类参与，其中约三分之一没有人工代码审查。claude.ai Web 单产品约 3 个月前到 11 月初的中位审批等待 5→2h、land→prod 11→4h、first push→prod 21→8h；多个子系统、持续部署及其他团队共同作用，**不构成 Approvals 单项带来改善的因果实验**。作者另给 Claude Chat/Code API availability 的改善，但不把其作为 Reviewer 的直接 KPI。
+
+**迁移价值**：工程吞吐增长后，将审查时间分配给实际风险、业务意图和不可逆决策，而不是形式上每个 PR 同一票数；用历史 incidents、reverts、fix-forwards、blocked canaries 评估风险模型，并每日回读生产结果。真正的系统性改进常是把高恢复成本的核心启动路径/安全边界从普通模块中隔离，降低“正常变更为什么危险”的结构性原因。分母、仓库迁移、缺失/插值周和指标选择偏差导致的边界要保留；没有必要为低 PR 量项目复制 Anthropic 全套工具。
+
 
 ## Anthropic Platform：系统责任、资深判断与组织提效（2026-11）
 
