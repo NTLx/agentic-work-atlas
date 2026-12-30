@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Model Sourcing
 description: "企业 AI 模型采购不应默认等于买最大 frontier API，而应按任务分布、评测证据、成本曲线、部署约束和组织能力分层选择"
 created: 2026-05-24
-updated: 2026-12-29
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Closed-Frontier-Models-vs-Open-Model-Economy]]"
   - "[[Alpha-Transfer]]"
 source_raw:
+  - "[[20261230-vercel-state-production-ai-2026]]"
   - "[[20261207-openrouter-deepseek-vs-claude]]"
   - "[[20261120-arstechnica-ai-supply-chain-canary-leaks]]"
   - "[[20261204-latentspace-artificial-analysis-v5]]"
@@ -38,6 +39,13 @@ source_raw:
 ---
 
 # Enterprise AI Model Sourcing（企业 AI 模型采购）
+
+## Vercel 2026 生产 AI：开放权重已占 token 量多数，不意味着拿走收入多数（2026-12）
+
+[[20261230-vercel-state-production-ai-2026]] 基于 2025-12 至 2026-11 的 **Vercel AI Gateway 付费团队请求**：按输入/输出/推理/缓存 token 计量，开放权重 share 从 **7%→62%**，却仅约**四分之一团队**使用开放权重；高于每月 10B tokens 团队中开放权重占 **63.7% token / 33.6% list-price spend**。2026-11 Anthropic 份额 **40% spend**（上年 69%）、Z.ai + Moonshot **25%**（上年不足 2%）；均仅为 Gateway **公开标价推估**，包含 BYOK，**不是厂商真实收入或企业合同价**。新团队与重度用户是两种市场，不可用 token share 直接推断商业价值。
+
+最高消费层的中位团队约 **21 个模型、6 个实验室**，平均公开输出价格 **4.36 美元/百万 tokens**；最低量团队约 **2 个模型、1 个实验室**、**8.57 美元/百万**，横截面并未识别“多模型使成本降低”的因果效应。作者称中国开发开放模型的估计费用 **96% 流向美国总部推理供应商**，其 `host location` 按企业注册总部定义，不能据此判断数据实际处理区域/数据驻留或全球利润流。Agent share 更需区分 **identified agent 约 30% spend/1/8 requests** 与 **agent-shaped 推断 89% spend/2/3 requests**，且排除了三大团队；不应未经确认将 89% 写成“所有请求均为 Agent”。**本库综合**：模型采购按业务成功率、真实账单、路由可达性、合规、不同任务风险与可持续替换能力评估，不能拿供应商流量样本替代自身 NewAPI/Token Plan 账本。与 [[20261208-factory-enterprise-intelligence-index]] 的任务成功/成本评测属于不同度量。
+
 
 ## OpenRouter DeepSeek vs Claude：低价、能力、实际采用与验收分成四本账（2026-12）
 

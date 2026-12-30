@@ -8,7 +8,7 @@ aliases:
   - Replayable Physical Experience
 definition: "把真实实验或实验派生的可验证证据组织成 Agent 可连续提出假设、选择实验、接收反馈并修正策略的科学环境；既包括实时自动实验，也包括由预先测量数据构成的可重放物理经验。"
 created: 2026-10-18
-updated: 2026-12-17
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Continual-Learning]]"
 source_raw:
+  - "[[20261209-openai-mazda-astra-automotive-design]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261207-latentspace-fred-parietti-multiply-labs-robotic-cell-therapy]]"
   - "[[20261202-latentspace-sri-kosuri-scientific-method-biology]]"
@@ -32,6 +33,13 @@ source_raw:
 ---
 
 # Lab-in-the-Loop（实验室闭环）
+
+## Mazda Astra：物理仿真闭环与 Surrogate 优化的适用域（2026-12）
+
+[[20261209-openai-mazda-astra-automotive-design]]（“Inside Mazda’s design process”“Accelerating optimization with surrogates”）展示 Codex Skills + Siemens NX CAD + HyperMesh meshing + 碰撞仿真 / OpenFOAM CFD 的 `shape → simulation → physical signal → hypothesis revision` 闭环。Crash can 在仿真中近乎翻倍吸能且更轻、峰值力相同；但没有车规实测证明。车头局部损失 **−12.8%** 的版本在 Mazda 整车 STAR-CCM+ 仿真中反而提高 drag，暴露系统耦合依赖**更完整的物理 Oracle**。
+
+代理模型加速是另一层不确定性：在 500 车的 DrivAerML 高保真数据中，Astra 报告 zero-shot、67 车训练 surrogate、400 车训练 surrogate 的平均阻力误差分别 **5.7%、1.14%、0.95%**；随后四小时跑 1,200+ 个几何候选所得 **预测 −8% drag** 尚不等于高保真或实物复测。模仿生物学实验闭环时，更要区分 **廉价模型预测、可复现工具执行、独立仿真、真实物理实验和生产结果**；将 surrogate 作为候选排序器而非最终真值，并为被优化的 top candidates 留物理验证预算。厂家自报结果没有充分披露 train/test 划分与独立多工况重复，应保留模型误差、偏移和推理成本记录。
+
 
 ## Dyno：实验信息密度、负结果与测量可信度（2026-12）
 

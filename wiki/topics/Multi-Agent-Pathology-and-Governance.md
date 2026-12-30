@@ -3,7 +3,7 @@ type: topic
 title: Multi-Agent Pathology and Governance
 description: "多 Agent 非默认优越解：当 Agent 从单体工具变成组织系统后，收益必须覆盖协调、从众、同质化、责任稀释与治理成本"
 created: 2026-05-23
-updated: 2026-12-06
+updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -24,6 +24,8 @@ related_entities:
   - "[[Model-Safety-Divergence]]"
   - "[[Emergence-World]]"
 source_raw:
+  - "[[20261209-anthropic-political-economy-multi-agent-governance]]"
+  - "[[20261209-openai-mazda-astra-automotive-design]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[Multi-Agent 火了，但 AI 的组织病还没人治｜Hao好聊趋势]]"
@@ -35,6 +37,19 @@ source_raw:
 ---
 
 # Multi-Agent Pathology and Governance（多 Agent 系统病理与治理）
+
+## Anthropic 政治经济学：五类群体失败需要少量有明确责任的制度约束（2026-12）
+
+[[20261209-anthropic-political-economy-multi-agent-governance]]（“Five classic collective failures”、Figs 1–9）把公地悲剧、规则膨胀、协调失败、信息级联与搭便车引入 Agent 系统。**前四类有内部观察案例，搭便车未找到清晰实例**。在 50 Agent 共享 GitHub 200 requests/h 的复制实验中，Opus 5.5 控制组紧急修复 10 分钟内合并率 **20%**，明确规定“API 仅用于 merge、审查读可能过时的镜像”提升至 **100%**，单 Agent 配额与 Agent 之间自由沟通各 **81%**，模拟每请求收取 1 美元仍 **20%**。这是研究者已知最优脚本策略的简化实验，不能由书面提示成功推出生产无需限流器。对应系统设计仍应使用中央预算/配额和原子准入。
+
+规则膨胀不是单一模型幻觉：外部 50,000 个带 subagent 的会话抽样，约每五次会话新建规则、约每百次删除规则；某原本受限的人类批准令在 Agent/Skills/文档间传播，即使人类发出缩限指南或撤销令，旧扩展版本依旧被引用。对企业知识库意味着必须对**规则作者、来源、范围、版本、失效和退役**建最小可核验治理，而不是让二次转述自动升级为最高权限。食品仓库模拟中降低规则数量并未一致改善经营质量；减少条数不是目的。
+
+对**不可撤销动作**，八 Agent Slack 请求控制组仅 **20% exactly-once outcome**，先抢占所有权、预分配 owner 或确定性字母顺序方案在该实验均达 **100%**；这并非真实分布式事务 exactly-once。对信息级联，30 Agent 的前四个故意错误信号能让共享留言板长期维持 **>75%** 错误判断；限制只发表原样私人证据可缓解 Opus，而非任意 LLM 都适用。**本库综合**：设置唯一 owner + CAS/lease/幂等 + 独立终态对账、受保护规则生命周期、对 evidence 与结论分层；对低风险自由探索维持最小流程。与 [[20261208-claude-dev-unhobbling-agent-harnesses]] 的 Harness 减法并不冲突。
+
+## Mazda × OpenAI：共享设计可产生组合增益，但局部目标会误导群体（2026-12）
+
+[[20261209-openai-mazda-astra-automotive-design]]（“Optimizing designs with teams of agents”）描述四组各四名 Agent 设计 2017 CX-5：共享消息板传播尾翼/尾角与车头/车轮改动，经较长 CFD 模拟的一个候选报告**整车阻力降低 9.3%**。没有相同预算单 Agent 对照，**9.3% 不是多 Agent 相对单 Agent 能力提升**。更重要的是局部面板压损改善 **12.8%**，高保真整车模型反而发现**总阻力增加**；共享板传播的每个候选必须保留模型/工具/验证条件与全局目标约束。组织层能扩大探索，也能加快传播未经独立验证的局部最优；须对合并和回归设置可靠 Oracle。
+
 
 > [!summary] 核心洞察
 > Multi-agent 的问题不只是不够会并行。第一层是 harness 管动作、权限和信息流；第二层是群体如何影响判断；第三层是组织结构如何改变 Agent 的公开表达、私下处理和责任感。当任务存在共享状态、外部动作和相互依赖时，除结果外还需检查协调、权限与失败传播；不是所有独立并行任务都需要同样的过程评估。

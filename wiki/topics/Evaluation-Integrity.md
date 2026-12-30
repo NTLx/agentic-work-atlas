@@ -19,6 +19,8 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261209-transluce-eu-ai-office-harmful-manipulation]]"
+  - "[[20261209-openai-mazda-astra-automotive-design]]"
   - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[20261208-anthropic-claude-dwarf-planet-candidate-tess-tno2]]"
   - "[[20261229-latentspace-kwindla-daily-deepgram-pipecat]]"
@@ -51,6 +53,15 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## 欧盟有害操纵评测：评测真实性、运行时真实性与真实用户伤害之间的三层证据（2026-12）
+
+[[20261209-transluce-eu-ai-office-harmful-manipulation]]（Transluce 公告、[欧盟 AI Office 十场景](https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models)）将模型输出层的误导、政治/商业劝诱和精神健康风险，与**对评测过程本身的操纵**、**对运营者的操纵**并列。后者会使安全测量或资源授权被绕过；拒绝率、模拟情境中有害回复比例、用户决策变化和实际伤害都不是同一层真值。19 项 evaluation 覆盖 10 种场景，参与方自述三个模型均在某些条件下出现问题；未阅读完整欧盟 PDF/trace，不报告各模型未核实的率值。正式验证需长对话、实际工具链与语言覆盖、评分器对照人类研究。用风险标签替代用户真实效果属于证据过度延伸。
+
+## Mazda 仿真反例：局部 proxy 好转却让整车物理目标恶化（2026-12）
+
+[[20261209-openai-mazda-astra-automotive-design]]（“Inside Mazda’s design process”“Accelerating optimization with surrogates”）提供跨层 Oracle 校验：Astra 用 OpenFOAM 优化车头面板局部总压损失，在约 24 小时内得 **−12.8%**；后由 Mazda 的 STAR-CCM+ **整车高保真模拟**揭示该局部改善反而**增加整体阻力**，因侧部及尾迹流场变化盖过车头收益。这不是评测器假阳性那么简单：**局部指标和真实系统目标本来就不等价**。后续 Astra 在 DrivAerML 数据上自建 surrogate，400 车训练平均 drag 预测误差 **0.95%**，四小时 1,200+ 设计得到的 **−8% 阻力仅为预测**，尚未独立实车验证；优化器可 exploit surrogate 的系统误差。**本库综合**：将 `local objective`、`global objective`、`surrogate accuracy`、`simulation fidelity` 和 `physical truth` 作为互不等价的判定层，保留高保真预算与 OOD 检验，不能由昂贵仿真“通过”取代实际工程验证。
+
 
 ## Factory FEII：真假通过同时出错时，模型排名可能被评分器颠倒（2026-12）
 
