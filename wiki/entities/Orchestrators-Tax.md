@@ -7,7 +7,7 @@ aliases:
   - 编排者税
 definition: "Rahul Garg提出的候选机制：多Agent协调者保留不必要的上下文可能带来后续干扰及成本，隔离与认知局部性需按实际任务检验"
 created: 2026-07-29
-updated: 2026-11-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[CLAUDE-md]]"
   - "[[Agentic-Workflow-Token-Efficiency]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20260728-fowler-orchestrator-tax]]"
 ---
 
@@ -44,6 +45,8 @@ source_raw:
 ## 与其他架构的区别（本库综合）
 
 [[20261019-meta-thin-orchestrator-data-agents]] 的中央路由器不承担领域推理；Garg的主Agent仍有设计理解与委派判断。两者共享减少不必要上下文的候选原则，但非同一实现或独立因果验证。状态查询可返回简短结构化进度、错误、证据指针和下一动作；必要时读取详细记录，不能因追求少Token而丢失故障证据、验收条件及审计记录。持久状态、访问授权与并发写入限制由运行层落实，而非只写提示。
+
+- Anthropic 的新增内部受控实验与遥测（[[20261215-anthropic-evidence-scaling-agent-teams]]，Figures 5、9–12）显示扩展收益因任务而异，并记录一天 61,435 次审批请求的反例。这为协调开销的现实重要性提供补充证据，但未隔离主线程上下文污染的因果贡献；不能据此验证 Garg 的批量阈值。
 
 ## 前提与局限性
 

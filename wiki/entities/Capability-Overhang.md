@@ -7,7 +7,7 @@ aliases:
   - Capability overhang
 definition: "给定模型、工具、环境、成本及验收条件下可实现任务能力与实际采用的候选落差，不代表统一使用率定律"
 created: "2026-08-17"
-updated: 2026-12-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "Broad-Spectrum-User（forward reference，单源待建）"
   - "[[Just-Do-Less]]"
 source_raw:
+  - "[[20261215-openai-enterprise-ai-adoption-frontier-gap]]"
   - "[[20260816-openai-head-of-design-best-time]]"
   - "[[20260918-oneusefulthing-the-overhang]]"
 ---
@@ -42,6 +43,8 @@ source_raw:
 
 - [[20260816-openai-head-of-design-best-time]]：2026-08-16访谈39:41–41:39，Silber称多数用户仅取得潜在价值一小部分，同时强调其已经获得价值。以桌面app、Codex、ChatGPT Work作为当时分层实验入口，目标是让更多用户无需选择模式；非当前产品承诺或实际覆盖率。
 - [[20260918-oneusefulthing-the-overhang]]：2026-09-18文章以Zork 3D、Eco书库重建、Blender预告片为个人展示案例；约5000本识别、27000架位及45min预告片见既核Source。选择任务及人工反馈存在，未核真值、人工对照或全成本。deep/wide knowledge、taste、agency是作者候选互补能力，不是互斥完备、永久人类独有或必要充分条件。
+
+- [[20261215-openai-enterprise-ai-adoption-frontier-gap]] 报告 2026 年 11 月头部企业与典型企业每活跃用户输出 Token 比值为 8.1；浏览器/计算机工具、Plugins 与 Skills 的采用亦存在差异。该报告测量使用强度而非可实现任务能力的分母，支持采用异质性，不直接测量能力悬垂或未实现 ROI。
 
 ## 前提与局限性
 

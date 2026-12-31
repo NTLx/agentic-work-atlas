@@ -10,7 +10,7 @@ definition: "Fred Brooks 1975 年软件工程论文集；Brooks 法则为有条�
 validated_source: "https://www.pearson.com/en-us/subject-catalog/p/Brooks-Mythical-Man-Month-The-Essays-on-Software-Engineering-Anniversary-Edition-2nd-Edition/P200000000149/9780201835953"
 validated_at: "2026-11-28"
 created: "2026-08-19"
-updated: 2026-12-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - "[[Harness-Engineering]]"
   - "[[Multi-Agent-System]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20260815-engineers-history-reinvention]]"
 ---
 
@@ -31,6 +32,8 @@ source_raw:
 - 2026-11-28核[第2章原书节选](https://www.cs.virginia.edu/~evans/greatworks/mythical.pdf)印刷页16–26，并核页17、18、24、25截图。Brooks在页25提出追加人手可能使延期更严重，并明确承认该法则是强简化；页16–19区分可无通信分割、不可分割、需协调和复杂交互任务。页22–25的调度图是示例推演，不是测量数据。
 - 页18的 n(n−1)/2 以每个子任务必须和所有其他子任务分别协调为前提；它是完全无向图的潜在边数，在单边成本相当等额外假设下可作成本模型。并非实际消息数、token量、延迟或失败率的普遍二次方定律。
 - [[20260815-engineers-history-reinvention]]：David Horn将管理经验类比Agent协调；这是个人评论而非Agent扩容实验。
+
+- [[20261215-anthropic-evidence-scaling-agent-teams]]（Figures 9–15）提供针对 AI 团队的新增受控证据：14 项任务拟合扩展因子 0.38–0.91，单台显微镜的物理容量限制增员收益；报告亦记录过度审批个案。这支持按任务测量并行收益与协调负担，但没有检验延期项目临时增员是否造成进一步延期，不能视为 Brooks 法则的直接复现。
 
 ## 前提与局限性
 

@@ -6,7 +6,7 @@ aliases:
   - "三层协议架构"
 definition: "本库用于诊断跨团队协调成本的三类工作：技术契约、语义影响诊断与目标优先级裁决；自动化程度与实际收益须按场景验证"
 created: 2026-07-01
-updated: 2026-11-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: mixed
 tags:
@@ -22,6 +22,7 @@ related_entities:
   - "[[Validation-Pipeline]]"
   - "[[Model-Context-Protocol-MCP]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[How to 10x Your Value in the AI Era — Kunal Shah]]"
 ---
 
@@ -46,6 +47,8 @@ source_raw:
 - [Andres Max 2026-01-30文章](https://andresmax.com/large-software-teams-ai-age/) L14–87：五人可交付十年前五十人产出是经验判断，非匹配项目实测；另举MVP团队5–7人到2–3人的例示，并承认集成、合规、支持与知识冗余需求。两组数字不能作为同一统计结果。
 - [LTM SDLC AI Radar 2026](https://www.ltm.com/insights/reports/sdlc-ai-radar-2026) L250–270、419–426：报告称约73%代码变更仍需人工审查，但公开段落未给出分母、抽样或估计方法；对多Agent成熟度的判断为行业评述，不能直接量化L3或普遍组织阶段。
 - [[20260921-linear-ci-bottleneck-reworked]]：Linear自报测试数增长近四倍而PR等待略超6分钟降到略超5分钟、每测试runner time约减半；支持通过优化验证关键路径和固定成本改善L1的候选机制，未识别单独AI因果效应，也未测L2/L3组织成本。
+
+- [[20261215-anthropic-evidence-scaling-agent-teams]]（Figures 9–16）报告 14 项任务的团队扩展因子 0.38–0.91，并记录一天 61,435 次审批请求的内部反例。事实争议可由测试与记录辅助解决，职责争议仍依赖权威规则；该观察与本库三类诊断框架相容，但未分别测量 L1/L2/L3 成本，不能验证三层分类或其自动化比例。
 
 ## 前提与局限性
 

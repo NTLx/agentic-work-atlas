@@ -7,7 +7,7 @@ aliases:
   - 需求坍缩
 definition: "AI提升潜在供给时，收入分配与消费、投资反应可能导致有效需求不足和实际产出收缩的条件情景"
 created: 2026-06-06
-updated: 2026-12-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: mixed
 tags:
@@ -17,6 +17,7 @@ related_entities:
   - "[[AGI-Economics]]"
   - "[[Allocation-Economy]]"
 source_raw:
+  - "[[20261215-anthropic-economic-index-undercurrents]]"
   - "[[20260604-dwarkesh-agi-scarcity]]"
 ---
 
@@ -33,6 +34,8 @@ Imas在2026-06-04对谈30:02段讨论Citrini情景中特定的负增长机制：
 
 - 对谈无需求弹性、投资反应或联合概率的估计。撤回旧页概率乘积推论：两个条件互不蕴含不代表统计独立；P(A∩B)=P(A)P(B|A)，只有独立时才等于P(A)P(B)。
 - 本库已核[[20260428-census-youre-not-hired-ai-early-career]]、[[20260901-dallasfed-ai-automation-job-postings]]及[[20260305-anthropic-labor-market-impacts-ai]]提供特定青年就业/职位需求证据；这些观测不测总需求或AGI增长。六月嘉宾的就业评论不是十一月事实。
+
+- [[20261215-anthropic-economic-index-undercurrents]] 报告美国行业 AI 暴露与劳动生产率增长的相关性，并未观察到明确的相对失业率或实际工资变化；既有趋势及样本覆盖限制因果解释。该研究未估计总需求、消费倾向或投资反应，既不能证明需求崩溃，也不能排除未来分配冲击。
 
 ## 前提与局限性
 
