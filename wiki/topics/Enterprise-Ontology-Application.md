@@ -3,7 +3,7 @@ type: topic
 title: Enterprise-Ontology-Application
 definition: "企业级本体应用：以可治理的业务概念、关系及规则辅助 Agent 理解与推理；需独立验证事实、业务约束、权限和外部结果。"
 created: 2026-04-20
-updated: 2026-11-28
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,6 +20,7 @@ related_entities:
   - '[[Agent-Harness]]'
   - '[[Decision-Centric-Architecture]]'
 source_raw:
+  - "[[20261210-databricks-genie-snomed-industry-ontologies]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - '[[20260420-ontology-enterprise-ai-agent]]'
   - '[[20260420-build-first-business-ontology]]'
@@ -33,6 +34,13 @@ source_raw:
 ---
 
 # 企业级本体应用（Enterprise Ontology Application）
+
+## SNOMED CT：用版本化 SQL Closure Table 代替 LLM 临时猜测医学分类（2026-12）
+
+[[20261210-databricks-genie-snomed-industry-ontologies]]（Hypothesis、Results、Solution）提供可测的本体增强案例：Databricks 用 Synthea **10,000 合成患者**、从 OHDSI 中筛出的 **100 个纯 SNOMED 条件队列定义**，分别由两个同配置的 Genie Agents 进行 **每题三次**患者 ID 全集合匹配，无 SNOMED 本体 **190/300（63%）** 与有本体 **257/300（86%）**，平均 F1 **0.82→0.93**。其演示中“腹部肿瘤”问题从漏掉全部结肠癌而返回 **0**，修复后包含 **90 人**；同样约束过宽的心梗术语扩展，解决**漏掉真实子类与加入错误泛化概念**两种错误。本体不是贴标签的另一个 RAG，而是有语义关系的**确定性可查询集合**。
+
+**最小可用工程**：先从 NLM 的 SNOMED CT RF2 获取 active concept、synonym、IS-A links 和已预计算传递闭包（ancestor/descendant pairs，包含 self-pairs）；上游自然语言概念对齐仍需要模型或人工确认，下游 `JOIN ancestor_closure` 则可稳定展开。原文用 `WITH RECURSIVE` 遍历重复多父级路径时，腹部肿瘤 **1,398 独立概念→6,812 路径行**；通过一次预计算 Closure Table 降低重复计算复杂度，**无须仅为这条规则装图数据库**。若已使用 OMOP，须区分自身的 concept_id 与 SNOMED code。**证据边界**：偏向患者人数最多的简单队列、纯 SNOMED 合成记录、厂商内部评测；不得推断跨医院混合 ICD/LOINC/药物/时间规则或临床治疗决策已达到 86% 正确率。SNOMED 版本与许可证、编码映射、权限、概念选错都要独立治理。与 [[Ontology]]、[[Deterministic-Retrieval]] 的语义约束层互补，不需要新建单篇独立概念节点。
+
 
 > [!definition] 定义
 > 本体可提供共享业务语义，缓解特定概念混淆、推理及解释问题，不保证消除幻觉或动作风险。

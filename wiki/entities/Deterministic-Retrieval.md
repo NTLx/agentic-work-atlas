@@ -6,7 +6,7 @@ aliases:
   - deterministic retrieval
 definition: "在 Agent 工作流中，通过专门设计的工具层、结构化查询和领域规则约束数据获取路径，以提高检索的可重复性、可验证性和领域一致性；确定性机制本身不保证数据或查询结果 100% 正确。"
 created: 2026-06-10
-updated: 2026-12-29
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -18,6 +18,8 @@ related_entities:
   - "[[Context-Engineering]]"
   - "[[Scientific-Discovery-AI]]"
 source_raw:
+  - "[[20261210-databricks-genie-snomed-industry-ontologies]]"
+  - "[[20261211-databricks-instructed-retriever-2-enterprise-search]]"
   - "[[20260608-paving-the-way-for-agents-in-biology]]"
   - "[[20260728-bytebytego-llm-search-integration-depth]]"
   - "[[20260902-bytebytego-rag-translator-model]]"
@@ -26,6 +28,13 @@ source_raw:
 ---
 
 # Deterministic Retrieval（确定性检索）
+
+## 本体与专用检索的分界：先识别候选，再精确解释语义集合（2026-12）
+
+[[20261210-databricks-genie-snomed-industry-ontologies]]（Solution）把医疗概念 `IS-A` 的**多父级确定性展开**落实为 SQL closure table：在固定 SNOMED 版本下，一旦正确识别 concept ID，`ancestor_closure` 的候选患者集合不应再由 LLM 自由猜测。该有/无本体对照的合成队列 exact-match 为 **63%→86%**，但 Agent 的**自然语言映射到 concept ID**仍有概率误差，返回集合还受 EHR 编码、排除条件及数据质量限制。
+
+[[20261211-databricks-instructed-retriever-2-enterprise-search]]（Training、Finding the right result）处理另一个问题：企业文档、表/dashboard 和 Slack/Jira 候选如何选出真正回答问题的证据。IR-2 专用小模型做 query generation 与 rerank，使用 hard negatives 分辨**词面相近却技术变更不同的 PR**和**活动同名但不包含资格规则的状态页**；该过程仍是概率排序而非确定性 Oracle。合理组合为 `policy/authority filtering → lexical/semantic candidate retrieval → semantic reranking → version / business-ontology constraints → cited answer`。必须按任务类型测覆盖、准确、延迟与权限，不引入第二个独立内容数据库只是为了自称有 Knowledge Graph。
+
 
 > [!definition] 定义
 > **Deterministic Retrieval** 是一种上下文工程（Context Engineering）实践。它主张：Agent 应被赋予能够“无聊地可靠”执行检索任务的特定工具，而不是让模型通过复杂的 Web 界面或模糊的自然语言描述去“撞大运”。

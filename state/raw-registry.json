@@ -1,5 +1,50 @@
 {
   "items": {
+    "20261211-anthropic-giving-defenders-advantage-ai-transition.md": {
+      "archived_at": "2026-12-31T15:03:02.042Z",
+      "body_sha256": "8806c0bc783a1aa36c1eca74b0c548a33b733a39b21d1e06b725c5ef1fa1e8e6",
+      "canonical_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "compiled_at": "2026-12-31T15:03:02.042Z",
+      "object_sha256": "25aae40ffdda75d22aa83fcd3d2c4a3f0430d8ed9d56d6db681977e344fc8f5f",
+      "object_size": 16988,
+      "raw_file": "20261211-anthropic-giving-defenders-advantage-ai-transition.md",
+      "raw_object_key": "raw/2026/12/20261211-anthropic-giving-defenders-advantage-ai-transition/25aae40ffdda75d22aa83fcd3d2c4a3f0430d8ed9d56d6db681977e344fc8f5f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261211-anthropic-giving-defenders-advantage-ai-transition.md",
+      "updated_at": "2026-12-31T15:03:02.042Z"
+    },
+    "20261210-databricks-genie-snomed-industry-ontologies.md": {
+      "archived_at": "2026-12-31T15:03:02.042Z",
+      "body_sha256": "b84b2979cc97d2bdbe8052b1eddfb9333008f3486b1df2f7bb16497727b140dd",
+      "canonical_url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+      "compiled_at": "2026-12-31T15:03:02.042Z",
+      "object_sha256": "939e636196558d99b941a104acfb7fdbc3b89e2823691a8ded82a13e7e90b43e",
+      "object_size": 17897,
+      "raw_file": "20261210-databricks-genie-snomed-industry-ontologies.md",
+      "raw_object_key": "raw/2026/12/20261210-databricks-genie-snomed-industry-ontologies/939e636196558d99b941a104acfb7fdbc3b89e2823691a8ded82a13e7e90b43e.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261210-databricks-genie-snomed-industry-ontologies.md",
+      "updated_at": "2026-12-31T15:03:02.042Z"
+    },
+    "20261211-databricks-instructed-retriever-2-enterprise-search.md": {
+      "archived_at": "2026-12-31T15:03:02.042Z",
+      "body_sha256": "c67b8c3436a2f671e50b45e1b855a55de1b849137bdc37a33c1a99d3e4602e7e",
+      "canonical_url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+      "compiled_at": "2026-12-31T15:03:02.042Z",
+      "object_sha256": "bfcd78c627a0c7b035717667e86db17a3b3821f0e45f6768f8dd8072656380e6",
+      "object_size": 23701,
+      "raw_file": "20261211-databricks-instructed-retriever-2-enterprise-search.md",
+      "raw_object_key": "raw/2026/12/20261211-databricks-instructed-retriever-2-enterprise-search/bfcd78c627a0c7b035717667e86db17a3b3821f0e45f6768f8dd8072656380e6.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261211-databricks-instructed-retriever-2-enterprise-search.md",
+      "updated_at": "2026-12-31T15:03:02.042Z"
+    },
     "20261231-latentspace-commure-healthcare-ai-agents.md": {
       "archived_at": "2026-12-31T00:35:41.169Z",
       "body_sha256": "f6002897fc85d1e2448e408400bdbf0edb3f49642f7e585256c36872c423ae31",

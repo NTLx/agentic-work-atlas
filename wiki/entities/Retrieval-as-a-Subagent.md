@@ -7,7 +7,7 @@ aliases:
   - 检索子代理
 definition: "将检索规划、查询、证据充分性评价、有限重试及合并封装为可独立调用的检索工作单元"
 created: 2026-07-14
-updated: 2026-11-29
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,10 +21,18 @@ related_entities:
   - "[[Deterministic-Retrieval]]"
   - "[[Context-Rot]]"
 source_raw:
+  - "[[20261211-databricks-instructed-retriever-2-enterprise-search]]"
   - "[[20260713-microsoft-ships-ai-agents-enterprise-scale]]"
 ---
 
 # Retrieval-as-a-Subagent
+
+## Databricks IR-2：主 Agent 与检索预算/候选重排的解耦（2026-12）
+
+[[20261211-databricks-instructed-retriever-2-enterprise-search]]（Beyond documents、Wide & Deep、Results）描述专用检索小模型作为工具/子代理，统一服务 **workspace assets、documents、enterprise apps**，执行 `query generation → candidate retrieval → dedup/rerank → top-ranked evidence`，避免把大量原始搜索结果倒给主 Agent。**Wide** 在并行路径展开多组查询，**Deep** 在每条路径读前轮结果并生成后续查询，W×D 如 **10×1** 及 **5×2** 只在需要时使用，前者主要扩广度，后者深挖线索。作者自报 Wide 额外延迟约 **0.5 秒**，每多一步 Deep 约 **4 秒**；不同工作负载不保证固定时延。
+
+厂商自定义 IR Search Index（公开和内部测试混合）声称 IR-2 10×1 可接近 Opus 5.5，5×2 达本轮综合最高；但对比模型的 thinking 关闭或降至最低 effort，且没有开放完整再现环境，**不可将图中低价/最高 IR Search Index 说成第三方评审的“全球最好的 RAG”**。重要工程约束是 `retrieval is not authorization`：检索子代理需只读、尊重数据源与用户权限、返回真实引用/版本/不足状态、预算和早停，防止外部返回文本注入高权限命令。LLM WiKi 如评估添加 MCP 检索层应先建立包含同名 PR、旧 Schema、权限缺失和摘要冒充 Raw 的 hard negatives；并和 BM25/路径精确搜索 + metadata 的**低成本 baseline**在相同问题上 A/B 比较。
+
 
 > [!definition] 定义
 > 将检索规划、查询执行、结果充分性评价、有限重试及多源合并封装为一个可独立调用的检索工作单元；可以用Agent、固定流程或混合方式实现，并向调用方明确返回证据与不足。

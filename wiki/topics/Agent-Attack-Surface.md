@@ -3,7 +3,7 @@ type: topic
 title: Agent Attack Surface
 description: "Agent 攻击面：不可信内容如何经感知、检索、上下文、记忆、工具与协作链进入 Agent，并从单次输入污染扩展到状态与行动后果"
 created: 2026-09-18
-updated: 2026-11-28
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agent-Containment]]"
   - "[[Agent-Security]]"
 source_raw:
+  - "[[20261211-anthropic-giving-defenders-advantage-ai-transition]]"
   - "[[20260707-ai-agent-traps.pdf]]"
   - "[[20260824-forge-one-polluted-page-llm-recommenders]]"
   - "[[20260622-context-collapse-1-poisoning-copilot-memory]]"
@@ -30,6 +31,11 @@ source_raw:
 ---
 
 # Agent Attack Surface（Agent 攻击面）
+
+## 防守型 Agent 的输入污染：日志既是证据又可能是攻击载体（2026-12）
+
+[[20261211-anthropic-giving-defenders-advantage-ai-transition]]（What to do now 1 / 6）从**外部可达资产**与**内部 Agent 证据入口**补全攻击面：公开管理面、旧服务、合作方入口和备份系统是容易遗漏的可达对象，缩小真实暴露不等于仅修复当前 CVE。厂商同时明确警告攻击者可把误导指令写进日志，进而误导读日志的安全分析 Agent。日志 source、schema、时间与真实系统事件应验证，模型输入不可跨越“evidence → tool authority”的信任边界。应把日志检索与调查动作、权限、告警关闭和生产系统隔离严格分开；参见 [[Agent-Security]]。本库综合的证据检查关注**公网扫描结果、系统 owner、外网收敛后的 reachability、真实 EDR/身份/响应状态**，而非“AI 攻防模型更强”一条抽象判断。
+
 
 > [!summary] Topic 定位
 > 本 Topic 回答的是：**攻击者控制或污染的信息，能够从哪些入口进入 Agent，经过哪些信任边界，被放大成状态、行动或传播后果？**

@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-12-29
+updated: 2026-12-31
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261211-anthropic-giving-defenders-advantage-ai-transition]]"
   - "[[20261207-aisi-human-influence-capabilities]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
   - "[[20261118-openai-inside-codex-sandbox]]"
@@ -61,6 +62,11 @@ source_raw:
 ---
 
 # Agent Security（Agent 安全）
+
+## AI 加速攻防：安全基本功与可授权防御 Agent 的结合（2026-12）
+
+[[20261211-anthropic-giving-defenders-advantage-ai-transition]]（Michael Moore，What to do now 1–6）把 AI 时代防守落到可实证的六项操作：**互联网暴露资产收敛、外网关键补丁快速修补、抗钓鱼认证与安全账户恢复、撤销长期权限/应用密钥、EDR 有效覆盖、可调查的日志与演练**。厂商建议外网严重漏洞在补丁发布后 **24 小时**内完成修补和回滚预案，但这不是法规统一 SLA；根据医院/生产设备实际容忍度要结合隔离与补偿控制。Mythos Preview 的 **72.4% Firefox JavaScript shell 漏洞利用成功率**来自已修补缺陷、无完整浏览器防护的实验，不能外推真实世界攻击成功率。AI 长期有利防守者是作者的**预测**；提升真实防御的必要条件是资产清单、责任人、回读终态和撤销路径。最重要的新增风险是：安全 Agent 阅读攻击者可写入的日志时，**日志是数据而不是指令**，切勿因日志含有命令或事件文字就提升为执行权。执行隔离、封禁/轮换密钥与事件恢复需要独立审批和回执；参见 [[Agent-Attack-Surface]]、[[Operational-Responsibility]]、[[Generation-Verification-Asymmetry]]。
+
 
 ## 人类审批者也是可能受 AI 攻击的安全控制面（AISI，2026-12）
 
