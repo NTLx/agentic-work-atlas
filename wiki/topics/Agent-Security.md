@@ -3,7 +3,7 @@ type: topic
 title: Agent Security
 description: "Agent 在不可信组件和跨信任域环境中行动时，从检测、判定、授权、执行到撤销与恢复的责任闭环"
 created: 2026-09-05
-updated: 2026-12-31
+updated: 2027-01-01
 evidence_level: medium
 claim_type: synthesized
 tags:
@@ -23,6 +23,9 @@ related_entities:
   - "[[Operational-Responsibility]]"
   - "[[Human-Governor-Agent-Operator]]"
 source_raw:
+  - "[[20261214-openai-preserving-human-understanding]]"
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
+  - "[[20261215-openai-enterprise-ai-adoption-frontier-gap]]"
   - "[[20261211-anthropic-giving-defenders-advantage-ai-transition]]"
   - "[[20261207-aisi-human-influence-capabilities]]"
   - "[[20261205-latentspace-top-100-papers-2026-neurips-preview-alphaxiv]]"
@@ -62,6 +65,10 @@ source_raw:
 ---
 
 # Agent Security（Agent 安全）
+
+## 大规模 Agent 的外部权限与人类责任（2026-12）
+
+Anthropic 的内部规模化报告描述可追溯身份、外部权限控制、可断网沙箱及默认拒绝的出口网关；Agent 自检不能替代这些控制。OpenAI 的两篇文章分别强调企业最小权限与高后果安全论证的人类责任。应分别验收实际授权、可停止性、证据可回读与负责人独立解释能力。参见 [[20261215-anthropic-evidence-scaling-agent-teams]]、[[20261214-openai-preserving-human-understanding]]、[[20261215-openai-enterprise-ai-adoption-frontier-gap]]。
 
 ## AI 加速攻防：安全基本功与可授权防御 Agent 的结合（2026-12）
 

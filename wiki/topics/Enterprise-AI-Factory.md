@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Factory
 description: "企业 AI 工厂：把 AI 从实验项目变成可重复生产、可集成、可治理、可度量的企业能力"
 created: 2026-05-23
-updated: 2026-11-28
+updated: 2027-01-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,7 @@ related_entities:
   - "[[Standard-AI-Product-Adoption]]"
   - "[[Agentic-Analytics]]"
 source_raw:
+  - "[[20261215-openai-enterprise-ai-adoption-frontier-gap]]"
   - "[[Building an AI Factory at Procter & Gamble - Case - Faculty & Research - Harvard Business School]]"
   - "[[From Strategy to Shelf How P&G Is Deploying AI]]"
   - "[[How Procter & Gamble Uses AI to Unlock New Insights From Data  Thomas H. Davenport and Randy Bean]]"
@@ -38,6 +39,12 @@ source_raw:
 ---
 
 # Enterprise AI Factory（企业 AI 工厂）
+
+## 2026 OpenAI Enterprise Signals：用量差距不是已验证的企业产出差距
+
+[[20261215-openai-enterprise-ai-adoption-frontier-gap]]（从前沿企业的实践看企业 AI 的未来、前沿企业仍有潜力进一步应用 AI）自报按**每个活跃用户的月度输出 Token**将 ChatGPT Enterprise 公司逐月分组，top 10% 相对于第 45–55 百分位公司，2026-05 为 **4.9x**、2026-11 为 **8.1x**。这类分组本身以输出量定义领先组，**不构成 8.1 倍人效、业务结果或因果竞争优势**，且方法更新导致历史比较口径可能改变。同期 Agent 产品（Codex、ChatGPT 工作、dot）占厂商被测企业**输出 Token**约 **76%**，并非 76% 的工作已经自治执行；Agent 中间过程可能生成大量 Token。前沿员工常用电脑操作 **15%**、典型 **2%**，插件 **23%**、Skills **42%**（不同工具不互斥），可作为功能采纳差异的观察，但并不能直接证明单位任务净收益。
+
+**本库综合**：企业 AI Factory 的目标不应是最大化 Agent 数量、总输出 Token 或内部自动化率；应把**活跃采用、经授权的能力、独立验收完成和业务净结果**分层测量。在确定性工作流已经稳定时先复用；涉及动态外部行动再根据工具、身份、审核和数据需要扩展平台。与 [[Agent-First-Enterprise]]、[[AI-Deployment-Valley-of-Death]] 形成能力—结果分界。
 
 > [!summary] 核心洞察
 > P&G 案例说明，企业 AI 落地的关键不是“多试几个模型”，而是把 AI 变成可重复生产的组织能力：业务嵌入负责找对问题，AI factory 负责规模化生产，human-in-the-loop 负责判断和责任。

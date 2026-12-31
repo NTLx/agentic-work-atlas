@@ -6,7 +6,7 @@ aliases:
   - Agentic Verification
 definition: "Agent 执行或参与验证循环：根据任务合同获取证据、运行适用的检查并判断结果、处理失败；包括确定性检查与模型评审，验证能力不等于正确性或执行授权。"
 created: 2026-06-12
-updated: 2026-12-28
+updated: 2027-01-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,7 @@ related_entities:
   - "[[Rubric-Based-Evaluation]]"
   - "[[Software-Development-Autonomy-Levels]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20261128-x-mustafa-suleyman-ai-containment-10-practical-steps]]"
   - "[[20261226-latentspace-goodfire-daniel-balsam]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
@@ -56,6 +57,10 @@ source_raw:
 
 > [!definition] 定义
 > Agent 验证可以组织传统自动化测试（lint、type check、unit test）、环境操作、证据观察与结果判定，也可在许可范围内修复再检。自主编排不要求每次使用模型裁判，不等于验证器本身可靠或已获发布授权。
+
+## 多 Agent 自检不等于独立验收（2026-12）
+
+[[20261215-anthropic-evidence-scaling-agent-teams]]（Preparing for many more agent teams）报告约三分之一输出 Token 用于检查，约三分之二 session 出现自纠；模型判读与被评估系统可能共享偏差。事实争议应依赖外部记录和测试，权限争议依赖可信规则及负责人。以实际终态和独立验收为准，不以内部共识替代验证。
 
 ## Messages API：测试削弱、生产 Oracle 与可行动差分（2026-11）
 

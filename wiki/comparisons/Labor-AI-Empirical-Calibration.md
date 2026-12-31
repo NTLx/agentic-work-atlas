@@ -2,7 +2,7 @@
 type: comparison
 title: Labor AI Empirical Calibration
 created: 2026-09-19
-updated: 2026-12-15
+updated: 2027-01-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -10,6 +10,7 @@ tags:
   - ai-adoption
   - methodology
 source_raw:
+  - "[[20261215-anthropic-economic-index-undercurrents]]"
   - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20260901-nyfed-businesses-ai-transform-work-not-cut-jobs]]"
   - "[[20260324-atlanta-fed-firm-data-on-ai]]"
@@ -25,6 +26,20 @@ source_raw:
 ---
 
 # Labor AI Empirical Calibration（AI 劳动经济学实证校准）
+
+## 第十三项研究：宏观劳动生产率、职业失业与工资不应归并为就业因果效应
+
+[[20261215-anthropic-economic-index-undercurrents]]（2026-12-15）的三类主要指标横跨不同估计量，不能用一项覆盖另两项：
+
+| 新来源指标 | 观测单位/数据 | 作者报告结果 | 不能解释成 |
+| --- | --- | --- | --- |
+| 劳动生产率 | 63 个美国行业、BEA 实际增加值 / CES+CPS 工时，至 2026Q2；按 Claude observed exposure 加权 | 2025 起 high-exposure 四分位行业相对于其他行业年增长加速约 **6pp**；作者对 AI 的谨慎归因 **0.3–1pp/年** | 已识别 0.3–1pp 因果效应、每家 AI 用户净人效 |
+| 职业失业率 | CPS 按现任/过去职业 exposure 分组 | 高低组相对失业率差在后疫情期大致平稳 | 零裁员、零首次就业冲击、零招聘变化 |
+| 实际小时工资 | CPS 职业 exposure 分组 | 高低组实际工资增长走势大致同步 | 生产率增益全部进入工资、AI 不影响财富分配 |
+| 员工主观任务可自主完成比例 | 重复响应的约 650 名 Claude 个人订阅用户，2026-04→10 | **36%→44%** | 44% 就业被替代或实测自动任务成功率 |
+| 计算机类专业注册 | National Student Clearinghouse，四年制教育等 | 2024 峰值至 2026 约 **-20%** | AI 已导致 -20% 教育选择或人才损失 |
+
+**与现有十二项证据校准**：既有大学毕业生 hire、企业 headcount、职位发布和公司现场编码 RCT 研究并不与“全国职业失业率差平稳”冲突：一个是招聘流量/早期职业分组，一个是失业存量/按已工作职业分组，另有不同年代和不同 AI 代理变量。Anthropic 研究虽披露方法详尽，但 exposure 是供应商平台任务映射，2025 起点部分依据已观察数据选择，不能把 DiD 风格比较直接当成随机化因果估计。此页保留原有十二项作为历史固定集合，新报告单列以免打乱旧表来源计数。
 
 > [!summary] 核心用途
 > 本比较页不回答“AI 到底增加还是减少就业”这一单一问题，而是固定不同一手证据到底测量什么。企业采用、职业暴露、就业存量、招聘流量、职位发布、培训可得性和无 AI 独立能力属于不同 estimand，只有先保留各自单位、分母和时间窗，才可能进一步做联合判断。

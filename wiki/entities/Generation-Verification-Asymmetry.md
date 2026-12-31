@@ -7,7 +7,7 @@ aliases:
   - GVA
 definition: "生成与验证的成本、吞吐量及可靠性可能不对称；生成自动化可能使验收成为瓶颈，但验证同样可以自动化、改进或消除部分工作。须按任务、判据、版本和全成本实测。"
 created: 2026-08-03
-updated: 2026-11-28
+updated: 2027-01-01
 tags:
   - verification
   - agentic-engineering
@@ -20,12 +20,20 @@ related_entities:
   - "[[Cognitive-Debt]]"
   - "[[Cybersecurity-Proof-of-Work]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
+  - "[[20261214-openai-preserving-human-understanding]]"
   - "[[20260801-lean-kernel-soundness-bug-postmortem]]"
 evidence_level: medium
 claim_type: mixed
 ---
 
 # Generation-Verification Asymmetry（生成-验证不对称）
+
+## 大规模 Agent 群体的审查成本、人类理解与自我监督上限（2026-12）
+
+[[20261215-anthropic-evidence-scaling-agent-teams]]（Preparing for many more agent teams、Figures 6–11）自报 2026-10 内部约 **1/3 Agent 输出 Token**用于自己或相互检查，约 **2/3 session**出现自我纠正；这能提高部分发现率，但**不等于第三方验收准确率、独立性或已消除相关错误**。约 20,000 sessions/月中工作时间与完成难度由 Claude 模型打分，不能据“输出量相当于 195 倍人工工作量”推出已验收真实劳动价值。14 项内部固定任务上团队规模 10→100 的结果显示达到指定高分阈值可快约 **10 倍**、输出 Token 多约 **14%**，但其指标不覆盖输入 token、工具费用、模型运行成本、专家复核等总成本。Agent 团队一天请求 **61,435 次审批**的反例说明冗余过程可能放大验证与协调成本。
+
+[[20261214-openai-preserving-human-understanding]]（将人类的理解能力确立为目标、我们当前的做法）提出另一层**理解与可控制的差距**：输出可正确或可形式验证，仍可能无人能解释理由/限制或独立决定后续研发。其“人类研究负责人能理解证据、安全论证并可延迟开发”是规范性研究和政策承诺，并非已经测出全局验收阈值。应分开量化：①证据/任务验收通过率，②生成和复核吞吐差，③失败修复、确认真实终态与风险，④相关专家对必要机制和反例的**独立解释能力**，⑤真实停止/撤销权限。把 Agent 内部共识或“有人签署”当成已验证，不会解决这种不对称。
 
 > [!definition] 定义
 > 生成能力提高时，验证需求可能增长得比验证容量快，导致瓶颈转移或未验收结果积累。这是条件性的工程与经济现象，不是验证不可自动化、生成成本趋零或债务守恒的普适定律。

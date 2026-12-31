@@ -5,7 +5,7 @@ aliases:
   - 劳动力市场影响
 definition: "一个跨来源劳动市场证据节点：整理 AI 对就业、招聘、工资、工作结构和技能形成的不同测量，但不把企业采用、职业暴露、个人使用、headcount/FTE、招聘流量、培训与独立能力压成单一因果效应。"
 created: 2026-06-30
-updated: 2026-12-15
+updated: 2027-01-01
 evidence_level: high
 claim_type: mixed
 tags:
@@ -16,6 +16,7 @@ related_entities:
   - "[[Task-Crossover]]"
   - "[[Labor-AI-Empirical-Calibration]]"
 source_raw:
+  - "[[20261215-anthropic-economic-index-undercurrents]]"
   - "[[20261123-raymond-dillon-ai-assisted-programming-labor-demand]]"
   - "[[20260626-anthropic-economic-index-june-2026-report]]"
   - "[[20260702-ai-layoffs-reversed]]"
@@ -35,6 +36,12 @@ source_raw:
 ---
 
 # Labor-Market-Impact
+
+## Anthropic Undercurrents：行业生产率上行与整体失业、实际工资未出现对应分化（2026-12）
+
+[[20261215-anthropic-economic-index-undercurrents]]（Labor productivity、Unemployment and pay、What might be ahead for jobs）综合 **63 个美国行业**截至 2026 Q2 劳动生产率、Claude 任务映射的职业/行业 *observed exposure*、CPS 失业工资、个人问卷和大学专业注册。作者报告自 2022-11 高/低暴露行业单位工时产出分别增长 **20% 以上与约 3%**，但高暴露行业历史上就更快，非 AI 因果效应。2025 年以来两组行业间的增速差高于历史基线，作者谨慎估计 AI 对美国劳动生产率年增长额外贡献约 **0.3–1 个百分点**；它是多指标权衡的估计，不是随机实验处理效应。行业高暴露职业相对于低暴露职业**整体失业率差与实际小时工资趋势**未出现相应明显变化，不能说无岗位替代、无招工下降或不存在青年冲击。
+
+原文指出 22–24 岁大学毕业生约占总劳动力 **2%**，职业失业率方法无法直接覆盖首次求职者；计算机类四年制在校人数从 2024 高点降接近 **20%**是专业选择信号，并非经识别的 AI 影响。问卷 Claude **个人订阅用户**认为 AI 能自行完成任务平均从约 **36%→44%**，属于主观判断而非真实替代率。和 [[Labor-AI-Empirical-Calibration]] 所存初级岗位招聘/行政记录、企业裁员与总就业相互补充而非相互否定。经济推断必须写明 outcome、观测单位、时间窗、职业代理暴露及可疑混杂。
 
 > [!warning] 证据身份与边界
 > 本页是多机构、多时期、多人口和多 estimand 的综合页，不存在一个“AI 对就业”的统一估计。企业 headcount/FTE、职业 exposure、招聘/离职流量、岗位发布、个人 adoption、培训可得性与无 AI 独立能力分别来自不同来源；它们可以共同构成证据地图，但不能相减、合并成净效应或自动推出统一因果结论。

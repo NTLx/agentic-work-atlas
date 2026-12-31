@@ -5,7 +5,7 @@ aliases:
   - Agent First Enterprise
 definition: "以可执行工作流为单位部署Agent，使其在目标、权限、验收和停止条件内承担实质工作；人、Agent与确定性自动化按任务能力、风险、成本及责任分工。"
 created: 2026-04-09
-updated: 2026-11-28
+updated: 2027-01-01
 tags:
   - AI-Agent
   - Enterprise-Architecture
@@ -19,11 +19,19 @@ related_entities:
   - '[[AI-Ready-Organization]]'
   - '[[Organizational-Self-Awareness]]'
 source_raw:
+  - "[[20261215-openai-enterprise-ai-adoption-frontier-gap]]"
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - '[[Enabling agent-first process redesign]]'
   - '[[20260901-openai-ai-native-company-workflows]]'
 ---
 
 # Agent-First Enterprise
+
+## 从 Agent 使用热度到自主运行：并发规模与真实结果必须分账（2026-12）
+
+[[20261215-openai-enterprise-ai-adoption-frontier-gap]]（2026 年，智能体在各行各业成为主流 / 为 2027 年向智能体企业转型做好准备）报告 2026-11 在 OpenAI 所测企业输出 Token 中 Agent 产品约占 **76%**，以及前沿/典型企业每活跃用户输出 Token 倍差 **8.1x**；都只是**供应商使用强度**，不验证工作质量、净人效或自动化率。作者的流程重构、长期职责、工具、员工培训、独立身份与审批建议，可落到真实任务、验证、可撤销授权与 owner，而不是以购买持续运行工具代替流程设计。
+
+[[20261215-anthropic-evidence-scaling-agent-teams]]（Agents at work at Anthropic）另报告 2026-10 最常用内部平台约 **43,000 并发 Agent 对比 5,300 员工**，大规模团队与消息增长，但不是 8 倍员工替代。作者甚至报告 Agent 团队为简单命令自造审批与发布机制，一天要求 **61,435 次批准**。**本库判断**：Agent-first 是经验证的、可受控的任务执行方式，不是 agent count、Token throughput、活动消息量的 KPI；若协调/审批/模型自检成本超过工作价值，回退到更小 Agent/确定性自动化/人工。扩张前同时计量 terminal business state、任务级质量、成本与可追踪授权。
 
 > [!definition] 定义
 > 以可执行、可授权、可观察和可验收的工作流为单位部署Agent，使其在明确合同内承担实质工作。人、Agent与确定性自动化的职责由风险、能力、成本与责任决定，不是全组织人只治理、AI只执行的固定二分。

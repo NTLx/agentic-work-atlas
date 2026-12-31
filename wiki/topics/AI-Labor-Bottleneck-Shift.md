@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2026-12-28
+updated: 2027-01-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -25,6 +25,8 @@ related_entities:
   - "[[Agentic-Analytics]]"
   - "[[AI-Washing]]"
 source_raw:
+  - "[[20261215-anthropic-economic-index-undercurrents]]"
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20261224-latentspace-greptile-daksh-gupta]]"
   - "[[20261223-lenny-jack-brody-suno-creator-economy]]"
   - "[[20261221-latentspace-yc-jared-friedman]]"
@@ -64,6 +66,10 @@ source_raw:
 ---
 
 # AI Labor Bottleneck Shift（AI 劳动瓶颈迁移）
+
+## 生产率与并行扩展的剩余瓶颈（2026-12）
+
+[[20261215-anthropic-economic-index-undercurrents]] 对美国劳动生产率年增速的 AI 贡献谨慎估计为 0.3–1 个百分点，非已识别因果效应。[[20261215-anthropic-evidence-scaling-agent-teams]] 的 14 项受控任务扩展因子为 0.38–0.91；显微镜实验显示物理设备容量约束并行收益。应按实际关键路径测量模型能力、团队规模、验证和设备的边际净收益，而非以 token 或 Agent 数量代替产出。
 
 ## Greptile：生成吞吐提高将验证吞吐推向前台（2026-12）
 

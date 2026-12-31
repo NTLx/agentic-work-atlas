@@ -7,7 +7,7 @@ aliases:
   - 认知让步
 definition: "人在AI参与判断时未经充分反思便接受其结论，将其作为自己的决定；需与合理认知委托、辅助绩效及长期能力变化区分。"
 created: 2026-05-27
-updated: 2026-12-01
+updated: 2027-01-01
 tags:
   - cognitive-work
   - education
@@ -23,6 +23,7 @@ related_entities:
   - "[[Zero-Friction-Scope-Creep]]"
   - "[[AI-Amish]]"
 source_raw:
+  - "[[20261214-openai-preserving-human-understanding]]"
   - "[[20261103-addy-osmani-critical-thinking]]"
   - "[[Choosing to Stay Human]]"
   - "[[20260531-thoughts-hmmz]]"
@@ -31,6 +32,12 @@ source_raw:
 ---
 
 # Cognitive Surrender（认知投降）
+
+## OpenAI：高质量自动委托不自动保有人类理解与实际治理能力（2026-12）
+
+[[20261214-openai-preserving-human-understanding]]（将人类的理解能力确立为目标、我们当前的做法）提出一项超出单次“错误 AI 建议”的**规范性系统问题**：模型即便更准确、高效，持续委托仍可能使研究人员/组织缺少独立理解、影响决策和传承专业技能的机会。它不是新的随机化认知衰退实验证据，也没有给出可复算的长期技能下降率。作者明确承认有些任务经**外部可靠验证**即可采用，不必理解每个底层机制；同时主张 AI 应帮助人类获得新抽象/能力，而非禁止认知卸载。
+
+区分三项：**任务委托**可以合理，**Cognitive Surrender**是未经反思接受 AI 判断，**human understanding at scale**涉及团队是否掌握关键假设、可证伪条件、系统影响及是否真能暂停高后果系统。OpenAI 把理解作为 AI 研究内的目标，提出弱监督、透明多 Agent、解释/监测、审查工具和人类撰写安全论证；衡量理解与开发节奏的具体指标尚在制定，非已验证的普适控制体系。**本库综合**：高后果任务验收除了外部测试和正确性，还应在保留模型辅助的前提下检查 owner 的独立风险解释、反例识别、对行动的叫停能力及新人实践，不把“所有员工必须知道全部细节”误当理解要求。
 
 > [!definition] 定义
 > 人在AI参与判断时未经充分反思便接受其结论，将其作为自己的决定。是Shaw与Nave提出的行为概念，不是临床诊断，不等于所有委托，更不等于已发生不可逆能力退化。
