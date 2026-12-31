@@ -7,7 +7,7 @@ aliases:
   - FDE 飞轮
 definition: "将已验证局部部署中可合法复用的机制沉淀为共用产品能力，使相近任务可能减少重复工程；实际复用及净收益须独立验证。"
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-31
 tags:
   - AI-deployment
   - product-management
@@ -24,6 +24,7 @@ related_entities:
   - "[[Tacit-Knowledge-Lock-In]]"
   - "[[Ode-with-Anthropic]]"
 source_raw:
+  - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
   - "[[当我们谈论 FDE 时，我们在谈论什么？]]"
   - "[[Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？]]"
@@ -37,6 +38,12 @@ source_raw:
 
 > [!definition] 定义
 > 将已验证的局部部署经验中可合法复用的机制沉淀为共用产品能力，使相近任务可能减少重复工程。局部成功、共用能力形成、下一次真实复用与净经济收益须分别验证。
+
+## Commure：从医用单点自动化到垂直领域模块的产品飞轮（2026-12）
+
+[[20261231-latentspace-commure-healthcare-ai-agents]]（**37:27–48:16、1:09:48–1:19:53、1:22:09–1:26:34**）提供**行业平台型**而非跨行业通用组件型的归纳：Athelas 由家用 CBC 设备进入计费与 RCM，再与大型医院导向的 Commure 合并，逐渐将 intake、referrals、payer eligibility、clinical documentation、coding、claims、remittance 和 EHR 组合成一次接入、可持续经营的流程。被访 CEO/CTO 的目标不是把每个医院的定制逻辑原样复制，而是让 FDE 发现重复的医院业务需求、提炼**领域原语和对接能力**，使后续实施不必重写。其“从 ambient scribe 单点扩展为 EHR/RCM 平台”仍为**商业判断和采购周期预测**，不是独立客户迁移验证。
+
+**综合门槛**：将每个医院独特的保险合同、服务编码、临床政策、隐私边界与 EHR 版本隔离为客户配置；共性层最多内聚 verified workflow adapters、identity/consent、decision log、接收回执和校验逻辑。若第二家不同医院并未降低交付工时或出现错报、数据混用，所谓飞轮并未成立。不可因投资方与医院关系更密切而放松患者安全与独立审计。
 
 ## 关键数据点
 

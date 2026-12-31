@@ -7,7 +7,7 @@ aliases:
   - 运营责任制
 definition: "为生产服务明确拥有者、运行反馈、响应与修复责任，优先将可操作告警路由到有能力且获授权的响应者；具体组织分工依环境。"
 created: 2026-07-30
-updated: 2026-12-14
+updated: 2026-12-31
 tags:
   - software-engineering
   - sre
@@ -21,6 +21,7 @@ related_entities:
   - "[[Deployment-Product-Flywheel]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261126-pragmaticengineer-katelyn-lesse-anthropic-software]]"
   - "[[20260730-palantir-operational-responsibility]]"
   - "[[20260819-anthropic-claude-tag-oncall]]"
@@ -57,6 +58,10 @@ source_raw:
 ## Agent场景的责任闭环（本库综合）
 
 告警/任务→确认服务及影响范围→责任人确认接收→获授权的调查与处置→实际恢复及业务验收→根因/改进任务及复验。工具调用权限、风险分流、事故指挥、值守和对外承诺需要分别落实。Agent可辅助关联、收集证据、提出修复方案；告警发送、领取、修复PR、实际恢复是不同状态。共享服务或未知根因须有明确升级路线，不假设首次路由总能知道真正修复者。不要因提高告警准确率而忽视漏报及未被监测的服务。
+
+## 医疗 Agent 的双重终态：医疗责任与资金责任不能委托给模型（2026-12）
+
+[[20261231-latentspace-commure-healthcare-ai-agents]]（**44:21–59:20、1:00:42–1:02:13、1:12:34–1:15:47**）指出 Agent 可以拟写就诊笔记、编码建议、申诉函、访问 portal；但医生签署、保险方实际受理/裁决、到账入账及合规授权分别属于不同责任链。Commure CTO 称部分付款方合同明确禁止 bot 拨号，不能为了自动化执行而伪装真人或回避契约。医院 Summa 的案例也明确“高风险医疗现场不是可以任意失败的实验室”。**本库综合**：以临床所有者、RCM 负责人、合规责任人及 IT 系统 Owner 分别批准权限与关闭状态；日志要区分 `agent drafted`、`human signed`、`payer ACK`、`adjudicated`、`cash posted`、`patient notified`，一旦失联/状态不明先核对外部系统，避免重放不确定副作用。安全、患者权益和金融准确性需要可审计证据，不以供应商“70% appeals 自动化”替代。
 
 ## 前提与局限性
 

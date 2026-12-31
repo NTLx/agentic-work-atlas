@@ -1,5 +1,20 @@
 {
   "items": {
+    "20261231-latentspace-commure-healthcare-ai-agents.md": {
+      "archived_at": "2026-12-31T00:35:41.169Z",
+      "body_sha256": "f6002897fc85d1e2448e408400bdbf0edb3f49642f7e585256c36872c423ae31",
+      "canonical_url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "compiled_at": "2026-12-31T00:35:41.169Z",
+      "object_sha256": "f9a652dd13ec5365635ee5eb27a4fd74db41ee80be792582338d87c91e966850",
+      "object_size": 111021,
+      "raw_file": "20261231-latentspace-commure-healthcare-ai-agents.md",
+      "raw_object_key": "raw/2026/12/20261231-latentspace-commure-healthcare-ai-agents/f9a652dd13ec5365635ee5eb27a4fd74db41ee80be792582338d87c91e966850.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261231-latentspace-commure-healthcare-ai-agents.md",
+      "updated_at": "2026-12-31T00:35:41.169Z"
+    },
     "20261230-anthropic-your-thoughts-on-ai.md": {
       "archived_at": "2026-12-30T13:24:21.750Z",
       "body_sha256": "55c1a67983789c388bf30b2cfd8047558c95386a1d17a1366c01094c991f432f",

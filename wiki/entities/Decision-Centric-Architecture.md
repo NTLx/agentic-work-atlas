@@ -7,7 +7,7 @@ aliases:
   - Decision-Centric Ontology
 definition: "把企业的'决策'（而非仅数据）作为建模对象的软件架构：数据、逻辑、行动、安全四要素统一进单一语义系统，使 agent 与人类在同一套原语上探索、暂存、提交并审计决策"
 created: 2026-07-30
-updated: 2026-11-28
+updated: 2026-12-31
 tags:
   - enterprise-ai
   - ontology
@@ -25,6 +25,7 @@ related_entities:
 topics:
   - "[[Enterprise-Ontology-Application]]"
 source_raw:
+  - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20260730-palantir-ontology-connecting-agents-to-decisions]]"
   - "[[20260730-palantir-industry-ai-unified-namespace]]"
 ---
@@ -56,6 +57,12 @@ source_raw:
 - **Scenario staging ≈ 操作数据的 Git 化**：explore/stage/commit 与 branch/PR/merge 同构——企业操作数据正在经历代码世界十年前的版本化革命（Palantir 的 Global Branching 即此隐喻的字面化）。
 - **AI 闭环范围是可调刻度**：每个 agent 被视为"新员工"，默认只能 stage、须人工 review；凭 granular logging 选择哪些 trusted 流程可自动闭环，授权范围可外科手术式扩大/收缩。制造业版本将同一思想表述为五级自治标尺（manual → assisted → semi-automated → highly automated → fully autonomous）。
 - **Decision lineage 数据飞轮**：决策日志可生成训练/提示候选，但必须审查结果正确性、授权、敏感性、用途、保留期限与独立评测；不能无条件训练全部决策——这是 [[Deployment-Product-Flywheel|部署-产品飞轮]] 在数据层的形态：FDE 回流的不仅是平台功能，还有决策语料。
+
+## 医疗 RCM：相同病历与账单事实不能代表同一个付款决策（2026-12）
+
+[[20261231-latentspace-commure-healthcare-ai-agents]]（**41:00–44:21、51:26–59:20、1:00:42–1:02:13**）展示了决策轨迹的实际高价值：一次就诊需要检查患者当时的 plan eligibility、prior-authorization、医生签署的诊疗文书、可申报的 codes、清算平台的 ACK、payer adjudication、ERA/EOB、银行到账、合同调整、二次保险与患者应收。**Claim submission → payer accepted → adjudicated → remitted → bank matched → AR closed** 是不同状态，任何一环未核实都不能让 Agent 宣布最终成功。保险公司为单个服务规定的约定额、少付和合法拒付更需要保留**所用合同/规则版本、判断依据、实际资金状态与争议处置 owner**，而不只是保留最后一条模型回答。
+
+**本库推导**：在单一语义图谱、联邦 RCM 事件仓库或传统事务系统中都可以实现 `business object + decision context + evidence + authorized action + external receipt + reconciliation + appeal status`；不必为采用“决策中心”口号而强制替换所有 EHR。医疗个人数据敏感，Agent 不能跨患者、医院及保险计划复用不可授权的明细；具体字段、访问权限、版本和留存应依法合规，复杂外部回款不自动具备事务原子性。
 
 ## 关键数据点
 

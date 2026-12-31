@@ -3,7 +3,7 @@ type: topic
 title: Forward Deployed AI Enablement
 description: "FDE 式 AI 赋能：通过嵌入真实组织现场，发现黄金用例、穿越集成之墙，并把一次性部署沉淀为可复用的平台能力和组织能力"
 created: 2026-05-22
-updated: 2026-12-29
+updated: 2026-12-31
 evidence_level: high
 claim_type: mixed
 tags:
@@ -33,6 +33,7 @@ related_entities:
   - "[[Transparent-Tool-Handoff]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
   - "[[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]]"
@@ -59,6 +60,13 @@ source_raw:
 ---
 
 # Forward Deployed AI Enablement（FDE 式 AI 赋能）
+
+## Commure：医疗 FDE 的价值在闭合业务、财务与临床系统（2026-12）
+
+[[20261231-latentspace-commure-healthcare-ai-agents]]（**1:22:09–1:26:34**）补充强监管、复杂客户现场的 FDE 边界：Commure CTO 说大医院管理层已被要求证明 AI 的生产力，但尚不知道应该优先改造哪些可验证流程，因此前线工程师不仅写对接代码，还须深入 EHR、患者接待、预约/转诊、保险资格、coding、claims、回款、银行对账及医院授权责任。其选人强调客户沟通、创业式取舍、跨职能协作与能将单客户定制问题归纳成后续平台能力。这个场景与本 Topic [[20261119-latentspace-linear-cristina-cordova-gtm-100m-arr]] 所示低定制产品无需常驻 FDE 的反例同时成立：价值来自**真实客户专有流程/接口复杂度、监管责任与可安全复用的程度**，而不是所有 SaaS 都要模仿医疗驻场。
+
+**真实约束**：保险合同可能限制自动拨号、临床笔记和代码需要授权签署、payer 的 ACK 和款项实际到账是不同状态。不能用原型 Demo 或工具调用成功替代医院法务/数据隐私/临床 QA、外部结果对账和生产验收。访谈中 Commure 自报约 **70% appeals** 由 Agent 撰写和发送、约 **90% portal 查询工作**由 Agent 执行；这些是**内部任务覆盖率**，不等于真实医疗效果或净收入改善。与 [[20261207-anthropic-fde-agent-production-playbook]] 的 Agent-shaped/readiness 双门槛互补：把端到端工作链中最具有可靠、低风险闭环收益的步骤先产品化，再在授权与风险边界内扩展。
+
 
 ## Anthropic FDE 的可复制交付法：Agent-shaped × readiness 双门槛（2026-12）
 

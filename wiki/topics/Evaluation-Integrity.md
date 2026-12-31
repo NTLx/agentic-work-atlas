@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-30
+updated: 2026-12-31
 evidence_level: high
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261210-openai-cryoanalysisbench-molecular-structures]]"
   - "[[20261209-transluce-eu-ai-office-harmful-manipulation]]"
   - "[[20261209-openai-mazda-astra-automotive-design]]"
@@ -54,6 +55,13 @@ source_raw:
 ---
 
 # Evaluation Integrity（评测完整性）
+
+## 医疗 RCM Agent：工作覆盖率、首发验收率与现金回收率不是同一个指标（2026-12）
+
+[[20261231-latentspace-commure-healthcare-ai-agents]]（**43:16–43:40、53:26–59:20、1:00:42–1:02:13**）提供一个紧贴生产事务的评测反例：受访者称“好运营的诊所首发通过率在 80 多个百分点”，口头把约 15–20% 归为“被拒”；但需要严格区分**提交字段错误/清算平台前置拒收**、**正式保险裁决拒付（denial）**、**合同少付**、**对账失败或未到账**。Agent 可自报撰写发送 **70% appeals**、执行约 **90% portal 检查**，这些仅是流程覆盖率，**不是 appeals 成功率、准确率、现金净回款率或医院安全净收益**。更具决策价值的是清洁 Claim 一次提交就获得合法接受/正确裁决，因为晚期追款的可预期回收价值可能降低；这只是受访者对其工作流的战略判断，尚无队列数据证明统一衰减曲线。
+
+**本库综合评价**：按同一服务项目、payer plan、患者责任、风险级别和时间窗测 `first_pass_clean_acceptance`、`adjudicated_denial`、`days_in_AR`、`underpayment_recovered`、`appeal_upheld`、`bank_reconciliation_accuracy`、`human_review_minutes`、`privacy_compliance_incidents`，明确最终可核验的外部状态和财务终态。不得以不适当编码、补造医学必要性、违规电话或不正当拒绝服务追求更高“成功率”。与 [[20261019-stanford-medical-ai-actual-workflows]] 的医疗动作验收、[[20261208-factory-enterprise-intelligence-index]] 的 grader integrity 同构。
+
 
 ## Cryo-EM 科研评测：分辨率、主链相似、原子几何、真实功能是不同 Oracle（2026-12）
 
