@@ -7,7 +7,7 @@ aliases:
   - AI 评测集
 definition: "把真实业务判断、边界案例和验收规则显式化为可复用测试样本，用来评估、迭代和迁移 AI 系统行为的关键资产"
 created: 2026-05-23
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - AI-evaluation
   - AI-deployment
@@ -24,6 +24,7 @@ related_entities:
   - "[[Specialized-Small-Models]]"
   - "[[Transparent-Tool-Handoff]]"
 source_raw:
+  - "[[20261214-anthropic-agent-infrastructure-prerequisites]]"
   - "[[20261208-factory-enterprise-intelligence-index]]"
   - "[[20261216-latentspace-dyno-gpu-for-biology]]"
   - "[[20261128-latentspace-g2i-gabe-greenberg-training-data-market]]"
@@ -41,6 +42,11 @@ source_raw:
 ---
 
 # Evaluation Set（评测集）
+
+## 已结案流程的冻结快照是专家监督数据的候选来源（2026-12）
+
+[[20261214-anthropic-agent-infrastructure-prerequisites]]（What each component does / 2、5、6）用**假设制造业应付账款异常 Agent**说明，业务团队日常结案流程已留下输入/决策/处理结果：按真实案例发生时点截取发票、采购单、收货单、供应商条款等输入，**结案理由与事后信息必须隐藏，不让模型在工具中直接读到 gold answer**；结案结果单独存为 grader/reference，专家按统一 schema 核对并增补边界案例。作者建议先向 SME 要 5 条可讨论的手写案例，随着受授权历史数据可用逐渐扩张；单一演示不要求一开始建上万条。要考虑老案例处理不规范、条款已变、患者/供应商敏感性和 gold answer 本身错误，**冻结不等于质量保证**。利用同一可信 runtime/隔离后的工具调用环境跑历史案例，traces 可让专家找出例如 API 参数 whitespace 导致全部调用失败的问题；一类失败可提出新 eval，但调参时**保留独立 holdout**。这是构建组织 Evals 的方法建议，不代表真实用该方案可获得的提升倍数或统一业务成功率。
+
 
 ## FEII：企业任务评测池应同时用业务频次与资源消耗加权（2026-12）
 

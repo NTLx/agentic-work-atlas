@@ -7,7 +7,7 @@ aliases:
   - Agent Skills Governance
 definition: "将持续复用的Agent Skill作为有适用范围、依赖、维护责任和验收证据的可演进资产；治理强度依风险和规模，非固定目录或技术栈。"
 created: 2026-08-13
-updated: 2026-12-04
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -23,6 +23,8 @@ related_entities:
   - "[[Progressive-Disclosure]]"
   - "[[Model-Context-Protocol-MCP]]"
 source_raw:
+  - "[[20261211-amd-moat-cuda-to-rocm-agent-ports]]"
+  - "[[20261213-every-why-ai-skills-dont-scale-newsletter]]"
   - "[[20261203-latentspace-grok-bot-1-0]]"
   - "[[20260803-google-agent-skills-build-test-scale]]"
   - "[[20260812-github-ai-first-contributors]]"
@@ -30,6 +32,15 @@ source_raw:
 ---
 
 # Skills-as-Products（技能即产品）
+
+## 两种 Skill 规模化路径：跨项目故障知识回流与跨团队实际采纳（2026-12）
+
+[[20261211-amd-moat-cuda-to-rocm-agent-ports]]（What the Agents Learned）展示**工作产物反哺技能**：MOAT 在每个 GPU 移植发现可跨项目复发的错误模式时，连同该移植进行人工审查，批准后更新 AMD 公开 `moat-cuda-to-rocm` Skill；目前 AMD 自报 330+ 条经验、其中 93 条运行时故障模式，如 warp64 数组边界、32-bit ballot mask、未初始化显存、浮点契约等。**条目数不是效果证明**，尚需按固定 GPU/编译器版本与同类项目做 Skill 有/无评测才能验证其增益。移植后的产物以代码 commit、原生测试、人工审批为外部 Oracle；Skill 本身没有批准第三方 PR、豁免 gate 或修改安全规则的权限。
+
+[[20261213-every-why-ai-skills-dont-scale-newsletter]]（Protocols / Knowledge base）强调**技能即使对一名高手有效，也不自动可被组织其他人使用**。该通讯是 Grant Harvey 的多栏目资讯；“选择大家讨厌的重复工作、让倡导者与谨慎者结对、定义 good enough 并建设共享库”来自其链接的 Natalia Quintero [独立文章](https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai)，不是 Grant 的实验数据。咨询方自报 15 人每月共 160 小时的工作流降至几分钟，未披露客户日志、总成本或长期稳定度，不应当作 Skill 的独立 ROI 基准。
+
+**两条共享的最低机制**：`real repeated failure/use case → documented evidence and context → candidate reusable rule/workflow → separate owner & permission check → matched-task regression → discoverable publication → actual adoption/maintenance feedback`。规模化不是让 Agent 自动无限增写 SKILL.md，而是把适用范围、版本与授权保持清晰；能机器强制校验的规则优先成为类型/测试/策略。个人小团队依真实风险保留轻量治理，不复制 Google/MOAT/Every 各自的全部组织结构。
+
 
 > [!definition] 定义
 > 将需要持续复用的Agent Skill视为有明确适用范围、依赖、维护责任与验收证据的可演进资产。Google Agent Skills的内部治理是实例，不是通用格式或所有小团队必需流程。

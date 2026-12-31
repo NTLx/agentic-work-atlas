@@ -7,7 +7,7 @@ aliases:
   - AI 辅助移植
 definition: "利用 AI Agent 辅助跨语言或框架迁移，在显式语义规格、行为参考、分阶段验证和维护责任约束下实施重写的工程方法"
 created: 2026-07-13
-updated: 2026-12-15
+updated: 2026-12-31
 tags:
   - agentic-engineering
   - ai-assisted-development
@@ -18,12 +18,20 @@ related_entities:
   - "[[Adversarial-Distillation]]"
   - "[[Agentic-Engineering]]"
 source_raw:
+  - "[[20261211-amd-moat-cuda-to-rocm-agent-ports]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20260708-bun-in-rust.md]]"
   - "[[20260728-openai-scientific-computing-field-report.pdf]]"
 ---
 
 # AI-Assisted Port
+
+## MOAT：GPU 代码移植的真实验收依赖异构执行而不只是编译（2026-12）
+
+[[20261211-amd-moat-cuda-to-rocm-agent-ports]]（How MOAT Works、How the Ports Are Built、Fun Facts）给出 AMD 从 587 个候选开源项目中采纳 179、完成 **127 项 CUDA→HIP/ROCm 移植**、开启 **119 个上游 PR、38 个已合并或 landed** 的自报数据，基准截止 2026-11-30。**完成移植≠上游合并、性能 parity 或支持所有 CUDA 工作负载**。按 Intake→Planner→Porter→Reviewer→Validator 五角色逐项目持久化状态，Agent 仅可在 fork 专用分支内实现；人类掌握项目采纳、许可证、测试豁免和上游公开动作。验证对**确切代码 commit**执行 wave64、wave32、Windows 三种 gate，变更后重复验证；保留 NVIDIA NVCC 原构建回归。CMake 通过 HIP-only compatibility header 最大限度保留原代码，PyTorch Extensions 复用 hipify，不为自动移植创建永久分叉。CUDA 默认 32-thread warp 在 AMD wave64 下可能引发写越界；`__ballot_sync` 64→32 mask 截断、未初始化内存、无返回值、FMA 精度等行为由**运行时测试**暴露，编译通过不是质量证据。
+
+AMD 自报 6,257 次构建中 1,992 次失败、6,411 次测试中 1,760 次报错，验证约消耗 4,800 万 token，多于移植约 3,200 万；这些是工程迭代轨迹、不是独立缺陷数或真实 GPU 工作时长。项目中找出至少 70 项潜在缺陷、另向 ROCm 报告 45 项、LLVM 8 项，包含源项目自身既存 bug；不得全部算作模型制造的错误。**本库综合**：源语言行为参考、两套 GPU/OS 环境、精度合同、测试覆盖、代码版本、人工授权和上游接纳构成多级验收。与 [[Generation-Verification-Asymmetry]] 的验收瓶颈一致，但没有配对人工迁移基线就不宣称总体成本下降。
+
 
 ## Messages API：生产参照与整体迁移（2026-11）
 

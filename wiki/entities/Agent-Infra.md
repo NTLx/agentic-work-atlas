@@ -6,7 +6,7 @@ aliases:
   - Agent Infrastructure
 definition: "支持Agent任务执行的基础设施与共享能力，包括接入、上下文与状态、工具、执行环境、编排、资源、安全与观测；按实际任务和规模组合，不要求固定技术栈或统一平台"
 created: 2026-05-29
-updated: 2026-11-28
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
   - "[[Agentic-Speculation]]"
   - "[[Structured-Agent-Memory]]"
 source_raw:
+  - "[[20261214-anthropic-agent-infrastructure-prerequisites]]"
   - "[[20260528-agentic-ai-2026-landscape]]"
   - "[[20260613-aliyun-agent-infra-constraint-infrastructure]]"
   - "[[20260617-huggingface-agentic-resource-discovery]]"
@@ -31,6 +32,13 @@ source_raw:
 ---
 
 > [!definition] 定义
+
+## Anthropic FDE：生产 Agent 的七项能力不必对应七个新服务（2026-12）
+
+[[20261214-anthropic-agent-infrastructure-prerequisites]]（The production-ready stack / What to request in week one）指出企业 Agent 生产化的外部依赖：①API/backend 权限与容量；②case schema、SME 数据与冻结历史真实数据；③按身份区分 eval/prod 的 MCP 网关；④隔离、版本一致的 agent runtime；⑤可搜索版本/工具输入输出的 observability；⑥独立可重复的 eval harness；⑦**release regression CI/CD**。作者询问 15 位 FDE，14 位称项目启动时尚不具备必要设施；这是供应商团队的小样本经验，不是市场失败率。采购/发票/收货/供应商合同的 Agent 是**虚构教学示例**；历史已结案案例快照需隐藏结果和后续信息，防止 Agent 直接偷看正确答案。Runtime/eval 可同构但**评测使用冻结副本与独立权限**，不能依靠网关口号忽视底层资源授权、外部写回和重试副作用。
+
+文章最重要的**反向边界**是「When you don't need all of this」：低风险探索/单次无工具模型调用、静态只读文本或早期价值验证，可直接用 mock/prototype、短脚本或既有托管工具，不应一开始建统一企业 Agent 平台。本库判断：七项是能力/责任检查表而不是强制的七种微服务；现有 MCP、API 网关、CI、日志和 n8n 可以按需复用，只有真实瓶颈与数据安全要求证明必要时扩展。Agent 架构的厚度应由真实 workflow、运行主体与后果决定，详见 [[Forward-Deployed-AI-Enablement]]、[[Evaluation-Set]]。
+
 > 支持Agent任务执行的基础设施与共享能力，包括接入、上下文与状态、工具、执行环境、编排、资源、安全与观测；按实际任务和规模组合，不要求固定技术栈或统一平台。
 
 Agent Infra与[[Agent-Harness]]存在交集，前者关注支撑多个任务、实例或产品的执行能力，后者关注具体Agent的执行与验证合同。模型、任务、授权与环境共同决定实际能力，不把规模扩大等同必须新建平台。

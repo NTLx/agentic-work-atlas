@@ -1,5 +1,50 @@
 {
   "items": {
+    "20261211-amd-moat-cuda-to-rocm-agent-ports.md": {
+      "archived_at": "2026-12-31T15:37:33.718Z",
+      "body_sha256": "205fe0349daa57e2409afc7ef5913718446d54446563276dee292c3bfa4d075b",
+      "canonical_url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "compiled_at": "2026-12-31T15:37:33.718Z",
+      "object_sha256": "78c7353db04e031ad9ee0b9e2f4a4578d5efdf48222e1c0b27066f08bbcc4137",
+      "object_size": 23228,
+      "raw_file": "20261211-amd-moat-cuda-to-rocm-agent-ports.md",
+      "raw_object_key": "raw/2026/12/20261211-amd-moat-cuda-to-rocm-agent-ports/78c7353db04e031ad9ee0b9e2f4a4578d5efdf48222e1c0b27066f08bbcc4137.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261211-amd-moat-cuda-to-rocm-agent-ports.md",
+      "updated_at": "2026-12-31T15:37:33.718Z"
+    },
+    "20261213-every-why-ai-skills-dont-scale-newsletter.md": {
+      "archived_at": "2026-12-31T15:37:33.718Z",
+      "body_sha256": "7c1e88f800550557f50a520d0edd1ee41e4736a069c3aeec469f2a728f4bc4df",
+      "canonical_url": "https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490",
+      "compiled_at": "2026-12-31T15:37:33.718Z",
+      "object_sha256": "36f938b042b4e488127a8368b7c34e4f912cda22bfe2d806c8753af102998cdc",
+      "object_size": 16478,
+      "raw_file": "20261213-every-why-ai-skills-dont-scale-newsletter.md",
+      "raw_object_key": "raw/2026/12/20261213-every-why-ai-skills-dont-scale-newsletter/36f938b042b4e488127a8368b7c34e4f912cda22bfe2d806c8753af102998cdc.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261213-every-why-ai-skills-dont-scale-newsletter.md",
+      "updated_at": "2026-12-31T15:37:33.718Z"
+    },
+    "20261214-anthropic-agent-infrastructure-prerequisites.md": {
+      "archived_at": "2026-12-31T15:37:33.718Z",
+      "body_sha256": "79b9e715668d0b21fde380d6d1685b8690d8a23a54deda1b3ee3954e3fb0b1fd",
+      "canonical_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "compiled_at": "2026-12-31T15:37:33.718Z",
+      "object_sha256": "da55ba31461485403f0c13ecab682fcdf550dab23b62b9b27859cfdd42fda85f",
+      "object_size": 23611,
+      "raw_file": "20261214-anthropic-agent-infrastructure-prerequisites.md",
+      "raw_object_key": "raw/2026/12/20261214-anthropic-agent-infrastructure-prerequisites/da55ba31461485403f0c13ecab682fcdf550dab23b62b9b27859cfdd42fda85f.md",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "status": "compiled",
+      "summary_path": "wiki/sources/20261214-anthropic-agent-infrastructure-prerequisites.md",
+      "updated_at": "2026-12-31T15:37:33.718Z"
+    },
     "20261211-anthropic-giving-defenders-advantage-ai-transition.md": {
       "archived_at": "2026-12-31T15:03:02.042Z",
       "body_sha256": "8806c0bc783a1aa36c1eca74b0c548a33b733a39b21d1e06b725c5ef1fa1e8e6",

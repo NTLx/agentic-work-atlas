@@ -7,7 +7,7 @@ aliases:
   - 技能内化
 definition: "理解外部技能的机制与适用条件，并选择直接复用或按本地规则适配，经验证后沉淀为可维护技能的工程实践；非必然优于安装。"
 created: 2026-05-29
-updated: 2026-11-28
+updated: 2026-12-31
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,11 +20,17 @@ related_entities:
   - "[[Three-Layer-Agent-Memory]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20261213-every-why-ai-skills-dont-scale-newsletter]]"
   - "[[20260526-obsidian-claude-code-brain]]"
   - "[[Every Agentic Engineering Hack I Know (June 2026)]]"
 ---
 
 # Skill 内化
+
+## 从个体内化到组织复用：采纳是单独可验收任务（2026-12）
+
+[[20261213-every-why-ai-skills-dont-scale-newsletter]]（Protocols / Knowledge base）区分两种不可混淆的工作：**Arielle Shipper 的反馈学习环**从个人会话中找失误、每周报告、提出一条候选规则并须本人批准；**Natalia Quintero 的组织采纳建议**由该通讯转介到另一篇《The Secrets to Getting Your Company to Adopt AI》，主张先自动化反感且高频的任务、让倡导者与审慎业务/合规人员一起试用、定义可接受验收与共享技能库。前者不是已证实可无限自修改的 Agent，后者也不是部署软件平台的充分条件。**本库综合**：个体经验转为组织能力需先验证实际是否有人能发现并理解、以合法权限运行、完成同等质量目标、遇错有 Owner 能修正或退回原流程。共享指令不转移用户身份、数据授权或执行控制权。对仅个人复用的任务不强制引入团队发布审批体系；避免 Skill 数量成为虚假绩效指标。
+
 
 > [!definition] 定义
 > 将外部技能的设计思想、可用工作流与适用边界转化为本地可复用能力。个人实践称为“内化”，并非必须重写外部技能，也不改变原有许可和来源责任。

@@ -33,6 +33,7 @@ related_entities:
   - "[[Transparent-Tool-Handoff]]"
   - "[[Secure-Paved-Path]]"
 source_raw:
+  - "[[20261214-anthropic-agent-infrastructure-prerequisites]]"
   - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261207-anthropic-fde-agent-production-playbook]]"
   - "[[20261206-lenny-jack-gaul-forward-deployed-engineering]]"
@@ -60,6 +61,13 @@ source_raw:
 ---
 
 # Forward Deployed AI Enablement（FDE 式 AI 赋能）
+
+## Agent 建造与企业基础设施：第一周先发现阻塞、不要先造平台（2026-12）
+
+[[20261214-anthropic-agent-infrastructure-prerequisites]]（The production-ready stack / What to request in week one）补充前线部署的具体团队依赖：业务数据只读/冻结副本、系统 API 与并发额度、SME 统一 case schema 与 5 条起步案例、MCP gateway 的 eval/prod 身份隔离、统一 runtime、可供专家理解的 trace/transcript 和评测 harness 与 release CI。作者称 15 位 FDE 中 14 人遇到启动时基础设施准备不足，某个数据准入等待约 5 个月、生产 MCP 等待约 2 个月，**不能外推一般企业的平均等待时间**。
+
+相比此前 [[20261207-anthropic-fde-agent-production-playbook]] 的“Agent-shaped × readiness”，本篇把 readiness 细化为**可提前跨团队并发申请的依赖与负责人**。数据所有者、系统 Owner、平台/安全、业务 SME、Release Owner 所要交付的证据不同；要冻结已结案事件当时的输入，排除结案后标签防测试集答案泄漏。作者也说明探索原型、单次无工具模型调用和只读文档不需要全套设施；**先用低风险短路径验证价值，只有生产写回/高并发/合规责任需要时再加强基础设施**。不自动将每个工作流强制迁移到统一 MCP 网关。
+
 
 ## Commure：医疗 FDE 的价值在闭合业务、财务与临床系统（2026-12）
 
