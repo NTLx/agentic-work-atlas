@@ -9,7 +9,6 @@ indexed_at: "2026-10-05T00:57:44+08:00"
 created: 2026-10-05
 updated: 2026-11-30
 tags:
-  - source-summary
   - llm
   - cognitive-risk
   - anthropomorphism

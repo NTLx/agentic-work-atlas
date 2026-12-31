@@ -9,13 +9,11 @@ indexed_at: "2026-10-23T11:12:57+08:00"
 created: 2026-10-23
 updated: 2026-11-28
 tags:
-  - source-summary
   - agent-infra
   - gpu-compute
   - sandboxes
   - inference
   - forward-deployed-engineering
-  - ai-native-organization
 evidence_level: medium
 claim_type: mixed
 source_locator:

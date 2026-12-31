@@ -9,8 +9,6 @@ indexed_at: "2026-09-25T18:57:54+08:00"
 created: 2026-09-25
 updated: 2026-11-29
 tags:
-  - source-summary
-  - runway
   - world-model
   - generative-video
   - robotics

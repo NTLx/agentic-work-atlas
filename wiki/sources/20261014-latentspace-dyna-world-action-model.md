@@ -11,12 +11,10 @@ indexed_at: "2026-10-14T08:53:42+08:00"
 created: 2026-10-14
 updated: 2026-11-29
 tags:
-  - source-summary
   - robotics
   - physical-ai
   - world-model
   - agent-harness
-  - embodied-ai
   - multimodal-learning
 evidence_level: medium
 claim_type: mixed

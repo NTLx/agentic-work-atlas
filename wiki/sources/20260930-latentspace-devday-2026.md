@@ -9,7 +9,6 @@ indexed_at: "2026-10-01T21:58:51+08:00"
 created: 2026-10-01
 updated: 2026-11-30
 tags:
-  - source-summary
   - computer-use
   - agent-harness
   - api-platform

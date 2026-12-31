@@ -9,7 +9,6 @@ indexed_at: "2026-10-03T07:22:26+08:00"
 created: 2026-10-03
 updated: 2026-11-29
 tags:
-  - source-summary
   - recursive-language-model
   - agent-harness
   - context-engineering

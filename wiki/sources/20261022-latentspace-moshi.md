@@ -9,12 +9,11 @@ indexed_at: "2026-10-22T23:30:00+08:00"
 created: 2026-10-22
 updated: 2026-11-30
 tags:
-  - source-summary
   - agentic-analytics
   - recommendation-systems
   - workflow-adoption
   - finance
-  - ai-native-org
+  - ai-native-organization
 evidence_level: medium
 claim_type: mixed
 source_locator:

@@ -9,7 +9,6 @@ indexed_at: "2026-10-18T23:05:23+08:00"
 created: 2026-10-18
 updated: 2026-10-18
 tags:
-  - source-summary
   - ai-for-science
   - scientific-discovery
   - drug-discovery

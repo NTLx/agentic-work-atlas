@@ -14,7 +14,7 @@ tags:
   - science
   - scientific-discovery
   - astronomy
-  - agents
+  - agent
 source_locator:
   - "引言与 Two searches in parallel：搜寻动力、TESS 影像、shift-and-stack、初始任务约束"
   - "How Claude searched：恒星背景扣除、注入合成目标、每场最多 25,000 条候选运动轨迹"

@@ -9,8 +9,6 @@ indexed_at: "2026-09-28T10:28:39+08:00"
 created: 2026-09-28
 updated: 2026-11-30
 tags:
-  - source-summary
-  - ai-work
   - burnout
   - delegation
   - management

@@ -9,11 +9,10 @@ indexed_at: "2026-09-26T16:54:32+08:00"
 created: 2026-09-26
 updated: 2026-11-28
 tags:
-  - source-summary
   - openrouter
   - model-routing
   - token-economics
-  - ai-infrastructure
+  - agent-infra
   - trust-safety
 evidence_level: high
 claim_type: mixed

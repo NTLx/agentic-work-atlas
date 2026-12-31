@@ -46,6 +46,7 @@ Source Summary 保留 type: source-summary、title、created、updated、tags、
 - 内部页面用真实文件名 Wikilink，显示别名用 `[[Agent-Harness|Agent Harness]]`；aliases 便于发现，不是目标文件名。表格中的管道需要转义。可按需链接标题或块，但必须同时检查目标与渲染兼容性。
 - 使用有语义的自然链接和相关页面关系；Obsidian / Quartz 从出链派生反向链接，不为制造双向关系机械复制 A→B 与 B→A。
 - 保持 related_entities；已有可选 relations 仅限 Entity → Entity，predicate 为 is_a、part_of、depends_on、enables、contradicts、supersedes。仅在方向有实质推理价值时使用，不强制扩张。
+- 标签用于跨页面导航，优先搜索并复用已有语义等价标签；采用小写 kebab-case（保留 visibility/ 控制标签），通常不超过 5 个。避免单复数、缩写与全称、近义词造成重复分类；只有具有明确跨页面检索价值的新主题才新增标签。不为消除一次性标签警告而制造无意义引用或标签。
 - 合理使用 YAML properties、tags、Callout（如 `> [!note]`）、Markdown 表格、代码块、公式等。复杂嵌入、块链接和插件专属语法先确认 Quartz 支持；不依赖仅 Obsidian 插件可运行的内容。金额等非公式美元符号用代码或转义处理。
 - Source Summary 是公开知识页的证据导航，Raw 不属于 Web 发布面；不得使用 transclusion 将 Raw、Research 日志、Schema 或运行状态引入公开页面。
 - 检查 Wikilink、别名、YAML、渲染及公开范围。图谱、搜索、目录、反向链接由当前 Quartz 配置生成，不创建第二份图谱事实源。
