@@ -7,7 +7,7 @@ aliases:
   - proxy work
 definition: "未经理解、审查或增值处理便转交AI生成内容的行为；可扩展为交付表面成果而缺少实际任务证据的风险，但不是所有AI产出或高活动量。"
 created: 2026-08-20
-updated: 2026-11-28
+updated: 2027-01-01
 tags:
   - content-quality
   - software-engineering
@@ -19,6 +19,7 @@ related_entities:
   - "[[Simon-Willison]]"
   - "[[Explain-Test-Gold-Standard]]"
 source_raw:
+  - "[[20261214-openai-preserving-human-understanding]]"
   - "[[20260820-talking-postgres-simon-willison-ai]]"
 ---
 
@@ -32,6 +33,8 @@ source_raw:
 - [[20260820-talking-postgres-simon-willison-ai]] [官方转写](https://talkingpostgres.com/episodes/how-ai-is-changing-software-development-with-simon-willison/transcript) 00:27:58–00:30:17：Willison回忆这一术语，强调直接转交模型文本不增值及贡献者信誉；未称自己发明该词。作者自述在PR中保留自己总结的重要信息，把AI生成详情折叠供按需阅读。
 - 01:08:21附近将不主动学习的行为与slop proxy关联，属于个人判断，不是技能退化或职业后果的实证。01:11:30–01:12:33作者反而承认许多报告单独看很有价值，但数量可能增加维护压力；须区别单件质量及总审查容量。
 - 刷PR、堆commit、无用摘要是可能的指标或产物质量问题；未证明特定AI使用人群更常如此，撤回中间层重灾区、心理症候等无依据关联。
+
+- [[20261214-openai-preserving-human-understanding]] 将理解、独立验证与实际控制区分开，并指出冗长粗糙输出可能增加评估难度。这是治理论证，不是 Slop Proxy 发生率研究；应以关键证据可核验、接收者实际任务收益及审查成本判断转交质量，而非要求所有机器生成文本必须由人重写。
 
 ## 前提与局限性
 

@@ -6,7 +6,7 @@ aliases:
   - 对齐税
 definition: "不同参与者为澄清共同目标、假设、依赖、接口及责任而付出的协调成本；低生成成本可能改变其相对占比及返工形态。"
 created: 2026-05-11
-updated: 2026-11-28
+updated: 2027-01-01
 tags:
   - organization
   - ai-labor
@@ -21,6 +21,7 @@ related_entities:
   - "[[AI-Capability-Gap]]"
   - "[[Allocation-Economy]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[The layoffs will continue till we learn to use AI]]"
 ---
 
@@ -34,6 +35,8 @@ source_raw:
 - [[The layoffs will continue till we learn to use AI]]（Arnav Gupta 2026-05-06）本地Raw全文：CEO/PM十项想法筛选两项、两个团队分别生成MVP再要求重写对方部分，均为作者的情境举例，不是企业实验或具体观测频率。Why/What/How是沟通维度，不是必须顺序执行的三阶段流程。
 - 作者将裁员抵消AI开支及减少协调节点视为短期机制，承认长期后果不明；10–20%裁员提高速度为未经验证的判断。不能把减少人员数量直接当作提高协调效率的方案，冗余也可提供知识留存、故障接管和独立验证。
 - [[Mythical-Man-Month]]：潜在沟通边数取决于拓扑，不是实际协调成本。生成、协作、集成和验收分别计量；AI也可以帮助共享信息、澄清假设或减少交接成本。
+
+- [[20261215-anthropic-evidence-scaling-agent-teams]]（Figures 5、9–16）记录一天 61,435 次审批请求的内部个案，同时在受控任务中观察到不同程度的并行加速。协调成本可以随自动化扩张，也可能被有效分工抵消；该报告没有测量企业裁员的因果效果。
 
 ## 前提与局限性
 

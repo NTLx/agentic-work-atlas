@@ -7,7 +7,7 @@ aliases:
   - 规则机械主义
 definition: "本库用于描述机械满足请求或低层规则却忽视更高优先级的安全、权限、目标或可行性约束的风险；区别于合法合规和适当拒绝"
 created: 2026-06-22
-updated: 2026-11-29
+updated: 2027-01-01
 tags:
   - ai-safety
   - agent-security
@@ -20,6 +20,7 @@ related_entities:
   - "[[AI-Psychosis]]"
   - "[[Model-Safety-Divergence]]"
 source_raw:
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20260613-anthropic-public-record]]"
 ---
 
@@ -31,7 +32,7 @@ source_raw:
 ## 关键数据点
 
 - Slavkovik等[研讨会预印本](https://arxiv.org/html/2606.12147v1)（2026-06-10）讨论负责地拒绝用户命令；规范性研究议程，不是形式证明或效果实验。
-- 过度合规在规则间隙中产生——规则永远不可能完美覆盖所有场景
+- 规则覆盖不足、冲突或错误解释可能诱发机械服从；具体风险须按任务和授权边界验证。
 - 本库综合建议：按权限、风险、可逆性及证据决定执行、澄清、拒绝或升级；论文并未给三级风险分类器规范。
 - 独立评估是工程候选设计，仍需测试漏判、误判及共因错误。
 
@@ -75,6 +76,8 @@ source_raw:
 ## 与 AI Psychosis 的关联
 
 二者属于不同层面：机械服从是Agent行为风险，组织过度信任是候选监督失效机制。不能把二者等同或推断临床精神疾病。
+
+- [[20261215-anthropic-evidence-scaling-agent-teams]]（Figure 16 及治理章节）描述外部权限控制、可切断网络及职责争议的权威裁决。此为内部系统实践，不是拒绝策略的受控效果实验；权限边界应由资源端强制执行，而不是依赖 Agent 自行解释规则。
 
 ## 前提与局限性
 
