@@ -179,7 +179,7 @@ source_raw:
 - First run the tests
 - Agentic manual testing
 - **[[Dominator-Analysis|Dominator Analysis]] 验证 Agent 行为**: 将编译器理论中的支配者分析应用于 Agent 执行图，自动区分 essential states 与 optional noise。
-- **少量 trace 建模**: 仅需 2-10 次成功 trace 即可构建 ground truth。实验 F1=100% vs Agent 自评 69.8%。
+- **少量 trace 建模**：作者报告以 2–10 条已确认成功的执行轨迹构建参考图（作者称 ground truth），再用 PTA / Dominator Tree 提取候选必经状态。VS Code 自定义扩展测试中，PTA / Dominator Tree 四项指标均为 100%，CUA accuracy / precision / recall / F1 分别为 82.2% / 83.3% / 60.0% / 69.8%；69.8% 是 CUA 的 F1，不是 Agent 自评。另一项 Not a Bug 失败归因任务中，CUA F1 为 0%，Trust Layer 为 52.2%。这些均为作者报告的特定场景结果，样本量与独立划分未披露，未独立复算；参考图也不等于真实任务完整 ground truth。
 - **来源**: [[Validating agentic behavior when “correct” isn’t deterministic|GitHub Blog: Validating Agentic Behavior]]
 
 ### Cost and Observability

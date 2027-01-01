@@ -25,7 +25,7 @@ source_raw:
 ## 关键数据点
 
 - 编译器起源: 控制流图中的 dominator 概念是 compiler optimization 和 SSA（Static Single Assignment）形式的基础设施
-- GitHub 工程博客报告自定义 VS Code 扩展测试中 CUA 自评 accuracy 82.2%、precision 83.3%、recall 60.0%、F1 69.8%；PTA/Dominator Tree 四项100%。样本量、划分及独立复核未披露，不能外推为通用准确率。
+- GitHub 工程博客报告自定义 VS Code 扩展测试中，CUA accuracy / precision / recall / F1 分别为 82.2% / 83.3% / 60.0% / 69.8%；PTA / Dominator Tree 四项均为 100%。这些是作者报告的特定场景指标，不是 CUA 自评；样本量、划分及独立复核未披露，不能外推为通用准确率。
 - 另一分类目标：识别失败属于 Agent 执行错误而非产品回归（Not a Bug），CUA F1=0%、Trust Layer F1=52.2%。不是前述成功/失败判定的同一指标；仍有明显误差。
 - 作者在该原型中采用2–10条已确认成功轨迹构造参考图；这是样本构造配置，非一般任务达到完整覆盖所需的样本量。
 - 前置步骤: 将 Agent 执行建模为 Prefix Tree Acceptor (PTA)，节点 = 可观察状态（截图/代码快照），边 = 动作转换；通过三层次等价性检测（感知哈希/SSIM → 多模态 LLM 语义判断 → 保守合并）合并多 trace 为统一图
