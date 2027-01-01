@@ -191,12 +191,19 @@ def inbound_maps(entity_stems: set[str]) -> tuple[dict[str, set[str]], dict[str,
             if target not in entity_stems or path == ENTITY_DIR / f"{target}.md":
                 continue
             graph[target].add(rel)
-            if "/topics/" in rel:
-                topics[target].add(rel)
-            elif "/comparisons/" in rel:
+            if "/comparisons/" in rel:
                 comparisons[target].add(rel)
             elif "/entities/" in rel:
                 entities[target].add(rel)
+
+        if "/topics/" in rel:
+            data = read_frontmatter(path)
+            if data.get("type") == "topic":
+                for target in wikilink_targets(
+                    "\n".join(str(item) for item in as_list(data.get("related_entities")))
+                ):
+                    if target in entity_stems and path != ENTITY_DIR / f"{target}.md":
+                        topics[target].add(rel)
 
     return graph, topics, comparisons, entities
 

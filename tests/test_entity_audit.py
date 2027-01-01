@@ -180,3 +180,54 @@ def test_identity_page_detection_is_conservative_for_actor_entities():
     assert entity_audit.is_identity_page(person)
     assert entity_audit.is_identity_page(organization)
     assert not entity_audit.is_identity_page(substantive_organization)
+
+
+def test_inbound_maps_separates_formal_topic_coverage_from_other_links(tmp_path, monkeypatch):
+    entity_audit = load_entity_audit()
+    wiki = tmp_path / "wiki"
+    entities_dir = wiki / "entities"
+    entities_dir.mkdir(parents=True)
+    for stem in ("Topic-Owned", "Entity-Only", "Source-Only", "Isolated", "Multi-Topic", "Mentioned"):
+        (entities_dir / f"{stem}.md").write_text(
+            f"---\ntype: entity\ntitle: {stem}\n---\n", encoding="utf-8"
+        )
+
+    topics_dir = wiki / "topics"
+    topics_dir.mkdir()
+    (topics_dir / "Topic-One.md").write_text(
+        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n  - '[[Multi-Topic]]'\n---\n"
+        "Body mention: [[Mentioned]]\n",
+        encoding="utf-8",
+    )
+    (topics_dir / "Topic-Two.md").write_text(
+        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n  - '[[Multi-Topic]]'\n---\n",
+        encoding="utf-8",
+    )
+
+    (entities_dir / "Peer.md").write_text(
+        "---\ntype: entity\ntitle: Peer\n---\n[[Entity-Only]]\n", encoding="utf-8"
+    )
+    sources_dir = wiki / "sources"
+    sources_dir.mkdir()
+    (sources_dir / "Source.md").write_text(
+        "---\ntype: source-summary\ntitle: Source\n---\n[[Source-Only]]\n", encoding="utf-8"
+    )
+
+    monkeypatch.setattr(entity_audit, "ROOT", tmp_path)
+    monkeypatch.setattr(entity_audit, "ENTITY_DIR", entities_dir)
+    graph, topics, comparisons, entities = entity_audit.inbound_maps(
+        {"Topic-Owned", "Entity-Only", "Source-Only", "Isolated", "Multi-Topic", "Mentioned"}
+    )
+
+    assert len(topics["Topic-Owned"]) == 2
+    assert len(topics["Multi-Topic"]) == 2
+    assert "Mentioned" not in topics
+    assert len(graph["Mentioned"]) == 1  # Topic body link is graph connectivity, not Topic ownership.
+
+    assert graph["Entity-Only"] == {"wiki/entities/Peer.md"}
+    assert entities["Entity-Only"] == {"wiki/entities/Peer.md"}
+    assert graph["Source-Only"] == {"wiki/sources/Source.md"}
+    assert not topics["Source-Only"] and not entities["Source-Only"]
+
+    assert graph["Isolated"] == set()
+    assert not topics["Isolated"] and not comparisons["Isolated"] and not entities["Isolated"]

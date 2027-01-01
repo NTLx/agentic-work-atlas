@@ -458,11 +458,18 @@ def check_tag_quality(paths: Iterable[Path]) -> list[Issue]:
         data, err = load_frontmatter(path)
         if err or not data:
             continue
-        tags = as_list(data.get("tags"))
-        if len(tags) > 5:
-            issues.append(Issue("tag", path, None, f"tags 超过 5 个: {len(tags)}", blocking=False))
-        for tag in tags:
-            tag_text = str(tag)
+        tags = [str(tag) for tag in as_list(data.get("tags"))]
+        unique_tags = set(tags)
+        if len(unique_tags) > 5:
+            issues.append(
+                Issue("tag", path, None, f"tags 超过 5 个: {len(unique_tags)} 个唯一标签", blocking=False)
+            )
+        for tag_text in sorted(unique_tags):
+            occurrences = tags.count(tag_text)
+            if occurrences > 1:
+                issues.append(
+                    Issue("tag", path, None, f"重复 tag 声明: {tag_text!r}（{occurrences} 次）", blocking=False)
+                )
             if tag_text.startswith("visibility/"):
                 continue
             if not TAG_PATTERN.match(tag_text):
@@ -476,10 +483,12 @@ def check_singleton_tags(paths: Iterable[Path]) -> list[Issue]:
         data, err = load_frontmatter(path)
         if err or not data:
             continue
-        for tag in as_list(data.get("tags")):
-            tag_text = str(tag)
-            if tag_text.startswith("visibility/"):
-                continue
+        page_tags = {
+            str(tag)
+            for tag in as_list(data.get("tags"))
+            if not str(tag).startswith("visibility/")
+        }
+        for tag_text in page_tags:
             tag_paths.setdefault(tag_text, []).append(path)
 
     issues: list[Issue] = []
@@ -524,23 +533,59 @@ def check_low_evidence_pages(paths: Iterable[Path]) -> list[Issue]:
                     "low-evidence",
                     path,
                     None,
-                    f"低证据页面 {path.stem} 只能作为补 source 或探索线索",
+                    f"低证据知识 {path.stem} 需明确证据边界，并区分原始事实、综合判断与推断；高影响结论应补充可靠来源或验证路径",
                     blocking=False,
                 )
             )
     return issues
 
 
-def inbound_wikilink_counts(paths: Iterable[Path]) -> dict[str, int]:
-    counts: dict[str, int] = {}
-    for path in paths:
+def inbound_wikilink_counts(paths: Iterable[Path]) -> dict[Path, int]:
+    path_list = [path.resolve() for path in paths]
+    by_stem: dict[str, list[Path]] = {}
+    by_target: dict[str, Path] = {}
+    for path in path_list:
+        by_stem.setdefault(path.stem, []).append(path)
+        target = path.with_suffix("").as_posix()
+        by_target[target] = path
+        try:
+            relative = path.relative_to(ROOT).with_suffix("").as_posix()
+        except ValueError:
+            relative = None
+        if relative:
+            by_target[relative] = path
+        for parent in path.parents:
+            if parent.name == "wiki":
+                by_target[path.relative_to(parent).with_suffix("").as_posix()] = path
+                break
+
+    def resolve_target(target: str, source: Path) -> Path | None:
+        normalized = target.replace("\\", "/").strip("/")
+        if not normalized:
+            return None
+        if "/" in normalized:
+            exact = by_target.get(normalized)
+            if exact:
+                return exact
+            if normalized.startswith("wiki/"):
+                return by_target.get(normalized[5:])
+            return None
+
+        candidates = by_stem.get(normalized, [])
+        if len(candidates) == 1:
+            return candidates[0]
+        same_directory = [candidate for candidate in candidates if candidate.parent == source.parent]
+        return same_directory[0] if len(same_directory) == 1 else None
+
+    counts: dict[Path, int] = {}
+    for path in path_list:
         text = path.read_text(encoding="utf-8", errors="replace")
         stripped = strip_code_preserve_lines(text)
-        seen_in_file: set[str] = set()
+        seen_in_file: set[Path] = set()
         for match in re.finditer(r"!?\[\[([^\]]+)\]\]", stripped):
-            target = split_wikilink(match.group(1))
-            if target:
-                seen_in_file.add(target.split("/")[-1])
+            target = resolve_target(split_wikilink(match.group(1)), path)
+            if target is not None and target != path:
+                seen_in_file.add(target)
         for target in seen_in_file:
             counts[target] = counts.get(target, 0) + 1
     return counts
@@ -580,7 +625,7 @@ def check_stale_core_pages(
         if not updated:
             continue
         age = (today - updated).days
-        inbound = counts.get(path.stem, 0)
+        inbound = counts.get(path.resolve(), 0)
         if age >= stale_days and inbound >= min_inbound:
             issues.append(
                 Issue(

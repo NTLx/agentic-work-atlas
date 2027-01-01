@@ -89,6 +89,83 @@ tags:
     assert "one-off-tag" in issues[0].message
 
 
+def test_repeated_tag_on_one_page_still_counts_as_one_singleton_owner(tmp_path):
+    wiki_lint = load_wiki_lint()
+    first = write_note(
+        tmp_path / "wiki" / "entities" / "First.md",
+        "title: First\ntags:\n  - unique-tag\n  - unique-tag\n",
+    )
+    second = write_note(
+        tmp_path / "wiki" / "entities" / "Second.md",
+        "title: Second\ntags:\n  - stable-tag\n",
+    )
+
+    issues = wiki_lint.check_singleton_tags([first, second])
+
+    unique_tag_issues = [issue for issue in issues if "unique-tag" in issue.message]
+    assert len(unique_tag_issues) == 1
+
+
+def test_duplicate_tag_on_multiple_pages_is_not_a_singleton(tmp_path):
+    wiki_lint = load_wiki_lint()
+    first = write_note(
+        tmp_path / "wiki" / "entities" / "First.md",
+        "title: First\ntags:\n  - shared-tag\n  - shared-tag\n",
+    )
+    second = write_note(
+        tmp_path / "wiki" / "entities" / "Second.md",
+        "title: Second\ntags:\n  - shared-tag\n",
+    )
+
+    assert not wiki_lint.check_singleton_tags([first, second])
+
+
+def test_visibility_tags_are_excluded_from_singleton_tag_diagnostics(tmp_path):
+    wiki_lint = load_wiki_lint()
+    pages = [
+        write_note(
+            tmp_path / "wiki" / "entities" / f"{name}.md",
+            f"title: {name}\ntags:\n  - visibility/{visibility}\n",
+        )
+        for name, visibility in (("Public", "public"), ("Private", "private"))
+    ]
+
+    assert not wiki_lint.check_singleton_tags(pages)
+
+
+def test_duplicate_tags_are_warned_but_unique_tags_drive_the_five_tag_limit(tmp_path):
+    wiki_lint = load_wiki_lint()
+    path = write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        """title: Example
+tags:
+  - ai-agent
+  - ai-agent
+  - workflow
+  - tooling
+  - visibility/public
+""",
+    )
+
+    issues = wiki_lint.check_tag_quality([path])
+
+    assert any("重复 tag 声明" in issue.message and "ai-agent" in issue.message for issue in issues)
+    assert not any("超过 5 个" in issue.message for issue in issues)
+    assert not any("visibility/public" in issue.message and "非 kebab-case" in issue.message for issue in issues)
+
+
+def test_six_unique_tags_still_exceed_the_tag_limit(tmp_path):
+    wiki_lint = load_wiki_lint()
+    path = write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        "title: Example\ntags: [one, two, three, four, five, six]\n",
+    )
+
+    issues = wiki_lint.check_tag_quality([path])
+
+    assert any("超过 5 个" in issue.message and "6 个唯一标签" in issue.message for issue in issues)
+
+
 def test_evidence_schema_blocks_invalid_values(tmp_path):
     wiki_lint = load_wiki_lint()
     path = write_note(
@@ -124,6 +201,73 @@ claim_type: synthesized
     assert issues[0].category == "low-evidence"
     assert not issues[0].blocking
     assert "Weak" in issues[0].message
+    assert "只能作为补 source 或探索线索" not in issues[0].message
+    assert "区分原始事实、综合判断与推断" in issues[0].message
+
+
+@pytest.mark.parametrize("evidence_level", ["medium", "high"])
+def test_medium_and_high_evidence_pages_have_no_low_evidence_warning(tmp_path, evidence_level):
+    wiki_lint = load_wiki_lint()
+    path = write_note(
+        tmp_path / "wiki" / "entities" / "Supported.md",
+        f"title: Supported\nevidence_level: {evidence_level}\n",
+    )
+
+    assert not wiki_lint.check_low_evidence_pages([path])
+
+
+def test_inbound_wikilink_counts_exclude_self_links_and_deduplicate_per_source(tmp_path):
+    wiki_lint = load_wiki_lint()
+    first = write_note(
+        tmp_path / "wiki" / "entities" / "A.md",
+        "title: A\n",
+        "[[A]] [[B]] [[B#Section]] [[B|Display Name]]",
+    )
+    second = write_note(tmp_path / "wiki" / "entities" / "B.md", "title: B\n", "")
+
+    counts = wiki_lint.inbound_wikilink_counts([first, second])
+
+    assert counts.get(first.resolve(), 0) == 0
+    assert counts[second.resolve()] == 1
+
+
+def test_inbound_wikilink_counts_distinguish_same_stem_targets_by_path(tmp_path):
+    wiki_lint = load_wiki_lint()
+    entity_target = write_note(tmp_path / "wiki" / "entities" / "Target.md", "title: Entity Target\n")
+    topic_target = write_note(tmp_path / "wiki" / "topics" / "Target.md", "title: Topic Target\n")
+    source = write_note(
+        tmp_path / "wiki" / "topics" / "Source.md",
+        "title: Source\n",
+        "[[Target]] [[wiki/entities/Target#Section|Entity Target]]",
+    )
+
+    counts = wiki_lint.inbound_wikilink_counts([entity_target, topic_target, source])
+
+    assert counts.get(entity_target.resolve(), 0) == 1
+    assert counts.get(topic_target.resolve(), 0) == 1
+
+
+def test_inbound_wikilink_counts_add_distinct_source_pages(tmp_path):
+    wiki_lint = load_wiki_lint()
+    target = write_note(tmp_path / "wiki" / "entities" / "C.md", "title: C\n")
+    source_a = write_note(tmp_path / "wiki" / "entities" / "A.md", "title: A\n", "[[C]] [[C]]")
+    source_b = write_note(tmp_path / "wiki" / "topics" / "B.md", "title: B\n", "[[C]]")
+
+    counts = wiki_lint.inbound_wikilink_counts([target, source_a, source_b])
+
+    assert counts[target.resolve()] == 2
+
+
+def test_inbound_wikilink_counts_ignore_fenced_and_inline_code(tmp_path):
+    wiki_lint = load_wiki_lint()
+    target = write_note(tmp_path / "wiki" / "entities" / "Target.md", "title: Target\n")
+    source = write_note(
+        tmp_path / "wiki" / "entities" / "Source.md",
+        "title: Source\n",
+        "`[[Target]]`\n\n```markdown\n[[Target]]\n```\n",
+    )
+
+    assert not wiki_lint.inbound_wikilink_counts([target, source])
 
 
 def test_single_quoted_frontmatter_allows_inner_double_quotes(tmp_path):
@@ -272,6 +416,36 @@ tags:
     assert issues[0].category == "stale-core"
     assert not issues[0].blocking
     assert "Core-Concept" in issues[0].message
+
+
+def test_stale_core_threshold_ignores_self_links_and_counts_distinct_pages(tmp_path):
+    wiki_lint = load_wiki_lint()
+    core = write_note(
+        tmp_path / "wiki" / "entities" / "Core-Concept.md",
+        "title: Core Concept\nupdated: 2025-01-01\n",
+        "[[Core-Concept]]",
+    )
+    ref_a = write_note(
+        tmp_path / "wiki" / "topics" / "A.md",
+        "title: A\n",
+        "[[Core-Concept]] [[Core-Concept|Core]]",
+    )
+    ref_b = write_note(
+        tmp_path / "wiki" / "comparisons" / "B.md",
+        "title: B\n",
+        "[[Core-Concept#Section]]",
+    )
+
+    below_threshold = wiki_lint.check_stale_core_pages(
+        [core, ref_a], today=date(2026, 6, 13), stale_days=90, min_inbound=2
+    )
+    at_threshold = wiki_lint.check_stale_core_pages(
+        [core, ref_a, ref_b], today=date(2026, 6, 13), stale_days=90, min_inbound=2
+    )
+
+    assert not below_threshold
+    assert len(at_threshold) == 1
+    assert "入链 2 条" in at_threshold[0].message
 
 
 def test_registry_backed_raw_status_excludes_skipped_from_pending(tmp_path, monkeypatch):
