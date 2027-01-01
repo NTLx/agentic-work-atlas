@@ -7,7 +7,7 @@ aliases:
   - Post-AGI Economy
 definition: "研究高度自动化或假设AGI条件下的稀缺性、生产、要素收入、分配及制度变化的主题标签"
 created: 2026-06-06
-updated: 2026-12-29
+updated: 2027-01-01
 tags:
   - AGI
   - labor
@@ -19,7 +19,6 @@ related_entities:
   - "[[Messy-Middle]]"
   - "[[Drip-Scenario]]"
   - "[[O-Ring-Effect]]"
-  - "[[Intrinsic-Wealth-Accumulation]]"
   - "[[Google-DeepMind]]"
   - "[[Epoch-AI]]"
   - "[[Allocation-Economy]]"
@@ -43,9 +42,15 @@ source_raw:
 | [[Messy-Middle]]、[[Drip-Scenario]] | 转型损失与可分配新增财富、响应时滞及制度覆盖不一致 |
 | [[Demand-Collapse]] | 特定负增长情景中的消费及投资反应，非排除衰退定理 |
 | [[O-Ring-Effect]] | 任务互补、质量门与需求弹性，可限制人或AI融入生产流程 |
-| [[Intrinsic-Wealth-Accumulation]] | 持续净积累差及产权制度可能提高集中度，非必然结果 |
+| 持续净积累差 | 产权制度及相对净积累优势可能提高财富集中度，非必然结果 |
 | 再分配 | 收入保障、资本持有与治理权分别设计；融资、投资目标、控制权及分配时点需权衡 |
 | 发展中经济体 | 全球资产参与、技术扩散、教育及本地约束，非统一投资政策 |
+
+## 持续净积累差与财富集中（本库条件模型）
+
+令主体财富为 W，其他主体合计为 V，净积累率分别为 g 和 h（计入收益、消费、税、损失及转移）。简化离散模型中，下一期相对财富比为 `W/V × (1+g)/(1+h)`。若 g 持续大于 h 且条件不变，相对财富份额可能持续上升；若收益差消失、发生损失或重新分配，则无此保证。名义财富、实际购买力、资本品数量及控制权不能混为一谈。
+
+这一形式化是本库对 2026-06-04 对谈中偏好、寿命、再投资及耗散机制的条件性整理，不是嘉宾给出的估计模型，也没有现成的集中概率、收益差或速度数据。不得据此断言竞争必然分散、税收必然失效或必然形成单一主体垄断。
 
 ## 关键数据点
 
@@ -62,4 +67,4 @@ source_raw:
 
 - Alex Imas、Phil Trammell、Dwarkesh Patel、[[Epoch-AI]]、[[Google-DeepMind]]
 - [[Allocation-Economy]]、[[AI-Labor-Bottleneck-Shift]]、[[Always-On-Economy]] — 相邻问题，非必然继承
-- [[Relational-Sector]]、[[Demand-Collapse]]、[[O-Ring-Effect]]、[[Intrinsic-Wealth-Accumulation]]
+- [[Relational-Sector]]、[[Demand-Collapse]]、[[O-Ring-Effect]]

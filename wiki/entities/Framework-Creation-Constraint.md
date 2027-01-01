@@ -2,11 +2,11 @@
 type: entity
 title: Framework-Creation-Constraint
 aliases:
-  - 框架创造约束定理
+  - 框架创造约束假说
   - 框架创造不可在当前框架内编码
 definition: "一个 synthesized 认知模型：既有框架可能限制替代框架的生成与识别，但这种‘生成性约束’不同于 Gödel/Rice 等形式定理。页面提出盲区、探索方向与异常感知等候选因素，并把微气候视为促进框架转换的设计假说；这些关系尚未形成可量化的普遍定律。"
 created: 2026-07-16
-updated: 2026-11-29
+updated: 2027-01-01
 evidence_level: low
 claim_type: synthesized
 tags:
@@ -25,7 +25,7 @@ source_raw:
 # 框架创造约束模型（Framework Creation Constraint）
 
 > [!warning] 知识身份
-> 本库 synthesized 假说，非形式数学定理。历史别名保留用于检索，不表示“框架创造约束定理”成立。
+> 本库 synthesized 假说，非形式数学定理。历史名称仅作版本记录；当前检索别名使用“框架创造约束假说”，不表示存在形式数学定理。
 
 ## 核心假说
 

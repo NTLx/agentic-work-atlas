@@ -6,7 +6,7 @@ aliases:
   - Epoch
 definition: "研究AI发展驱动因素、能力及社会经济影响的非营利研究机构，提供数据、评测及条件预测"
 created: 2026-06-06
-updated: 2026-12-29
+updated: 2027-01-01
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -41,4 +41,4 @@ validated_at: "2026-11-29"
 ## 关联概念
 
 - Phil Trammell、Alex Imas、[[Google-DeepMind]]、Dwarkesh Patel
-- [[AGI-Economics]]、[[Messy-Middle]]、[[Intrinsic-Wealth-Accumulation]]
+- [[AGI-Economics]]、[[Messy-Middle]]
