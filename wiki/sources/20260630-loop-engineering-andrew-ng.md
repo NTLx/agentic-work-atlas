@@ -2,7 +2,7 @@
 type: source-summary
 title: "Loop Engineering — Andrew Ng 的三个关键循环"
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2027-01-02
 tags:
   - source-summary
   - agentic-engineering
@@ -20,7 +20,7 @@ canonical_url: "https://x.com/AndrewYNg/status/2071988145667928442"
 
 ### 1. 浓缩
 - **核心结论1**: Andrew Ng 提出三层循环模型——Agentic Coding Loop（分钟级，Agent 写代码→测试→迭代直到无 bug）、Developer Feedback Loop（几十分钟到小时级，开发者审查产品并引导 Agent 改进）、External Feedback Loop（小时到周级，用户反馈/A/B 测试驱动产品愿景演化）
-  - 关键证据: 来自 Andrew Ng 的 The Batch 通讯（2026-06-30），引用 Boris Cherny（Claude Code 作者）和 Peter Steinberger（OpenClaw 作者）的 viral 讨论作为背景
+  - 关键证据: 来自 Andrew Ng 的 The Batch 通讯（2026-06-26），引用 Boris Cherny（Claude Code 作者）和 Peter Steinberger（OpenClaw 作者）的 viral 讨论作为背景
 - **核心结论2**: 随着 Agentic Coding Loop 的成熟（Agent 能自我测试），开发者的角色从 QA 升级为产品决策者——从"找 bug 让 Agent 修"变成"做高层产品决策：什么功能、UI 怎么改进"
   - 关键证据: Andrew Ng 自身经验——为女儿开发的打字练习 app，coding agent 可独立工作约 1 小时，多次用浏览器检查构建结果才回来，无需人工干预
 - **核心结论3**: 人类在 Developer Feedback Loop 中的不可替代性源于"Context Advantage"——人类比 AI 知道更多关于用户和产品运行上下文的信息，这不是"品味"问题而是信息不对称问题
