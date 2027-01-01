@@ -8,7 +8,7 @@ raw_state: full
 raw_storage: r2
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - coding-agents
   - software-factory
   - vibe-coding

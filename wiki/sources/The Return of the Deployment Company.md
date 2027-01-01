@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - FDE
-  - AI-deployment
+  - ai-deployment
 evidence_level: medium
 raw_state: full
 raw_storage: r2

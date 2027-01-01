@@ -9,7 +9,7 @@ created: 2026-12-03
 updated: 2026-12-03
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - agent-evaluation
   - harness-engineering
   - software-engineering

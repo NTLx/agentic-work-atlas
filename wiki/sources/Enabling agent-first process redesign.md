@@ -5,7 +5,7 @@ created: 2026-05-24
 updated: 2026-11-28
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - enterprise
 raw_state: full
 raw_storage: r2

@@ -8,7 +8,7 @@ created: 2026-09-02
 updated: 2026-11-28
 tags:
   - source-summary
-  - AI-adoption
+  - ai-adoption
   - agentic-engineering
   - organizational-design
 evidence_level: medium

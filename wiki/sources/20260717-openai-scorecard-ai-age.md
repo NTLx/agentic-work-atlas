@@ -5,7 +5,7 @@ created: 2026-07-27
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-economics
+  - ai-economics
   - token-efficiency
   - enterprise
   - evaluation

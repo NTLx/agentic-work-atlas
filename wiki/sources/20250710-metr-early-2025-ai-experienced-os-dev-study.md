@@ -11,8 +11,8 @@ created: 2026-12-02
 updated: 2026-12-02
 tags:
   - source-summary
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - verification
   - agent-evaluation
 evidence_level: medium

@@ -11,9 +11,9 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
-  - Enterprise-AI
-  - Ontology
+  - ai-agent
+  - enterprise-ai
+  - ontology
 related_entities:
   - '[[Ontology]]'
   - '[[Enterprise-Ontology-Application]]'

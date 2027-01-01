@@ -7,7 +7,7 @@ definition: "结构化表达流程状态、输入输出、决策条件和规则�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - Process-Design
   - architecture
 evidence_level: medium

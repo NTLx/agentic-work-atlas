@@ -7,7 +7,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - OpenClaw
-  - AI-Agent
+  - ai-agent
   - Multi-Agent-System
 related_entities:
   - '[[OpenClaw]]'

@@ -13,7 +13,7 @@ updated: 2026-12-28
 evidence_level: medium
 claim_type: extracted
 tags:
-  - RAG
+  - rag
   - CAG
   - prompt-caching
   - retrieval

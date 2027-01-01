@@ -1,7 +1,7 @@
 ---
 type: index
 title: 智能体时代工作图谱索引
-updated: 2027-01-01
+updated: 2027-01-02
 tags:
 ---
 
@@ -20,10 +20,10 @@ tags:
 | Entity 页面 | 412 个 |
 | Topic 页面 | 38 个 |
 | Comparison 页面 | 21 个 |
-| Raw 文章 | 451 个 |
-| Source Summary | 592 个 |
+| Raw 文章 | 452 个 |
+| Source Summary | 593 个 |
 | Output 作品 | 13 个 |
-| Research 日志 | 27 个 |
+| Research 日志 | 28 个 |
 
 详细图谱健康状态由 `tools/entity-audit.py` 与 `tools/wiki-lint.py` 实测产生；本地运行 `uv run python tools/wiki-lint.py --fix-index --write-report` 可生成 `wiki/lint-report.md` 审计报告（派生审计产物，不进入版本控制）。
 

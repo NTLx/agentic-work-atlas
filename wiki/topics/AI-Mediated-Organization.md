@@ -8,7 +8,7 @@ evidence_level: high
 claim_type: mixed
 tags:
   - organization
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Agent-First-Enterprise]]"
   - "[[Human-Governor-Agent-Operator]]"

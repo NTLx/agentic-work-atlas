@@ -7,8 +7,8 @@ created: 2026-05-24
 updated: 2026-11-28
 tags:
   - comparison
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
 related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Vibe-Coding]]"

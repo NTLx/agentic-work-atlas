@@ -9,7 +9,7 @@ updated: 2026-11-28
 evidence_level: low
 claim_type: synthesized
 tags:
-  - AI-era
+  - ai-era
   - human-skill
   - cognitive-science
   - automation

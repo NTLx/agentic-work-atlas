@@ -11,11 +11,11 @@ raw_storage: r2
 evidence_level: medium
 claim_type: mixed
 tags:
-  - enterprise-AI
+  - enterprise-ai
   - evaluation
   - model-selection
   - harness-engineering
-  - AI-Agent
+  - ai-agent
 source_locator:
   - "开篇：SII 87 partners / 20 domains / 134 benchmarks；45 partners 新增 68 项"
   - "The right harness can make open models more competitive：LiveQA、Rapidbench、EmBench、BITE Hard"

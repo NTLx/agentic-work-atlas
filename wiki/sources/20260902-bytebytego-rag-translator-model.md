@@ -11,7 +11,7 @@ updated: 2026-09-05
 tags:
   - source-summary
   - retrieval
-  - RAG
+  - rag
 evidence_level: medium
 claim_type: mixed
 ---

@@ -9,7 +9,7 @@ created: 2026-07-01
 updated: 2026-11-28
 tags:
   - source-summary
-  - AGI
+  - agi
 evidence_level: medium
 claim_type: mixed
 ---

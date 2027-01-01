@@ -6,7 +6,7 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: synthesized
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - methodology
 source_raw:
   - "[[20260610-qwen-constraint-driven-engineering-experiment]]"

@@ -11,7 +11,7 @@ evidence_level: low
 claim_type: mixed
 tags:
   - cognitive-offloading
-  - AI-safety
+  - ai-safety
 source_raw:
   - "[[20261214-openai-preserving-human-understanding]]"
   - "[[20260709-agents-that-teach-knowledge-debt]]"

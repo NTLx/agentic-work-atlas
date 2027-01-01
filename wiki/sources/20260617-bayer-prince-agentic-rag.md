@@ -6,7 +6,7 @@ updated: 2026-11-29
 tags:
   - source-summary
   - agentic-engineering
-  - RAG
+  - rag
   - multi-agent
   - context-engineering
 evidence_level: medium

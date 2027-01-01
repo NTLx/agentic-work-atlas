@@ -12,8 +12,8 @@ updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-evaluation
-  - enterprise-AI
+  - ai-evaluation
+  - enterprise-ai
   - model-selection
 related_entities:
   - "[[Specialized-Small-Models]]"

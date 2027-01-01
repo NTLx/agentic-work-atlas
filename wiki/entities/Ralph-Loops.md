@@ -9,7 +9,7 @@ updated: 2026-11-29
 evidence_level: low
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - agentic-engineering
 related_entities:
   - "[[Agent-Harness]]"

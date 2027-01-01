@@ -13,7 +13,7 @@ tags:
   - organization
   - AI-frontier-lab
   - agentic-engineering
-  - AI-policy
+  - ai-policy
 related_entities:
   - "[[Claude-Code-CLI]]"
   - "[[Coding-Agents]]"

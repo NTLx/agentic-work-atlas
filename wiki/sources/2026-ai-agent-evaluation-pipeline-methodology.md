@@ -7,7 +7,7 @@ tags:
   - source-summary
   - agentic-engineering
   - verification
-  - AI-Agent
+  - ai-agent
 evidence_level: low
 claim_type: mixed
 raw_state: full

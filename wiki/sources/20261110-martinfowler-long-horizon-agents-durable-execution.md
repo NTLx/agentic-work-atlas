@@ -15,7 +15,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - durable-execution
-  - AI-Agent
+  - ai-agent
 evidence_level: medium
 claim_type: mixed
 source_locator:

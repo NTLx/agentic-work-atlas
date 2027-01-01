@@ -21,7 +21,7 @@ related_entities:
   - "[[Goodharts-Law]]"
   - "[[Knowledge-Compilation]]"
 source_raw:
-  - "[[20260820-arxiv-2608.16753-mathematics-ai.pdf]]"
+  - "[[20260820-arxiv-2608.16753-mathematics-ai]]"
 validated_source: "https://teorth.github.io/tao-web/bio.html"
 validated_at: "2026-11-29"
 ---

@@ -11,8 +11,8 @@ created: 2026-12-03
 updated: 2026-12-03
 tags:
   - source-summary
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - ai-adoption
   - methodology
 evidence_level: medium

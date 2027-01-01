@@ -7,7 +7,7 @@ created: 2026-06-04
 updated: 2026-11-28
 tags:
   - comparison
-  - AI-deployment
+  - ai-deployment
   - open-source
 related_entities:
   - "[[Forward-Deployed-Engineer]]"

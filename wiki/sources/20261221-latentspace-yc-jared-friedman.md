@@ -10,7 +10,7 @@ created: 2026-12-22
 updated: 2026-12-22
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - startup
   - product-management
   - economy

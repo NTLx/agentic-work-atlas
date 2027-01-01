@@ -11,7 +11,7 @@ raw_storage: r2
 evidence_level: medium
 claim_type: mixed
 tags:
-  - RAG
+  - rag
   - context-engineering
   - enterprise-ai
 source_locator:

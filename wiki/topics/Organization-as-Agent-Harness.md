@@ -8,7 +8,7 @@ evidence_level: high
 claim_type: mixed
 tags:
   - organization
-  - AI-Agent
+  - ai-agent
   - management
 related_entities:
   - "[[AI-Ready-Organization]]"

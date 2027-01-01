@@ -9,7 +9,7 @@ definition: "Agent 系统失败的多层诊断框架：分别检查目标与评�
 created: 2026-06-27
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - multi-agent
   - agent-security
 evidence_level: medium

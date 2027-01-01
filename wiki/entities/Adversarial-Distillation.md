@@ -10,7 +10,7 @@ updated: 2026-12-29
 evidence_level: low
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - organization
 related_entities:
   - '[[Agentic-Engineering]]'

@@ -10,7 +10,7 @@ updated: 2026-12-23
 tags:
   - source-summary
   - context-engineering
-  - AI-Agent
+  - ai-agent
   - verification
 evidence_level: medium
 claim_type: mixed

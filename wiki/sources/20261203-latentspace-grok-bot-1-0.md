@@ -9,7 +9,7 @@ published: 2026-12-03
 created: 2026-12-04
 updated: 2026-12-04
 tags:
-  - AI-Agent
+  - ai-agent
   - personal-ai-assistant
   - human-agent-teams
   - agent-harness

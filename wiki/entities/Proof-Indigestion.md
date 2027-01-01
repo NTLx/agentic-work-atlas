@@ -24,7 +24,7 @@ related_entities:
   - "[[Validation-Pipeline]]"
   - "[[Knowledge-Compilation]]"
 source_raw:
-  - "[[20260820-arxiv-2608.16753-mathematics-ai.pdf]]"
+  - "[[20260820-arxiv-2608.16753-mathematics-ai]]"
   - "[[20260918-terence-tao-if-math-more-than-proof]]"
 ---
 

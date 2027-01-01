@@ -10,7 +10,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - person
-  - AI-Agent
+  - ai-agent
   - education
   - research
   - AI-education

@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - palantir
-  - AI-evaluation
+  - ai-evaluation
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed

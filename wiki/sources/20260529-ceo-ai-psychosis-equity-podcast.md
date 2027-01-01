@@ -11,7 +11,7 @@ tags:
   - source-summary
   - ai-psychosis
   - layoffs
-  - AI-agent
+  - ai-agent
   - organization
 evidence_level: low
 claim_type: mixed

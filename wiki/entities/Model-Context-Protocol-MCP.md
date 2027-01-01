@@ -8,7 +8,7 @@ definition: "让 AI client 通过统一客户端-服务器协议连接工具和�
 created: 2026-05-13
 updated: 2026-12-09
 tags:
-  - AI-Agent
+  - ai-agent
   - tool-use
 evidence_level: medium
 claim_type: mixed

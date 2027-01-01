@@ -13,7 +13,7 @@ evidence_level: medium
 claim_type: synthesized
 tags:
   - security
-  - AI-Agent
+  - ai-agent
   - coding-agent
   - audit
 related_entities:

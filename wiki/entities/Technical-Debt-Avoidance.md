@@ -8,7 +8,7 @@ definition: "通过明确的成本、风险及验证标准减少不必要的技�
 created: 2026-04-13
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - best-practices
   - coding-agents
 evidence_level: medium

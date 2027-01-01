@@ -9,9 +9,9 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
-  - Claude-Code
-  - Automation
+  - ai-agent
+  - claude-code
+  - automation
 related_entities:
   - '[[Claude-Code-CLI]]'
   - '[[Agent-Orchestration]]'

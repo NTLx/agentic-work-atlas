@@ -9,7 +9,7 @@ definition: "真实任务中有可核验价值、值得探索复用的AI应用�
 created: 2026-05-22
 updated: 2026-11-28
 tags:
-  - AI-adoption
+  - ai-adoption
   - enterprise
   - workflow
 evidence_level: medium

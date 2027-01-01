@@ -6,7 +6,7 @@ updated: 2026-11-29
 tags:
   - source-summary
   - world-model
-  - AI-Agent
+  - ai-agent
 evidence_level: medium
 claim_type: mixed
 raw_state: full

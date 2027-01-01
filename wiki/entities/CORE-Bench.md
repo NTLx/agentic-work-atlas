@@ -13,7 +13,7 @@ claim_type: mixed
 tags:
   - benchmark
   - reasoning
-  - AI-evaluation
+  - ai-evaluation
 related_entities:
   - "[[SWE-Bench]]"
   - "[[Task-Horizon]]"

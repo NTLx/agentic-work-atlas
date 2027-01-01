@@ -9,7 +9,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - ontology
-  - enterprise-AI
+  - enterprise-ai
   - evaluation
 evidence_level: medium
 claim_type: mixed

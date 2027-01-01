@@ -9,8 +9,8 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - Git
 related_entities:
   - '[[Agentic-Engineering]]'

@@ -6,7 +6,7 @@ updated: 2026-11-30
 tags:
   - source-summary
   - FDE
-  - AI-deployment
+  - ai-deployment
 evidence_level: low
 claim_type: mixed
 raw_state: full

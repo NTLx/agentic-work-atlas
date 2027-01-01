@@ -3,9 +3,9 @@ type: entity
 title: Obsidian-Wiki
 aliases:
   - Obsidian Wiki
-definition: "基于 Skill 的多 Agent 框架，工程化实现 Karpathy 的 LLM Wiki 模式——Agent 无关、Skill 驱动、Obsidian 原生，支持 Agent 历史自动摄入和 Delta 追踪"
+definition: "以 Markdown 知识库为基础的 Agent 记忆与知识编译框架，通过可复用 Skills、CLI 和可选的 Web/MCP 入口，支持知识摄入、查询及跨会话维护"
 created: 2026-05-13
-updated: 2026-06-15
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -20,28 +20,29 @@ related_entities:
   - "[[Andrej-Karpathy]]"
 source_raw:
   - "[[深度解析LLM Wiki  Obsidian-Wiki  GBrain：Agent时代知识的“自组织”与“自进化”]]"
+  - "[[20270102-obsidian-wiki-official-readme]]"
 ---
 
 # Obsidian-Wiki
 
 > [!definition] 定义
-> **Obsidian-Wiki** 是一个基于 Skill 的多 Agent 框架，将 Andrej Karpathy 的 LLM Wiki 理念工程化实现。它支持 9+ 种 Agent（Claude Code、Cursor、Windsurf、Codex、OpenClaw、Hermes 等），所有操作通过标准化的 Markdown Skill 文件定义，利用 Obsidian 的 wikilink、图谱视图、Dataview 等功能。
+> **Obsidian-Wiki** 是一个以 Markdown vault 为核心、供多个 AI Agent 使用和维护的知识库框架。官方 README 将它描述为把知识整理成可链接、可复用的 Markdown 页面，并通过 Skills、CLI、会话钩子和可选 Web/MCP 接入支持跨会话使用。它不要求必须通过 Obsidian 客户端访问知识库。
 
 ## 关键数据点
 
-- **Agent 支持**: 9+ 种 Agent，包括 Claude Code、Cursor、Windsurf、Codex、OpenClaw、Hermes、Gemini CLI、Kiro 等
-- **Skill 数量**: 定义 20+ 个标准化 Skill，每个是详细的 Markdown 文件
-- **Delta 追踪**: 使用 `.manifest.json` + SHA-256 哈希追踪所有来源，分类为 new/modified/touched/unchanged/deleted
-- **溯源标记**: 三级置信度——`^[extracted]`（直接提取）、`^[inferred]`（推断）、`^[ambiguous]`（歧义）
-- **隐私保护**: `visibility/internal` 和 `visibility/pii` 标签，查询时过滤敏感内容
-- **热缓存**: `hot.md` 500 字语义快照，记录最近活动
+- **Skills**: 当前官方 README 列出 42 个 Skills；该数量是 2027-01-02 捕获版本的文档声明。
+- **会话集成**: 安装流程默认注册两个会话 Hook，并可把查找、保存知识的规则加入 Agent 的全局说明；README 也说明可跳过这些设置。
+- **接口**: 支持以 Markdown 文件为知识存储，通过 CLI 或本地 Web viewer 操作，并提供 Agent/MCP 接入方式。
+- **知识治理**: README 列有 lint、去重、交叉链接和状态查看等操作；是否适配具体使用环境需要单独核验。
+- **历史摄入**: README 描述了 Claude、Codex、Copilot、Hermes、OpenClaw、Pi 等会话历史来源；具体兼容性取决于 Agent 和当前版本。
+- **项目方评测**: README 报告了一个 38 页 vault 上的结构问题问答小样本比较，并提醒样本量有限，不能外推为普遍效果。
 
 ## 前提与局限性
 
-- 依赖 Obsidian 生态，非 Obsidian 用户无法直接使用核心功能
-- Agent History Ingest Skills 仅支持特定 Agent（Claude/Codex/OpenClaw/Hermes），覆盖面有限
-- 增量扫描减少重复处理但可能存在边缘情况遗漏
-- 知识图谱 Skills（如 cross-linker）需手动触发，非 Always-on
+- 知识仍以本地 Markdown vault 为核心；README 将项目说明为文件夹而非同步或备份服务，使用者需要自行管理同步和备份。
+- 当前能力及 Agent 兼容范围来自项目方文档，本次没有逐项安装运行验证。
+- 项目方评测仅覆盖一个 38 页 vault，且每个问题和条件重复运行次数很少；其正确率和速度数字不能直接代表一般任务效果。
+- 功能数量和兼容清单会随官方仓库变化；本条目按固定 commit 的 README 记录。
 
 ## 关联概念
 

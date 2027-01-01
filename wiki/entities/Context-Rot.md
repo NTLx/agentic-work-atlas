@@ -10,7 +10,7 @@ updated: 2026-12-15
 evidence_level: medium
 claim_type: mixed
 tags:
-  - LLM
+  - llm
   - context-engineering
 related_entities:
   - "[[Agent-Harness]]"

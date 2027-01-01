@@ -7,7 +7,7 @@ definition: "按职能、存储、时效和权限组织跨会话 Agent 记忆；
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - OpenClaw
   - memory-system
 evidence_level: medium

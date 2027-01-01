@@ -11,7 +11,7 @@ updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-policy
+  - ai-policy
   - cybersecurity
 related_entities:
   - "[[Frontier-Developer-Obligations]]"

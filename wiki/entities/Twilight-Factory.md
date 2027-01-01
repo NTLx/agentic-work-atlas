@@ -10,7 +10,7 @@ created: 2026-08-31
 updated: 2026-11-29
 tags:
   - organization
-  - AI-Agent
+  - ai-agent
   - workflow
   - human-agency
 evidence_level: low

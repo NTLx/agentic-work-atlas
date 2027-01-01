@@ -10,7 +10,7 @@ updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-adoption
+  - ai-adoption
   - organizational-design
   - enterprise
 related_entities:

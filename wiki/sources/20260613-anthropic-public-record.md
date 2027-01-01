@@ -5,7 +5,7 @@ created: 2026-06-13
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-policy
+  - ai-policy
   - regulation
   - labor
   - anthropic

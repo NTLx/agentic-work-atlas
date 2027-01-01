@@ -5,7 +5,7 @@ created: 2026-05-27
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - architecture
 evidence_level: medium
 claim_type: mixed

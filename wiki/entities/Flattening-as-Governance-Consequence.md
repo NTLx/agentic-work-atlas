@@ -16,7 +16,7 @@ claim_type: synthesized
 tags:
   - organization
   - incomplete-contract
-  - AI-Agent
+  - ai-agent
   - management
   - governance
 related_entities:

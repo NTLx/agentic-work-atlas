@@ -6,8 +6,8 @@ updated: 2026-12-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
-  - Enterprise-Transformation
+  - ai-agent
+  - enterprise-transformation
   - Process-Design
 related_entities:
   - '[[Agent-First-Enterprise]]'

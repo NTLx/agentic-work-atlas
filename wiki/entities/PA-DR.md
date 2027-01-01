@@ -12,7 +12,7 @@ claim_type: mixed
 tags:
   - concept
   - agent-safety
-  - RL
+  - rl
 related_entities:
   - "[[MosaicLeaks]]"
   - "[[Mosaic-Effect]]"

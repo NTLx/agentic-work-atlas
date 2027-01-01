@@ -11,7 +11,7 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - open-source
   - code-review
 related_entities:

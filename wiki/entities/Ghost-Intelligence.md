@@ -11,7 +11,7 @@ evidence_level: low
 claim_type: mixed
 tags:
   - AI
-  - LLM
+  - llm
 related_entities:
   - "[[Jagged-Intelligence]]"
   - "[[Verifiability]]"

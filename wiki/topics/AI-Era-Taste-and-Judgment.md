@@ -6,7 +6,7 @@ updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-era
+  - ai-era
   - competitive-advantage
 related_entities:
   - '[[Competent-Output]]'

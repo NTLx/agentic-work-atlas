@@ -8,8 +8,8 @@ created: 2026-05-10
 updated: 2026-11-28
 tags:
   - infrastructure
-  - Privacy
-  - Enterprise-AI
+  - privacy
+  - enterprise-ai
 evidence_level: medium
 claim_type: mixed
 related_entities:

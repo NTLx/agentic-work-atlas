@@ -9,7 +9,7 @@ created: 2026-05-08
 updated: 2026-12-29
 tags:
   - product-management
-  - AI-era
+  - ai-era
   - career
 related_entities:
   - "[[Shared-Understanding]]"

@@ -9,7 +9,7 @@ created: 2026-05-08
 updated: 2026-11-29
 tags:
   - AI
-  - AGI
+  - agi
 evidence_level: medium
 claim_type: mixed
 related_entities:

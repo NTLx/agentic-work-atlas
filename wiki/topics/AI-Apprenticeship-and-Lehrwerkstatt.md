@@ -10,7 +10,7 @@ tags:
   - education
   - culture
   - organization
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Lehrwerkstatt]]"
   - "[[Osmosis-Learning]]"

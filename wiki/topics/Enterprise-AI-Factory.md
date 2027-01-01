@@ -7,8 +7,8 @@ updated: 2027-01-01
 evidence_level: medium
 claim_type: mixed
 tags:
-  - enterprise-AI
-  - AI-deployment
+  - enterprise-ai
+  - ai-deployment
   - organization
 related_entities:
   - "[[AI-Factory]]"

@@ -7,9 +7,9 @@ evidence_level: low
 claim_type: mixed
 tags:
   - source-summary
-  - AI-Agent
-  - Ontology
-  - Enterprise-AI
+  - ai-agent
+  - ontology
+  - enterprise-ai
 raw_state: full
 raw_storage: r2
 canonical_url: "https://mp.weixin.qq.com/s/lZfLogUUGq5YfwGP6UpRiA"

@@ -8,9 +8,9 @@ definition: "Fowler在2026年FOSE回顾中借用Mechanical Sympathy倡议，基�
 created: 2026-07-07
 updated: 2026-11-29
 tags:
-  - LLM
-  - Software-Engineering
-  - Agentic-Engineering
+  - llm
+  - software-engineering
+  - agentic-engineering
 evidence_level: low
 claim_type: mixed
 related_entities:

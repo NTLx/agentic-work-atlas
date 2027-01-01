@@ -7,7 +7,7 @@ definition: "以可执行工作流为单位部署Agent，使其在目标、权�
 created: 2026-04-09
 updated: 2027-01-01
 tags:
-  - AI-Agent
+  - ai-agent
   - Enterprise-Architecture
   - Process-Design
 evidence_level: medium

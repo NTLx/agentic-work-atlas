@@ -10,7 +10,7 @@ updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
-  - Startup-Methodology
+  - startup-methodology
 related_entities:
   - "[[User-Story-Mapping]]"
   - "[[Shared-Understanding]]"

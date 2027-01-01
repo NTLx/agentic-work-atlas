@@ -6,8 +6,8 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - Claude-Code
-  - Automation
+  - claude-code
+  - automation
   - OpenClaw
 related_entities:
   - '[[Headless-Automation]]'

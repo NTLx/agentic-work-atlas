@@ -10,7 +10,7 @@ definition: "一个被混用于不同现象的总称：临床语境中的真实�
 created: 2026-04-16
 updated: 2026-11-28
 tags:
-  - AI-agent
+  - ai-agent
   - perception-gap
   - organization
 evidence_level: medium

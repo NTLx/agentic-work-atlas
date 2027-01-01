@@ -14,7 +14,7 @@ created: 2026-09-01
 updated: 2026-11-29
 tags:
   - source-summary
-  - enterprise-AI
+  - enterprise-ai
   - model-economics
 evidence_level: medium
 claim_type: mixed

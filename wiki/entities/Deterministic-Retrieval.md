@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - deterministic-retrieval
-  - Context-Engineering
+  - context-engineering
   - science
 related_entities:
   - "[[Agent-Harness]]"

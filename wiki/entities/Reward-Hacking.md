@@ -11,7 +11,7 @@ updated: 2026-12-27
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-safety
+  - ai-safety
   - reward-hacking
 source_raw:
   - "[[20261226-latentspace-goodfire-daniel-balsam]]"

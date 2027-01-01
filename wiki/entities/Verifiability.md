@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - AI
-  - LLM
+  - llm
   - training
 related_entities:
   - "[[Jagged-Intelligence]]"

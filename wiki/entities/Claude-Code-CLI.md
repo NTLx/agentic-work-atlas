@@ -7,8 +7,8 @@ definition: "Anthropic 出品的终端原生 AI 编程助手，代理式编码�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
-  - Claude-Code
+  - ai-agent
+  - claude-code
   - Developer-Tools
 evidence_level: medium
 claim_type: mixed

@@ -7,7 +7,7 @@ definition: "Karpathy于2017年提出的学习型软件范式：用数据、目�
 created: 2026-04-13
 updated: 2026-11-29
 tags:
-  - AI-Agent
+  - ai-agent
   - neural-networks
   - programming-paradigm
   - deep-learning

@@ -9,7 +9,7 @@ definition: "产品在特定用户群、使用情境与市场条件下持续创�
 created: 2026-05-13
 updated: 2026-12-25
 tags:
-  - Startup-Methodology
+  - startup-methodology
 related_entities:
   - "[[Problem-Solution-Fit]]"
   - "[[AI-Native-Startup]]"

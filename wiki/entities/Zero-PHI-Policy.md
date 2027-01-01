@@ -10,7 +10,7 @@ updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - Privacy
+  - privacy
   - ai-safety
 related_entities:
   - "[[Agent-Orchestration]]"

@@ -12,7 +12,7 @@ tags:
   - source-summary
   - cognitive-work
   - human-agency
-  - AI-era
+  - ai-era
 evidence_level: low
 claim_type: mixed
 ---

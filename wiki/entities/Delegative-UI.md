@@ -13,7 +13,7 @@ evidence_level: low
 claim_type: synthesized
 tags:
   - interaction-design
-  - AI-Agent
+  - ai-agent
   - human-agent-interaction
   - delegation
   - organization

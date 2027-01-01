@@ -13,7 +13,7 @@ claim_type: synthesized
 tags:
   - entity
   - ontology
-  - enterprise-AI
+  - enterprise-ai
   - method
 related_entities:
   - "[[Ontology-Agent]]"

@@ -10,7 +10,7 @@ definition: "围绕 AI 指数级进步与政策响应速度不匹配这一核心
 created: 2026-06-12
 updated: 2026-11-28
 tags:
-  - AI-policy
+  - ai-policy
   - regulation
   - frontier-AI
 evidence_level: medium

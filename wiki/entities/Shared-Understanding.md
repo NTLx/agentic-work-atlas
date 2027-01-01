@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - organization
-  - AI-Agent
+  - ai-agent
   - context-engineering
   - agentic-engineering
 related_entities:

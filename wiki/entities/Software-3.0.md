@@ -9,7 +9,7 @@ updated: 2026-11-28
 tags:
   - programming-paradigm
   - AI
-  - LLM
+  - llm
 evidence_level: medium
 claim_type: mixed
 related_entities:

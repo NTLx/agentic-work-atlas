@@ -10,7 +10,7 @@ created: 2026-05-18
 updated: 2026-12-29
 tags:
   - career
-  - AI-industry
+  - ai-industry
   - enterprise
 evidence_level: medium
 claim_type: mixed

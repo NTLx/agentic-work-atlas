@@ -9,7 +9,7 @@ definition: "在特定代码对与编码Agent实验中，较整洁版本与较�
 created: 2026-07-08
 updated: 2026-11-28
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - code-quality
   - token-efficiency
 evidence_level: medium

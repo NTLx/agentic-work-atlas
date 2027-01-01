@@ -8,7 +8,7 @@ updated: 2026-11-28
 tags:
   - comparison
   - organization
-  - AI-deployment
+  - ai-deployment
 related_entities:
   - "[[AI-Ready-Organization]]"
   - "[[Agent-First-Enterprise]]"

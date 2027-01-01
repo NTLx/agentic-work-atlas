@@ -8,8 +8,8 @@ definition: "将开发过程的困难、反复失败或理解阻力当作待诊�
 created: 2026-05-22
 updated: 2026-11-28
 tags:
-  - Software-Engineering
-  - AI-Agent
+  - software-engineering
+  - ai-agent
   - human-skill
 evidence_level: low
 claim_type: mixed

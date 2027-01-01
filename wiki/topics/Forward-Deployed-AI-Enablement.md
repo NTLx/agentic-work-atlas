@@ -7,7 +7,7 @@ updated: 2026-12-31
 evidence_level: high
 claim_type: mixed
 tags:
-  - AI-deployment
+  - ai-deployment
   - FDE
   - organization
 related_entities:

@@ -11,8 +11,8 @@ updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - Development-Paradigm
 related_entities:
   - '[[Code-Execution]]'

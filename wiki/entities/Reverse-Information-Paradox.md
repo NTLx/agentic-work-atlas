@@ -21,7 +21,7 @@ related_entities:
   - "[[Agent-Harness]]"
   - "[[Alpha-Transfer]]"
 source_raw:
-  - "[[20260712-reverse-information-paradox-nadella.md]]"
+  - "[[20260712-reverse-information-paradox-nadella]]"
   - "[[20260727-palantir-ai-sovereignty-alpha-playbook]]"
 ---
 

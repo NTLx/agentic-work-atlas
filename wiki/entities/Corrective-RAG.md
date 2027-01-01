@@ -8,9 +8,9 @@ definition: "评估检索结果质量并据此选择知识精炼、补充检索�
 created: 2026-05-10
 updated: 2026-11-29
 tags:
-  - RAG
+  - rag
   - AI-Architecture
-  - Multi-Agent
+  - multi-agent
 evidence_level: medium
 claim_type: mixed
 related_entities:

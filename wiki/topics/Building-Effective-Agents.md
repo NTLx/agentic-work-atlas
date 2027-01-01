@@ -7,7 +7,7 @@ updated: 2026-10-15
 evidence_level: high
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - architecture
   - best-practices
 related_entities:

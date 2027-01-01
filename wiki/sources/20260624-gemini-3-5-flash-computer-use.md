@@ -5,7 +5,7 @@ created: 2026-07-05
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - enterprise-ai
   - automation
 evidence_level: medium

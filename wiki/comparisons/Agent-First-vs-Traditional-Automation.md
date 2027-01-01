@@ -7,8 +7,8 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - comparison
-  - AI-Agent
-  - Enterprise-Transformation
+  - ai-agent
+  - enterprise-transformation
 related_entities:
   - '[[Agent-First-Enterprise]]'
   - '[[Human-Governor-Agent-Operator]]'

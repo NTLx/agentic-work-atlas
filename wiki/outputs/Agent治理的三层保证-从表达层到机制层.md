@@ -5,7 +5,7 @@ created: 2026-07-18
 updated: 2026-11-28
 status: published
 tags:
-  - AI-Agent
+  - ai-agent
   - governance
   - security
   - audit

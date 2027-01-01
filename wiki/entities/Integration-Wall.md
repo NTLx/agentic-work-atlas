@@ -11,7 +11,7 @@ updated: 2026-12-05
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-deployment
+  - ai-deployment
   - enterprise
 related_entities:
   - "[[Forward-Deployed-Engineer]]"

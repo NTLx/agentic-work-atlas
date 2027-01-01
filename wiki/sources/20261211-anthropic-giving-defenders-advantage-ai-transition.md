@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - agent-security
-  - AI-deployment
+  - ai-deployment
   - verification
 source_locator:
   - "How we got here：Mythos Preview 漏洞利用评估、Glasswing 扫描与验证积压"

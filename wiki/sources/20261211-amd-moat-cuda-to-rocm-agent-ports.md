@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - agentic-engineering
-  - AI-deployment
+  - ai-deployment
   - agent-skills
 source_locator:
   - "At a Glance / Fun Facts：截至 2026-11-30 的漏斗、测试与 token 数"

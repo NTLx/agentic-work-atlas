@@ -5,10 +5,10 @@ created: 2026-06-12
 updated: 2026-11-28
 tags:
   - source-summary
-  - AI-policy
+  - ai-policy
   - regulation
   - frontier-AI
-  - Anthropic
+  - anthropic
 raw_state: index
 raw_storage: r2
 source_identity: "capture:sha256:fb1b6b50ce855cee700543e4ddeeb21de6bd4aba5fddfeaae33ea0f29d061932"

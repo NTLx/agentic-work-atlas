@@ -9,8 +9,8 @@ created: 2026-06-12
 updated: 2026-11-29
 tags:
   - person
-  - AI-policy
-  - Anthropic
+  - ai-policy
+  - anthropic
 related_entities:
   - "[[Anthropic]]"
   - "[[AI-Policy-Framework]]"

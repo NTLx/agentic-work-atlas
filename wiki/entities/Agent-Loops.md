@@ -9,7 +9,7 @@ definition: "让 Agent 按时间或事件持续运行、检查状态、修复问
 created: 2026-05-08
 updated: 2026-12-18
 tags:
-  - AI-agent
+  - ai-agent
   - claude-code
   - automation
 evidence_level: medium

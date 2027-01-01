@@ -9,7 +9,7 @@ updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - coding-agents
 related_entities:
   - '[[Agentic-Engineering]]'
