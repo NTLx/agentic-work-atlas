@@ -178,7 +178,7 @@ source_raw:
 - Red/green TDD
 - First run the tests
 - Agentic manual testing
-- **[[Dominator-Analysis|Dominator Analysis]] 验证 Agent 行为**: 将编译器理论中的支配者分析应用于 Agent 执行图，自动区分 essential states 与 optional noise。
+- **[[Dominator-Analysis|Dominator Analysis]] 轨迹验证**：在成功终点与 essential states 可定义、且执行状态可观察的任务中，将已确认成功轨迹构造成参考图，提取候选必经状态并容忍部分路径差异；它不是通用 Agent 行为验证器，也不能单独检查未建模副作用、权限违规或最终状态回退。
 - **少量 trace 建模**：作者报告以 2–10 条已确认成功的执行轨迹构建参考图（作者称 ground truth），再用 PTA / Dominator Tree 提取候选必经状态。VS Code 自定义扩展测试中，PTA / Dominator Tree 四项指标均为 100%，CUA accuracy / precision / recall / F1 分别为 82.2% / 83.3% / 60.0% / 69.8%；69.8% 是 CUA 的 F1，不是 Agent 自评。另一项 Not a Bug 失败归因任务中，CUA F1 为 0%，Trust Layer 为 52.2%。这些均为作者报告的特定场景结果，样本量与独立划分未披露，未独立复算；参考图也不等于真实任务完整 ground truth。
 - **来源**: [[Validating agentic behavior when “correct” isn’t deterministic|GitHub Blog: Validating Agentic Behavior]]
 
