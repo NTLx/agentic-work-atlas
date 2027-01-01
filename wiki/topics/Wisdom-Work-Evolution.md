@@ -6,8 +6,8 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - Knowledge-Work
-  - AI-era
+  - knowledge-work
+  - ai-era
   - career
 related_entities:
   - '[[Connection]]'

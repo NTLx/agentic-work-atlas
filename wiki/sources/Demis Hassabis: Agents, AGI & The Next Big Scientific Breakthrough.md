@@ -6,7 +6,7 @@ updated: 2026-11-29
 tags:
   - source-summary
   - agi
-  - AI-Agent
+  - ai-agent
 evidence_level: low
 claim_type: mixed
 raw_state: full

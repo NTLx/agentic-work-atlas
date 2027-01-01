@@ -13,7 +13,7 @@ claim_type: mixed
 tags:
   - agent-skills
   - enterprise-ai
-  - AI-deployment
+  - ai-deployment
 source_locator:
   - "开篇 / Knowledge base：专题是 Every 多栏目通讯中的一项"
   - "Protocols / Teach your agent to learn from its mistakes：复盘→报告→获批一条规则"

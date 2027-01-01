@@ -8,7 +8,7 @@ definition: "一种 Agentic Engineering 方法：通过机器可检查的约束�
 created: 2026-06-10
 updated: 2026-11-28
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - methodology
 evidence_level: high
 claim_type: mixed

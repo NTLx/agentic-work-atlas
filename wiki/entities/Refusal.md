@@ -8,7 +8,7 @@ definition: "人或评审系统根据任务目标、证据和约束拒绝不适�
 created: 2026-04-10
 updated: 2026-11-28
 tags:
-  - AI-era
+  - ai-era
   - human-skill
   - decision-making
 evidence_level: low

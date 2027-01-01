@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - output
   - FDE
-  - AI-deployment
+  - ai-deployment
 ---
 
 # FDE 式 AI 赋能的真正瓶颈

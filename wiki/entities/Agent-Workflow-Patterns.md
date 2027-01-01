@@ -7,7 +7,7 @@ definition: "构建Agentic系统的可组合控制流模式；按任务选择固
 created: 2026-04-10
 updated: 2026-12-28
 tags:
-  - AI-Agent
+  - ai-agent
   - architecture
 evidence_level: medium
 claim_type: mixed

@@ -10,7 +10,7 @@ definition: "面向明确任务或领域优化的相对小参数模型；可能�
 created: 2026-05-24
 updated: 2026-12-29
 tags:
-  - enterprise-AI
+  - enterprise-ai
   - model-selection
   - model-economics
 evidence_level: medium

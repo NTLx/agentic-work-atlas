@@ -7,8 +7,8 @@ definition: "Joe Hudson 提出的工作框架，强调情感清晰度、判断�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - Knowledge-Work
-  - AI-era
+  - knowledge-work
+  - ai-era
   - career
 evidence_level: medium
 claim_type: mixed

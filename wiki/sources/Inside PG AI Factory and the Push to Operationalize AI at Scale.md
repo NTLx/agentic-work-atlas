@@ -5,7 +5,7 @@ created: 2026-05-23
 updated: 2026-11-28
 tags:
   - source-summary
-  - enterprise-AI
+  - enterprise-ai
   - AI-factory
 evidence_level: medium
 raw_state: full

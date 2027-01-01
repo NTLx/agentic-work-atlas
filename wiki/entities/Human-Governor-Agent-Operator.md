@@ -7,7 +7,7 @@ definition: "按任务能力、风险和责任分配治理、判断、执行及�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - Enterprise-Architecture
   - organization
 evidence_level: medium

@@ -7,7 +7,7 @@ definition: "不同模型、任务、工具、权限及验证条件下实际AI�
 created: 2026-04-16
 updated: 2026-11-28
 tags:
-  - AI-adoption
+  - ai-adoption
   - perception-gap
 evidence_level: medium
 claim_type: mixed

@@ -11,7 +11,7 @@ updated: 2026-11-29
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-era
+  - ai-era
   - career
 related_entities:
   - "[[Boris-Cherny]]"

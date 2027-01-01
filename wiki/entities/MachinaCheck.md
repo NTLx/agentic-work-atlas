@@ -9,9 +9,9 @@ updated: 2026-11-29
 evidence_level: low
 claim_type: mixed
 tags:
-  - Multi-Agent
+  - multi-agent
   - manufacturing
-  - Privacy
+  - privacy
   - AMD
 related_entities:
   - "[[Hardware-Sovereignty]]"

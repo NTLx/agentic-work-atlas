@@ -10,7 +10,7 @@ definition: "多 Agent 系统在形成组织结构后出现的协作、认知、
 created: 2026-05-23
 updated: 2026-12-28
 tags:
-  - AI-Agent
+  - ai-agent
   - multi-agent
   - organization
 evidence_level: high

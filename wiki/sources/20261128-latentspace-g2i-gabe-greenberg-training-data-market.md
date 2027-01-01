@@ -11,7 +11,7 @@ created: 2026-11-28
 updated: 2026-11-30
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - evaluation
   - ai-for-science
 evidence_level: medium

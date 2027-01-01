@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - startup
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Agentic-Engineering]]"
   - "[[Claude-Code-CLI]]"

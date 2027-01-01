@@ -11,7 +11,7 @@ raw_storage: r2
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-deployment
+  - ai-deployment
   - enterprise-ai
   - FDE
   - agentic-ai

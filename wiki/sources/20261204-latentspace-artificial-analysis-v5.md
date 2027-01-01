@@ -13,7 +13,7 @@ tags:
   - agent-evaluation
   - model-selection
   - agent-harness
-  - AI-Agent
+  - ai-agent
 source_locator:
   - "00:00–11:41：Artificial Analysis 的定位、模型能力/速度/成本三轴，以及从单次模型调用转向任务级评测。"
   - "11:41–38:08：Intelligence Index v5、私有/留出测试集、benchmark contamination 与任务分布。"

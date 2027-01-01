@@ -9,7 +9,7 @@ created: 2026-12-01
 updated: 2026-12-01
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - verification
   - architecture
 evidence_level: medium

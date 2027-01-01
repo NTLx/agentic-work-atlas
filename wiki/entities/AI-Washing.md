@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - organization
-  - AI-agent
+  - ai-agent
   - layoffs
 related_entities:
   - '[[AI-Psychosis]]'

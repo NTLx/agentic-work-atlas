@@ -12,7 +12,7 @@ claim_type: mixed
 tags:
   - source-summary
   - accessibility
-  - AI-Agent
+  - ai-agent
   - agent-harness
 ---
 

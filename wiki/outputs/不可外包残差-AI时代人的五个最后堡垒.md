@@ -6,7 +6,7 @@ updated: 2026-11-28
 status: published
 tags:
   - human-value
-  - AI-Agent
+  - ai-agent
   - judgment
   - governance
   - knowledge-work

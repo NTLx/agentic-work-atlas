@@ -5,8 +5,8 @@ created: 2026-05-25
 updated: 2026-11-28
 tags:
   - source-summary
-  - AI-Agent
-  - LLM
+  - ai-agent
+  - llm
   - tool-use
 raw_state: full
 raw_storage: r2

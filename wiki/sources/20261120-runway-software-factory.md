@@ -7,8 +7,8 @@ canonical_url: "https://runway.com/news/engineering/building-a-software-factory"
 raw_state: full
 raw_storage: r2
 tags:
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - agentic-engineering
   - verification
   - organization

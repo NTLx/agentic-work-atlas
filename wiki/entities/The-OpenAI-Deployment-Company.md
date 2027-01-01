@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - organization
-  - AI-industry
+  - ai-industry
   - enterprise
 related_entities:
   - "[[Forward-Deployed-Engineer]]"

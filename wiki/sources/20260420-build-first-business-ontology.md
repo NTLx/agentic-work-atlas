@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - ontology
-  - enterprise-AI
+  - enterprise-ai
 evidence_level: low
 raw_state: full
 raw_storage: r2

@@ -10,7 +10,7 @@ definition: "按任务分布、敏感度、调用频率、成本、能力需求�
 created: 2026-05-23
 updated: 2026-11-28
 tags:
-  - AI-deployment
+  - ai-deployment
   - enterprise
 evidence_level: medium
 claim_type: mixed

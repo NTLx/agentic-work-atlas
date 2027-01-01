@@ -7,7 +7,7 @@ definition: "多个Agent通过并行或交互协作执行任务的架构族；�
 created: 2026-04-09
 updated: 2026-12-28
 tags:
-  - AI-Agent
+  - ai-agent
   - OpenClaw
   - Multi-Agent-System
 evidence_level: medium

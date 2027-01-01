@@ -10,7 +10,7 @@ updated: 2026-12-30
 evidence_level: high
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - architecture
   - infrastructure
 related_entities:

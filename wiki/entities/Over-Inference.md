@@ -14,7 +14,7 @@ claim_type: mixed
 tags:
   - evaluation
   - agentic-engineering
-  - AI-Agent
+  - ai-agent
   - memory
 related_entities:
   - "[[Evaluator-Miscalibration]]"

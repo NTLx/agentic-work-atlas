@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - organization
-  - AI-policy
+  - ai-policy
   - research
   - anthropic
 related_entities:

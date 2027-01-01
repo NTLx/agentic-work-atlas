@@ -7,7 +7,7 @@ definition: "协调 Agent 及确定性执行器的任务、依赖、状态、权
 created: 2026-04-09
 updated: 2026-12-29
 tags:
-  - AI-Agent
+  - ai-agent
   - OpenClaw
   - Multi-Agent-System
 evidence_level: high

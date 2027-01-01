@@ -7,7 +7,7 @@ tags:
   - source-summary
   - cybersecurity
   - open-source
-  - AI-Agent
+  - ai-agent
 raw_state: full
 raw_storage: r2
 canonical_url: "https://huggingface.co/blog/cybersecurity-openness"

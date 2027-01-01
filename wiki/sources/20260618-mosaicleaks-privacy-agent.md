@@ -7,7 +7,7 @@ tags:
   - source-summary
   - agent-safety
   - privacy
-  - RL
+  - rl
 evidence_level: high
 claim_type: mixed
 raw_state: full

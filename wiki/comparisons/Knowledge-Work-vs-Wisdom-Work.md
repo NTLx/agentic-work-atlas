@@ -7,7 +7,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - comparison
-  - AI-era
+  - ai-era
 related_entities:
   - '[[Wisdom-Work]]'
   - '[[Emotional-Clarity]]'

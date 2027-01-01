@@ -8,7 +8,7 @@ definition: "对Agent参与的代码变更进行意图、实际diff、验证器�
 created: 2026-05-09
 updated: 2026-12-30
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - code-review
   - DevOps
 evidence_level: medium

@@ -6,7 +6,7 @@ updated: 2026-12-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - productivity
   - career
 related_entities:

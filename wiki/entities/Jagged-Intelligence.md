@@ -9,7 +9,7 @@ created: 2026-05-08
 updated: 2026-11-28
 tags:
   - AI
-  - LLM
+  - llm
   - cognitive-science
 evidence_level: medium
 claim_type: mixed

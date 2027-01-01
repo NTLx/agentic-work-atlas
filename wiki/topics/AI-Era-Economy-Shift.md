@@ -3,11 +3,11 @@ type: topic
 title: AI Era Economy Shift
 description: "AI 改变生成、委托、验证及资源配置成本；需求、就业及价值分配的变化需分别检验"
 created: 2026-04-10
-updated: 2026-12-29
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - economy
   - knowledge-work
 related_entities:
@@ -99,7 +99,7 @@ AI 首先放大的是输入层：代码、PR、内容、diff。真正需要管�
 
 ### Moats in AI Era
 
-[[Moats-in-AI-Era]] 把经济转型放进竞争战略里：AI 会削弱一部分软件护城河，尤其是切换成本和流程效力，因为迁移、集成和局部优化都更容易被 Agent 自动化。
+[[Moats-in-AI-Era]] 把经济转型放进竞争战略里：AI 可能削弱一部分软件护城河，尤其是切换成本和流程效力，因为迁移、集成和局部优化中的部分工作可被 Agent 自动化；实际变化取决于行业、互补资产和竞争反应。
 
 但 AI 不会自动生成网络效应、规模经济、稀缺资源和可信组织形态。也就是说，经济范式从“谁能生产软件”转向“谁能占据分配、信任、数据、网络和组织学习的位置”。这与分配经济的结论一致：当生成变便宜，真正稀缺的是管理什么、拒绝什么、把什么变成复利系统。
 

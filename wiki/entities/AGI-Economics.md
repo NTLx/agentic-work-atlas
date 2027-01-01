@@ -9,7 +9,7 @@ definition: "研究高度自动化或假设AGI条件下的稀缺性、生产、�
 created: 2026-06-06
 updated: 2027-01-01
 tags:
-  - AGI
+  - agi
   - labor
   - capital-share
 evidence_level: low

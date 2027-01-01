@@ -7,7 +7,7 @@ updated: 2027-01-01
 evidence_level: medium
 claim_type: synthesized
 tags:
-  - AI-Agent
+  - ai-agent
   - agent-security
   - governance
   - verification

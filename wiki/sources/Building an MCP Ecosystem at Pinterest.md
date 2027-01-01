@@ -6,7 +6,7 @@ updated: 2026-05-25
 tags:
   - source-summary
   - mcp
-  - AI-Agent
+  - ai-agent
   - engineering
 raw_state: full
 raw_storage: r2

@@ -11,7 +11,7 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: synthesized
 tags:
-  - AI-policy
+  - ai-policy
   - vendor-lock-in
   - AI-relations
 related_entities:

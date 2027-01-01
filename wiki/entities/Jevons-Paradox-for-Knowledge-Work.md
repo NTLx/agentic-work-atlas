@@ -7,7 +7,7 @@ definition: "Aaron Levie 将效率反弹机制类比到知识工作：成本下�
 created: 2026-04-10
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - economy
   - knowledge-work
 evidence_level: medium

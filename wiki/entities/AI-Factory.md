@@ -10,8 +10,8 @@ definition: "企业将重复的AI开发、测试、部署与运行支持抽象�
 created: 2026-05-23
 updated: 2026-11-28
 tags:
-  - enterprise-AI
-  - AI-deployment
+  - enterprise-ai
+  - ai-deployment
   - platform
 evidence_level: medium
 claim_type: mixed

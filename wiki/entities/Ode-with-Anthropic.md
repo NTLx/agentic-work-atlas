@@ -9,8 +9,8 @@ definition: "2026 年由 Anthropic、Blackstone、Hellman & Friedman 与全球�
 created: 2026-12-05
 updated: 2026-12-05
 tags:
-  - AI-industry
-  - AI-deployment
+  - ai-industry
+  - ai-deployment
   - enterprise
   - FDE
 evidence_level: medium

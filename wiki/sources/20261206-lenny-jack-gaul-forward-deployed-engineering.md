@@ -6,7 +6,7 @@ updated: 2026-12-07
 published: 2026-12-06
 tags:
   - FDE
-  - AI-deployment
+  - ai-deployment
   - product-management
   - enterprise
 canonical_url: "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"

@@ -9,7 +9,7 @@ created: 2026-05-18
 updated: 2026-11-29
 tags:
   - organization
-  - AI-Agent
+  - ai-agent
   - culture
 evidence_level: medium
 claim_type: mixed

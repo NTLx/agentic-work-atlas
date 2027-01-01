@@ -13,7 +13,7 @@ claim_type: mixed
 tags:
   - benchmark
   - software-engineering
-  - AI-evaluation
+  - ai-evaluation
 related_entities:
   - "[[CORE-Bench]]"
   - "[[Task-Horizon]]"

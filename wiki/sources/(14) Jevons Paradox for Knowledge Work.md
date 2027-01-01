@@ -5,7 +5,7 @@ created: 2026-05-24
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - knowledge-work
   - economy
 evidence_level: low

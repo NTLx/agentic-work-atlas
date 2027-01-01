@@ -7,7 +7,7 @@ created: 2026-05-24
 updated: 2026-11-28
 tags:
   - comparison
-  - AI-Agent
+  - ai-agent
   - agentic-engineering
 related_entities:
   - "[[Agent-Harness]]"

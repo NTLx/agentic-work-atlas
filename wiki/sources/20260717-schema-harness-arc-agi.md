@@ -7,7 +7,7 @@ tags:
   - source-summary
   - agent-harness
   - benchmark
-  - AGI
+  - agi
   - agentic-engineering
 evidence_level: medium
 claim_type: mixed

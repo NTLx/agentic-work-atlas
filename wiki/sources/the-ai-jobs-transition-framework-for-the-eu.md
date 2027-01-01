@@ -5,7 +5,7 @@ created: 2026-07-05
 updated: 2026-11-30
 tags:
   - source-summary
-  - AI-economics
+  - ai-economics
   - labor-market
   - enterprise-ai
   - regulation

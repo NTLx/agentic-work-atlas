@@ -1,5 +1,20 @@
 {
   "items": {
+    "20270102-obsidian-wiki-official-readme.md": {
+      "raw_file": "20270102-obsidian-wiki-official-readme.md",
+      "status": "compiled",
+      "raw_state": "full",
+      "raw_storage": "r2",
+      "raw_object_key": "raw/2027/01/20270102-obsidian-wiki-official-readme/f80c624cbaf8cce3f0d30347cfbb2220756796b336000e25804cd3e64b356c6c.md",
+      "object_sha256": "f80c624cbaf8cce3f0d30347cfbb2220756796b336000e25804cd3e64b356c6c",
+      "object_size": 20095,
+      "body_sha256": "2748834da85a7bc8fffeeb8e81a3be9f74e503bfa51f1dd555ca023de01b7a7e",
+      "summary_path": "wiki/sources/20270102-obsidian-wiki-official-readme.md",
+      "archived_at": "2027-01-02T01:30:38+08:00",
+      "compiled_at": "2027-01-02T01:30:38+08:00",
+      "updated_at": "2027-01-02T01:30:38+08:00",
+      "canonical_url": "https://raw.githubusercontent.com/Ar9av/obsidian-wiki/a3a7f1cf52b05ad095f30efd3ee34586492d7feb/README.md"
+    },
     "20261215-openai-enterprise-ai-adoption-frontier-gap.md": {
       "archived_at": "2026-12-31T16:45:23.826Z",
       "body_sha256": "4226b6dcce8c99d0d0c24beab3681408896090fe55373c72399d73359a04b076",
@@ -8907,6 +8922,6 @@
       "updated_at": "2026-12-29T14:01:23.770Z"
     }
   },
-  "updated_at": "2026-12-29T21:12:06+08:00",
+  "updated_at": "2027-01-02T01:30:38+08:00",
   "version": 1
 }

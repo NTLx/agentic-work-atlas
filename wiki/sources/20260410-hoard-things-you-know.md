@@ -7,7 +7,7 @@ evidence_level: low
 claim_type: mixed
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - agentic-engineering
   - coding-agents
   - knowledge-management

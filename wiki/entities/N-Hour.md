@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - cybersecurity
-  - AI-capability
+  - ai-capability
 related_entities:
   - "[[Mythos]]"
   - "[[Cybersecurity-Proof-of-Work]]"

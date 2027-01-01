@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - organizational-learning
-  - AI-Agent
+  - ai-agent
   - shopify
 raw_state: full
 raw_storage: r2

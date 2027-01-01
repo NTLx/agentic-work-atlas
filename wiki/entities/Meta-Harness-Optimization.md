@@ -11,7 +11,7 @@ definition: "把包裹模型的 harness 本身作为优化目标、由 Meta-Harn
 created: 2026-08-16
 updated: 2026-12-29
 tags:
-  - AI-Agent
+  - ai-agent
   - harness-engineering
   - self-improving-system
 evidence_level: medium

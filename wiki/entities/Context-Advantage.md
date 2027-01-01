@@ -8,7 +8,7 @@ definition: "Andrew Ng在2026年Loop Engineering文章中用来描述其参与�
 created: 2026-07-05
 updated: 2026-11-29
 tags:
-  - AI-Agent
+  - ai-agent
   - context-engineering
   - human-skill
 evidence_level: low

@@ -8,7 +8,7 @@ definition: "在满足任务质量、权限和可靠性约束下，测量并减�
 created: 2026-05-09
 updated: 2026-12-29
 tags:
-  - Agentic-Engineering
+  - agentic-engineering
   - cost-optimization
   - DevOps
 evidence_level: medium

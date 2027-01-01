@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - AI-Architecture
-  - Multi-Agent
+  - multi-agent
 related_entities:
   - "[[Agent-Orchestration]]"
   - "[[Agentic-Engineering]]"

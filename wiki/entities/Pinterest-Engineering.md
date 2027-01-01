@@ -14,7 +14,7 @@ claim_type: mixed
 tags:
   - organization
   - software-engineering
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Model-Context-Protocol-MCP]]"
   - "[[MCP-Registry]]"

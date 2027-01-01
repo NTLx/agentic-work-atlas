@@ -7,7 +7,7 @@ definition: "持续将经过验证的计划、指令、工具及经验沉淀为�
 created: 2026-04-10
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - coding-agents
   - best-practices
 evidence_level: medium

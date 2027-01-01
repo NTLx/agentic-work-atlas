@@ -9,7 +9,7 @@ updated: 2026-12-23
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-era
+  - ai-era
   - competitive-advantage
   - human-skill
 related_entities:

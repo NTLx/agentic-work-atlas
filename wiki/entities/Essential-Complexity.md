@@ -8,8 +8,8 @@ definition: "在给定问题与目标下，软件概念结构本身所包含的�
 created: 2026-05-22
 updated: 2026-11-28
 tags:
-  - Software-Engineering
-  - AI-Agent
+  - software-engineering
+  - ai-agent
   - programming
 evidence_level: medium
 claim_type: mixed

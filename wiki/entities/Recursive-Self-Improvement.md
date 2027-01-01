@@ -14,8 +14,8 @@ claim_type: mixed
 tags:
   - AI-frontier
   - ai-capability
-  - AI-policy
-  - AI-safety
+  - ai-policy
+  - ai-safety
 related_entities:
   - "[[Anthropic]]"
   - "[[Anthropic-Institute]]"

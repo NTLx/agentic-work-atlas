@@ -11,7 +11,7 @@ updated: 2026-11-29
 tags:
   - education
   - organization
-  - AI-Agent
+  - ai-agent
   - culture
 evidence_level: medium
 claim_type: mixed

@@ -10,11 +10,11 @@ raw_storage: r2
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-deployment
+  - ai-deployment
   - FDE
   - enterprise
   - organization
-  - AI-Agent
+  - ai-agent
 source_locator:
   - "00:47–09:57：Fractional 的起点、AI 服务公司的机会，以及为什么从服务切入而非先做垂直 SaaS。"
   - "10:03–16:40：GRC/合规软件配置、内部知识提取与新员工 onboarding。"

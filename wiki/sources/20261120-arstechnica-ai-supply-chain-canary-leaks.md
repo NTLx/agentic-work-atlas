@@ -10,7 +10,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - privacy
   - agent-security
   - governance

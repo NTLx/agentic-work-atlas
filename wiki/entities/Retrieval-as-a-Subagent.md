@@ -13,7 +13,7 @@ claim_type: mixed
 tags:
   - architecture
   - context-engineering
-  - RAG
+  - rag
 related_entities:
   - "[[Agent-Harness]]"
   - "[[Context-Engineering]]"

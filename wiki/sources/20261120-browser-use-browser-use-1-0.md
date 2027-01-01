@@ -8,8 +8,8 @@ raw_state: full
 raw_storage: r2
 tags:
   - source-summary
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - tool-use
   - verification
 evidence_level: medium

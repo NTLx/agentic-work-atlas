@@ -12,7 +12,7 @@ claim_type: mixed
 tags:
   - memory-system
   - context-engineering
-  - AI-Agent
+  - ai-agent
   - agentic-engineering
 related_entities:
   - "[[Memory-Architecture]]"

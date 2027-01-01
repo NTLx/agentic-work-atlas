@@ -6,7 +6,7 @@ updated: 2027-01-02
 tags:
   - source-summary
   - agentic-engineering
-  - AI-Agent
+  - ai-agent
 evidence_level: medium
 claim_type: extracted
 raw_state: full

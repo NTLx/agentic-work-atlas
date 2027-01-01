@@ -15,7 +15,7 @@ tags:
   - security
   - governance
   - incomplete-contract
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Plan-is-the-Permission]]"
   - "[[Zero-Friction-Scope-Creep]]"

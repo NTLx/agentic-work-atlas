@@ -7,7 +7,7 @@ definition: "产物对具体任务、用户、领域证据与真实约束的适�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-era
+  - ai-era
   - competitive-advantage
 related_entities:
   - '[[Taste]]'

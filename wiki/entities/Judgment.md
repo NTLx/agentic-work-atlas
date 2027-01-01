@@ -9,7 +9,7 @@ updated: 2026-11-28
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-era
+  - ai-era
   - human-skill
   - decision-making
 related_entities:

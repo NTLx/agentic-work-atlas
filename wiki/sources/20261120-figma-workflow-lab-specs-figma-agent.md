@@ -11,7 +11,7 @@ claim_type: mixed
 tags:
   - source-summary
   - design
-  - AI-Agent
+  - ai-agent
   - context-engineering
   - agentic-engineering
 source_locator:

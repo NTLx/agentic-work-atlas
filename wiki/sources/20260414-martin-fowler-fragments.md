@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - AI
-  - Software-Engineering
+  - software-engineering
 raw_state: full
 raw_storage: r2
 canonical_url: "https://www.martinfowler.com/fragments/2026-04-14.html"

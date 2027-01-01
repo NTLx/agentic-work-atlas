@@ -9,7 +9,7 @@ claim_type: mixed
 tags:
   - software-engineering
   - knowledge-management
-  - AI-Agent
+  - ai-agent
 related_entities:
   - "[[Conceptual-Model]]"
   - "[[Vocabulary-Building]]"

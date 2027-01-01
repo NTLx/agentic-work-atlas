@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - interpretability
-  - AI-safety
+  - ai-safety
   - reward-hacking
   - model-monitoring
   - mechanistic-interpretability

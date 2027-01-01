@@ -9,7 +9,7 @@ definition: "将已验证局部部署中可合法复用的机制沉淀为共用�
 created: 2026-05-22
 updated: 2026-12-31
 tags:
-  - AI-deployment
+  - ai-deployment
   - product-management
   - enterprise
 evidence_level: medium

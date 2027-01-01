@@ -6,7 +6,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - multi-agent
-  - AI-Agent
+  - ai-agent
   - governance
 raw_state: full
 raw_storage: r2

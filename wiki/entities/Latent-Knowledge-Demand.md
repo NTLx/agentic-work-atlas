@@ -12,8 +12,8 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - knowledge-system
-  - enterprise-AI
-  - AI-adoption
+  - enterprise-ai
+  - ai-adoption
 related_entities:
   - "[[AI-Factory]]"
   - "[[Agent-Knowledge-Management]]"

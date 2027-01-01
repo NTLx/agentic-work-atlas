@@ -21,7 +21,7 @@ related_entities:
   - "[[Human-Curation]]"
   - "[[Tacit-Knowledge-Lock-In]]"
 source_raw:
-  - "[[20260820-arxiv-2608.16753-mathematics-ai.pdf]]"
+  - "[[20260820-arxiv-2608.16753-mathematics-ai]]"
 ---
 
 # Mathematical Canonicalization（数学规范化）

@@ -8,8 +8,8 @@ definition: "设计、维护和评估模型之外的执行环境、上下文、�
 created: 2026-04-16
 updated: 2026-12-30
 tags:
-  - AI-Agent
-  - Software-Engineering
+  - ai-agent
+  - software-engineering
   - Development-Paradigm
 evidence_level: high
 claim_type: mixed

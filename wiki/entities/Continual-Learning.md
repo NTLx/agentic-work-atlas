@@ -10,7 +10,7 @@ created: 2026-05-08
 updated: 2026-12-06
 tags:
   - AI
-  - AGI
+  - agi
   - machine-learning
 evidence_level: medium
 claim_type: mixed

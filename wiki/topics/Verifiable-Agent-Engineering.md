@@ -7,7 +7,7 @@ updated: 2026-12-29
 evidence_level: high
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - verification
   - engineering
 related_entities:

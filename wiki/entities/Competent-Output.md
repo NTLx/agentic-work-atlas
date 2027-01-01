@@ -7,7 +7,7 @@ definition: "达到预设最低任务质量标准的产物；应区分表面合�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - Creativity
   - content-quality
 evidence_level: medium

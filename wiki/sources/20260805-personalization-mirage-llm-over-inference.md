@@ -10,7 +10,7 @@ tags:
   - source-summary
   - evaluation
   - agentic-engineering
-  - AI-Agent
+  - ai-agent
   - memory
 evidence_level: high
 claim_type: mixed

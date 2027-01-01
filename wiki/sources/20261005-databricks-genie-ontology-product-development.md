@@ -9,7 +9,7 @@ updated: 2026-11-28
 tags:
   - source-summary
   - ontology
-  - enterprise-AI
+  - enterprise-ai
   - product-development
 evidence_level: low
 claim_type: mixed

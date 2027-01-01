@@ -12,7 +12,7 @@ claim_type: mixed
 tags:
   - agentic-engineering
   - organization
-  - AI-Agent
+  - ai-agent
   - software-engineering
 related_entities:
   - "[[Agentic-Engineering]]"

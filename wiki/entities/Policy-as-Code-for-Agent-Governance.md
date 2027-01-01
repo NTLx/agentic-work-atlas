@@ -12,7 +12,7 @@ updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
-  - AI-Agent
+  - ai-agent
   - governance
   - enterprise-ai
 related_entities:

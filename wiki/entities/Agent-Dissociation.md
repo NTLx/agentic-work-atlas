@@ -9,7 +9,7 @@ definition: "多Agent实验中不同通信通道及角色条件下可观察文�
 created: 2026-05-23
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - multi-agent
   - evaluation
 related_entities:

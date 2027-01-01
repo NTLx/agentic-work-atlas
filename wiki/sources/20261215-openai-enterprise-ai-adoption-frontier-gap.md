@@ -12,7 +12,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - enterprise-ai
-  - AI-deployment
+  - ai-deployment
   - agentic-engineering
 source_locator:
   - "2026 年，智能体在各行各业成为主流：企业输出 Token 按产品归类的时间序列"

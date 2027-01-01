@@ -7,9 +7,9 @@ definition: "对任务方向、决策、实际结果及后续维护承担明确�
 created: 2026-04-09
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - Human-Potential
-  - Decision-Making
+  - decision-making
 evidence_level: low
 claim_type: mixed
 related_entities:

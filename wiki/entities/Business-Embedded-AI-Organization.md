@@ -11,9 +11,9 @@ updated: 2026-12-14
 evidence_level: medium
 claim_type: mixed
 tags:
-  - enterprise-AI
+  - enterprise-ai
   - organization
-  - AI-deployment
+  - ai-deployment
 related_entities:
   - "[[AI-Factory]]"
   - "[[AI-Ready-Organization]]"

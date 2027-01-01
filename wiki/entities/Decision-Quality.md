@@ -7,8 +7,8 @@ definition: "在不确定性下明确目标、备选、证据、约束、风险�
 created: 2026-04-09
 updated: 2026-12-28
 tags:
-  - AI-Agent
-  - Decision-Making
+  - ai-agent
+  - decision-making
   - organization
   - delegation
 evidence_level: medium

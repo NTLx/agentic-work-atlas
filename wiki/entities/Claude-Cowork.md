@@ -10,7 +10,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - productivity
-  - Anthropic
+  - anthropic
   - automation
 related_entities:
   - "[[Claude-Code-CLI]]"

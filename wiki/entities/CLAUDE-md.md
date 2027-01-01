@@ -10,9 +10,9 @@ definition: "Claude Code按范围及加载规则读取的持久Markdown指令文
 created: 2026-05-13
 updated: 2026-11-29
 tags:
-  - AI-Agent
+  - ai-agent
   - documentation
-  - Software-Engineering
+  - software-engineering
 evidence_level: medium
 claim_type: mixed
 related_entities:

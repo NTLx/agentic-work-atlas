@@ -9,7 +9,7 @@ definition: "客户关键业务知识、评测、流程或运行资产难以独�
 created: 2026-05-23
 updated: 2026-12-05
 tags:
-  - AI-deployment
+  - ai-deployment
   - enterprise
   - vendor-lock-in
 evidence_level: medium

@@ -7,7 +7,7 @@ definition: "Dan Shipper 提出的工作方式框架，强调目标、委托、�
 created: 2026-04-10
 updated: 2026-11-28
 tags:
-  - AI-Agent
+  - ai-agent
   - economy
   - knowledge-work
 evidence_level: medium

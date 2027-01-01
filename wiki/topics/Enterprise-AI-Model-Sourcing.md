@@ -7,8 +7,8 @@ updated: 2026-12-30
 evidence_level: medium
 claim_type: mixed
 tags:
-  - enterprise-AI
-  - AI-deployment
+  - enterprise-ai
+  - ai-deployment
   - model-selection
 related_entities:
   - "[[Layered-AI-Sourcing]]"

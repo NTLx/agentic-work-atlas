@@ -7,8 +7,8 @@ created: 2026-05-24
 updated: 2026-11-28
 tags:
   - comparison
-  - Software-Engineering
-  - AI-Agent
+  - software-engineering
+  - ai-agent
 related_entities:
   - "[[Cognitive-Debt]]"
   - "[[Technical-Debt-Avoidance]]"

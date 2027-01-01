@@ -7,7 +7,7 @@ tags:
   - source-summary
   - agent-security
   - containment
-  - Anthropic
+  - anthropic
 evidence_level: medium
 claim_type: mixed
 raw_state: full

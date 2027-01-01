@@ -7,7 +7,7 @@ tags:
   - source-summary
   - agent-harness
   - agent-engineering
-  - AI-Agent
+  - ai-agent
 evidence_level: medium
 claim_type: mixed
 raw_state: full

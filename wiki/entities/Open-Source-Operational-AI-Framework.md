@@ -9,7 +9,7 @@ definition: "把已验证 AI 模型连同训练管线、文档、教程和集成
 created: 2026-06-04
 updated: 2026-11-29
 tags:
-  - AI-deployment
+  - ai-deployment
   - open-source
 evidence_level: medium
 claim_type: mixed

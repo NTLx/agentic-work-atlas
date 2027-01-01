@@ -9,8 +9,8 @@ definition: "把真实业务判断、边界案例和验收规则显式化为可�
 created: 2026-05-23
 updated: 2026-12-31
 tags:
-  - AI-evaluation
-  - AI-deployment
+  - ai-evaluation
+  - ai-deployment
   - enterprise
 evidence_level: medium
 claim_type: mixed

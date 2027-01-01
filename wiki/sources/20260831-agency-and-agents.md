@@ -9,7 +9,7 @@ created: 2026-08-31
 updated: 2026-11-29
 tags:
   - source-summary
-  - AI-Agent
+  - ai-agent
   - organization
   - human-agency
 evidence_level: medium

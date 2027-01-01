@@ -12,7 +12,7 @@ definition: "把业务概念、关系和规则形式化为机器可读语义层�
 created: 2026-04-20
 updated: 2026-11-28
 tags:
-  - Enterprise-AI
+  - enterprise-ai
 evidence_level: high
 claim_type: mixed
 related_entities:

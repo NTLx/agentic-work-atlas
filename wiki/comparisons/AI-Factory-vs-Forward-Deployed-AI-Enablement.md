@@ -7,7 +7,7 @@ created: 2026-05-24
 updated: 2026-11-28
 tags:
   - comparison
-  - AI-deployment
+  - ai-deployment
   - organization
 related_entities:
   - "[[AI-Factory]]"

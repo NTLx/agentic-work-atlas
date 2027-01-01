@@ -11,7 +11,7 @@ evidence_level: medium
 claim_type: mixed
 tags:
   - AI-capabilities
-  - LLM
+  - llm
 related_entities:
   - '[[AI-in-Mathematics]]'
   - '[[Conceptual-Breakthroughs]]'

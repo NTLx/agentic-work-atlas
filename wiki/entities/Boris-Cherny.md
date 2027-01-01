@@ -11,7 +11,7 @@ created: 2026-05-08
 updated: 2026-11-29
 tags:
   - person
-  - AI-Agent
+  - ai-agent
   - claude-code
   - anthropic
 source_raw:
