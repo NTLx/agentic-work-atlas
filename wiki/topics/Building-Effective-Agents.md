@@ -3,7 +3,7 @@ type: topic
 title: Building Effective Agents
 description: "Anthropic 的 Agent 构建指南：从简单模式到自主 Agent 的架构设计"
 created: 2026-04-10
-updated: 2026-10-15
+updated: 2027-01-02
 evidence_level: high
 claim_type: mixed
 tags:
@@ -170,14 +170,16 @@ Evaluator-Optimizer 是最接近生产价值的模式，因为它把模型输出
 
 ---
 
-## 框架使用建议
+## 框架选择与版本边界
 
-### 推荐框架
+### Anthropic 页面框架示例（2027-01-02 可见版本；列表更新时间未注明）
 
 - Claude Agent SDK
 - Strands Agents SDK (AWS)
 - Rivet (GUI workflow builder)
 - Vellum (GUI workflow tool)
+
+Anthropic 页面标注首发于 2024-12-19，同时注明工具生态自 2024-12 后已有变化。本次 2027-01-02 访问时，页面列出以上四项；其中 Claude Agent SDK 另见 Anthropic 2025-09-29 的介绍文章。原页面没有标明该列表逐项何时加入或更新，因此不能把列表整体归为 2024 年版本，也不能将其视为当前维护状态、能力对比或推荐顺序。选择框架前应核对当前官方维护、版本、部署约束和任务评测。
 
 ### 注意事项
 

@@ -3,7 +3,7 @@ type: topic
 title: AI Labor Bottleneck Shift
 description: "AI 改变局部生成、验证、对齐、集成和度量的相对约束；瓶颈与用工结果需按任务检验"
 created: 2026-05-18
-updated: 2027-01-01
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -37,6 +37,7 @@ source_raw:
   - "[[20261119-stanford-hai-ai-court-filings-detection]]"
   - "[[20250710-metr-early-2025-ai-experienced-os-dev-study]]"
   - "[[20260227-cui-three-field-experiments-ai-coding-productivity]]"
+  - "[[2026-nber-wp-35275-writing-code-vs-shipping-code]]"
   - "[[20261027-a16z-databricks-future-of-firm]]"
   - "[[20261027-anthropic-agents-judgment-calls]]"
   - "[[20261027-replit-cloud-agents-company-codebase]]"
@@ -185,6 +186,12 @@ Outcome 更不一定改善
 ### METR 开源开发者 RCT：单任务耗时与任务数量口径不能直接合并（2025–2026）
 
 [[20250710-metr-early-2025-ai-experienced-os-dev-study]] 在熟悉大型开源代码库的高审查标准任务中测得早期 AI 工具使单任务耗时增加 19%（+2% 至 +39%），而 2026-02-24 更新因参与/任务选择偏差及并发计时失真（原参与者 -18% [-38%, +9%]，新参与者 -4% [-15%, +9%]）被作者判定为不可靠下界。该研究测量的是**单任务完成耗时**，与 [[20260227-cui-three-field-experiments-ai-coding-productivity|Cui 等（2026，4,867 名开发者）]] 以随机分配为 IV 测量的**每周完成任务/PR 数量 LATE**（+26.08%，SE 10.3%）属于不同口径（参见 [[Input-Output-Outcome]] 指标分层），不可直接合并或外推为普遍端到端提效。
+
+### Demirer、Musolff 与 Yang：生成活动增长没有同比例传到发布（2026 修订版）
+
+[[2026-nber-wp-35275-writing-code-vs-shipping-code]] 是 NBER Working Paper 35275（2026-05，2026-09 修订；非同行评审）。作者以超过 50 万名 GitHub 开发者的公开活动及 Microsoft 内部工具遥测，使用匹配事件研究比较工具采用前后变化。修订版报告，按工具代际累积的周提交数估计约为 autocomplete +30%、加入 sync agents 后约 +180%、再加入 async agents 后约 +240%；对应的项目数和实际发布增长较低，摘要给出 async 阶段约 +80% 项目、+30% 发布。
+
+**综合判断**：这与 Cui 等的任务数量增加并不矛盾，也没有直接推翻 METR 的早期单任务耗时结果。三者的模型/工具代际、任务与人群、观测单位和识别设计不同：Cui 是三家企业对 Copilot 使用的随机分配工具变量估计；METR 是 2025 年熟悉仓库中的任务级耗时试验，后续样本受选择与并发计时问题影响；NBER 是跨工具采用的匹配事件研究，不是随机试验。NBER 的活动到发布衰减与互补任务瓶颈假说相符，但该研究也讨论范围扩大与试验性生成等解释，不能把 240% 到 30% 的差额直接归因于审核拥堵或当作“损失的生产率”。三者都不能单独证明普遍端到端净收益。
 
 ### Decide–Execute–Deliver：软件工程样本
 

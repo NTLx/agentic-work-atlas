@@ -6,7 +6,7 @@ aliases:
   - MCP Registry
 definition: "MCP server 元数据的注册与发现服务；公共目录、下游聚合及企业内部准入可采用不同治理策略，注册或发布者身份验证不等于运行时工具授权或安全证明。"
 created: 2026-05-13
-updated: 2026-11-28
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -21,6 +21,7 @@ related_entities:
 source_raw:
   - "[[Building an MCP Ecosystem at Pinterest]]"
   - "[[20260617-huggingface-agentic-resource-discovery]]"
+  - "[[20261217-agentic-resource-discovery-ard-1-0]]"
 ---
 
 # MCP Registry
@@ -51,7 +52,7 @@ source_raw:
 
 ## 发现与动态搜索
 
-[[20260617-huggingface-agentic-resource-discovery]] 描述 ARD draft（当时版本）通过静态 manifest 和动态搜索发现 skills、MCP servers 与 agents。发现与执行分离；排序结果、发布者 metadata、运行状态不能代替风险评审和实际授权。采用程度及最新规范未本轮复核。
+[[20260617-huggingface-agentic-resource-discovery]] 记录 ARD 发布初期草案与 Hugging Face Discover，不代表当前规范。[[20261217-agentic-resource-discovery-ard-1-0]] 记录 2026-12-17 发布的 ARD 1.0：与 AI Catalog 共用对象模型，entry 可带 `representativeQueries`，消费者兼容两个 well-known document 路径，新发布者建议使用 `ai-catalog.json`。参与方名单和版本发布不等于实际采用率；发现、信任声明与运行时授权仍须分开验证。
 
 ## 治理与可替换性
 
