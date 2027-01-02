@@ -3,7 +3,7 @@ type: source-summary
 title: "Introducing file slicing controls in the Gemini API"
 canonical_url: "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2027-01-02
 tags:
   - source-summary
   - context-engineering
@@ -42,6 +42,10 @@ source_locator:
 ### 3. 早期采用与证据边界
 - 博文引述网关与 SDK 伙伴反馈，例如某段引述称对文档页面做文本抽取 skimming 相比渲染整页少用 `14x` token；另有 LiteLLM 相关引述指出多数用户只需读取 PDF/幻灯片/表格中的少数区域。
 - **边界**：合作方引述属于首发公告中的早期反馈，未披露任务分布、召回率、答案准确率或端到端总账单；“省 token”不自动等于“不漏读关键信息”，实际落地仍须结合全文件或人工标注 golden set 共同验收覆盖率、召回与正确性。此外，该接口目前为 Gemini API 特定能力，其他模型平台的等价能力须单独验证。
+
+## 原文留存与核验说明
+
+- **原文未归档。** 来源是 Google Blog 2026-11-23 官方发布文，作者 Rohan Doshi 与 Ben Caine（Google DeepMind）。2027-01-02 检查未发现对应 Git Raw、Registry 记录或 Cloudflare R2 对象；目前没有找到允许本项目私有归档的明确许可或授权。此 Summary 仅提供官方来源 URL、作者、发布日期及章节定位，不表示原文或摘录已留存。
 
 ## 关联实体
 - [[Context-Engineering]]

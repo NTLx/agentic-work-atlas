@@ -29,6 +29,7 @@ from dataclasses import dataclass
 from datetime import date, datetime
 from pathlib import Path
 from typing import Iterable
+from urllib.parse import urlsplit
 
 import yaml
 
@@ -760,6 +761,179 @@ def check_source_raw() -> list[Issue]:
     return issues
 
 
+def check_source_summary_state() -> list[Issue]:
+    """Keep source identity, archive state, and evidence navigation distinct."""
+    issues: list[Issue] = []
+    try:
+        registry_items = COMPILE_REGISTRY.load_registry(ROOT).get("items", {})
+    except (json.JSONDecodeError, ValueError):
+        # Registry consistency reports malformed authority data separately.
+        registry_items = {}
+
+    for path in sorted((WIKI / "sources").glob("*.md")):
+        data, err = load_frontmatter(path)
+        if err or not data or data.get("type") != "source-summary":
+            continue
+
+        relative_path = path.relative_to(ROOT).as_posix()
+        matching_records = [
+            (raw_file, entry)
+            for raw_file, entry in registry_items.items()
+            if entry.get("summary_path") == relative_path
+        ]
+        if not matching_records:
+            matching_records = [
+                (raw_file, entry)
+                for raw_file, entry in registry_items.items()
+                if Path(raw_file).stem == path.stem
+            ]
+
+        if "raw_state" not in data:
+            if matching_records:
+                issues.append(
+                    Issue(
+                        "source-summary-state",
+                        path,
+                        None,
+                        "Source Summary 省略 raw_state，但已有 Registry 归档记录",
+                    )
+                )
+                continue
+
+            canonical_url = data.get("canonical_url")
+            valid_url = False
+            if isinstance(canonical_url, str):
+                try:
+                    parsed = urlsplit(canonical_url.strip())
+                    valid_url = parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+                except ValueError:
+                    valid_url = False
+            source_identity = data.get("source_identity")
+            valid_identity = isinstance(source_identity, str) and bool(source_identity.strip())
+            locator = data.get("source_locator")
+            has_locator = (
+                isinstance(locator, str) and bool(locator.strip())
+                or isinstance(locator, list)
+                and any(isinstance(item, str) and item.strip() for item in locator)
+            )
+            text = path.read_text(encoding="utf-8", errors="replace")
+            if not (valid_url or valid_identity):
+                issues.append(
+                    Issue(
+                        "source-summary-state",
+                        path,
+                        None,
+                        "未归档 Source Summary 必须具有可识别的 canonical_url 或 source_identity",
+                    )
+                )
+            if not has_locator:
+                issues.append(
+                    Issue(
+                        "source-summary-state",
+                        path,
+                        None,
+                        "未归档 Source Summary 必须记录 source_locator",
+                    )
+                )
+            if "原文未归档" not in text:
+                issues.append(
+                    Issue(
+                        "source-summary-state",
+                        path,
+                        None,
+                        "未归档 Source Summary 必须明确说明“原文未归档”",
+                    )
+                )
+            archive_fields = (
+                "raw_file",
+                "raw_storage",
+                "raw_object_key",
+                "object_sha256",
+                "object_size",
+                "body_sha256",
+                "original_raw_file",
+                "original_body_sha256",
+                "indexed_at",
+                "status",
+                "archived_at",
+                "compiled_at",
+                "updated_at",
+                "retired_at",
+                "retire_reason",
+            )
+            if any(field in data for field in archive_fields):
+                issues.append(
+                    Issue(
+                        "source-summary-state",
+                        path,
+                        None,
+                        "省略 raw_state 的 Source Summary 不得声明 Raw 存储或索引归档元数据",
+                    )
+                )
+            continue
+
+        state = data.get("raw_state")
+        if not isinstance(state, str) or state not in {"full", "index", "removed"}:
+            issues.append(
+                Issue(
+                    "source-summary-state",
+                    path,
+                    None,
+                    f"Source Summary raw_state 必须匹配现有 Registry 状态 full/index/removed: {state!r}",
+                )
+            )
+            continue
+        if len(matching_records) != 1:
+            issues.append(
+                Issue(
+                    "source-summary-state",
+                    path,
+                    None,
+                    f"Source Summary 声明 raw_state={state}，但 Registry 记录数量为 {len(matching_records)}",
+                )
+            )
+            continue
+
+        raw_file, entry = matching_records[0]
+        registry_state = COMPILE_REGISTRY.raw_state(entry)
+        registry_storage = COMPILE_REGISTRY.raw_storage(entry)
+        summary_storage = data.get("raw_storage", "git")
+        registry_status = entry.get("status")
+        status_is_valid = registry_status == "compiled" or (
+            state == "removed" and registry_status == "skipped"
+        )
+        if not status_is_valid:
+            issues.append(
+                Issue(
+                    "source-summary-state",
+                    path,
+                    None,
+                    f"Source Summary 声明 raw_state={state}，但 Registry status={registry_status!r} 与该状态不兼容 ({raw_file})",
+                )
+            )
+        if state != registry_state or summary_storage != registry_storage:
+            issues.append(
+                Issue(
+                    "source-summary-state",
+                    path,
+                    None,
+                    f"Source Summary 归档声明与 Registry 不一致: Summary={state}/{summary_storage}, Registry={registry_state}/{registry_storage} ({raw_file})",
+                )
+            )
+        recorded_path = entry.get("summary_path")
+        if recorded_path and recorded_path != relative_path:
+            issues.append(
+                Issue(
+                    "source-summary-state",
+                    path,
+                    None,
+                    f"Source Summary 路径与 Registry 不一致: {recorded_path}",
+                )
+            )
+
+    return issues
+
+
 def check_entities() -> list[Issue]:
     issues: list[Issue] = []
     for path in sorted((WIKI / "entities").glob("*.md")):
@@ -767,6 +941,16 @@ def check_entities() -> list[Issue]:
         data, err = load_frontmatter(path)
         if err:
             continue
+
+        if "topics" in data:
+            issues.append(
+                Issue(
+                    "entity",
+                    path,
+                    None,
+                    "Entity 不得声明 topics；正式 Topic 承载关系由 Topic.related_entities 派生",
+                )
+            )
 
         tags = {str(t) for t in as_list(data.get("tags"))}
         is_person = "person" in tags
@@ -952,6 +1136,7 @@ def collect_issues(
     issues.extend(check_wikilinks(wiki_link_files()))
     issues.extend(check_relations(wiki_link_files()))
     issues.extend(check_source_raw())
+    issues.extend(check_source_summary_state())
     issues.extend(check_tag_quality(wiki_link_files()))
     issues.extend(check_singleton_tags(wiki_link_files()))
     issues.extend(check_evidence_schema(wiki_link_files()))
