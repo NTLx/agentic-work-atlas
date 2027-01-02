@@ -7,7 +7,7 @@ original_raw_file: "20261019-stanford-medical-ai-actual-workflows.md"
 original_body_sha256: "e4a9bd1f06e4fa4135ec77e1f850e1acf42a871dc7484abf719afe95e9903d24"
 indexed_at: "2026-11-08T00:00:00+08:00"
 created: 2026-11-07
-updated: 2026-11-29
+updated: 2027-01-02
 tags:
   - source-summary
   - agent-evaluation
@@ -25,14 +25,16 @@ source_locator:
   - "HealthAdminBench / 100+ hours observation, 4 synthetic environments, 135 tasks, 1177 deterministic + 521 LLM verifiers"
   - "HealthAdminBench / 36.3% best end-to-end; GPT-5.4 82.8% subtask vs 26.7% whole"
   - "Reading the Benches Together / 46% and 36% not directly comparable"
-  - "Primary abstracts: https://arxiv.org/abs/2605.02240 and https://arxiv.org/abs/2604.09937 / scope and publication difference"
+  - "PhysicianBench arXiv v1 full text §3.2 and Appendix C.1–C.2: STARR-derived, de-identified, perturbed and rewritten records in isolated HAPI FHIR; not production EHR data"
+  - "PhysicianBench arXiv v1 full text abstract, Introduction and contributions: 12 LLMs/agents; arXiv abstract landing page says 13"
+  - "HealthAdminBench abstract and Stanford HAI article: distinct environment/data boundary"
 ---
 
 # Measuring What Medical AI Can Actually Do
 
 > 来源：[Stanford HAI，2026-10-19](https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do)，Nigam Shah、Jonathan Chen；2026-11-07 已读取原文，并查阅文章所链接的 PhysicianBench（[arXiv:2605.02240](https://arxiv.org/abs/2605.02240)）与 HealthAdminBench（[arXiv:2604.09937](https://arxiv.org/abs/2604.09937)）**论文摘要**作交叉核对。2026-11-29 再读官方文章及 PhysicianBench v1 的 §3.2、§4.1、Appendix C.2 和结果关键段；HealthAdminBench 仍以论文摘要及作者官网文章为主。未重跑评测或独立核验数据。官网是研究传播与整合文章而不是单独新 benchmark 论文。
 
-**来源保留边界**：官方原文通过 canonical URL 和章节定位可回查；Wiki 保存原创分析，不复制外部全文。临时 Raw 只用于 Registry 来源登记，original_body_sha256 **只对应此登记记录，不是官方原文正文的哈希**；不能将本页视为全文镜像或独立 Evidence。
+**来源保留边界**：官方原文通过 canonical URL 和章节定位可回查；Wiki 保存原创分析，不复制外部全文。临时 Raw 只用于 Registry 来源登记，original_body_sha256 **只对应此登记记录，不是官方原文正文的哈希**；不能将本页视为全文镜像或独立 Evidence。2027-01-02 复核 Stanford HAI 原文、PhysicianBench arXiv v1 的完整 HTML 与摘要页；未重跑评测或独立核验实验数据。
 
 ## 编译摘要
 
@@ -61,7 +63,7 @@ source_locator:
 ### 2. 质疑、冲突与限制
 
 1. **不同 benchmark 的分母不可互换**：MedHELM 的成对胜率、MedAgentBench 的相对简单任务、PhysicianBench 的长程会诊、HealthAdminBench 的行政 GUI 是不同的对象。原文明确指出 **46% 和 36.3% 不能直接比较**，因为环境、接口、判定器和参与模型不同；不应用这两项排名某一个模型的通用临床能力。
-2. **数据边界已部分澄清，模型计数仍有冲突**：[PhysicianBench v1 正文](https://arxiv.org/html/2605.02240v1) §3.2、§4.1、Appendix C.2 说明：使用源自 STARR 的去标识临床数据，进一步扰动日期、人口学及临床值并由医生复核；结构字段与叙述均经处理，放入每任务隔离的 HAPI FHIR R4/H2 环境。真实来源与重建记录并不互斥；不是生产病历操作，亦非完全虚构病例。未独立审计去标识效果。摘要列13 agents，Introduction/贡献列表和 Stanford HAI 文列12模型或agents，不能擅自统一；核心任务数100、平均27次调用、46% pass@1一致。
+2. **数据表述可按来源与运行记录区分；模型计数存在同版本内差异**：[PhysicianBench v1 正文](https://arxiv.org/html/2605.02240v1) §3.2、Appendix C.1–C.2 说明：病例源自 STARR 去标识 EHR；结构字段被扰动/匿名化、身份合成替换，临床笔记去除 PHI 后改写，装入隔离的 HAPI FHIR R4/H2 环境。因此 HAI 所称 synthetic reconstructed records 指运行数据经变换重建；arXiv 摘要的 “real patient records” 指病例来源，二者不是同一层面，不能写成真实生产病历。去标识效果未独立审计。计数方面，HAI 正文、arXiv v1 完整文的 abstract / introduction / contributions 均写 12；arXiv v1 摘要落地页写 13，且只有 v1、没有版本演进可解释差异。按 v1 全文正文报告 12，并保留摘要页 13 的来源缺陷，不以 models/agents 词差强行调和。任务数 100、平均 27 次调用、46% pass@1 在来源间一致。
 3. **Benchmark 的临床真实性 ≠ 临床部署安全**：PhysicianBench 任务来源于真实临床会诊并经医生审核，不等于临床试验中真实病患接受 Agent 决策；HealthAdminBench 由合成患者和模拟系统构成，更不涉及真实付款人或真实患者结果。外推仍需真实系统权限治理、隐私保护、human oversight、异地验证和 prospective outcome 研究。
 4. **测量器组合不天然准确**：脚本能可靠检查订单存在与否，但不一定证明医学上应该开该医嘱；LLM Judge 评估推理/病历则可能与临床专家有误差。MedHELM 报告校准了 LLM jury 与医生间一致性，不能替代对其他两项研究各自 Judge 的独立审计。
 5. **重复运行样本与稳定性**：28% 三次全成功不能直接与 46% single-attempt 推导独立重试成功率；模型输出、环境状态、tool budget 和错误相关性需要在实验设计中核对。

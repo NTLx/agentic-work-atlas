@@ -6,7 +6,7 @@ aliases:
   - 工具使用架构
 definition: "通用模型或控制程序根据任务调用独立的专用模型、确定性程序及外部服务的架构；不要求全部选择由LLM完成或采用特定协议。"
 created: 2026-05-08
-updated: 2026-11-29
+updated: 2027-01-02
 tags:
   - AI
   - agi
@@ -24,6 +24,7 @@ source_raw:
   - "[[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]"
   - "[[Building an MCP Ecosystem at Pinterest]]"
   - "[[20260617-huggingface-agentic-resource-discovery]]"
+  - "[[20261217-agentic-resource-discovery-ard-1-0]]"
 ---
 
 # Tool-Use Architecture（工具使用架构）
@@ -35,7 +36,7 @@ source_raw:
 
 - [[Demis Hassabis: Agents, AGI & The Next Big Scientific Breakthrough]]（2026-04-29本地ASR）：访谈末尾建议通用系统调用AlphaFold等专业系统，而非将所有专业数据纳入同一模型；他猜测后者可能损害语言能力，也提出通用模型帮助训练专业工具。是研究方向及权衡判断，没有给出对照训练、信息容量上限或AGI必要性证明。
 - [[Building an MCP Ecosystem at Pinterest]] 已核编译回读：领域server、中心registry、授权与运行观测的企业案例；每月调用数及估计节省不是工具架构单因素ROI。企业可按权限、所有者及使用关系划分服务；不必一项能力一个server。
-- [[20260617-huggingface-agentic-resource-discovery]] 已核编译回读：历史ARD draft和HF Discover以目录及语义搜索发现能力，发现结果不自动赋予权限或保证质量。未本轮核当前规范/采用量，不将发现层视为必需。
+- [[20260617-huggingface-agentic-resource-discovery]] 是 ARD 草案发布初期与 HF Discover 的历史快照；[[20261217-agentic-resource-discovery-ard-1-0]] 记录 2026-12 发布的 1.0 版本及其与 AI Catalog 的对象模型对齐。规范发布不证明当前全行业采用，也不证明发现结果可信、适用或已获运行时授权。
 - [[Agent-Optimized-CLI]] 第80轮核原文：多步高层接口在部分Hub任务省token，简单底层调用有反例，无MCP对照；选择接口须实测。[[MachinaCheck]] 第82轮核：确定性库存查询与模型推理分离，仍需核几何与最终结果。
 - [[Specialized-Small-Models]] 第80轮特定葡语OCR实验支持局部适配收益，不证明参数规模或共享训练无关；与[[Unified-Model-Strategy]]组织研发集中不构成逻辑冲突。
 

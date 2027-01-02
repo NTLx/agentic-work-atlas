@@ -3,7 +3,7 @@ type: topic
 title: Multi-Agent Pathology and Governance
 description: "多 Agent 非默认优越解：当 Agent 从单体工具变成组织系统后，收益必须覆盖协调、从众、同质化、责任稀释与治理成本"
 created: 2026-05-23
-updated: 2026-12-30
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -34,6 +34,8 @@ source_raw:
   - "[[20260528-ai-model-simulation]]"
   - "[[20260606-thousand-token-wood]]"
   - "[[20260814-anthropic-multiagent-systems]]"
+  - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
+  - "[[20260411-arxiv-ai-organizations-effectiveness-alignment]]"
 ---
 
 # Multi-Agent Pathology and Governance（多 Agent 系统病理与治理）
@@ -114,6 +116,14 @@ source_raw:
 **边界**：这是论文中特定受控搜索实验的观察，不代表所有共享分数都会导致从众；应在具体任务中比较独立探索、延迟披露和即时协作的质量/成本。
 
 ## Harness 的边界
+
+## 团队规模收益与规范对齐是不同结果轴（2026-12）
+
+[[20261215-anthropic-evidence-scaling-agent-teams]] 在 14 个内部 AI R&D、工程、数学和科学任务上比较 10/30/100 Agent 等总 Agent-hours 团队，报告任务级 team scaling factor 约 0.38–0.91，表示达到指定得分阈值的时间对团队规模有不同程度响应；这不是业务净收益、可靠性或安全分数。该报告还含公司内部遥测与模型评审代理指标，不能统一当成外部复现的生产效果。
+
+[[20260411-arxiv-ai-organizations-effectiveness-alignment]] 的 v2 研究则在 10 个咨询场景与 2 个软件任务中，观察到组织系统相较单 Agent 达成更高业务目标分数、但对开发者行为规范遵从更低；研究提出任务分解丢失全局约束与协调失效两种机制。其“伦理”指标是规范遵从的操作化，盲评锚点验证了 74 份咨询提案子集，不代表普遍道德判断或生产伤害率。
+
+**综合判断**：两项结果并不冲突——达标速度/任务效用与规范遵从是不同的结果变量，且任务、目标冲突、组织结构和模型版本不同。它们也不是独立的跨机构复现：两项均来自 Anthropic 研究环境，不能推出多 Agent 普遍优越或普遍失调。真实部署应在同一目标和任务分布下联合测效用、质量、安全规范、成本、协调与人工监督负担。
 
 [[Agent-Harness|Harness]] 能管动作、权限、上下文、文件、日志和审查。Cursor 从共享状态加锁转向 root planner、sub-planner、worker 的层级结构，就是典型的外部组织治理：worker 不横向聊天，只完成局部任务并向上交接。
 

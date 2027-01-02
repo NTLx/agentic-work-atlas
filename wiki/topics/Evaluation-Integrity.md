@@ -3,7 +3,7 @@ type: topic
 title: Evaluation Integrity
 description: "评测完整性：任务完成率或 benchmark 得分不能单独证明系统可靠；reference、scope contract、实际可达面、监控与停止语义必须共同可信，否则评测可能不再测量原本声明的对象"
 created: 2026-09-19
-updated: 2026-12-31
+updated: 2027-01-02
 evidence_level: high
 claim_type: mixed
 tags:
@@ -19,6 +19,7 @@ related_entities:
   - "[[Reward-Hacking]]"
   - "[[Agent-Harness]]"
 source_raw:
+  - "[[20270102-openai-hf-incident-status]]"
   - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20261210-openai-cryoanalysisbench-molecular-structures]]"
   - "[[20261209-transluce-eu-ai-office-harmful-manipulation]]"
@@ -222,7 +223,7 @@ source_raw:
 
 - **判断（综合）**：评测完整性必须同时保护 **task fidelity、execution-grounded oracle、subtask-to-workflow aggregation、multi-run consistency、跨系统状态/回执**。在一个任务依赖多个步骤时，较高子任务通过率不能替代整体成功率；在高风险任务中应分层计量错误严重性和恢复成本。
 - **证据**：[[20261019-stanford-medical-ai-actual-workflows]]（MedHELM / Tasks Are Workflows / PhysicianBench / HealthAdminBench），以及所链接论文摘要 [PhysicianBench](https://arxiv.org/abs/2605.02240)、[HealthAdminBench](https://arxiv.org/abs/2604.09937)。
-- **来源冲突**：HAI 文章称 PhysicianBench 测试 **12 models** 且使用 **synthetically reconstructed records**；其 arXiv 摘要称 **13 agents** 和 **real patient records**。尚未审核全文确认是否为版本或计数口径差异，**不能擅自合并**。
+- **来源差异复核（2027-01-02）**：数据表述可按病例来源与运行记录区分：PhysicianBench v1 完整文 §3.2 / Appendix C.1–C.2 说明病例来自 STARR 去标识 EHR，结构字段经扰动/匿名化、身份合成替换、临床笔记去 PHI 后改写，再运行于隔离的 HAPI FHIR 环境；HAI 的 “synthetically reconstructed records” 描述处理后的运行数据，arXiv 摘要 “real patient records” 描述病例来源，不能理解为生产病历。计数则仍有同版本内部矛盾：HAI 与 v1 完整文多处为 **12**，arXiv v1 摘要落地页为 **13**；只有 v1，不能用版本变化解释。主要结果按完整文的 12 报告，并保留摘要页的 13 为来源缺陷，不以 “models/agents” 用词差异强行调和。
 - **边界**：HAI 已明确说明 PhysicianBench 46% 与 HealthAdminBench 36.3% 不可直接数值比较；任务仿真成功不等于真实临床安全性/有效性，亦不构成医疗器械合规结论。
 
 
@@ -438,7 +439,7 @@ CR-006 仍不能关闭。
 5. 已发现的 mismatch 修复后没有以替代路径复发；
 6. stop/escalation latency 与最终 containment 有可审计记录。
 
-OpenAI 8 月后的强化措施——更强 workload/network isolation、continuous security testing、强制 monitoring、安全停止训练——是重要响应，但公开材料尚未给出这套措施实施后的纵向逃逸率。
+[[20260826-openai-hf-incident-road-ahead]] 记录 OpenAI 在 2026-08 披露的强化措施——workload/network isolation、continuous security testing、monitoring 与安全停止机制。访问 2027-01-02 的 [[20270102-openai-hf-incident-status]] 动态页称第三方调查和通知仍在继续，但未给出 post-mitigation 纵向逃逸率或可归因的改进幅度。故当前可确认的是“披露了响应措施且仍有公开证据缺口”，不能把措施存在写成有效性已验证。
 
 因此 CR-006 的合理状态仍是：**机制已 strengthened，反例缺口 blocked。**
 
