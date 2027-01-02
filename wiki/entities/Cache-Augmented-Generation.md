@@ -21,8 +21,6 @@ related_entities:
   - "[[Context-Engineering]]"
   - "[[GraphRAG]]"
   - "[[Knowledge-Graph]]"
-topics:
-  - "[[Agent-Knowledge-Management]]"
 source_raw:
   - "[[20261202-openrouter-rag-vs-cag]]"
 ---

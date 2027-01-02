@@ -22,6 +22,7 @@ related_entities:
   - "[[Software-Democratization]]"
   - "[[Cross-Disciplinary-Generalist]]"
   - "[[Systems-Thinker-Demand]]"
+  - "[[AI-Identity-Bifurcation]]"
   - "[[Evals-as-PRD]]"
   - "[[Excellence-as-Operating-System]]"
 source_raw:
