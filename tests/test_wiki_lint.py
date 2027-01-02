@@ -886,6 +886,163 @@ def test_source_raw_rejects_research_log_target(tmp_path, monkeypatch):
     assert "research-log" in issues[0].message
 
 
+def test_unarchived_summary_is_valid_source_navigation_and_not_archived_raw(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    summary = write_note(
+        tmp_path / "wiki" / "sources" / "Unarchived.md",
+        """type: source-summary
+title: Unarchived source
+canonical_url: https://example.com/source
+source_locator:
+  - "Section 2"
+""",
+        "原文未归档；本 Summary 只提供来源定位，不表示 Raw 已留存。",
+    )
+    write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        'type: entity\nsource_raw: ["[[Unarchived]]"]\n',
+    )
+    raw_dir = tmp_path / "raw"
+    raw_dir.mkdir()
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "RAW", raw_dir)
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+    monkeypatch.setattr(wiki_lint, "INDEX", tmp_path / "index.md")
+    monkeypatch.setattr(wiki_lint, "COUNT_LABELS", {
+        "Raw 文章": ("raw", raw_dir),
+        "Source Summary": ("sources", tmp_path / "wiki" / "sources"),
+    })
+
+    assert wiki_lint.check_source_summary_state() == []
+    assert wiki_lint.check_source_raw() == []
+    counts = wiki_lint.actual_counts()
+    assert counts == {"raw": 0, "sources": 1}
+
+
+def test_unarchived_summary_requires_identity_locator_and_explicit_note(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    write_note(
+        tmp_path / "wiki" / "sources" / "Incomplete.md",
+        "type: source-summary\n",
+        "Only a summary.",
+    )
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+
+    messages = [issue.message for issue in wiki_lint.check_source_summary_state()]
+
+    assert any("canonical_url 或 source_identity" in message for message in messages)
+    assert any("source_locator" in message for message in messages)
+    assert any("原文未归档" in message for message in messages)
+
+
+def test_unarchived_summary_rejects_archive_metadata(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    write_note(
+        tmp_path / "wiki" / "sources" / "FakeArchive.md",
+        """type: source-summary
+canonical_url: https://example.com/source
+source_locator: Section 2
+object_sha256: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+raw_object_key: raw/2027/01/fake/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.md
+""",
+        "原文未归档。",
+    )
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+
+    issues = wiki_lint.check_source_summary_state()
+
+    assert len(issues) == 1
+    assert "不得声明 Raw 存储或索引归档元数据" in issues[0].message
+
+
+@pytest.mark.parametrize("state", ["full", "index", "removed"])
+def test_source_summary_archive_claim_requires_registry_record(tmp_path, monkeypatch, state):
+    wiki_lint = load_wiki_lint()
+    write_note(
+        tmp_path / "wiki" / "sources" / "Claimed.md",
+        f"type: source-summary\nraw_state: {state}\ncanonical_url: https://example.com/source\n",
+        "Claimed archive state.",
+    )
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+
+    issues = wiki_lint.check_source_summary_state()
+
+    assert len(issues) == 1
+    assert "Registry 记录数量为 0" in issues[0].message
+
+
+def test_source_summary_full_index_and_removed_states_match_registry(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    summaries = tmp_path / "wiki" / "sources"
+    for stem, state in (("full", "full"), ("indexed", "index"), ("removed", "removed")):
+        write_note(
+            summaries / f"{stem}.md",
+            f"type: source-summary\nraw_state: {state}\ncanonical_url: https://example.com/{stem}\n",
+            f"{state} source.",
+        )
+    write_registry(
+        tmp_path,
+        {
+            "version": 1,
+            "updated_at": "2026-06-28T12:30:00+08:00",
+            "items": {
+                "full.md": {
+                    "raw_file": "full.md",
+                    "status": "compiled",
+                    "raw_state": "full",
+                    "summary_path": "wiki/sources/full.md",
+                },
+                "indexed.md": {
+                    "raw_file": "indexed.md",
+                    "status": "compiled",
+                    "raw_state": "index",
+                    "body_sha256": body_sha256("indexed body"),
+                    "summary_path": "wiki/sources/indexed.md",
+                    "canonical_url": "https://example.com/indexed",
+                    "indexed_at": "2026-06-28T12:10:00+08:00",
+                },
+                "removed.md": {
+                    "raw_file": "removed.md",
+                    "status": "compiled",
+                    "raw_state": "removed",
+                    "body_sha256": body_sha256("removed body"),
+                    "summary_path": "wiki/sources/removed.md",
+                    "retired_at": "2026-06-28T12:20:00+08:00",
+                    "retire_reason": "替代来源",
+                },
+            },
+        },
+    )
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+
+    assert wiki_lint.check_source_summary_state() == []
+
+
+def test_entity_topics_reverse_relation_is_rejected(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    path = write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        """type: entity
+title: Example
+aliases: [Example]
+definition: Example concept.
+source_raw: ["[[Source]]"]
+topics: ["[[Topic]]"]
+""",
+        "## 关键数据点\n\n## 前提与局限性\n\n## 关联概念\n",
+    )
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+
+    issues = wiki_lint.check_entities()
+
+    assert len(issues) == 1
+    assert "正式 Topic 承载关系由 Topic.related_entities 派生" in issues[0].message
+
+
 def test_relations_valid_entity_to_entity_passes(tmp_path, monkeypatch):
     wiki_lint = load_wiki_lint()
     (tmp_path / "wiki" / "entities").mkdir(parents=True)

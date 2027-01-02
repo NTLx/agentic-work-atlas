@@ -8,6 +8,8 @@
 
 Raw 采用 Git + 私有 R2 双存储，Registry 是唯一索引。旧 Git 记录无需迁移：raw_storage 缺省即 git。R2 存合法私有留存的 UTF-8 Markdown（完整原文为 full，历史不完整捕获为 index），不将私有内容写入 checkout（包括 raw/ 和 Git history）。Quartz 排除 Raw。index 仅用于历史或确实不能保存的例外；removed 保留历史退役记录。不得因已编译或 URL 可访问主动降级。
 
+合法来源可以只保留 Source Summary 作为来源定位和证据导航，不要求原文进入归档管理。此类 Summary 省略 `raw_state`，记录真实 `canonical_url` 或 `source_identity`、`source_locator`，并在正文明确写明「原文未归档」；不创建 Registry 项，也不填写哈希、raw_storage 或其他归档声明。稳定页可通过 `source_raw` 引用该 Summary，但引用不表示 Raw 已留存。Wiki Lint 校验该说明和身份/定位，Registry 与 Raw 统计仍只计正式登记记录；证据等级独立于归档状态。Summary 若声明 `full`、`index` 或 `removed`，必须与唯一 Registry 记录的状态和存储方式一致。
+
 ### R2 原文存储操作协议
 
 固定私有 Standard bucket：`llm-wiki-raw`。对象 key 为 `raw/YYYY/MM/<stem>/<object_sha256>.md`（stem 的前八位为有效日期且随后是连字符；否则 `raw/undated/...`）。object_sha256 是完整对象原始字节 SHA-256；body_sha256 延续 Registry 正文算法，UTF-8、通用换行、排除 frontmatter 和紧随其后的空行。不要用 ETag、临时登记文件、网页 HTML 或摘录哈希冒充。Registry 记录 raw_file、raw_state: full | index、raw_storage: r2、status: compiled、raw_object_key、object_sha256、object_size（字节）、body_sha256、canonical_url 或 source_identity、summary_path、archived_at、compiled_at、updated_at（含时区时间戳）。Summary 使用对应 raw_state、raw_storage: r2、canonical_url 或 source_identity、同 stem 和来源定位，不含 source_raw；full 不含 index 专用字段，index 另记录 original_raw_file、original_body_sha256 与 indexed_at。无单一真实 URL 时，Raw 的 source 保留真实来源标签或列表，同时 Raw、Summary 和 Registry 使用 `source_identity: capture:sha256:<body_sha256>`，不伪造网址。该标识指实际捕获版本，不代表外部作品的永久 ID。非 URL 捕获和 R2 index 必须在 Raw 明确 capture_scope，说明内容缺口；私有摘录不计入全文数。稳定页继续链接同 stem Summary。

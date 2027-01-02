@@ -17,14 +17,14 @@ tags:
 evidence_level: medium
 claim_type: mixed
 source_locator:
-  - "https://doi.org/10.1287/mnsc.2025.00535 — Management Science 72(11), 9408–9420 (2026-02-27) 正式出版摘要"
+  - "https://doi.org/10.1287/mnsc.2025.00535 — Management Science 72(11), 9408–9420；官方页面记录 Published Online 2026-02-27"
   - "https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf — 2025 工作论文（§4.2 敏感性估计、§4.3 p.14 质量代理、p.19 经验异质性）"
 ---
 
 # The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers（Cui 等，2026）
 
 - **作者**：Kevin Zheyuan Cui、Mert Demirer、Sonia Jaffe、Leon Musolff、Sida Peng、Tobias Salz
-- **正式出版**：*Management Science*, 72(11), 9408–9420（2026-02-27），DOI: [`10.1287/mnsc.2025.00535`](https://doi.org/10.1287/mnsc.2025.00535)
+- **版本区分**：DOI 指向 *Management Science* 版本记录（Published Online 2026-02-27；72(11), 9408–9420）；另行引用作者网站托管的 2025 工作论文 PDF。二者不是同一版本，工作论文中的页码和估计需按该版本理解。
 - **工作论文对照**：[Demirer_AI_productivity.pdf](https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf)（含敏感性分析、质量代理与异质性细节；正式出版全文与工作论文版本可能存在修订差异，本条目明确区分“正式出版摘要已核验”与“工作论文定位核验”）
 
 ## 一、实验设计与估计量（LATE vs. ITT）
@@ -52,8 +52,8 @@ source_locator:
 
 ## 原文留存与核验说明
 
-- 正式出版摘要已通过 DOI `10.1287/mnsc.2025.00535` 公开页面核验；工作论文部分数值（21.34%、9.88% 相对变化、p.14/p.19 定位）依据工作论文 PDF 检索片段与前置已核验 manifest 记录整理，尚未在本地对工作论文全篇及正式出版全文进行逐页重算。
-- DOI 页面标注 `© 2026 INFORMS`。2027-01-02 核验未发现对应 Git Raw、Registry 记录或 Cloudflare R2 对象；本摘要只保留来源定位，不代表出版全文、工作论文或 index 已归档。工作论文与出版全文的私有留存授权均未确认，因此未创建 R2 对象或 Registry 记录。
+- **原文未归档。** DOI 版本的官方记录署名 Kevin Zheyuan Cui、Mert Demirer、Sonia Jaffe、Leon Musolff、Sida Peng、Tobias Salz，Published Online 日期为 2026-02-27，页面标注 `Copyright © 2026, INFORMS`；工作论文 PDF 是另一版本，由作者网站托管。[INFORMS 开放获取政策](https://www.informs.org/content/download/425687/4763331/file/Section-13-%20Publications.pdf#page=45)允许作者发布 Author Accepted Manuscript，并对 Version of Record 设有单独许可条件；该政策没有确认本项目可将上述版本私有存入 R2。版权声明本身不等于禁止私有留存，当前也没有找到本项目的明确留存许可或授权。
+- 2027-01-02 核验未发现对应 Git Raw、Registry 记录或 Cloudflare R2 对象。Summary 保留 DOI、工作论文 URL 和版本定位，不表示出版全文、工作论文或摘录已归档。摘要中对正式版本只核验了 DOI 页面摘要；工作论文部分数值依据 PDF 检索片段与前置已核验记录整理，未对任一全文逐页重算。
 
 ## 关联页面
 
