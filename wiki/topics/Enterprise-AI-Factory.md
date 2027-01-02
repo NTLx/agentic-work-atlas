@@ -3,7 +3,7 @@ type: topic
 title: Enterprise AI Factory
 description: "企业 AI 工厂：把 AI 从实验项目变成可重复生产、可集成、可治理、可度量的企业能力"
 created: 2026-05-23
-updated: 2027-01-01
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -167,6 +167,16 @@ P&G 的 AI 工厂是内部版本：不是外部 FDE 进入企业，而是企业�
 | 工厂期 | 系统化生产，每次成功让下一次更容易 | 业务嵌入 + 工程化 + 平台化 | Building an AI Factory |
 
 这些 P&G 相关来源不是代表性企业调查，也非独立三组验证。撤回多数企业所处阶段的断言与固定升级顺序；若选择平台化，需考虑三个问题：业务嵌入（找到真正有价值的问题）、工程化（把算法规模化和生产化）、平台化（提供安全、监控、复用和集成）。P&G 的启发不是每家公司都该建同等规模的 AI factory，而是这个三阶段模型提供了一个自诊工具：你的企业处在哪个阶段？什么在阻止你进入下一阶段？
+
+## Software Factory：把重复工作组织成可验证的生产线（2026-12）
+
+[[20261217-databricks-omnigent-software-factories]] 将工厂描述为完整闭环：工作入口 → 编排与隔离执行 → 验证 → 人类审批 → 反馈改进。它区分 Orchestrator-worker、Fan-out 和 Long-lived specialist 三种协调模式，并用 Automations、Workflow、Kanban 与跨 Harness Memory 支撑事件触发、步骤顺序、运行可视化和跨会话经验复用。
+
+**机制增量**：可复制的工厂资产不是 Agent 数量，而是稳定任务边界、独立执行环境、依赖关系、确定性验收、人类决策点和反馈回路。Workflow 的价值在于让不可跳过的步骤可见且可调试；跨 Harness Memory 的价值在于减少重复失败，但写入记忆的规则与策略仍应经过审查。
+
+**证据边界**：Databricks 报告 700+ 工厂、月合并 46,000 PR，以及多个自主处理比例，均为厂商自报案例；“无需额外人工迭代”不等于无人审批或无人承担发布责任，PR 数量也不等于净业务价值。应独立观察变更质量、回滚、事故、长期维护成本和业务终态。
+
+[[20261217-databricks-enterprise-wide-context]] 进一步指出，工厂要跨部门复制能力，需要共享且受权限治理的业务语义；但共享上下文不应演变成无差别的全局记忆。
 
 ## 结论
 

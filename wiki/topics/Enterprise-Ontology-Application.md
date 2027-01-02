@@ -3,7 +3,7 @@ type: topic
 title: Enterprise-Ontology-Application
 definition: "企业级本体应用：以可治理的业务概念、关系及规则辅助 Agent 理解与推理；需独立验证事实、业务约束、权限和外部结果。"
 created: 2026-04-20
-updated: 2026-12-31
+updated: 2027-01-02
 evidence_level: medium
 claim_type: mixed
 tags:
@@ -239,3 +239,19 @@ Databricks 将通用 Agent 缺少业务语义描述为可能需要更多 schema 
 ### Ontology 与 System of Record 的不同职责（2026-11）
 
 [[20261027-a16z-databricks-future-of-firm]] 将企业对象语义、权威来源、权限、评价及例外视为 Agent 运行的重要条件。**综合判断**：Ontology 解决对象含义、关系和冲突裁决依据；业务系统管理真实状态，权限系统控制动作，评测和反馈记录成败。统一语义不要求把所有系统合并为单一数据库；隔离分支不能替代跨系统副作用控制。本文是投资机构的架构论述，未独立验证产品能力。
+
+## 2026-12：企业上下文与数据语义工程的三种实现补充
+
+### 横向企业上下文
+
+[[20261217-databricks-enterprise-wide-context]] 主张将业务语义作为横向资产，而非为每个部门和 Agent 项目各自建立上下文孤岛。其关键补充是上下文必须与数据权限一起治理，并结合企业整体、个人角色与工作情境。该文为厂商访谈，没有独立量化横向本体对准确率或成本的增益；因此应将其视为组织设计主张，而非已验证的普遍结论。
+
+### 从业务本体到可执行指标语义
+
+[[20261217-xiaohongshu-data-development-ontology]] 给出更细的数据工程分层：本体层表达业务对象和关系，语义层表达指标唯一身份、计算口径、时间粒度、过滤、维度和多条物理取数路线，物理层承载表、字段与 ETL。其重要方法是从生产逻辑提取血缘，再通过候选召回、结构化口径比较、数值对账和业务 Owner 审核处理指标对齐。相似度阈值只用于召回，不证明语义等价；结构片段相同也不证明完整 SQL 等价。
+
+### 可移植的 Build / Answer / Evaluate / Exchange
+
+[[20261217-nvidia-auto-ontology-business-context]] 将本体工具链拆为 Build、Answer、Evaluate、Exchange：从数据库元数据生成草案、通过 MCP/REST 提供业务语义、与 schema-only baseline 对照评估、使用 Apache Ossie YAML 交换定义。其公开 benchmark 成绩属于完整系统在特定设置下的结果，不能归因于 Ontology 单独作用；绝对成功率也提醒我们，语义 grounding 不能替代完整 Agent 评测。
+
+**跨来源综合**：三篇材料共同支持“从 schema 与文档走向可治理业务语义”的方向，但强调的层次不同：Databricks 讨论企业级横向上下文治理，小红书展示指标语义与生产逻辑对齐，NVIDIA 提供可复用工具链和 baseline 评估。它们不共同证明必须采用知识图谱或某种统一平台。最小充分实现应围绕高价值业务问题，确保概念、指标、数据路径、权限、证据和回归评测形成闭环。

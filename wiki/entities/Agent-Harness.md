@@ -6,7 +6,7 @@ aliases:
   - agent harness
 definition: "包装 LLM 的完整软件基础设施——编排循环、工具、记忆、上下文管理、状态持久化、错误处理和护栏，将无状态 LLM 转变为有状态的 Agent。Addy Osmani (2026) 总结公式：**coding agent = AI model(s) + harness**。"
 created: 2026-05-11
-updated: 2026-12-30
+updated: 2027-01-02
 evidence_level: high
 claim_type: mixed
 tags:
@@ -755,3 +755,9 @@ Prime Agent 将迁移任务编排成有限状态机：Planner 固化 feature 规
 [[20261203-latentspace-grok-bot-1-0]]（38:44–45:46）将 Grok Bot 描述为相对轻量的 Harness：接收自然语言意图、汇聚个人/团队上下文、调用 Skills，并把重型编码任务交给 Cursor Cloud Agents。受访者称每个 Bot 有自己的云端计算机、Linux VM、终端和浏览器；官方 [Grok Bot 1.0 发布说明](https://x.ai/news/grok-bot-1-0)确认了浏览器及复杂任务能力，但本轮未独立验证 VM 的隔离、资源边界和全部插件兼容性。
 
 **综合判断**：可将产品入口与执行 Harness 分开：入口负责意图澄清、上下文检索、路由和结果沟通；专业 Harness 负责领域工具、状态管理、验证和失败恢复。一个轻量个人 Agent 可以成为多个专业 Agent 的前门，不必复制所有执行能力。模型进步可能减少临时 Prompt/Skill 脚手架，但身份、权限、隔离、审计和责任边界不是可随模型升级一并删除的“能力补丁”。与 [[Personal-AI-Assistant]]、[[Human-Agent-Teams]] 互补。
+
+## 模型升级与长时自治：重新分配 Harness 职责（2026-12）
+
+[[20261216-claude-dev-rethinking-claude-code-best-practices]] 提醒：模型能力提升后，Harness 不应继续堆积旧模型需要的目录说明、逐步提示和全大写强调；但长时间无人监督会提高权限、隔离和验证的重要性。模型负责目标理解与规划，Harness/环境负责拒绝不可接受动作、限制凭据和网络范围，测试/CI 负责独立验收。应定期验证旧规则是否仍然有用，而不是无差别删除所有规则。
+
+[[20261217-databricks-omnigent-software-factories]] 展示跨 Harness 的工厂运行方式：Orchestrator-worker、Fan-out 和 Long-lived specialist 各自适用于不同工作形态；独立 worktree/sandbox、显式 workflow、状态看板与跨 Harness memory 共同支撑规模化执行。跨 Harness memory 的价值在于共享可迁移经验，不意味着所有 Agent 应共享身份、权限或业务状态。厂商报告的通过率、Token 和 PR 数字需按其内部口径理解，不能外推为普遍效果。

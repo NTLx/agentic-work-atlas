@@ -3,7 +3,7 @@ type: topic
 title: Verifiable Agent Engineering
 description: "可验证 Agent 工程：把 LLM 的非确定性推理关进可观察、可拒绝、可复现的工程系统"
 created: 2026-05-18
-updated: 2026-12-29
+updated: 2027-01-02
 evidence_level: high
 claim_type: mixed
 tags:
@@ -804,6 +804,14 @@ Task success
 - [[Agentic-Workflow-Token-Efficiency]]回答“生产级 Agent 工作流怎样控制可观测成本”。
 - [[Agent-Logic]]回答“企业工作流中的确定性结构怎样进入 Agent harness”。
 - 本 Topic 回答“这些模式怎样跨过 demo 与生产之间的断层”。
+
+## 长时自治：过程性指令应变薄，硬性边界应下沉（2026-12）
+
+[[20261216-claude-dev-rethinking-claude-code-best-practices]] 将模型、Harness 与 Environment 的责任重新分配：模型负责理解目标和选择步骤；Harness 负责权限分类、拒绝规则、Hooks、Session 编排；Environment 负责 Sandbox、凭据和网络隔离；测试与 CI 负责可重复的结果检查。
+
+**关键区分**：模型升级后应移除已经失效的 Prompt 仪式、重复提醒和旧模型补丁，但不能同步删除保护不可逆操作的 deny rules、凭据隔离、测试 Oracle、发布审批和独立验收。分类器仍属于概率机制；对于不可撤销副作用，必须有模型之外的硬边界。
+
+长时并行 Session 也不意味着验证可以后置：任务应有清晰完成标准、独立工作区、可见的中间状态和统一 CI；云端 Session 未必继承本地全部权限规则，需在实际运行环境核验。
 
 ## 结论
 
