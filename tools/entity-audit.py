@@ -216,18 +216,29 @@ def source_identities_for_reference(value, registry_items: dict) -> tuple[set[st
     target = targets[0].strip()
     explicit_summary = target.startswith("wiki/sources/")
     explicit_raw = target.startswith("raw/")
-    target_path = Path(target)
-    stem = target_path.stem if target_path.suffix else target_path.name
+    target_name = target.rsplit("/", 1)[-1]
+    if target_name.lower().endswith(".md"):
+        stem = target_name[:-3]
+    elif target_name.lower().endswith(".pdf"):
+        stem = target_name[:-4]
+    else:
+        stem = target_name
     if not stem:
         return set(), "missing"
 
     if explicit_summary:
-        summary_path = ROOT / (target if target_path.suffix else f"{target}.md")
+        summary_path = ROOT / (target if target_name.lower().endswith(".md") else f"{target}.md")
     else:
         summary_path = ROOT / "wiki" / "sources" / f"{stem}.md"
 
     summary_meta = read_frontmatter(summary_path) if summary_path.is_file() else {}
     registry_entry = registry_items.get(f"{stem}.md", {})
+    if not registry_entry:
+        matching_entries = [
+            entry for raw_file, entry in registry_items.items() if Path(raw_file).stem == stem
+        ]
+        if len(matching_entries) == 1:
+            registry_entry = matching_entries[0]
     if summary_meta.get("type") == "source-summary":
         key = summary_meta.get("canonical_key")
         if isinstance(key, str) and key.strip():
@@ -242,7 +253,10 @@ def source_identities_for_reference(value, registry_items: dict) -> tuple[set[st
 
     raw_candidates = []
     if explicit_raw:
-        raw_candidates.append(ROOT / (target if target_path.suffix else f"{target}.md"))
+        if target_name.lower().endswith((".md", ".pdf")):
+            raw_candidates.append(ROOT / target)
+        else:
+            raw_candidates.extend((ROOT / f"{target}.md", ROOT / f"{target}.pdf"))
     else:
         raw_candidates.extend((ROOT / "raw" / f"{stem}.md", ROOT / "raw" / f"{stem}.pdf"))
     raw_meta = next((read_frontmatter(path) for path in raw_candidates if path.is_file()), {})

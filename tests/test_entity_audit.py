@@ -275,6 +275,7 @@ def test_independent_source_count_deduplicates_canonical_works(tmp_path, monkeyp
         "Paper-One-Alt": "canonical_key: paper-one\ncanonical_url: https://example.org/one-version",
         "Paper-Two": "canonical_url: https://example.org/two/",
         "Paper-Two-Section": "canonical_url: https://example.org/two/#section",
+        "Paper-Dotted.15304": "canonical_url: https://example.org/arxiv/15304",
         "Capture-Only": "source_identity: capture:sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
         "Registry-Backed": "",
     }
@@ -298,13 +299,14 @@ def test_independent_source_count_deduplicates_canonical_works(tmp_path, monkeyp
             "[[Paper-One-Alt]]",
             "[[Paper-Two]]",
             "[[Paper-Two-Section]]",
+            "[[Paper-Dotted.15304]]",
             "[[Capture-Only]]",
             "[[Missing-Summary]]",
             "[[Registry-Backed]]",
         ]
     }
     registry_items = {
-        "Registry-Backed.md": {"canonical_url": "https://example.org/registry-work"}
+        "Registry-Backed.pdf": {"canonical_url": "https://example.org/registry-work"}
     }
 
     independent, identity_unknown, unresolved = entity_audit.independent_source_counts(data, registry_items)
@@ -312,7 +314,7 @@ def test_independent_source_count_deduplicates_canonical_works(tmp_path, monkeyp
         {"source_raw": ["[[Composite]]"]}, {}
     )
 
-    assert independent == 3  # canonical_key, normalized URL, and Registry URL
+    assert independent == 4  # canonical_key, normalized URLs, dotted stem, and Registry URL
     assert identity_unknown == 1  # capture identity is not an independent work
     assert unresolved == 1  # missing Summary target
     assert raw_composite == 2
