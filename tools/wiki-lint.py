@@ -898,13 +898,17 @@ def check_source_summary_state() -> list[Issue]:
         registry_state = COMPILE_REGISTRY.raw_state(entry)
         registry_storage = COMPILE_REGISTRY.raw_storage(entry)
         summary_storage = data.get("raw_storage", "git")
-        if entry.get("status") != "compiled":
+        registry_status = entry.get("status")
+        status_is_valid = registry_status == "compiled" or (
+            state == "removed" and registry_status == "skipped"
+        )
+        if not status_is_valid:
             issues.append(
                 Issue(
                     "source-summary-state",
                     path,
                     None,
-                    f"Source Summary 声明 raw_state={state}，但 Registry status={entry.get('status')!r} 而非 compiled ({raw_file})",
+                    f"Source Summary 声明 raw_state={state}，但 Registry status={registry_status!r} 与该状态不兼容 ({raw_file})",
                 )
             )
         if state != registry_state or summary_storage != registry_storage:

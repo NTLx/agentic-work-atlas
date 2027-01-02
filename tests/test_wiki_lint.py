@@ -1006,7 +1006,7 @@ def test_source_summary_full_index_and_removed_states_match_registry(tmp_path, m
                 },
                 "removed.md": {
                     "raw_file": "removed.md",
-                    "status": "compiled",
+                    "status": "skipped",
                     "raw_state": "removed",
                     "body_sha256": body_sha256("removed body"),
                     "summary_path": "wiki/sources/removed.md",

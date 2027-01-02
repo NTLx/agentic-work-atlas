@@ -253,7 +253,7 @@ Cloudflare 核验仅为经授权 API 的对象列表查询；三次 `List Object
 ### 实施结果与未改范围
 
 - 三个未归档 Summary 的 `source_raw` 兼容性保持，且不会增加 Raw/Registry 计数。
-- Lint 新增未归档 Summary 的身份、定位、明确未归档说明校验；带 `full` / `index` / `removed` 声明的 Summary 必须匹配 Registry。既有三种状态均有兼容测试。
+- Lint 新增未归档 Summary 的身份、定位、明确未归档说明校验；带 `full` / `index` / `removed` 声明的 Summary 必须匹配 Registry，并遵循 `removed/skipped` 的合法生命周期组合。三种状态均有兼容测试。
 - 未为 16 条引用批量修改 Entity 或 Source Summary；未提升 evidence level、刷新日期、补造作品身份、创建 Registry、写入 R2 或增加 Source Summary 入链。
 - 未强行关联 19 个未入链 Source Summary；未根据 73 个单来源统计降级、合并或删除 Entity。
 - 设计仍无独立关系数据库、关系类型系统或新索引层。
