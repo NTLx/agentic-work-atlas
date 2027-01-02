@@ -13,11 +13,13 @@ Entity 审计输出需要人工判断的复核/合并队列。
 from __future__ import annotations
 
 import argparse
+import json
 import re
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 
 import yaml
 
@@ -48,15 +50,13 @@ BUCKET_LABELS = {
     "keep-actor": "保留-人物",
     "strengthen": "增强",
     "review": "复核",
-    "merge-or-demote": "合并或降级",
 }
 
 BUCKET_MEANINGS = {
     "keep": "多源、已有主题承载，或处于图谱中心",
     "keep-actor": "人物/作者类 Entity，已验证则保留",
-    "strengthen": "概念有价值，但需要补来源或补链接",
-    "review": "单一来源，且缺少 topic/comparison 承载",
-    "merge-or-demote": "单一来源且无图谱入链，通常更适合合并或降级为来源内细节",
+    "strengthen": "审计启发式评分较低，需人工查看具体原因",
+    "review": "当前无其他 Wiki 页面入链；只提示人工判断导航需要",
 }
 
 
@@ -68,13 +68,17 @@ class Entity:
     aliases: list[str]
     definition: str
     tags: list[str]
-    source_count: int
+    independent_source_count: int
+    source_identity_unknown_refs: int
+    unresolved_source_refs: int
     related_count: int
     body_len: int
-    graph_in: int
-    topic_in: int
-    comparison_in: int
-    entity_in: int
+    topic_host_count: int
+    topic_body_mention_count: int
+    comparison_inbound_count: int
+    entity_inbound_count: int
+    source_inbound_count: int
+    other_inbound_count: int
     reasons: list[str]
     score: int
     bucket: str
@@ -91,18 +95,22 @@ class DuplicateCandidate:
     reason: str
 
 
-def read_frontmatter(path: Path) -> dict:
-    text = path.read_text(encoding="utf-8", errors="replace")
+def frontmatter_and_body(text: str) -> tuple[dict, str]:
     if not text.startswith("---\n"):
-        return {}
+        return {}, text
     end = text.find("\n---", 4)
     if end == -1:
-        return {}
+        return {}, text
     try:
         data = yaml.safe_load(text[4:end]) or {}
     except yaml.YAMLError:
-        return {}
-    return data if isinstance(data, dict) else {}
+        return {}, text[end + 4 :]
+    return (data if isinstance(data, dict) else {}), text[end + 4 :]
+
+
+def read_frontmatter(path: Path) -> dict:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    return frontmatter_and_body(text)[0]
 
 
 def as_list(value) -> list:
@@ -176,42 +184,152 @@ def duplicate_candidates(rows: list[Entity]) -> list[DuplicateCandidate]:
     return candidates
 
 
-def inbound_maps(entity_stems: set[str]) -> tuple[dict[str, set[str]], dict[str, set[str]], dict[str, set[str]], dict[str, set[str]]]:
-    graph: dict[str, set[str]] = defaultdict(set)
-    topics: dict[str, set[str]] = defaultdict(set)
-    comparisons: dict[str, set[str]] = defaultdict(set)
-    entities: dict[str, set[str]] = defaultdict(set)
+def metadata_link_targets(data: dict, field: str) -> set[str]:
+    values = "\n".join(str(item) for item in as_list(data.get(field)))
+    return set(wikilink_targets(values))
+
+
+def normalize_source_url(value: str) -> str | None:
+    try:
+        parsed = urlsplit(value.strip())
+    except ValueError:
+        return None
+    if parsed.scheme.lower() not in {"http", "https"} or not parsed.netloc:
+        return None
+    path = parsed.path.rstrip("/") or "/"
+    return urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), path, parsed.query, ""))
+
+
+def source_identities_for_reference(value, registry_items: dict) -> tuple[set[str], str]:
+    """Resolve one source_raw link to canonical work identities, if available.
+
+    A canonical_key groups versions of the same work. Otherwise a canonical URL
+    identifies one source. Capture hashes alone identify captured artifacts,
+    not independent works, so they remain unresolved for this metric.
+    """
+    if not isinstance(value, str):
+        return set(), "missing"
+    targets = wikilink_targets(value)
+    if len(targets) != 1:
+        return set(), "missing"
+
+    target = targets[0].strip()
+    explicit_summary = target.startswith("wiki/sources/")
+    explicit_raw = target.startswith("raw/")
+    target_path = Path(target)
+    stem = target_path.stem if target_path.suffix else target_path.name
+    if not stem:
+        return set(), "missing"
+
+    if explicit_summary:
+        summary_path = ROOT / (target if target_path.suffix else f"{target}.md")
+    else:
+        summary_path = ROOT / "wiki" / "sources" / f"{stem}.md"
+
+    summary_meta = read_frontmatter(summary_path) if summary_path.is_file() else {}
+    registry_entry = registry_items.get(f"{stem}.md", {})
+    if summary_meta.get("type") == "source-summary":
+        key = summary_meta.get("canonical_key")
+        if isinstance(key, str) and key.strip():
+            return {f"canonical_key:{key.strip()}"}, "canonical"
+        url = normalize_source_url(str(summary_meta.get("canonical_url") or ""))
+        if url:
+            return {f"url:{url}"}, "canonical"
+        url = normalize_source_url(str(registry_entry.get("canonical_url") or ""))
+        if url:
+            return {f"url:{url}"}, "canonical"
+        return set(), "unknown"
+
+    raw_candidates = []
+    if explicit_raw:
+        raw_candidates.append(ROOT / (target if target_path.suffix else f"{target}.md"))
+    else:
+        raw_candidates.extend((ROOT / "raw" / f"{stem}.md", ROOT / "raw" / f"{stem}.pdf"))
+    raw_meta = next((read_frontmatter(path) for path in raw_candidates if path.is_file()), {})
+    if raw_meta.get("type") != "raw":
+        return set(), "missing"
+
+    source_values = [str(item) for item in as_list(raw_meta.get("source")) if isinstance(item, str)]
+    identities = {
+        f"url:{url}"
+        for source in source_values
+        if (url := normalize_source_url(source)) is not None
+    }
+    status = "canonical" if source_values and len(identities) == len(source_values) else "unknown"
+    return identities, status
+
+
+def independent_source_counts(data: dict, registry_items: dict) -> tuple[int, int, int]:
+    identities: set[str] = set()
+    unknown_refs: set[str] = set()
+    unresolved_refs: set[str] = set()
+    for value in as_list(data.get("source_raw")):
+        resolved, status = source_identities_for_reference(value, registry_items)
+        identities.update(resolved)
+        if status == "unknown":
+            unknown_refs.add(str(value))
+        elif status == "missing":
+            unresolved_refs.add(str(value))
+    return len(identities), len(unknown_refs), len(unresolved_refs)
+
+
+def inbound_maps(entity_stems: set[str]) -> dict[str, dict[str, set[str]]]:
+    maps: dict[str, dict[str, set[str]]] = {
+        name: defaultdict(set)
+        for name in (
+            "topic_hosts",
+            "topic_body_mentions",
+            "comparisons",
+            "entities",
+            "sources",
+            "other",
+        )
+    }
 
     for path in (ROOT / "wiki").rglob("*.md"):
         if path.name == "lint-report.md":
             continue
         rel = path.relative_to(ROOT).as_posix()
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for target in wikilink_targets(text):
-            if target not in entity_stems or path == ENTITY_DIR / f"{target}.md":
+        data, body = frontmatter_and_body(path.read_text(encoding="utf-8", errors="replace"))
+        body_targets = set(wikilink_targets(body))
+
+        if "/topics/" in rel and data.get("type") == "topic":
+            category = "topic_body_mentions"
+            for target in metadata_link_targets(data, "related_entities"):
+                if target in entity_stems:
+                    maps["topic_hosts"][target].add(rel)
+        elif "/comparisons/" in rel and data.get("type") == "comparison":
+            category = "comparisons"
+            body_targets.update(metadata_link_targets(data, "related_entities"))
+        elif "/entities/" in rel and data.get("type") == "entity":
+            category = "entities"
+            body_targets.update(metadata_link_targets(data, "related_entities"))
+        elif "/sources/" in rel and data.get("type") == "source-summary":
+            category = "sources"
+        else:
+            category = "other"
+
+        for target in body_targets:
+            if target not in entity_stems or rel == f"wiki/entities/{target}.md":
                 continue
-            graph[target].add(rel)
-            if "/comparisons/" in rel:
-                comparisons[target].add(rel)
-            elif "/entities/" in rel:
-                entities[target].add(rel)
+            maps[category][target].add(rel)
 
-        if "/topics/" in rel:
-            data = read_frontmatter(path)
-            if data.get("type") == "topic":
-                for target in wikilink_targets(
-                    "\n".join(str(item) for item in as_list(data.get("related_entities")))
-                ):
-                    if target in entity_stems and path != ENTITY_DIR / f"{target}.md":
-                        topics[target].add(rel)
-
-    return graph, topics, comparisons, entities
+    return maps
 
 
-def classify(data: dict, body_len: int, graph_in: int, topic_in: int, comparison_in: int, entity_in: int) -> tuple[int, str, list[str]]:
+def classify(
+    data: dict,
+    body_len: int,
+    independent_source_count: int,
+    topic_host_count: int,
+    topic_body_mention_count: int,
+    comparison_inbound_count: int,
+    entity_inbound_count: int,
+    source_inbound_count: int,
+    other_inbound_count: int,
+) -> tuple[int, str, list[str]]:
     tags = [str(t) for t in as_list(data.get("tags"))]
     tags_lower = {t.lower() for t in tags}
-    source_count = len(as_list(data.get("source_raw")))
     related_count = len(as_list(data.get("related_entities")))
     is_person = "person" in tags_lower
 
@@ -221,21 +339,21 @@ def classify(data: dict, body_len: int, graph_in: int, topic_in: int, comparison
     if is_person:
         score += 25
         reasons.append("人物/作者类 Entity")
-    if source_count >= 2:
+    if independent_source_count >= 2:
         score += 20
-        reasons.append("多源支撑")
-    if topic_in > 0:
+        reasons.append("有多个可识别来源身份")
+    if topic_host_count > 0:
         score += 25
-        reasons.append("已有 topic 承载")
-    if comparison_in > 0:
+        reasons.append("已有正式 Topic 承载")
+    if comparison_inbound_count > 0:
         score += 15
-        reasons.append("已有 comparison 承载")
-    if entity_in >= 3:
+        reasons.append("被 Comparison 引用")
+    if entity_inbound_count >= 3:
         score += 10
-        reasons.append("Entity 图谱枢纽")
-    elif entity_in >= 1:
+        reasons.append("被多个 Entity 引用")
+    elif entity_inbound_count >= 1:
         score += 5
-        reasons.append("已有 Entity 入链")
+        reasons.append("被 Entity 引用")
     if related_count >= 3:
         score += 8
         reasons.append("related_entities 较丰富")
@@ -243,24 +361,23 @@ def classify(data: dict, body_len: int, graph_in: int, topic_in: int, comparison
         score += 5
         reasons.append("正文内容较充分")
 
-    if not is_person and source_count <= 1:
-        score -= 10
-        reasons.append("单一来源")
-    if not is_person and topic_in == 0 and comparison_in == 0:
-        score -= 12
-        reasons.append("缺少 topic/comparison 承载")
-    if not is_person and graph_in == 0:
-        score -= 18
-        reasons.append("无图谱入链")
-
     score = max(0, min(100, score))
 
+    has_inbound = any(
+        (
+            topic_host_count,
+            topic_body_mention_count,
+            comparison_inbound_count,
+            entity_inbound_count,
+            source_inbound_count,
+            other_inbound_count,
+        )
+    )
     if is_person:
         bucket = "keep-actor"
-    elif graph_in == 0 and source_count <= 1:
-        bucket = "merge-or-demote"
-    elif source_count <= 1 and topic_in == 0 and comparison_in == 0:
+    elif not has_inbound:
         bucket = "review"
+        reasons.append("当前无 Wiki 入链，仅提示人工判断导航需要")
     elif score >= 55:
         bucket = "keep"
     else:
@@ -290,22 +407,38 @@ def is_identity_row(row: Entity) -> bool:
     return row.identity_page or bool({tag.lower() for tag in row.tags} & {"person", "author"})
 
 
+def load_registry_items() -> dict:
+    path = ROOT / "state" / "raw-registry.json"
+    if not path.is_file():
+        return {}
+    registry = json.loads(path.read_text(encoding="utf-8"))
+    items = registry.get("items", {}) if isinstance(registry, dict) else {}
+    return items if isinstance(items, dict) else {}
+
+
 def audit_entities() -> list[Entity]:
     paths = sorted(ENTITY_DIR.glob("*.md"))
     stems = {p.stem for p in paths}
-    graph, topics, comparisons, entities = inbound_maps(stems)
+    inbound = inbound_maps(stems)
+    registry_items = load_registry_items()
     rows: list[Entity] = []
 
     for path in paths:
         data = read_frontmatter(path)
         text = path.read_text(encoding="utf-8", errors="replace")
+        independent_source_count, source_identity_unknown_refs, unresolved_source_refs = independent_source_counts(
+            data, registry_items
+        )
         score, bucket, reasons = classify(
             data,
             len(text),
-            len(graph[path.stem]),
-            len(topics[path.stem]),
-            len(comparisons[path.stem]),
-            len(entities[path.stem]),
+            independent_source_count,
+            len(inbound["topic_hosts"][path.stem]),
+            len(inbound["topic_body_mentions"][path.stem]),
+            len(inbound["comparisons"][path.stem]),
+            len(inbound["entities"][path.stem]),
+            len(inbound["sources"][path.stem]),
+            len(inbound["other"][path.stem]),
         )
         rows.append(
             Entity(
@@ -315,13 +448,17 @@ def audit_entities() -> list[Entity]:
                 aliases=[str(a) for a in as_list(data.get("aliases"))],
                 definition=str(data.get("definition") or ""),
                 tags=[str(t) for t in as_list(data.get("tags"))],
-                source_count=len(as_list(data.get("source_raw"))),
+                independent_source_count=independent_source_count,
+                source_identity_unknown_refs=source_identity_unknown_refs,
+                unresolved_source_refs=unresolved_source_refs,
                 related_count=len(as_list(data.get("related_entities"))),
                 body_len=len(text),
-                graph_in=len(graph[path.stem]),
-                topic_in=len(topics[path.stem]),
-                comparison_in=len(comparisons[path.stem]),
-                entity_in=len(entities[path.stem]),
+                topic_host_count=len(inbound["topic_hosts"][path.stem]),
+                topic_body_mention_count=len(inbound["topic_body_mentions"][path.stem]),
+                comparison_inbound_count=len(inbound["comparisons"][path.stem]),
+                entity_inbound_count=len(inbound["entities"][path.stem]),
+                source_inbound_count=len(inbound["sources"][path.stem]),
+                other_inbound_count=len(inbound["other"][path.stem]),
                 reasons=reasons,
                 score=score,
                 bucket=bucket,
@@ -331,6 +468,33 @@ def audit_entities() -> list[Entity]:
             )
         )
     return rows
+
+
+RELATIONSHIP_COLUMNS = (
+    "Entity",
+    "分数",
+    "独立来源",
+    "作品身份未确认",
+    "无效或不可解析来源目标",
+    "正式 Topic 承载",
+    "Topic 正文提及",
+    "Entity 入链",
+    "Source Summary 入链",
+    "Comparison 入链",
+    "其他入链",
+    "原因",
+)
+
+
+def relationship_table_line(row: Entity, issues: list[str] | None = None) -> str:
+    reason = ", ".join(issues if issues is not None else row.reasons)
+    return (
+        f"| [[{row.stem}]] | {row.score} | {row.independent_source_count} | "
+        f"{row.source_identity_unknown_refs} | {row.unresolved_source_refs} | {row.topic_host_count} | "
+        f"{row.topic_body_mention_count} | {row.entity_inbound_count} | "
+        f"{row.source_inbound_count} | {row.comparison_inbound_count} | "
+        f"{row.other_inbound_count} | {reason} |"
+    )
 
 
 def render_report(rows: list[Entity]) -> str:
@@ -357,7 +521,7 @@ def render_report(rows: list[Entity]) -> str:
         "| 分组 | 数量 | 含义 |",
         "|--------|-------|---------|",
     ]
-    for bucket in ("keep", "keep-actor", "strengthen", "review", "merge-or-demote"):
+    for bucket in ("keep", "keep-actor", "strengthen", "review"):
         lines.append(f"| {BUCKET_LABELS[bucket]} | {len(buckets[bucket])} | {BUCKET_MEANINGS[bucket]} |")
 
     lines.extend(
@@ -365,16 +529,14 @@ def render_report(rows: list[Entity]) -> str:
             "",
             "## 增强队列",
             "",
-            "这些页面已具备留存价值，但仍需要补来源、Topic/Comparison 承载或图谱连接；优先处理可由现有证据直接补齐的条目。",
+            "该队列按启发式评分排序，提示人工查看现有证据与知识结构；分数不是正确性或证据等级，不要求为增加来源或连接而修改页面。所有入链按唯一来源页面计数；独立来源数按作品身份去重。",
             "",
-            "| Entity | 分数 | 来源数 | 图谱入链 | Topic 入链 | Comparison 入链 | 原因 |",
-            "|--------|-------|---------|----------|----------|---------------|--------|",
+            "| " + " | ".join(RELATIONSHIP_COLUMNS) + " |",
+            "|" + "|".join(["--------"] * len(RELATIONSHIP_COLUMNS)) + "|",
         ]
     )
     for row in sorted(buckets["strengthen"], key=lambda r: (r.score, r.stem)):
-        lines.append(
-            f"| [[{row.stem}]] | {row.score} | {row.source_count} | {row.graph_in} | {row.topic_in} | {row.comparison_in} | {', '.join(row.reasons)} |"
-        )
+        lines.append(relationship_table_line(row))
 
     provenance_rows: list[tuple[Entity, list[str]]] = []
     for row in rows:
@@ -399,46 +561,58 @@ def render_report(rows: list[Entity]) -> str:
             "",
             "该队列是 advisory，不改变 Entity 价值分类，也不作为 wiki-lint blocking。概念 Entity 用 evidence_level / claim_type 标记当前证据身份；已由 validated_source / validated_at 证明身份的 Person/Actor Entity 不进入本表。",
             "",
-            "| Entity | 分数 | 来源数 | 图谱入链 | Topic 入链 | Provenance 问题 |",
-            "|--------|-------|---------|----------|----------|-----------------|",
+            "| " + " | ".join(RELATIONSHIP_COLUMNS) + " |",
+            "|" + "|".join(["--------"] * len(RELATIONSHIP_COLUMNS)) + "|",
         ]
     )
     for row, issues in sorted(
         provenance_rows,
-        key=lambda item: (-item[0].topic_in, -item[0].comparison_in, -item[0].graph_in, -item[0].score, item[0].stem),
+        key=lambda item: (
+            -item[0].topic_host_count,
+            -item[0].topic_body_mention_count,
+            -item[0].entity_inbound_count,
+            -item[0].score,
+            item[0].stem,
+        ),
     ):
-        lines.append(
-            f"| [[{row.stem}]] | {row.score} | {row.source_count} | {row.graph_in} | {row.topic_in} | {', '.join(issues)} |"
-        )
+        lines.append(relationship_table_line(row, issues))
 
     lines.extend(
         [
             "",
             "## 复核队列",
             "",
-            "这些页面不一定是错误条目，但需要人工/Agent 决策：补入 topic、合并到更大的页面，或降级为来源摘要中的细节。",
+            "这些 Entity 当前没有被其他 Wiki 页面入链。它们可能是合理的叶节点；本队列只提示人工判断发现路径与独立知识价值，不据此要求添加链接、合并、降级或删除。",
             "",
-            "| Entity | 分数 | 来源数 | 图谱入链 | Topic 入链 | 原因 |",
-            "|--------|-------|---------|----------|----------|--------|",
+            "| " + " | ".join(RELATIONSHIP_COLUMNS) + " |",
+            "|" + "|".join(["--------"] * len(RELATIONSHIP_COLUMNS)) + "|",
         ]
     )
     for row in sorted(buckets["review"], key=lambda r: (r.score, r.stem)):
-        lines.append(
-            f"| [[{row.stem}]] | {row.score} | {row.source_count} | {row.graph_in} | {row.topic_in} | {', '.join(row.reasons)} |"
-        )
+        lines.append(relationship_table_line(row))
 
+    unresolved_rows = [
+        row for row in rows if row.source_identity_unknown_refs or row.unresolved_source_refs
+    ]
     lines.extend(
         [
             "",
-            "## 合并或降级队列",
+            "## 来源身份与目标解析",
             "",
-            "| Entity | 分数 | 来源数 | 定义 |",
-            "|--------|-------|---------|------------|",
+            "作品身份未确认表示目标是有效 Source Summary / Raw，但没有可用于独立来源计数的 canonical_key 或 canonical_url；无效或不可解析表示目标无法解析为 Source Summary / Raw。捕获哈希只识别捕获物，不等同于独立作品身份。",
+            "",
+            "| Entity | 独立来源 | 作品身份未确认 | 无效或不可解析目标 |",
+            "|--------|----------|------------------|--------------------|",
         ]
     )
-    for row in sorted(buckets["merge-or-demote"], key=lambda r: (r.score, r.stem)):
-        definition = row.definition.replace("|", "/")
-        lines.append(f"| [[{row.stem}]] | {row.score} | {row.source_count} | {definition} |")
+    for row in sorted(
+        unresolved_rows,
+        key=lambda r: (-r.unresolved_source_refs, -r.source_identity_unknown_refs, r.stem),
+    ):
+        lines.append(
+            f"| [[{row.stem}]] | {row.independent_source_count} | "
+            f"{row.source_identity_unknown_refs} | {row.unresolved_source_refs} |"
+        )
 
     lines.extend(
         [
@@ -461,10 +635,12 @@ def render_report(rows: list[Entity]) -> str:
             "",
             "## 管控规则",
             "",
-            "- 新建 Entity 至少应满足两个正向信号：多源复用、topic/comparison 需要、跨来源冲突、稳定命名概念或高未来查询价值。",
-            "- 单一来源的细节默认写入来源摘要或 topic 小节，不默认建立 Entity。",
+            "- 本工具只提供人工复核线索。评分、单来源数量或入链数都不是 Entity 有效性的结论。",
+            "- 单一来源本身不能作为合并、降级或删除依据；先审查概念边界、来源质量、定义与复用价值。",
             "- 工具、产品、组织名只有在多次复用或具有直接架构重要性时才建立 Entity。",
-            "- 复核队列中的条目应在维护时补入 topic/comparison，或合并、降级。",
+            "- 只有 Topic.related_entities 表示正式 Topic 承载；Topic 正文提及单独计数，不与正式承载混算。",
+            "- Entity 入链、Source Summary 入链、Comparison 入链与其他页面入链分别统计；Source 入链不代表 Topic 整合或独立证据数。",
+            "- 独立来源数按 canonical_key 去重，其次按 canonical_url；捕获哈希或无效目标不会被误算为独立作品。",
             "",
             "```bash",
             "python3 tools/entity-audit.py --write-report",
@@ -491,7 +667,7 @@ def render_summary(rows: list[Entity]) -> str:
         "=" * 60,
         f"Entity 总数: {len(rows)}",
     ]
-    for bucket in ("keep", "keep-actor", "strengthen", "review", "merge-or-demote"):
+    for bucket in ("keep", "keep-actor", "strengthen", "review"):
         lines.append(f"{BUCKET_LABELS[bucket]}: {len(buckets[bucket])}")
     lines.append(f"疑似重复: {len(duplicates)}")
     provenance_count = sum(
@@ -508,13 +684,29 @@ def render_summary(rows: list[Entity]) -> str:
     lines.append(f"Legacy provenance 待复核: {provenance_count}")
 
     lines.append("")
-    lines.append("合并或降级候选:")
-    for row in sorted(buckets["merge-or-demote"], key=lambda r: (r.score, r.stem))[:20]:
-        lines.append(f"- {row.stem} (分数={row.score}, 来源数={row.source_count}, 图谱入链={row.graph_in})")
+    lines.append("关系指标（入链按唯一来源页面计数；独立来源按作品身份去重）:")
+    lines.append(
+        "- 独立来源数分布（不是处置标准）: "
+        f"0={sum(row.independent_source_count == 0 for row in rows)}, "
+        f"1={sum(row.independent_source_count == 1 for row in rows)}, "
+        f"2+={sum(row.independent_source_count >= 2 for row in rows)}"
+    )
+    lines.append(f"- 正式 Topic 承载: {sum(row.topic_host_count > 0 for row in rows)} Entity")
+    lines.append(f"- Topic 正文提及: {sum(row.topic_body_mention_count > 0 for row in rows)} Entity")
+    lines.append(f"- Entity 入链: {sum(row.entity_inbound_count > 0 for row in rows)} Entity")
+    lines.append(f"- Source Summary 入链: {sum(row.source_inbound_count > 0 for row in rows)} Entity")
+    lines.append(f"- Comparison 入链: {sum(row.comparison_inbound_count > 0 for row in rows)} Entity")
+    lines.append(f"- 其他 Wiki 入链: {sum(row.other_inbound_count > 0 for row in rows)} Entity")
+    lines.append(f"- 作品身份未确认的来源引用: {sum(row.source_identity_unknown_refs for row in rows)}")
+    lines.append(f"- 无效或不可解析来源目标: {sum(row.unresolved_source_refs for row in rows)}")
     lines.append("")
-    lines.append("复核候选:")
+    lines.append("无入链复核候选（不表示应合并、降级或删除）:")
     for row in sorted(buckets["review"], key=lambda r: (r.score, r.stem))[:30]:
-        lines.append(f"- {row.stem} (分数={row.score}, 来源数={row.source_count}, 图谱入链={row.graph_in}, Topic 入链={row.topic_in})")
+        lines.append(
+            f"- {row.stem} (独立来源={row.independent_source_count}, "
+            f"正式 Topic={row.topic_host_count}, Topic 正文={row.topic_body_mention_count}, "
+            f"Entity 入链={row.entity_inbound_count}, Source 入链={row.source_inbound_count})"
+        )
     return "\n".join(lines)
 
 

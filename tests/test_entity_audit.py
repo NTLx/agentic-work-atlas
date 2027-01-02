@@ -23,13 +23,17 @@ def make_entity(entity_audit, stem: str, title: str, aliases=None):
         aliases=aliases or [],
         definition="",
         tags=["concept"],
-        source_count=1,
+        independent_source_count=1,
+        source_identity_unknown_refs=0,
+        unresolved_source_refs=0,
         related_count=0,
         body_len=100,
-        graph_in=0,
-        topic_in=0,
-        comparison_in=0,
-        entity_in=0,
+        topic_host_count=0,
+        topic_body_mention_count=0,
+        comparison_inbound_count=0,
+        entity_inbound_count=0,
+        source_inbound_count=0,
+        other_inbound_count=0,
         reasons=[],
         score=50,
         bucket="review",
@@ -121,24 +125,24 @@ def test_render_report_lists_strengthen_entities():
     row = make_entity(entity_audit, "Needs-Strengthening", "Needs Strengthening", [])
     row.bucket = "strengthen"
     row.score = 42
-    row.source_count = 2
-    row.graph_in = 3
-    row.topic_in = 1
-    row.comparison_in = 0
+    row.independent_source_count = 2
+    row.entity_inbound_count = 3
+    row.topic_host_count = 1
+    row.comparison_inbound_count = 0
     row.reasons = ["来源较少"]
 
     report = entity_audit.render_report([row])
 
     assert "## 增强队列" in report
-    assert "| [[Needs-Strengthening]] | 42 | 2 | 3 | 1 | 0 | 来源较少 |" in report
+    assert "| [[Needs-Strengthening]] | 42 | 2 | 0 | 0 | 1 | 0 | 3 | 0 | 0 | 0 | 来源较少 |" in report
 
 
 def test_render_report_lists_legacy_provenance_gaps_but_skips_people():
     entity_audit = load_entity_audit()
     concept = make_entity(entity_audit, "Legacy-Concept", "Legacy Concept", [])
     concept.score = 36
-    concept.graph_in = 7
-    concept.topic_in = 1
+    concept.entity_inbound_count = 7
+    concept.topic_host_count = 1
 
     person = make_entity(entity_audit, "Example-Person", "Example Person", [])
     person.tags = ["person"]
@@ -146,7 +150,7 @@ def test_render_report_lists_legacy_provenance_gaps_but_skips_people():
     report = entity_audit.render_report([concept, person])
 
     assert "## Legacy provenance 队列" in report
-    assert "| [[Legacy-Concept]] | 36 | 1 | 7 | 1 | 缺 evidence_level, 缺 claim_type |" in report
+    assert "| [[Legacy-Concept]] | 36 | 1 | 0 | 0 | 1 | 0 | 7 | 0 | 0 | 0 | 缺 evidence_level, 缺 claim_type |" in report
     assert "[[Example-Person]]" not in report.split("## Legacy provenance 队列", 1)[1].split("## 复核队列", 1)[0]
 
 
@@ -182,52 +186,169 @@ def test_identity_page_detection_is_conservative_for_actor_entities():
     assert not entity_audit.is_identity_page(substantive_organization)
 
 
-def test_inbound_maps_separates_formal_topic_coverage_from_other_links(tmp_path, monkeypatch):
+def test_inbound_maps_keeps_topic_entity_source_and_other_relations_separate(tmp_path, monkeypatch):
     entity_audit = load_entity_audit()
     wiki = tmp_path / "wiki"
     entities_dir = wiki / "entities"
     entities_dir.mkdir(parents=True)
-    for stem in ("Topic-Owned", "Entity-Only", "Source-Only", "Isolated", "Multi-Topic", "Mentioned"):
+    stems = {
+        "Topic-Owned",
+        "Topic-Body",
+        "Entity-Only",
+        "Source-Only",
+        "Comparison-Only",
+        "Other-Only",
+        "Isolated",
+    }
+    for stem in stems:
+        body = "\n[[Isolated]]\n" if stem == "Isolated" else "\n"
         (entities_dir / f"{stem}.md").write_text(
-            f"---\ntype: entity\ntitle: {stem}\n---\n", encoding="utf-8"
+            f"---\ntype: entity\ntitle: {stem}\n---\n{body}", encoding="utf-8"
         )
 
     topics_dir = wiki / "topics"
     topics_dir.mkdir()
     (topics_dir / "Topic-One.md").write_text(
-        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n  - '[[Multi-Topic]]'\n---\n"
-        "Body mention: [[Mentioned]]\n",
+        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n  - '[[Topic-Owned]]'\n---\n"
+        "Formal relation also mentioned in prose: [[Topic-Owned]]. [[Topic-Body]]\n"
+        "```markdown\n[[Other-Only]]\n```\n",
         encoding="utf-8",
     )
     (topics_dir / "Topic-Two.md").write_text(
-        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n  - '[[Multi-Topic]]'\n---\n",
+        "---\ntype: topic\nrelated_entities:\n  - '[[Topic-Owned]]'\n---\n",
         encoding="utf-8",
     )
 
     (entities_dir / "Peer.md").write_text(
-        "---\ntype: entity\ntitle: Peer\n---\n[[Entity-Only]]\n", encoding="utf-8"
+        "---\ntype: entity\ntitle: Peer\nrelated_entities:\n  - '[[Entity-Only]]'\n---\n"
+        "[[Entity-Only]] and again [[Entity-Only]]\n",
+        encoding="utf-8",
     )
     sources_dir = wiki / "sources"
     sources_dir.mkdir()
-    (sources_dir / "Source.md").write_text(
-        "---\ntype: source-summary\ntitle: Source\n---\n[[Source-Only]]\n", encoding="utf-8"
+    for name in ("Source-One", "Source-Two"):
+        (sources_dir / f"{name}.md").write_text(
+            "---\ntype: source-summary\ntitle: Source\nsource_raw: ['[[Source-Only]]']\n---\n"
+            "[[Source-Only]] and again [[Source-Only]]\n",
+            encoding="utf-8",
+        )
+    comparisons_dir = wiki / "comparisons"
+    comparisons_dir.mkdir()
+    (comparisons_dir / "Comparison.md").write_text(
+        "---\ntype: comparison\ntitle: Comparison\n---\n[[Comparison-Only]]\n",
+        encoding="utf-8",
     )
+    research_dir = wiki / "research" / "research-logs"
+    research_dir.mkdir(parents=True)
+    (research_dir / "Log.md").write_text("Research mentions [[Other-Only]].\n", encoding="utf-8")
 
     monkeypatch.setattr(entity_audit, "ROOT", tmp_path)
     monkeypatch.setattr(entity_audit, "ENTITY_DIR", entities_dir)
-    graph, topics, comparisons, entities = entity_audit.inbound_maps(
-        {"Topic-Owned", "Entity-Only", "Source-Only", "Isolated", "Multi-Topic", "Mentioned"}
+    inbound = entity_audit.inbound_maps(stems)
+
+    assert inbound["topic_hosts"]["Topic-Owned"] == {
+        "wiki/topics/Topic-One.md",
+        "wiki/topics/Topic-Two.md",
+    }
+    assert inbound["topic_body_mentions"]["Topic-Owned"] == {"wiki/topics/Topic-One.md"}
+    assert inbound["topic_hosts"]["Topic-Body"] == set()
+    assert inbound["topic_body_mentions"]["Topic-Body"] == {"wiki/topics/Topic-One.md"}
+    assert inbound["entities"]["Entity-Only"] == {"wiki/entities/Peer.md"}
+    assert inbound["sources"]["Source-Only"] == {
+        "wiki/sources/Source-One.md",
+        "wiki/sources/Source-Two.md",
+    }
+    assert inbound["comparisons"]["Comparison-Only"] == {"wiki/comparisons/Comparison.md"}
+    assert inbound["other"]["Other-Only"] == {"wiki/research/research-logs/Log.md"}
+    assert inbound["sources"]["Source-Only"] and not inbound["topic_hosts"]["Source-Only"]
+    assert not inbound["topic_hosts"]["Isolated"]
+    assert not inbound["entities"]["Isolated"]
+
+
+def test_independent_source_count_deduplicates_canonical_works(tmp_path, monkeypatch):
+    entity_audit = load_entity_audit()
+    sources_dir = tmp_path / "wiki" / "sources"
+    sources_dir.mkdir(parents=True)
+
+    summaries = {
+        "Paper-One": "canonical_key: paper-one\ncanonical_url: https://example.org/one",
+        "Paper-One-Alt": "canonical_key: paper-one\ncanonical_url: https://example.org/one-version",
+        "Paper-Two": "canonical_url: https://example.org/two/",
+        "Paper-Two-Section": "canonical_url: https://example.org/two/#section",
+        "Capture-Only": "source_identity: capture:sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "Registry-Backed": "",
+    }
+    for stem, fields in summaries.items():
+        (sources_dir / f"{stem}.md").write_text(
+            f"---\ntype: source-summary\ntitle: {stem}\n{fields}\n---\nSummary.\n",
+            encoding="utf-8",
+        )
+    raw_dir = tmp_path / "raw"
+    raw_dir.mkdir()
+    (raw_dir / "Composite.md").write_text(
+        "---\ntype: raw\nsource:\n  - https://example.org/a\n  - https://example.org/b\n---\nRaw.\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(entity_audit, "ROOT", tmp_path)
+
+    data = {
+        "source_raw": [
+            "[[Paper-One]]",
+            "[[Paper-One]]",
+            "[[Paper-One-Alt]]",
+            "[[Paper-Two]]",
+            "[[Paper-Two-Section]]",
+            "[[Capture-Only]]",
+            "[[Missing-Summary]]",
+            "[[Registry-Backed]]",
+        ]
+    }
+    registry_items = {
+        "Registry-Backed.md": {"canonical_url": "https://example.org/registry-work"}
+    }
+
+    independent, identity_unknown, unresolved = entity_audit.independent_source_counts(data, registry_items)
+    raw_composite, raw_identity_unknown, raw_unresolved = entity_audit.independent_source_counts(
+        {"source_raw": ["[[Composite]]"]}, {}
     )
 
-    assert len(topics["Topic-Owned"]) == 2
-    assert len(topics["Multi-Topic"]) == 2
-    assert "Mentioned" not in topics
-    assert len(graph["Mentioned"]) == 1  # Topic body link is graph connectivity, not Topic ownership.
+    assert independent == 3  # canonical_key, normalized URL, and Registry URL
+    assert identity_unknown == 1  # capture identity is not an independent work
+    assert unresolved == 1  # missing Summary target
+    assert raw_composite == 2
+    assert raw_identity_unknown == 0
+    assert raw_unresolved == 0
 
-    assert graph["Entity-Only"] == {"wiki/entities/Peer.md"}
-    assert entities["Entity-Only"] == {"wiki/entities/Peer.md"}
-    assert graph["Source-Only"] == {"wiki/sources/Source.md"}
-    assert not topics["Source-Only"] and not entities["Source-Only"]
 
-    assert graph["Isolated"] == set()
-    assert not topics["Isolated"] and not comparisons["Isolated"] and not entities["Isolated"]
+def test_single_source_does_not_change_isolated_review_to_demotion():
+    entity_audit = load_entity_audit()
+    data = {"tags": ["concept"], "related_entities": []}
+    args = (data, 300)
+
+    one_source = entity_audit.classify(*args, 1, 0, 0, 0, 0, 0, 0)
+    no_source = entity_audit.classify(*args, 0, 0, 0, 0, 0, 0, 0)
+    topic_body_only = entity_audit.classify(*args, 1, 0, 1, 0, 0, 0, 0)
+    formally_hosted = entity_audit.classify(*args, 1, 1, 0, 0, 0, 0, 0)
+
+    assert one_source[0] == no_source[0]
+    assert one_source[1] == no_source[1] == "review"
+    assert "单一来源" not in " ".join(one_source[2])
+    assert topic_body_only[1] != "review"
+    assert formally_hosted[1] == "keep"
+
+
+def test_report_names_each_relationship_metric_and_has_no_demotion_queue():
+    entity_audit = load_entity_audit()
+    row = make_entity(entity_audit, "Metric-Entity", "Metric Entity", [])
+    report = entity_audit.render_report([row])
+
+    assert "独立来源" in report
+    assert "正式 Topic 承载" in report
+    assert "Topic 正文提及" in report
+    assert "Entity 入链" in report
+    assert "Source Summary 入链" in report
+    assert "## 合并或降级队列" not in report
+    assert "单一来源本身不能作为合并、降级或删除依据" in report
+
+    summary = entity_audit.render_summary([row])
+    assert "独立来源数分布（不是处置标准）" in summary
