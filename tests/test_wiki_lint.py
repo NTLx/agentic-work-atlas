@@ -803,6 +803,89 @@ source_raw:
     assert "removed.pdf" in issues[0].message
 
 
+def test_source_raw_accepts_raw_type_target(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    write_note(tmp_path / "raw" / "evidence.md", "type: raw\n", "原始材料")
+    write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        'type: entity\nsource_raw:\n  - "[[evidence]]"\n',
+    )
+
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "RAW", tmp_path / "raw")
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+    monkeypatch.setattr(wiki_lint, "INDEX", tmp_path / "index.md")
+
+    assert wiki_lint.check_source_raw() == []
+
+
+def test_source_raw_uses_registry_to_resolve_git_raw_over_same_stem_summary(
+    tmp_path, monkeypatch
+):
+    wiki_lint = load_wiki_lint()
+    write_note(tmp_path / "raw" / "evidence.md", "type: raw\n", "原始材料")
+    write_note(
+        tmp_path / "wiki" / "sources" / "evidence.md",
+        "type: source-summary\n",
+        "来源解读",
+    )
+    write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        'type: entity\nsource_raw:\n  - "[[evidence]]"\n',
+    )
+    write_registry(
+        tmp_path,
+        {
+            "version": 1,
+            "updated_at": "2026-06-28T12:30:00+08:00",
+            "items": {
+                "evidence.md": {
+                    "raw_file": "evidence.md",
+                    "status": "compiled",
+                    "raw_state": "full",
+                    "body_sha256": body_sha256("原始材料"),
+                    "summary_path": "wiki/sources/evidence.md",
+                    "canonical_url": "https://example.com/evidence",
+                    "updated_at": "2026-06-28T12:10:00+08:00",
+                }
+            },
+        },
+    )
+
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "RAW", tmp_path / "raw")
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+    monkeypatch.setattr(wiki_lint, "INDEX", tmp_path / "index.md")
+
+    assert wiki_lint.check_source_raw() == []
+
+
+def test_source_raw_rejects_research_log_target(tmp_path, monkeypatch):
+    wiki_lint = load_wiki_lint()
+    (tmp_path / "raw").mkdir()
+    write_note(
+        tmp_path / "wiki" / "research" / "research-logs" / "meeting-notes.md",
+        "type: research-log\n",
+        "研究记录",
+    )
+    write_note(
+        tmp_path / "wiki" / "entities" / "Example.md",
+        'type: entity\nsource_raw:\n  - "[[meeting-notes]]"\n',
+    )
+
+    monkeypatch.setattr(wiki_lint, "ROOT", tmp_path)
+    monkeypatch.setattr(wiki_lint, "RAW", tmp_path / "raw")
+    monkeypatch.setattr(wiki_lint, "WIKI", tmp_path / "wiki")
+    monkeypatch.setattr(wiki_lint, "INDEX", tmp_path / "index.md")
+
+    issues = wiki_lint.check_source_raw()
+
+    assert len(issues) == 1
+    assert issues[0].category == "source_raw"
+    assert "目标必须是 Raw 或 Source Summary" in issues[0].message
+    assert "research-log" in issues[0].message
+
+
 def test_relations_valid_entity_to_entity_passes(tmp_path, monkeypatch):
     wiki_lint = load_wiki_lint()
     (tmp_path / "wiki" / "entities").mkdir(parents=True)

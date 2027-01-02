@@ -234,6 +234,50 @@ def target_exists(target: str, stems: set[str], rels: set[str]) -> bool:
     return target in stems or target in rels
 
 
+def source_raw_target_index() -> dict[str, list[Path]]:
+    """Index concrete files by the short and path forms accepted by wikilinks."""
+    targets: dict[str, list[Path]] = {}
+    for candidate in dict.fromkeys(markdown_files()):
+        for key in (
+            candidate.stem,
+            candidate.relative_to(ROOT).with_suffix("").as_posix(),
+        ):
+            targets.setdefault(key, []).append(candidate)
+    return targets
+
+
+def source_raw_target_for_registry(
+    target: str, registry_by_stem: dict[str, list[tuple[str, dict]]]
+) -> tuple[Path | None, bool, bool]:
+    """Resolve source_raw to the registered Raw or Source Summary when possible.
+
+    The boolean identifies a removed registry record. Registry storage state is
+    needed because Git full sources resolve to Raw while R2 and indexed sources
+    resolve to their Source Summary, often sharing the same short link stem.
+    """
+    basename = target.rsplit("/", 1)[-1]
+    entries = registry_by_stem.get(basename, [])
+    if len(entries) != 1:
+        return None, False, False
+
+    raw_file, entry = entries[0]
+    state = COMPILE_REGISTRY.raw_state(entry)
+    if state == "removed":
+        return None, True, True
+    if state == "full" and COMPILE_REGISTRY.raw_storage(entry) == "git":
+        expected = RAW / raw_file
+    else:
+        summary_path = entry.get("summary_path")
+        expected = ROOT / summary_path if isinstance(summary_path, str) else None
+    if expected is None or not expected.is_file():
+        return None, False, True
+
+    expected_target = expected.relative_to(ROOT).with_suffix("").as_posix()
+    if target not in {expected.stem, expected_target}:
+        return None, False, True
+    return expected, False, True
+
+
 def line_number(text: str, pos: int) -> int:
     return text.count("\n", 0, pos) + 1
 
@@ -646,12 +690,10 @@ def check_source_raw() -> list[Issue]:
         registry = COMPILE_REGISTRY.load_registry(ROOT)
     except (json.JSONDecodeError, ValueError):
         registry = {"items": {}}
-    states_by_stem: dict[str, set[str]] = {}
+    registry_by_stem: dict[str, list[tuple[str, dict]]] = {}
     for raw_file, entry in registry.get("items", {}).items():
-        states_by_stem.setdefault(Path(raw_file).stem, set()).add(
-            entry.get("raw_state", "full")
-        )
-
+        registry_by_stem.setdefault(Path(raw_file).stem, []).append((raw_file, entry))
+    target_index = source_raw_target_index()
     for path in sorted(WIKI.rglob("*.md")):
         data, err = load_frontmatter(path)
         if err or not data:
@@ -664,10 +706,56 @@ def check_source_raw() -> list[Issue]:
             if not target_exists(target, stems, rels):
                 issues.append(Issue("source_raw", path, None, f"source_raw 目标不存在: {item}"))
                 continue
-            target_states = states_by_stem.get(Path(target).stem, set())
-            if target_states == {"removed"}:
+            resolved, removed, has_registry_record = source_raw_target_for_registry(
+                target, registry_by_stem
+            )
+            if removed:
                 issues.append(
                     Issue("source_raw", path, None, f"source_raw 引用了已移除 Evidence: {item}")
+                )
+                continue
+            if has_registry_record and resolved is None:
+                issues.append(
+                    Issue(
+                        "source_raw",
+                        path,
+                        None,
+                        f"source_raw 目标与 Registry 存储位置不一致: {item}",
+                    )
+                )
+                continue
+
+            candidates = [resolved] if resolved is not None else target_index.get(target, [])
+            if len(candidates) != 1:
+                issues.append(
+                    Issue(
+                        "source_raw",
+                        path,
+                        None,
+                        f"source_raw 目标类型无法唯一解析: {item}",
+                    )
+                )
+                continue
+
+            target_path = candidates[0]
+            is_raw_file = target_path.is_relative_to(RAW)
+            is_source_summary = target_path.parent == WIKI / "sources"
+            if target_path.suffix.lower() == ".pdf" and is_raw_file:
+                continue
+            target_meta, target_err = load_frontmatter(target_path)
+            if target_err or not (
+                (is_raw_file and target_meta.get("type") == "raw")
+                or (is_source_summary and target_meta.get("type") == "source-summary")
+            ):
+                actual_type = target_meta.get("type") if target_meta else None
+                actual_type = actual_type or "未声明来源类型"
+                issues.append(
+                    Issue(
+                        "source_raw",
+                        path,
+                        None,
+                        f"source_raw 目标必须是 Raw 或 Source Summary，实际为 {actual_type}: {item}",
+                    )
                 )
     return issues
 
