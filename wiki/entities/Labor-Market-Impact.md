@@ -22,7 +22,7 @@ source_raw:
   - "[[20260702-ai-layoffs-reversed]]"
   - "[[the-ai-jobs-transition-framework-for-the-eu]]"
   - "[[How to 10x Your Value in the AI Era — Kunal Shah]]"
-  - "[[20260727-openai-work-at-the-frontier.pdf]]"
+  - "[[20260727-openai-work-at-the-frontier]]"
   - "[[20260901-nyfed-businesses-ai-transform-work-not-cut-jobs]]"
   - "[[20260324-atlanta-fed-firm-data-on-ai]]"
   - "[[20260624-prompting-change-denmark-ai-adoption]]"

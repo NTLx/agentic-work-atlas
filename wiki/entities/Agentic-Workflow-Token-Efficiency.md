@@ -33,7 +33,7 @@ source_raw:
   - "[[20260528-corporate-america-ai-rationing]]"
   - "[[20260606-the-minimill-of-ai]]"
   - "[[Designing the hf CLI as an agent-optimized way to work with the Hub]]"
-  - "[[202605-code-cleanliness-coding-agents-minimal-pair.pdf]]"
+  - "[[202605-code-cleanliness-coding-agents-minimal-pair]]"
   - "[[20260813-pl-tokens-token-efficiency]]"
   - "[[20260828-uber-software-factory]]"
   - "[[20260924-claude-opus-5-5-context-cost]]"

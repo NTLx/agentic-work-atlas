@@ -16,7 +16,6 @@ related_entities:
   - "[[Delegative-UI]]"
   - "[[Coding-Agent-Security-Audit]]"
   - "[[Augmentation-Trap]]"
-  - "[[Agent-Governance]]"
 ---
 
 # 不可外包残差：AI 时代人的五个最后堡垒

@@ -18,7 +18,7 @@ related_entities:
   - '[[Agent-Environment-Misalignment]]'
 source_raw:
   - '[[building-effective-agents-complete]]'
-  - '[[20260801-align-agent-environment-interface.pdf]]'
+  - '[[20260801-align-agent-environment-interface]]'
   - '[[20260930-latentspace-devday-2026]]'
 ---
 

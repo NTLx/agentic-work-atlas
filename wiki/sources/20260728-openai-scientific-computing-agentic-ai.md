@@ -16,7 +16,7 @@ raw_storage: r2
 
 # Scientific computing in the age of agentic AI（摘要版）
 
-> OpenAI 官方页面（2026-07-28）：八个 agent 辅助科学计算项目（主要基因组学/生命科学）探索性 field report 的**摘要版**；官网明确链接 [55 页报告 PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)。两者是同一报告的不同发表载体，不是两份独立研究；网页保留作导航及发布说明。核心主张：报告认为在所选项目中，coding agent 使实现约束有所缓解，验证仍为重要瓶颈；研究者角色从实现转向验证与编排；实现成本降低带来重写泛滥风险，stewardship 成为必要条件。**完整 55 页报告（8 个项目团队一手案例 + 经济学估算）已收录并编译：[[20260728-openai-scientific-computing-field-report.pdf]]，细节与证据链以完整版 source summary 为准**。证据等级：medium（OpenAI 推广 Codex——8 案中 5 个 Codex 独用、3 个 Codex+Claude Code，为与产品利益相关的厂商来源；报告自认 retrospective and exploratory，无对照组）。
+> OpenAI 官方页面（2026-07-28）：八个 agent 辅助科学计算项目（主要基因组学/生命科学）探索性 field report 的**摘要版**；官网明确链接 [55 页报告 PDF](https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf)。两者是同一报告的不同发表载体，不是两份独立研究；网页保留作导航及发布说明。核心主张：报告认为在所选项目中，coding agent 使实现约束有所缓解，验证仍为重要瓶颈；研究者角色从实现转向验证与编排；实现成本降低带来重写泛滥风险，stewardship 成为必要条件。**完整 55 页报告（8 个项目团队一手案例 + 经济学估算）已收录并编译：[[20260728-openai-scientific-computing-field-report]]，细节与证据链以完整版 source summary 为准**。证据等级：medium（OpenAI 推广 Codex——8 案中 5 个 Codex 独用、3 个 Codex+Claude Code，为与产品利益相关的厂商来源；报告自认 retrospective and exploratory，无对照组）。
 
 ## 编译摘要
 
@@ -36,7 +36,7 @@ raw_storage: r2
 
 ### 3. 对标
 
-- **与完整版的关系**: 本 source 是摘要；案例细节、验证机制论证、stewardship 经济学估算全部在完整版 [[20260728-openai-scientific-computing-field-report.pdf]]——编译产物（entity 更新）主要锚定完整版，本页只做命题索引
+- **与完整版的关系**: 本 source 是摘要；案例细节、验证机制论证、stewardship 经济学估算全部在完整版 [[20260728-openai-scientific-computing-field-report]]——编译产物（entity 更新）主要锚定完整版，本页只做命题索引
 - **库内定位**: 角色转变 ↔ [[Captain-Mindset]]（第三例：数据团队/工程师之外，研究者从 sailor 到 captain）；验证瓶颈 ↔ [[Agent-Verification]]；语言迁移案例 ↔ [[AI-Assisted-Port]]（Bun 之外的多案例验证）；last-mile ↔ [[Grindability-vs-Verifiability]] 的边界条件
 - **层次区分**: 本材料是"AI 作为科学软件的工程师"（基础设施层），不同于 [[Scientific-Discovery-AI]] 的"AI 作为科学家"（发现层）——前者降低后者的工具摩擦，但不直接产生科学发现（综合判断）
 
@@ -46,7 +46,7 @@ raw_storage: r2
 
 ### 关联概念
 
-- [[20260728-openai-scientific-computing-field-report.pdf]] — 完整 55 页报告（本摘要的论证来源）
+- [[20260728-openai-scientific-computing-field-report]] — 完整 55 页报告（本摘要的论证来源）
 - [[AI-Assisted-Port]] — 8 案中的语言迁移/重写案例（MHCflurry TF→PyTorch、rustar-aligner C/C++→Rust 等）
 - [[Agent-Verification]] — 验证成为瓶颈：agent 出错时照样自信，验证 harness 本身也会出错
 - [[Captain-Mindset]] — 研究者角色转型第三例（实现 → 验证与编排）

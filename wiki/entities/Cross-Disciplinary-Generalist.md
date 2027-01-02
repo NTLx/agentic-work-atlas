@@ -23,7 +23,7 @@ related_entities:
   - "[[Task-Crossover]]"
 source_raw:
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
-  - "[[20260727-openai-work-at-the-frontier.pdf]]"
+  - "[[20260727-openai-work-at-the-frontier]]"
 ---
 
 # Cross-Disciplinary Generalist（跨学科通才）

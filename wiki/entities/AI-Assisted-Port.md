@@ -21,7 +21,7 @@ source_raw:
   - "[[20261211-amd-moat-cuda-to-rocm-agent-ports]]"
   - "[[20261125-anthropic-migrating-api-to-rust]]"
   - "[[20260708-bun-in-rust.md]]"
-  - "[[20260728-openai-scientific-computing-field-report.pdf]]"
+  - "[[20260728-openai-scientific-computing-field-report]]"
 ---
 
 # AI-Assisted Port
@@ -131,7 +131,7 @@ AI 辅助移植的生成条件：
 
 ## 科学域多案例证据与 stewardship 维度（07-29 扩展）
 
-OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report.pdf]]，8 个项目一手案例，含工具原作者参与撰写）为本实体补上多个语言迁移/重写案例，并强调跨项目的**治理维度**：
+OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report]]，8 个项目一手案例，含工具原作者参与撰写）为本实体补上多个语言迁移/重写案例，并强调跨项目的**治理维度**：
 
 | 案例 | 迁移内容 | 规模 | 验收 |
 |------|---------|------|------|
@@ -180,4 +180,4 @@ OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-
 ## 来源
 
 - [[20260708-bun-in-rust.md]]
-- [[20260728-openai-scientific-computing-field-report.pdf]]
+- [[20260728-openai-scientific-computing-field-report]]

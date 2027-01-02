@@ -21,9 +21,7 @@ related_entities:
   - "[[Harness-Engineering]]"
   - "[[Thin-Harness-Fat-Skills]]"
   - "[[EnvRigger]]"
-  - "[[Self-Evolving-Agent]]"
   - "[[Lessons-MD-Self-Improvement]]"
-  - "[[ReasoningBank]]"
   - "[[HaaS-Harness-as-a-Service]]"
   - "[[Meta-Harness-Optimization]]"
 source_raw:

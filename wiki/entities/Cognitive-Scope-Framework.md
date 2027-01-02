@@ -19,7 +19,7 @@ related_entities:
   - "[[Agent-Traps]]"
   - "Self-Referential Cognition（forward reference，未建 entity）"
 source_raw:
-  - "[[20260820-arxiv-2608.15304-cognition-induced-risks.pdf]]"
+  - "[[20260820-arxiv-2608.15304-cognition-induced-risks]]"
 ---
 
 # Cognitive Scope Framework（认知范围框架）

@@ -34,9 +34,9 @@ source_raw:
   - "[[20260702-anthropic-harnesses-long-running-agents]]"
   - "[[20260727-github-harness-is-all-you-need]]"
   - "[[20260726-berkeley-auto-software-dev]]"
-  - "[[20260708-towards-autonomous-software-dev.pdf]]"
+  - "[[20260708-towards-autonomous-software-dev]]"
   - "[[20260727-hf-agent-intrusion-technical-timeline]]"
-  - "[[20260728-openai-scientific-computing-field-report.pdf]]"
+  - "[[20260728-openai-scientific-computing-field-report]]"
   - "[[20260801-lean-kernel-soundness-bug-postmortem]]"
   - "[[20260828-automated-researchers-alignment-failures]]"
   - "[[20260915-intelligent-artifact-code-review-model-routing]]"
@@ -165,7 +165,7 @@ Anthropic 将 Agent 验证从“检查一次输出”推进到**检查研究循�
 
 ## 科学域验证：四个细化命题（07-29 编译新增）
 
-OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report.pdf]] 八案一手案例）在最严格正确性要求下（微妙数值错误即改变科学结论）压力测试了验证命题：
+OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report]] 八案一手案例）在最严格正确性要求下（微妙数值错误即改变科学结论）压力测试了验证命题：
 
 1. **plausible ≠ correct**：编译通过 + "看起来合理"的输出只是极弱证据。实际观察到的微妙错误：被改的数值默认值、不当的内存分配/流式行为、静默跳过的 case——"输出貌似合理但微妙错误"
 2. **验证 harness 自身是错误来源**：HelixForge 中，下采样导致的假阳性 strand-balance 审计让 agent 去修改本来正确的 GPU 实现——人类审查需同时在两层：重写本身 + 验证 harness（后者常由 agent 辅助设计）

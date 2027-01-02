@@ -39,3 +39,25 @@ def test_private_and_runtime_paths_denied():
         "wiki/other/unknown.md",
     ):
         assert not stage.allowed(Path(name)), name
+
+
+def test_excluded_research_links_become_plain_text_in_public_stage():
+    source = (
+        "See [[2026-08-23]] and [[research-logs/2026-08-24#Review|review log]].\n"
+        "Keep [[Public-Topic]] linked.\n"
+        "`[[2026-08-23]]` remains code.\n"
+        "`raw/source.md`; see [[2026-09-05]] for the internal log.\n"
+        "```markdown\n[[2026-08-23]]\n```\n"
+    )
+
+    result = stage.rewrite_excluded_research_links(
+        source, {"2026-08-23", "2026-08-24", "2026-09-05"}
+    )
+
+    assert result == (
+        "See 2026-08-23 and review log.\n"
+        "Keep [[Public-Topic]] linked.\n"
+        "`[[2026-08-23]]` remains code.\n"
+        "`raw/source.md`; see 2026-09-05 for the internal log.\n"
+        "```markdown\n[[2026-08-23]]\n```\n"
+    )

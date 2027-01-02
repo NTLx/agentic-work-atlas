@@ -22,7 +22,7 @@ related_entities:
   - "[[Agent-Security]]"
 source_raw:
   - "[[20261211-anthropic-giving-defenders-advantage-ai-transition]]"
-  - "[[20260707-ai-agent-traps.pdf]]"
+  - "[[20260707-ai-agent-traps]]"
   - "[[20260824-forge-one-polluted-page-llm-recommenders]]"
   - "[[20260622-context-collapse-1-poisoning-copilot-memory]]"
   - "[[20260714-context-collapse-2-when-emails-instruct]]"

@@ -34,7 +34,7 @@ source_raw:
   - "[[Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next]]"
   - "[[20260613-anthropic-public-record]]"
   - '[[20260619-the-data-black-hole-at-the-center-of-ai]]'
-  - "[[20260727-openai-work-at-the-frontier.pdf]]"
+  - "[[20260727-openai-work-at-the-frontier]]"
   - "[[20260825-dwarkesh-dylan-patel-3]]"
   - "[[20260908-dwarkesh-pretraining-progress-data]]"
 ---

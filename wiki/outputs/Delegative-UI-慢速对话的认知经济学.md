@@ -13,7 +13,6 @@ related_entities:
   - "[[Delegative-UI]]"
   - "[[Judgment-Degradation-Cascade]]"
   - "[[Flattening-as-Governance-Consequence]]"
-  - "[[AI-Native-Testing]]"
 ---
 
 # Delegative UI：慢速对话的认知经济学
