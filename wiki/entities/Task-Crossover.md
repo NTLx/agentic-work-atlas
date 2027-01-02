@@ -19,7 +19,7 @@ related_entities:
   - "[[Labor-Market-Impact]]"
   - "[[Knowledge-Work-Redefinition]]"
 source_raw:
-  - "[[20260727-openai-work-at-the-frontier.pdf]]"
+  - "[[20260727-openai-work-at-the-frontier]]"
   - "[[202609-openai-work-at-the-frontier-task-recurrence]]"
 ---
 

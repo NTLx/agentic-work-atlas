@@ -24,7 +24,7 @@ related_entities:
 source_raw:
   - "[[20261120-runway-software-factory]]"
   - "[[20260726-berkeley-auto-software-dev]]"
-  - "[[20260708-towards-autonomous-software-dev.pdf]]"
+  - "[[20260708-towards-autonomous-software-dev]]"
 ---
 
 # Software Development Autonomy Levels（软件开发自治分级）

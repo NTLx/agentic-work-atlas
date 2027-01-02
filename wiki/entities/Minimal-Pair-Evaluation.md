@@ -19,7 +19,7 @@ related_entities:
   - "[[Agent-Harness]]"
   - "[[Agentic-Workflow-Token-Efficiency]]"
 source_raw:
-  - "[[202605-code-cleanliness-coding-agents-minimal-pair.pdf]]"
+  - "[[202605-code-cleanliness-coding-agents-minimal-pair]]"
 ---
 
 # Minimal-Pair-Evaluation（最小对比对评估）

@@ -22,7 +22,7 @@ related_entities:
   - "[[Agent-Ergonomics]]"
   - "[[Context-Engineering]]"
 source_raw:
-  - "[[202605-code-cleanliness-coding-agents-minimal-pair.pdf]]"
+  - "[[202605-code-cleanliness-coding-agents-minimal-pair]]"
 ---
 
 # Code-Cleanliness-Agent-Footprint（代码整洁度的 Agent 足迹效应）

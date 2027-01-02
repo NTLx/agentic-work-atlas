@@ -24,7 +24,7 @@ source_raw:
   - '[[building-effective-agents-complete]]'
   - '[[The Anatomy of an Agent Harness]]'
   - '[[Validating agentic behavior when “correct” isn’t deterministic]]'
-  - "[[20260801-align-agent-environment-interface.pdf]]"
+  - "[[20260801-align-agent-environment-interface]]"
 ---
 
 # Building Effective Agents

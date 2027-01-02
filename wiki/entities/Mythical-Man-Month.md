@@ -18,7 +18,6 @@ tags:
   - software-engineering
 related_entities:
   - "[[Harness-Engineering]]"
-  - "[[Multi-Agent-System]]"
 source_raw:
   - "[[20261215-anthropic-evidence-scaling-agent-teams]]"
   - "[[20260815-engineers-history-reinvention]]"

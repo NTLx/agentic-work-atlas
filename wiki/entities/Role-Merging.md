@@ -23,7 +23,7 @@ source_raw:
   - "[[20260608-reflecting-on-year-of-claude-code]]"
   - "[[20260616-why-is-meta-destroying-its-engineering]]"
   - "[[20260630-loop-engineering-andrew-ng]]"
-  - "[[20260727-openai-work-at-the-frontier.pdf]]"
+  - "[[20260727-openai-work-at-the-frontier]]"
 ---
 
 # Role Merging（角色融合）

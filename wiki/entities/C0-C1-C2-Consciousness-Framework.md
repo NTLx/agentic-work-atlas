@@ -19,7 +19,7 @@ related_entities:
   - "[[Cognition-Induced-Risks]]"
   - "[[Cognitive-Scope-Framework]]"
 source_raw:
-  - "[[20260820-arxiv-2608.15304-cognition-induced-risks.pdf]]"
+  - "[[20260820-arxiv-2608.15304-cognition-induced-risks]]"
 ---
 
 # C0-C1-C2 Consciousness Framework（C0-C1-C2 意识框架）

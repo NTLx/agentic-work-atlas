@@ -20,7 +20,7 @@ related_entities:
   - "[[ACI-Agent-Computer-Interface]]"
   - "[[Agent-Environment-Misalignment]]"
 source_raw:
-  - "[[20260707-ai-agent-traps.pdf]]"
+  - "[[20260707-ai-agent-traps]]"
 ---
 
 # Agent Perception Gap（Agent 感知差）

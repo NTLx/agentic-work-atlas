@@ -24,7 +24,7 @@ related_entities:
   - "[[Agent-Verification]]"
   - "[[Building-Effective-Agents]]"
 source_raw:
-  - "[[20260801-align-agent-environment-interface.pdf]]"
+  - "[[20260801-align-agent-environment-interface]]"
   - "[[20260801-openbmb-align-tweet.md]]"
 ---
 

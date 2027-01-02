@@ -21,7 +21,7 @@ source_raw:
   - "[[20261125-oneill-weekend-machine-mathematics]]"
   - '[[20260701-grant-sanderson-ai-math-future]]'
   - '[[20260719-if-ai-is-so-great-why-isnt-it-working]]'
-  - '[[20260728-openai-scientific-computing-field-report.pdf]]'
+  - '[[20260728-openai-scientific-computing-field-report]]'
 ---
 
 # Grindability vs Verifiability
@@ -80,7 +80,7 @@ source_raw:
 
 ## 域边界：科学域的可验证性约束（07-29）
 
-OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report.pdf]]）给出本命题的域边界：在科学计算（微妙数值正确性攸关科学结论）中，**可验证性成为绑定约束**——报告结论句即 "the current bottleneck remains verification and validation"。
+OpenAI 科学计算 field report（[[20260728-openai-scientific-computing-field-report]]）给出本命题的域边界：在科学计算（微妙数值正确性攸关科学结论）中，**可验证性成为绑定约束**——报告结论句即 "the current bottleneck remains verification and validation"。
 
 更重要的是可验证性直接决定可达到的自主程度：
 

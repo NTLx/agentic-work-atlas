@@ -19,10 +19,6 @@ related_entities:
   - "[[EnvHarness]]"
   - "[[Agent-Harness]]"
   - "[[Lessons-MD-Self-Improvement]]"
-  - "[[Self-Evolving-Agent]]"
-  - "[[Loop-Engineering]]"
-  - "[[ReasoningBank]]"
-  - "[[Verification-Tether]]"
 source_raw:
   - "[[2608.19880-envharness-agent-learning]]"
 ---

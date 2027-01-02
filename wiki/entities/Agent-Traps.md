@@ -25,7 +25,7 @@ related_entities:
   - "[[Context-Collapse]]"
   - "[[AI-Worm]]"
 source_raw:
-  - "[[20260707-ai-agent-traps.pdf]]"
+  - "[[20260707-ai-agent-traps]]"
   - "[[20260622-context-collapse-1-poisoning-copilot-memory]]"
   - "[[20260714-context-collapse-2-when-emails-instruct]]"
   - "[[20260728-context-collapse-3-ai-worming-through-word]]"

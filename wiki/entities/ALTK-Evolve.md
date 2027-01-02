@@ -18,7 +18,6 @@ claim_type: extracted
 related_entities:
   - "[[Agentic-Memory-Dosage]]"
   - "[[Structured-Agent-Memory]]"
-  - "[[ACE]]"
   - "[[Context-Engineering]]"
   - "[[Lessons-MD-Self-Improvement]]"
   - "[[Retrieval-as-a-Subagent]]"

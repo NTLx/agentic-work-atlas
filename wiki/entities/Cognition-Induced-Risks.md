@@ -26,7 +26,7 @@ related_entities:
   - "[[Knowledge-Debt]]"
   - "[[Human-Owns-Output]]"
 source_raw:
-  - "[[20260820-arxiv-2608.15304-cognition-induced-risks.pdf]]"
+  - "[[20260820-arxiv-2608.15304-cognition-induced-risks]]"
   - "[[20230704-bjarnason-llmentalist-effect]]"
 ---
 

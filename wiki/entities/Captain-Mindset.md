@@ -24,7 +24,7 @@ related_entities:
 source_raw:
   - "[[20260620-l8-principal-agentic-workflow]]"
   - "[[20260608-become-ai-native-org]]"
-  - "[[20260728-openai-scientific-computing-field-report.pdf]]"
+  - "[[20260728-openai-scientific-computing-field-report]]"
 ---
 
 # Captain Mindset（船长思维）
@@ -48,7 +48,7 @@ source_raw:
 
 - [[20260620-l8-principal-agentic-workflow]]：个人自报几乎每日交付40–50项变更（原转录单位未明确，Raw头注称commits），First Mate降低会话切换的主观体验，低风险时少看diff；非独立质量、速度或成本对照。
 - [[20260608-become-ai-native-org]]的已有编译将People Own the Bookends和组织context列为咨询/产品观点；仅定向回看，未复核完整访谈，不认为所有人必须变为管理者。
-- [[20260728-openai-scientific-computing-field-report.pdf]]历史编译描述科学计算中从实现转向验证与编排；本轮未重新打开PDF，不作新增实证或科学专家可替代性的判断。
+- [[20260728-openai-scientific-computing-field-report]]历史编译描述科学计算中从实现转向验证与编排；本轮未重新打开PDF，不作新增实证或科学专家可替代性的判断。
 
 ## 前提与局限性
 

@@ -18,7 +18,7 @@ related_entities:
   - "[[Agent-Traps]]"
   - "[[Prompt-Injection-Risk]]"
 source_raw:
-  - "[[20260707-ai-agent-traps.pdf]]"
+  - "[[20260707-ai-agent-traps]]"
 ---
 
 # Persona Hyperstition（人格超实）
