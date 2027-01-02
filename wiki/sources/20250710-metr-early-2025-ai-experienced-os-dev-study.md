@@ -6,9 +6,8 @@ canonical_key: "metr-experienced-os-dev-productivity-rct-2025"
 promotion_id: "url:https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
 work_id: "wiki_compile:url:https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
 correlation_id: "knowledge-promotion:url:https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
-raw_state: index
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2027-01-02
 tags:
   - source-summary
   - ai-agent
@@ -65,7 +64,7 @@ source_locator:
 
 ## 原文留存与核验说明
 
-- 两篇原文页面底部均标注 `© 2026 METR. All rights reserved.`，未授予公开再分发许可，故不将全文写入公开 Git `raw/` 目录；当前运行时未配置私有 R2 写入凭据，因此本条目以 `raw_state: index` 登记权威 URL 与章节定位，不伪造本地 Raw 或哈希。
+- 两篇原文页面底部均标注 `© 2026 METR. All rights reserved.`，未授予公开再分发许可，故不将全文写入公开 Git `raw/` 目录。2027-01-02 核验未发现对应 Git Raw、Registry 记录或 Cloudflare R2 对象；本摘要只保留权威 URL 与章节定位，不代表原文或 index 已归档。当前没有确认私有留存授权，因此未创建 R2 对象或 Registry 记录。
 - 本轮已完整读取上述两篇一手网页正文，核对所有样本量、置信区间、分组估计与方法局限；未对原论文附录原始数据或第三方数据集做重新回归。
 
 ## 关联页面
