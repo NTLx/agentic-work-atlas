@@ -6,9 +6,8 @@ canonical_key: "cui-et-al-three-field-experiments-ai-coding-productivity"
 promotion_id: "url:https://doi.org/10.1287/mnsc.2025.00535"
 work_id: "wiki_compile:url:https://doi.org/10.1287/mnsc.2025.00535"
 correlation_id: "knowledge-promotion:url:https://doi.org/10.1287/mnsc.2025.00535"
-raw_state: index
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2027-01-02
 tags:
   - source-summary
   - ai-agent
@@ -53,8 +52,8 @@ source_locator:
 
 ## 原文留存与核验说明
 
-- 正式出版摘要已通过 DOI `10.1287/mnsc.2025.00535` 公开页面核验；工作论文部分数值（21.34%、9.88% 相对变化、p.14/p.19 定位）依据工作论文 PDF 检索片段与前置已核验 manifest 记录整理，尚未在本地对工作论文全篇及正式出版付费全文进行逐页重算。
-- 因正式出版全文受出版商版权限制且当前运行时未配置私有 R2 写入凭据，本条目以 `raw_state: index` 登记权威来源定位，不将受限全文写入公开 Git `raw/`。
+- 正式出版摘要已通过 DOI `10.1287/mnsc.2025.00535` 公开页面核验；工作论文部分数值（21.34%、9.88% 相对变化、p.14/p.19 定位）依据工作论文 PDF 检索片段与前置已核验 manifest 记录整理，尚未在本地对工作论文全篇及正式出版全文进行逐页重算。
+- DOI 页面标注 `© 2026 INFORMS`。2027-01-02 核验未发现对应 Git Raw、Registry 记录或 Cloudflare R2 对象；本摘要只保留来源定位，不代表出版全文、工作论文或 index 已归档。工作论文与出版全文的私有留存授权均未确认，因此未创建 R2 对象或 Registry 记录。
 
 ## 关联页面
 

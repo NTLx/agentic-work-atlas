@@ -3,7 +3,6 @@ type: entity
 title: Retrieval-as-a-Subagent
 aliases:
   - retrieval as a subagent
-  - agentic retrieval
   - 检索子代理
 definition: "将检索规划、查询、证据充分性评价、有限重试及合并封装为可独立调用的检索工作单元"
 created: 2026-07-14

@@ -20,8 +20,6 @@ related_entities:
   - "[[Organization-as-Agent-Harness]]"
   - "[[Excellence-as-Operating-System]]"
   - "[[AI-Identity-Bifurcation]]"
-topics:
-  - "[[AI-Era-Career-Skills]]"
 source_raw:
   - "[[20260730-lenny-netflix-cpto-systems-thinkers-elizabeth-stone]]"
   - "[[20260802-lenny-cpo-regrets-product-management-whatnot]]"

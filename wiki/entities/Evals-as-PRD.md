@@ -20,8 +20,6 @@ related_entities:
   - "[[Transparent-Tool-Handoff]]"
   - "[[Mechanical-Sympathy-for-LLMs]]"
   - "[[Anthropic]]"
-topics:
-  - "[[AI-Era-Career-Skills]]"
 source_raw:
   - "[[20260730-lenny-anthropic-first-technical-pm-dianne-penn]]"
   - "[[20260730-palantir-responsible-ai-evals-prototype-to-production]]"

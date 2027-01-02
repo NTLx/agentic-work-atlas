@@ -22,8 +22,6 @@ related_entities:
   - "[[Deployment-Product-Flywheel]]"
   - "[[Transparent-Tool-Handoff]]"
   - "[[Integration-Wall]]"
-topics:
-  - "[[Enterprise-Ontology-Application]]"
 source_raw:
   - "[[20261231-latentspace-commure-healthcare-ai-agents]]"
   - "[[20260730-palantir-ontology-connecting-agents-to-decisions]]"

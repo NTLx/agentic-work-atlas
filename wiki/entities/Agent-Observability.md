@@ -22,13 +22,10 @@ related_entities:
   - "[[Human-Governor-Agent-Operator]]"
   - "[[Judgment]]"
   - "[[LLM-as-a-Judge]]"
-topics:
-  - "[[Agent-Security]]"
   - "[[Context-Engineering]]"
 source_raw:
   - "[[20261127-n8n-fault-tolerance]]"
   - "[[20261217-latentspace-langchain-state-of-agent-engineering]]"
-  - "[[2026-07-15]]"
   - "[[20260713-agentic-misalignment-summer-2026]]"
   - "[[20260919-otel-genai-agent-observability-main]]"
   - "[[20260919-otel-genai-open-governance-proposals]]"

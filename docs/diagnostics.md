@@ -6,33 +6,38 @@
 
 # 碎片化度量（图谱健康度）
 
-本文档钉死知识图谱"碎片化"的**定义、度量口径、健康阈值与处置原则**。lint 100 分只保证格式合规，不保证结构健康；碎片化是结构层问题，必须用图拓扑口径度量，不能用 lint 分数替代。
+本文档说明知识关系审计的**定义与计数口径**。lint 通过不证明知识结构有效；反过来，较低入链数或较少来源也不自动证明 Entity 有问题。关系计数用于定位候选，由页面内容和实际使用场景决定是否处理。
 
 ## 为什么单独成档
 
-历史上出现过 agenda 写"81.8% entity 零入链"而实测为 1.1% 的基线漂移：同一份图谱，用不同"连接"定义会得出差一个数量级的结论，并驱动量级错配的下一步动作。根因是**口径没有被 schema 钉死、数字没有可复现工具**。本文档是口径的单一来源。
+历史上出现过 agenda 写"81.8% entity 零入链"而实测为 1.1% 的基线漂移：同一份图谱，用不同"连接"定义会得出差一个数量级的结论，并驱动量级错配的下一步动作。根因是**口径混合、数字没有可复现工具**。以下字段分开保存，不合成为单一 graph-in 数。
 
-## 连接口径三档（防漂移的根本）
+## 关系指标（不可混算）
 
-讨论任何"碎片化/孤岛/连接度"前，必须先声明用哪一档口径。三档互不等价，混用即误诊。
+Entity Audit 按每个来源页面去重；同一页面重复链接只贡献一次。正式 Topic 承载、Topic 正文提及、Entity 入链与 Source Summary 入链即使来自同一页面，也分别记录。
 
-| 口径 | 定义 | 现有工具字段 | 适合诊断 |
-|------|------|-------------|---------|
-| **全图入链** | 被 `wiki/` 下任意 .md 引用 | `entity-audit.py` 的 `graph_in` | 绝对孤岛（完全无人引用） |
-| **知识层互引** | 被其他 entity 引用 | `entity-audit.py` 的 `entity_in` | entity↔entity 拓扑健康 |
-| **整合层承载** | 被 topic/comparison 引用 | `entity-audit.py` 的 `topic_in`+`comparison_in` | 整合层覆盖是否充分 |
+| 指标 | 定义 | 解释边界 |
+|------|------|---------|
+| **独立来源数** | Entity 的 `source_raw` 按 `canonical_key` 去重；缺少时按规范化 `canonical_url` 去重 | 不是 source_raw 声明条数、Source Summary 入链数或证据强度；只有 capture hash 的来源身份不推断为独立作品 |
+| **正式 Topic 承载** | Topic `related_entities` 中列出该 Entity 的唯一 Topic 页数 | 这是 Topic 层正式归属；不等于 Topic 正文出现过该词 |
+| **Topic 正文提及** | Topic frontmatter 以外的正文 Wikilink 目标 Entity 的唯一 Topic 页数 | 代表正文提及，不自动表示该 Topic 已将 Entity 纳入正式组织关系 |
+| **Entity 入链** | 其他 Entity 正文或 `related_entities` 指向该 Entity 的唯一 Entity 页数 | 衡量概念间引用，不是独立来源数 |
+| **Source Summary 入链** | Source Summary 正文指向该 Entity 的唯一 Source Summary 页数 | 证据导航关系，不代表 Topic 整合，也不等同于相互独立的原始证据 |
+| **Comparison 入链** | 指向该 Entity 的唯一 Comparison 页数 | 保留为独立的知识组织关系 |
+| **其他入链** | Output、Research 等其他 Wiki 页正文指向 Entity 的唯一页面数 | 只说明页面间有引用，不补作 Topic 承载 |
+| **来源身份未确认 / 目标不可解析** | 分别统计有有效 Source Summary/Raw 但缺少作品级身份的引用，以及不能解析为 Source Summary/Raw 的引用 | 前者不计入独立来源数；后者应检查 `source_raw` 目标类型与路径 |
 
-> `source`（证据层）对 entity 的引用只算"证据连接"，不算"知识整合"。一个 entity 被多篇 source 引用但无 entity 互引、无 topic 承载，属于"有证据无知识整合"，是整合层稀薄的典型形态，不是绝对孤岛。
+`Topic.related_entities` 是正式 Topic 承载的唯一事实源。Entity 关系不因 Source Summary 引用增多而自动成为 Topic 承载。任何一项计数都不单独触发新建、合并、降级或删除。
 
 ## 五层碎片化
 
 ### 第 1 层 · 整合层稀薄
 
 - **定义**：entity 存在且有互引，但未被任何 topic/comparison 承载，散在互引网上未组织进可读主题叙事。
-- **口径**：整合层承载口径（被 topic/comparison 引用）。
-- **阈值**：未承载 entity 占比 ≤ 20% 为健康；> 35% 为碎片化。
-- **测量**：`entity_in==0 and topic_in==0 and comparison_in==0` 但 `graph_in>0` 的 entity 集合；按 primary tag 聚类看是否能成簇建 topic。
-- **处置**：对未承载 entity 聚类，成簇的建 topic 收拢；不成簇的并入相邻 topic 小节或降级。**优先补整合层，不优先补 entity 互引**——entity 互引已健康时，加互引是无效劳动。
+- **口径**：正式 Topic 承载与 Comparison 入链分别测量；Topic 正文提及另列，不能代替正式承载。
+- **阈值**：不设全库统一比例目标。
+- **测量**：对每个 Entity 分别看正式 Topic 承载、Topic 正文提及、Comparison 入链与 Entity 入链；Source Summary 入链单独报告。
+- **处置**：先读页面与来源，判断 Topic 是否真的需要承担综合组织。没有正式承载的 Entity 可以是合理的独立概念，不因计数自动补入 Topic 或降级。
 
 ### 第 2 层 · 幂律集中
 
@@ -40,7 +45,7 @@
 - **口径**：知识层互引口径。
 - **阈值**：**默认不设强制阈值，倾向不干预**。hub 集中是知识库的自然形态，Agentic-Engineering 这类超级 hub 是健康导航节点，强行打散破坏可导航性。
 - **测量**：top-N hub 占总边数比例；中间层（入度 4–30）entity 占比。
-- **真正要监控的子指标**：**单点挂靠**——仅被 1 个 entity 引用的 entity 占比。单点挂靠 entity 挂在一根线上，hub 变动即掉链。目标 < 10%。
+- **可观察子指标**：仅被一个 Entity 引用的 Entity 数量可用于抽样检查导航韧性；不设占比目标，也不据此自动增加关系。
 
 ### 第 3 层 · 语义 tag 碎片
 
@@ -70,12 +75,12 @@
 
 | 工具 | 实现的口径 | 状态 |
 |------|-----------|------|
-| `tools/entity-audit.py` | graph_in / entity_in / topic_in / comparison_in 四档 | **已实现**，是当前唯一连接度工具 |
+| `tools/entity-audit.py` | 独立来源数、正式 Topic 承载、Topic 正文提及、Entity / Source Summary / Comparison / 其他入链 | **已实现**；关系计数分开呈现，结果仅供人工审查 |
 | `tools/wiki-lint.py` | 入链计数（仅 stale-core 用）、tag 质量、一次性 tag | 已实现 |
 | `tools/wiki-lint.py` 孤岛检测 | — | **未实现**（lint-workflow.md 列了检查项但脚本无此逻辑） |
 | `tools/wiki-lint.py --graph` | 五层度量一体化报告 | **待实现**（下一步最小实验） |
 
-> `lint-workflow.md` 的"孤岛检测"条目历史上描述了入链+出链均少于 2 的检测，但 `wiki-lint.py` 从未实现。本档钉死后，孤岛检测以 entity-audit.py 的三档口径为准；lint 脚本的孤岛检测列为待实现，不作为现行门禁。
+> `lint-workflow.md` 的"孤岛检测"条目历史上描述了入链+出链均少于 2 的检测，但 `wiki-lint.py` 从未实现。本档分项关系口径可用于人工抽样识别无入链节点；lint 脚本的孤岛检测仍未实现，不作为现行门禁。
 
 ## 防漂移规则
 

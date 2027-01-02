@@ -19,9 +19,6 @@ related_entities:
   - "[[Cross-Disciplinary-Generalist]]"
   - "[[AI-Perception-Survey]]"
   - "[[Systems-Thinker-Demand]]"
-topics:
-  - "[[Skill-Atrophy-and-Knowledge-Debt]]"
-  - "[[AI-Era-Career-Skills]]"
 source_raw:
   - "[[20260730-lenny-tech-workers-ai-sentiment-noam-segal]]"
   - "[[20260810-the-playbook-for-building-high-talent]]"

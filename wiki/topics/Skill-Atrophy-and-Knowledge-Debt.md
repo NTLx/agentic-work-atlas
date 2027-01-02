@@ -18,6 +18,7 @@ related_entities:
   - "[[Augmentation-Trap]]"
   - "[[Knowledge-Work-Redefinition]]"
   - "[[AI-Identity-Bifurcation]]"
+  - "[[AI-Use-Intentionality]]"
 source_raw:
   - "[[20261007-google-patent-lawyer-skill-formation]]"
   - "[[20260709-agents-that-teach-knowledge-debt]]"

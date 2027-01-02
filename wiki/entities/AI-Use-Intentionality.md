@@ -18,8 +18,6 @@ related_entities:
   - "[[AI-Perception-Survey]]"
   - "[[Cognitive-Offloading]]"
   - "[[Augmentation-Trap]]"
-topics:
-  - "[[Skill-Atrophy-and-Knowledge-Debt]]"
 source_raw:
   - "[[20261202-anthropic-wellbeing-ai-use]]"
 ---

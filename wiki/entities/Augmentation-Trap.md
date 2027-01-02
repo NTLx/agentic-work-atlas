@@ -24,8 +24,6 @@ related_entities:
   - "[[Judgment]]"
   - "[[AI-Perception-Survey]]"
   - "[[AI-Use-Intentionality]]"
-topics:
-  - "[[Skill-Atrophy-and-Knowledge-Debt]]"
 source_raw:
   - "[[vibe-coding成瘾之后重建AI与生活的边界]]"
   - "[[20260730-lenny-tech-workers-ai-sentiment-noam-segal]]"
